@@ -144,3 +144,20 @@
 @media (prefers-reduced-motion: reduce) {
   .da40-panel *, .da40-panel *::before, .da40-panel *::after { transition: none; }
 }
+
+.da40-reference-frame {
+  position: relative;
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+.da40-reference-frame img { display: block; width: 100%; height: auto; }
+.da40-reference-spot {
+  position: absolute;
+  display: block;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.da40-reference-spot:focus-visible { outline: 2px solid #1b5eaa; outline-offset: -2px; }
+.da40-reference-spot[aria-pressed="true"] { box-shadow: inset 0 0 0 1px #286853; }
