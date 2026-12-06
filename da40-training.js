@@ -77,7 +77,7 @@ export function renderDA40Training(app) {
       event.preventDefault();
       const selected = form.querySelector('input:checked');
       if (!selected) return;
-      const index = Number(form.dataset.evaQuestion);
+      const index = Number(form.dataset.da40Question);
       progress.answers[index] = Number(selected.value);
       form.querySelector('[role="status"]').innerHTML = feedback(lesson.questions[index], progress.answers[index]);
       save();
