@@ -117,7 +117,7 @@ export function mountDA40Instruments(root) {
   function update() {
     const {ias, pitch, bank, alt, vsi, hsi, cdi, mp, rpm} = values;
     const styles = {
-      pitch: pitch * 1.25 + '%', bank: -bank + 'deg', heading: -hsi + 'deg', course: 90 - hsi + 'deg',
+      pitch: pitch * .92 + '%', bank: -bank + 'deg', heading: -hsi + 'deg', course: 90 - hsi + 'deg',
       mapHeading: hsi + 'deg', mp: (-105 + (mp - 10) * 10.5) + 'deg', rpm: (-105 + (rpm - 1000) * 210 / 1700) + 'deg', vsi: (50 - vsi / 40) + '%', cdi: cdi * 11 + '%',
       asiNeedle: (ias * 1.65 - 145) + 'deg', altNeedle: (alt % 1000 * .36) + 'deg', altShort: (alt % 10000 * .036) + 'deg'
     };
