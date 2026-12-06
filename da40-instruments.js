@@ -1,3 +1,5 @@
+import {mountDA40Reference} from './assets/da40-reference.js';
+
 const instruments = {
   ias: ["Indicated Airspeed (IAS)","The tape on the left shows indicated airspeed in knots. Cross-check it against the standby airspeed indicator above."],
   ai: ["Primary Attitude Indicator","Blue represents sky and brown represents ground. Compare the fixed aircraft symbol with the horizon to read pitch and bank."],
@@ -54,6 +56,10 @@ const radio = title => `<div class="da40-radio">${dial('nav', 'NAV <b>115.20</b>
 const softkeys = labels => `<div class="da40-softkeys" aria-hidden="true">${labels.map(label => '<span>' + label + '</span>').join('')}</div>`;
 
 export function mountDA40Instruments(root) {
+  mountDA40Reference(root, instruments, mountLiveSimulation);
+}
+
+function mountLiveSimulation(root) {
   root.innerHTML = `<h2 id="da40-instrument-title">DA40 Cockpit Instruments</h2>
     <p>Select an instrument to learn how to read it. Choose a flight scenario or move the sliders to see the instruments respond.</p>
     <div class="da40-scenarios">${Object.entries(presets).map(([key, [name]]) =>
