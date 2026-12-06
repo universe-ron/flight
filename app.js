@@ -95,10 +95,11 @@ const da40Chrome = [...document.querySelectorAll('[data-da40-en]')].map(element 
   element, text: element.textContent, label: element.getAttribute('aria-label')
 }));
 const defaultPageTitle = document.title;
+let da40EnglishActive = false;
 function setDA40Language(english) {
-  const language = english ? 'en' : 'zh-Hant';
-  if (document.documentElement.lang === language) return;
-  document.documentElement.lang = language;
+  if (da40EnglishActive === english) return;
+  da40EnglishActive = english;
+  document.documentElement.lang = english ? 'en' : 'zh-Hant';
   document.title = english ? 'DA40 Training | Flightdeck' : defaultPageTitle;
   for (const {element, text, label} of da40Chrome) {
     element.textContent = english ? element.dataset.da40En : text;
