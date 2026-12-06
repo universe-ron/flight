@@ -1,0 +1,104 @@
+.da40-lab { margin: 24px 0; }
+.da40-scenarios { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.da40-scenarios button[aria-pressed="true"] { background: #286853; color: white; }
+.da40-panel {
+  display: grid;
+  grid-template-columns: minmax(58px, 1fr) minmax(92px, 3.5fr) minmax(58px, 1fr) minmax(52px, .9fr);
+  grid-template-areas: "speed attitude altitude vertical" "heading heading course course";
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid #475963;
+  border-radius: 12px;
+  background: #13242c;
+}
+.da40-dial {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 94px;
+  border: 2px solid #49616a;
+  border-radius: 6px;
+  background: #203540;
+  color: #f3f9f9;
+  font-variant-numeric: tabular-nums;
+}
+.da40-dial:hover { border-color: #b5d8df; }
+.da40-dial[aria-pressed="true"] { border-color: #a5f1d5; }
+.da40-dial:focus-visible { z-index: 1; outline-color: #fff; }
+.da40-dial--speed { grid-area: speed; }
+.da40-dial--altitude { grid-area: altitude; }
+.da40-dial--vertical { grid-area: vertical; }
+.da40-dial--attitude { grid-area: attitude; height: clamp(168px, 30vw, 280px); }
+.da40-dial--heading { grid-area: heading; }
+.da40-dial--course { grid-area: course; }
+.da40-dial-label, .da40-unit, .da40-att-value {
+  position: absolute;
+  z-index: 1;
+  padding: 2px 4px;
+  border-radius: 3px;
+  background: #13242c;
+  font-size: 10px;
+}
+.da40-dial-label { top: 5px; }
+.da40-unit, .da40-att-value { bottom: 5px; }
+.da40-value {
+  z-index: 1;
+  padding: 3px 4px;
+  border: 1px solid #a3bbc3;
+  border-radius: 3px;
+  background: #13242c;
+  font-size: clamp(10px, 1.6vw, 16px);
+  white-space: nowrap;
+}
+.da40-ticks { position: absolute; inset: 0; }
+.da40-ticks span { position: absolute; left: 0; right: 0; transform: translateY(-50%); font-size: 11px; }
+.da40-ticks span::after { content: ""; position: absolute; right: 0; top: 50%; width: 8px; border-top: 1px solid #9fb4bb; }
+.da40-horizon {
+  position: absolute;
+  inset: -100%;
+  background: linear-gradient(to bottom, #2874a7 0 49.85%, white 49.85% 50.15%, #805638 50.15% 100%);
+  transform: rotate(var(--bank-rotation, 0deg)) translateY(var(--pitch-offset, 0px));
+  transition: transform .26s ease-out;
+}
+.da40-ladder span {
+  position: absolute;
+  top: calc(50% - var(--pitch-mark) * 2.1px);
+  left: 50%;
+  width: 50px;
+  transform: translateX(-50%);
+  border-top: 1px solid white;
+  font-size: 10px;
+  text-align: right;
+  padding-left: 48px;
+}
+.da40-wings { z-index: 1; color: #ffdc77; font-size: 25px; text-shadow: 0 1px 3px #13242c; }
+.da40-vsi-track { position: absolute; inset: 20% 5px; border-right: 1px solid #9fb4bb; }
+.da40-vsi-track span {
+  position: absolute; right: 0; top: var(--vsi-position, 50%);
+  border: 5px solid transparent; border-right-color: #a5f1d5; transform: translateY(-50%);
+  transition: top .26s ease-out;
+}
+.da40-compass, .da40-cdi-track { align-self: end; margin-bottom: 8px; color: #d4e4e8; font-size: clamp(9px, 1.4vw, 12px); white-space: nowrap; }
+.da40-cdi-track { position: relative; width: min(90%, 150px); text-align: center; letter-spacing: .08em; }
+.da40-cdi-track span {
+  position: absolute; left: var(--cdi-position, 50%); top: -3px; bottom: -3px; border-left: 2px solid #ffb9ff;
+  transition: left .26s ease-out;
+}
+.da40-dial--heading .da40-value, .da40-dial--course .da40-value { position: absolute; top: 30%; }
+.da40-detail { margin: 12px 0; padding: 12px 16px; background: #eaf2ee; border-radius: 8px; }
+.da40-detail h3 { margin: 0 0 4px; }
+.da40-detail p { margin: 0; }
+.da40-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px 18px; }
+.da40-controls label { display: grid; grid-template-columns: 1fr auto; gap: 4px; }
+.da40-controls output { color: #235949; font-variant-numeric: tabular-nums; }
+.da40-controls input { grid-column: 1 / -1; margin: 0; width: 100%; accent-color: #286853; }
+@media (max-width: 480px) {
+  .da40-lab { padding: 12px; }
+  .da40-panel { gap: 3px; padding: 4px; grid-template-columns: minmax(45px, 1fr) minmax(65px, 2.5fr) minmax(45px, 1fr) minmax(44px, .9fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .da40-horizon, .da40-vsi-track span, .da40-cdi-track span { transition: none; }
+}
