@@ -56,27 +56,67 @@ const supplemental = {
 
 export function mountDA40Reference(root, instruments, mountSimulator) {
   root.innerHTML = `<h2 id="da40-instrument-title">DA40 Cockpit Instruments</h2>
-    <p>Select an area on the original drawings to learn what it does.</p>
+    <p>Hover over an instrument or control to see what it does. Select the PFD or MFD for a close-up.</p>
     <div class="da40-scenarios" aria-label="Instrument views">
       ${Object.entries(artwork).map(([id, view]) => `<button type="button" class="button secondary" data-reference-view="${id}">${view.label}</button>`).join('')}
       <button type="button" class="button secondary" data-reference-view="live">Live Simulation</button>
     </div>
     <div data-reference-image></div>
-    <div class="da40-detail" role="status" data-reference-detail><h3></h3><p></p></div>
+    <div id="da40-reference-tooltip" class="da40-detail" role="tooltip" hidden
+      style="position:fixed;z-index:1000;margin:0;width:max-content;max-width:min(19rem,calc(100vw - 16px));pointer-events:none;border:1px solid #aac9ba;box-shadow:0 4px 16px #152c2733">
+      <h3></h3><p></p>
+    </div>
     <div data-reference-simulator hidden></div>`;
 
   const figure = root.querySelector('[data-reference-image]');
-  const detail = root.querySelector('[data-reference-detail]');
+  const detail = root.querySelector('#da40-reference-tooltip');
   const simulator = root.querySelector('[data-reference-simulator]');
   const heading = detail.querySelector('h3');
   const description = detail.querySelector('p');
   const switches = [...root.querySelectorAll('[data-reference-view]')];
 
+  let activeSpot;
+  function hideTooltip(spot = activeSpot) {
+    if (!spot || spot !== activeSpot) return;
+    detail.hidden = true;
+    activeSpot.removeAttribute('aria-describedby');
+    activeSpot = undefined;
+  }
+
+  function placeTooltip(x, y) {
+    const gap = 14;
+    const edge = 8;
+    const {width, height} = detail.getBoundingClientRect();
+    const viewportWidth = document.documentElement.clientWidth;
+    const viewportHeight = document.documentElement.clientHeight;
+    const left = x + gap + width <= viewportWidth - edge ? x + gap : x - gap - width;
+    const top = y + gap + height <= viewportHeight - edge ? y + gap : y - gap - height;
+    detail.style.left = Math.max(edge, Math.min(left, viewportWidth - width - edge)) + 'px';
+    detail.style.top = Math.max(edge, Math.min(top, viewportHeight - height - edge)) + 'px';
+  }
+
+  function describe(spot, event) {
+    hideTooltip();
+    activeSpot = spot;
+    const key = spot.dataset.referenceSpot;
+    [heading.textContent, description.textContent] = artwork[key]
+      ? [artwork[key].label, 'Select to open the original close-up.']
+      : instruments[key] ?? supplemental[key];
+    detail.hidden = false;
+    spot.setAttribute('aria-describedby', detail.id);
+    if (event) {
+      placeTooltip(event.clientX, event.clientY);
+    } else {
+      const {right, top} = spot.getBoundingClientRect();
+      placeTooltip(right, top);
+    }
+  }
+
   function show(viewId) {
+    hideTooltip();
     for (const control of switches) control.setAttribute('aria-pressed', String(control.dataset.referenceView === viewId));
     const live = viewId === 'live';
     figure.hidden = live;
-    detail.hidden = live;
     simulator.hidden = !live;
     if (live) {
       if (!simulator.hasChildNodes()) {
@@ -91,24 +131,36 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
     figure.innerHTML = `<figure class="da40-reference-frame">
       <img src="${view.image}" alt="${view.alt}">
       ${view.spots.map(([key, x, y, width, height]) => `<button type="button" class="da40-reference-spot"
-        data-reference-spot="${key}" aria-label="${name(key)}" aria-pressed="false"
+        data-reference-spot="${key}" aria-label="${name(key)}"
         style="left:${x}%;top:${y}%;width:${width}%;height:${height}%"></button>`).join('')}
     </figure>`;
-    heading.textContent = view.label;
-    description.textContent = viewId === 'cockpit'
-      ? 'Select the PFD or MFD for a close-up, or select another area for its function.'
-      : 'Select an instrument or control to see its function.';
-    const spots = [...figure.querySelectorAll('[data-reference-spot]')];
-    for (const spot of spots) spot.addEventListener('click', () => {
-      const key = spot.dataset.referenceSpot;
-      if (artwork[key]) {
-        show(key);
-        switches.find(control => control.dataset.referenceView === key).focus();
-        return;
-      }
-      for (const item of spots) item.setAttribute('aria-pressed', String(item === spot));
-      [heading.textContent, description.textContent] = instruments[key] ?? supplemental[key];
-    });
+    for (const spot of figure.querySelectorAll('[data-reference-spot]')) {
+      spot.addEventListener('pointerenter', event => {
+        if (event.pointerType !== 'touch') describe(spot, event);
+      });
+      spot.addEventListener('pointermove', event => {
+        if (event.pointerType !== 'touch' && activeSpot === spot) placeTooltip(event.clientX, event.clientY);
+      });
+      spot.addEventListener('pointerleave', event => {
+        if (event.pointerType !== 'touch') hideTooltip(spot);
+      });
+      spot.addEventListener('focus', () => {
+        if (spot.matches(':focus-visible')) describe(spot);
+      });
+      spot.addEventListener('blur', () => hideTooltip(spot));
+      spot.addEventListener('keydown', event => {
+        if (event.key === 'Escape') hideTooltip(spot);
+      });
+      spot.addEventListener('click', event => {
+        const key = spot.dataset.referenceSpot;
+        if (artwork[key]) {
+          show(key);
+          switches.find(control => control.dataset.referenceView === key).focus();
+        } else if (event.pointerType === 'touch' || event.detail === 0) {
+          describe(spot);
+        }
+      });
+    }
   }
 
   for (const control of switches) control.addEventListener('click', () => show(control.dataset.referenceView));
