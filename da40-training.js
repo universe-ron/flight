@@ -1,3 +1,5 @@
+import {mountDA40Instruments} from './da40-instruments.js';
+
 const phak = 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak';
 
 const lesson = {
@@ -41,6 +43,7 @@ export function renderDA40Training(app) {
 
   app.innerHTML = `<p><a class="text-button" href="#learn">← 返回教材學習</a></p>
     <h1>DA40 訓練機</h1><p>${lesson.focus}</p>
+    <section id="da40-lab" class="lesson-card da40-lab" aria-labelledby="da40-instrument-title"></section>
     <article class="lesson-card" aria-labelledby="da40-reading">
       <h2 id="da40-reading">機型閱讀</h2>
       ${lesson.reading.map(([heading, body]) => `<h3>${heading}</h3><p>${body}</p>`).join('')}
@@ -56,6 +59,8 @@ export function renderDA40Training(app) {
       <p><button class="button secondary" type="submit">確認答案</button></p>
       <div class="explanation" role="status">${feedback(q, progress.answers[i])}</div>
     </form>`).join('')}</div>`;
+
+  mountDA40Instruments(app.querySelector('#da40-lab'));
 
   function save() {
     state = progress;
