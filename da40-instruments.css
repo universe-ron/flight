@@ -48,13 +48,13 @@
 .da40-radio b { color: #81eed7; }
 .da40-pfd, .da40-mfd { height: max(250px, 76cqw); position: relative; overflow: hidden; }
 .da40-horizon {
-  position: absolute; inset: -60%; pointer-events: none;
+  position: absolute; inset: -100%; pointer-events: none;
   background: linear-gradient(#2678a5 0 49.7%, #fff 49.7% 50.3%, #85512c 50.3%);
   transform: rotate(var(--da-bank)) translateY(var(--da-pitch));
   transition: transform .27s ease-out;
 }
 .da40-pitch-mark {
-  position: absolute; top: calc(50% - var(--mark) * 1.25%); left: 50%; width: 7%;
+  position: absolute; top: calc(50% - var(--mark) * .92%); left: 50%; width: 7%;
   transform: translateX(-50%); border-top: 1px solid #fff; text-align: right; font-size: 9px;
 }
 .da40-pitch-mark:empty { width: 4%; }
