@@ -1,40 +1,40 @@
 const instruments = {
-  ias: ['指示空速', '左側空速帶顯示 IAS，單位為節。可與上方備用空速表交叉檢查。'],
-  ai: ['主姿態儀', '藍色是天空，棕色是地面。固定的飛機符號與地平線之間的角度顯示俯仰與坡度。'],
-  alt: ['氣壓高度', '高度帶位於地平線右側，顯示英尺。高度帶下方顯示氣壓設定。'],
-  vsi: ['垂直速度', '高度帶右邊的指標顯示每分鐘爬升或下降多少英尺。'],
-  hsi: ['航向與航道 HSI', '圓形羅盤在 PFD 下方。頂端對準目前磁航向，洋紅色箭頭顯示選定的 GPS 航道。'],
-  cdi: ['航道偏差 CDI', '羅盤中間的洋紅色偏差線相對航道箭頭左右移動。畫面標示 GPS，表示本練習使用 GPS 航道作為參考。'],
-  backupIas: ['備用空速表 ASI', '上方圓形儀表以指針顯示指示空速。'],
-  backupAi: ['備用姿態儀 AI', '上方圓形地平線提供俯仰與坡度的交叉檢查。'],
-  backupAlt: ['備用高度表 ALT', '長針讀取百位英尺，短針讀取千位英尺。'],
-  compass: ['磁羅盤', '座艙上方最右側的小型羅盤顯示磁航向。'],
-  nav: ['NAV 頻率', '顯示導航接收機頻率。確認 CDI 的導航來源後，再解讀航道偏差。'],
-  com: ['COM 頻率', '顯示通訊接收機的使用中及待用頻率。'],
-  audio: ['音訊面板', '位於 PFD 與 MFD 之間，用來選擇要使用或監聽的通訊與導航音訊。'],
-  map: ['MFD 導航地圖', 'MFD 右側顯示導航地圖。此練習使用示意航線，機位符號會隨航向旋轉。'],
-  mp: ['進氣歧管壓力', 'MAN IN 以英吋汞柱顯示歧管壓力，可與 RPM 一起閱讀。'],
-  rpm: ['引擎轉速', 'RPM 顯示每分鐘轉數，與歧管壓力是不同的引擎讀數。'],
-  flow: ['燃油流量', '以加侖／小時顯示消耗速率。'],
-  cht: ['汽缸頭溫度', '用來觀察汽缸頭的熱狀態。'],
-  oilTemp: ['機油溫度', '顯示潤滑油溫度，可與機油壓力交叉檢查。'],
-  oilPress: ['機油壓力', '顯示引擎潤滑系統的油壓。'],
-  amps: ['電流', '顯示電氣系統的電流，單位為安培。'],
-  volts: ['電壓', '顯示電氣系統的電壓，單位為伏特。'],
-  fuel: ['剩餘燃油', '分開顯示左右油箱的油量，單位為加侖。']
+  ias: ["Indicated Airspeed (IAS)","The tape on the left shows indicated airspeed in knots. Cross-check it against the standby airspeed indicator above."],
+  ai: ["Primary Attitude Indicator","Blue represents sky and brown represents ground. Compare the fixed aircraft symbol with the horizon to read pitch and bank."],
+  alt: ["Barometric Altitude","The tape to the right of the horizon shows altitude in feet. The barometric setting is displayed below the tape."],
+  vsi: ["Vertical Speed (VSI)","The indicator to the right of the altitude tape shows the rate of climb or descent in feet per minute."],
+  hsi: ["Horizontal Situation Indicator (HSI)","The compass rose sits at the bottom of the PFD. The top index shows magnetic heading, and the magenta arrow shows the selected GPS course."],
+  cdi: ["Course Deviation Indicator (CDI)","The magenta bar moves sideways relative to the course arrow. The GPS label identifies the navigation source used in this exercise."],
+  backupIas: ["Standby Airspeed Indicator (ASI)","The round gauge above the PFD uses a needle to show indicated airspeed."],
+  backupAi: ["Standby Attitude Indicator (AI)","Use the small artificial horizon above the PFD to cross-check pitch and bank."],
+  backupAlt: ["Standby Altimeter","The long hand indicates hundreds of feet and the short hand indicates thousands of feet."],
+  compass: ["Magnetic Compass","The compass at the upper right of the cockpit shows magnetic heading."],
+  nav: ["NAV Frequencies","Displays navigation receiver frequencies. Verify the CDI source before interpreting course deviation."],
+  com: ["COM Frequencies","Displays active and standby communication frequencies."],
+  audio: ["Audio Panel","The panel between the PFD and MFD selects which communication and navigation audio to transmit or monitor."],
+  map: ["MFD Navigation Map","The right side of the MFD displays the map. The aircraft symbol rotates with heading on this sample route."],
+  mp: ["Manifold Pressure","MAN IN shows manifold pressure in inches of mercury. Read it alongside engine RPM."],
+  rpm: ["Engine Speed (RPM)","Shows engine speed in revolutions per minute."],
+  flow: ["Fuel Flow","Shows fuel consumption in gallons per hour."],
+  cht: ["Cylinder Head Temperature (CHT)","Shows cylinder head temperature so you can monitor engine heat."],
+  oilTemp: ["Oil Temperature","Shows engine oil temperature. Cross-check it alongside oil pressure."],
+  oilPress: ["Oil Pressure","Shows pressure in the engine lubrication system."],
+  amps: ["Electrical Current","Shows electrical current in amperes."],
+  volts: ["Voltage","Shows electrical system voltage in volts."],
+  fuel: ["Fuel Quantity","Shows fuel remaining in the left and right tanks in gallons."]
 };
 const controls = [
-  ['ias', '指示空速', 55, 150, 1, 'kt'], ['pitch', '俯仰', -15, 15, 1, '°'],
-  ['bank', '坡度', -35, 35, 1, '°'], ['alt', '高度', 0, 8000, 100, 'ft'],
-  ['vsi', '垂直速度', -1500, 1500, 50, 'ft/min'], ['hsi', '磁航向', 0, 359, 1, '°'],
-  ['cdi', '航道偏差', -2, 2, 0.5, '點'],
-  ['mp', '歧管壓力', 10, 30, .5, 'inHg'], ['rpm', '引擎轉速', 1000, 2700, 50, 'RPM']
+  ['ias', 'Indicated Airspeed', 55, 150, 1, 'kt'], ['pitch', 'Pitch', -15, 15, 1, '°'],
+  ['bank', 'Bank', -35, 35, 1, '°'], ['alt', 'Altitude', 0, 8000, 100, 'ft'],
+  ['vsi', 'Vertical Speed', -1500, 1500, 50, 'ft/min'], ['hsi', 'Magnetic Heading', 0, 359, 1, '°'],
+  ['cdi', 'Course Deviation', -2, 2, 0.5, 'dots'],
+  ['mp', 'Manifold Pressure', 10, 30, .5, 'inHg'], ['rpm', 'Engine RPM', 1000, 2700, 50, 'RPM']
 ];
 const presets = {
-  level: ['平飛', 105, 0, 0, 3000, 0, 90, 0, 23, 2300],
-  climb: ['爬升', 85, 8, 0, 3500, 650, 90, .5, 26, 2500],
-  turn: ['右轉', 100, 2, 25, 3000, 0, 135, -1, 23, 2300],
-  descent: ['下降', 110, -4, 0, 2500, -500, 90, 1, 17, 2200]
+  level: ['Level Flight', 105, 0, 0, 3000, 0, 90, 0, 23, 2300],
+  climb: ['Climb', 85, 8, 0, 3500, 650, 90, .5, 26, 2500],
+  turn: ['Right Turn', 100, 2, 25, 3000, 0, 135, -1, 23, 2300],
+  descent: ['Descent', 110, -4, 0, 2500, -500, 90, 1, 17, 2200]
 };
 const engine = [
   ['mp', 'MAN IN', '23.0 inHg'], ['rpm', 'RPM', '2300'],
@@ -54,19 +54,19 @@ const radio = title => `<div class="da40-radio">${dial('nav', 'NAV <b>115.20</b>
 const softkeys = labels => `<div class="da40-softkeys" aria-hidden="true">${labels.map(label => '<span>' + label + '</span>').join('')}</div>`;
 
 export function mountDA40Instruments(root) {
-  root.innerHTML = `<h2 id="da40-instrument-title">DA40 座艙儀表</h2>
-    <p>點選儀表查看讀法，切換情境或調整滑桿觀察變化。</p>
+  root.innerHTML = `<h2 id="da40-instrument-title">DA40 Cockpit Instruments</h2>
+    <p>Select an instrument to learn how to read it. Choose a flight scenario or move the sliders to see the instruments respond.</p>
     <div class="da40-scenarios">${Object.entries(presets).map(([key, [name]]) =>
       `<button type="button" class="button secondary" data-scenario="${key}" aria-pressed="false">${name}</button>`).join('')}</div>
     <div class="da40-panel">
-      <div class="da40-standby" aria-label="備用飛行儀表">
+      <div class="da40-standby" aria-label="Standby Flight Instruments">
         ${dial('backupIas', '<i class="da40-needle"></i><small>ASI</small>' + output('ias'))}
         ${dial('backupAi', '<span class="da40-horizon" aria-hidden="true"></span><span class="da40-wings">━●━</span><small>AI</small>')}
         ${dial('backupAlt', '<i class="da40-needle"></i><i class="da40-needle short"></i><small>ALT</small>' + output('alt'))}
-        ${dial('compass', '<small>磁羅盤</small>' + output('hsi'))}
+        ${dial('compass', '<small>Magnetic Compass</small>' + output('hsi'))}
       </div>
       <div class="da40-displays">
-        <section class="da40-bezel" aria-label="左側主飛行顯示器">
+        <section class="da40-bezel" aria-label="Primary Flight Display, left">
           ${radio('PFD')}
           <div class="da40-pfd">
             <div class="da40-horizon" aria-hidden="true">
@@ -84,13 +84,13 @@ export function mountDA40Instruments(root) {
           ${softkeys(['INSET', 'PFD', 'CDI', 'XPDR', 'IDENT', 'TMR/REF', 'NRST'])}
         </section>
         ${dial('audio', '<span>AUDIO</span><span>COM</span><span>NAV</span><span>MIC</span>')}
-        <section class="da40-bezel" aria-label="右側多功能顯示器">
+        <section class="da40-bezel" aria-label="Multifunction Display, right">
           ${radio('MFD')}
           <div class="da40-mfd">
-            <div class="da40-engine" aria-label="引擎與電氣讀數">
+            <div class="da40-engine" aria-label="Engine and Electrical Readouts">
               ${engine.map(([key, name, value]) => dial(key, `<span>${name}</span>${key === "mp" || key === "rpm" ? `<i aria-hidden="true"></i>${output(key)}` : `<b>${value}</b>`}`)).join('')}
             </div>
-            ${dial('map', '<span>MAP · NAVIGATION MAP</span><i class="da40-map-route"></i><i class="da40-map-plane">▲</i><small>示意地圖</small>')}
+            ${dial('map', '<span>MAP · NAVIGATION MAP</span><i class="da40-map-route"></i><i class="da40-map-plane">▲</i><small>Sample Map</small>')}
           </div>
           ${softkeys(['ENGINE', 'MAP', 'DCLTR', 'CHKLIST'])}
         </section>
@@ -99,7 +99,7 @@ export function mountDA40Instruments(root) {
     <div class="da40-detail" aria-live="polite"><h3></h3><p></p></div>
     <div class="da40-controls">${controls.map(([key, label, min, max, step]) =>
       `<label>${label}<output data-control-output="${key}"></output><input type="range" data-control="${key}" min="${min}" max="${max}" step="${step}"></label>`).join('')}</div>
-    <p class="muted">地面學習示意。滑桿各自調整，地圖、頻率與其餘引擎數值使用範例資料。</p>`;
+    <p class="muted">For ground study. Sliders adjust each reading independently. The map, frequencies, and other engine readouts use sample data.</p>`;
 
   const panel = root.querySelector('.da40-panel');
   const title = root.querySelector('.da40-detail h3');
