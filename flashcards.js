@@ -81,12 +81,10 @@ export function renderFlashcards(root) {
     <div class="flashcard-pagination">
       <button class="button secondary" data-step="-1">上一張</button>
       <button class="button" data-step="1">下一張</button>
+      <button class="button secondary" type="button" data-random>隨機一題</button>
     </div>
     <section class="flashcard-index" aria-labelledby="flashcard-index-title">
-      <div class="flashcard-controls">
-        <h2 id="flashcard-index-title">搜尋與選擇題目</h2>
-        <button class="button secondary" type="button" data-random>隨機一題</button>
-      </div>
+      <h2 id="flashcard-index-title">搜尋與選擇題目</h2>
       <label for="flashcard-search">英文題名</label>
       <input id="flashcard-search" type="search" placeholder="例如 VSI 或 Fuel Injection">
       <p class="muted" data-result-count aria-live="polite"></p>
