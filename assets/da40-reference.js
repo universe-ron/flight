@@ -57,8 +57,8 @@ const supplemental = {
 export function mountDA40Reference(root, instruments, mountSimulator) {
   const touchLayout = window.matchMedia('(hover: none)').matches;
   const guidance = touchLayout
-    ? 'Tap an instrument for its function. Tap PFD or MFD twice to open the close-up.'
-    : 'Hover over an instrument or control to see what it does. Select the PFD or MFD for a close-up.';
+    ? 'Tap an instrument to see its function. Use the buttons above the drawing to switch views.'
+    : 'Hover over an instrument or control to see what it does. Use the buttons above the drawing to switch views.';
   root.innerHTML = `<h2 id="da40-instrument-title">DA40 Cockpit Instruments</h2>
     <p>${guidance}</p>
     <div class="da40-scenarios" aria-label="Instrument views">
@@ -80,13 +80,13 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
   const switches = [...root.querySelectorAll('[data-reference-view]')];
 
   let activeSpot;
-  let touchSpot;
+  let pinnedSpot;
   function hideTooltip(spot = activeSpot) {
     if (!spot || spot !== activeSpot) return;
     detail.hidden = true;
     activeSpot.removeAttribute('aria-describedby');
     activeSpot = undefined;
-    touchSpot = undefined;
+    pinnedSpot = undefined;
   }
 
   function placeTooltip(x, y) {
@@ -101,13 +101,15 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
     detail.style.top = Math.max(edge, Math.min(top, viewportHeight - height - edge)) + 'px';
   }
 
-  function describe(spot, event, touch = false) {
+  function describe(spot, event, pin = false) {
     hideTooltip();
     activeSpot = spot;
-    if (touch) touchSpot = spot;
+    if (pin) pinnedSpot = spot;
     const key = spot.dataset.referenceSpot;
     [heading.textContent, description.textContent] = artwork[key]
-      ? [artwork[key].label, touch ? 'Tap again to open the original close-up.' : 'Select to open the original close-up.']
+      ? [artwork[key].label, key === 'pfd'
+          ? 'The PFD displays primary flight information, including airspeed, attitude, altitude, and heading.'
+          : 'The MFD displays engine and electrical information alongside the navigation map.']
       : instruments[key] ?? supplemental[key];
     detail.hidden = false;
     spot.setAttribute('aria-describedby', detail.id);
@@ -115,7 +117,7 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
       placeTooltip(event.clientX, event.clientY);
     } else {
       const {left, right, top, bottom} = spot.getBoundingClientRect();
-      if (touch) placeTooltip((left + right) / 2, bottom);
+      if (pin) placeTooltip((left + right) / 2, bottom);
       else placeTooltip(right, top);
     }
   }
@@ -140,45 +142,30 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
       <img src="${view.image}" alt="${view.alt}">
       ${view.spots.map(([key, x, y, width, height]) => `<button type="button" class="da40-reference-spot"
         data-reference-spot="${key}" aria-label="${name(key)}"
-        style="left:${x}%;top:${y}%;width:${width}%;height:${height}%"></button>`).join('')}
+        style="left:${x}%;top:${y}%;width:${width}%;height:${height}%;touch-action:manipulation"></button>`).join('')}
     </figure>`;
     for (const spot of figure.querySelectorAll('[data-reference-spot]')) {
-      let touchDown = false;
-      spot.addEventListener('pointerdown', event => { touchDown = event.pointerType === 'touch'; });
-      spot.addEventListener('pointercancel', () => { touchDown = false; });
       spot.addEventListener('pointerenter', event => {
-        if (event.pointerType !== 'touch') describe(spot, event);
+        if (event.pointerType === 'mouse' && !pinnedSpot) describe(spot, event);
       });
       spot.addEventListener('pointermove', event => {
-        if (event.pointerType !== 'touch' && activeSpot === spot) placeTooltip(event.clientX, event.clientY);
+        if (event.pointerType === 'mouse' && activeSpot === spot && !pinnedSpot) placeTooltip(event.clientX, event.clientY);
       });
       spot.addEventListener('pointerleave', event => {
-        if (event.pointerType !== 'touch' && touchSpot !== spot) hideTooltip(spot);
+        if (event.pointerType === 'mouse' && pinnedSpot !== spot) hideTooltip(spot);
       });
       spot.addEventListener('focus', () => {
-        if (!touchDown && spot.matches(':focus-visible')) describe(spot);
+        if (!pinnedSpot && spot.matches(':focus-visible')) describe(spot);
       });
       spot.addEventListener('blur', () => {
-        if (touchSpot !== spot) hideTooltip(spot);
+        if (pinnedSpot !== spot) hideTooltip(spot);
       });
       spot.addEventListener('keydown', event => {
         if (event.key === 'Escape') hideTooltip(spot);
       });
-      spot.addEventListener('click', event => {
-        const key = spot.dataset.referenceSpot;
-        const touch = event.pointerType === 'touch' || Boolean(event.sourceCapabilities?.firesTouchEvents)
-          || touchDown || (touchLayout && event.detail > 0 && !event.pointerType);
-        touchDown = false;
-        if (touch && touchSpot !== spot) {
-          describe(spot, undefined, true);
-        } else if (artwork[key]) {
-          show(key);
-          switches.find(control => control.dataset.referenceView === key).focus();
-        } else if (touch) {
-          hideTooltip(spot);
-        } else if (event.detail === 0) {
-          describe(spot);
-        }
+      spot.addEventListener('click', () => {
+        if (pinnedSpot === spot) hideTooltip(spot);
+        else describe(spot, undefined, true);
       });
     }
   }
