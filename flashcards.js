@@ -83,7 +83,10 @@ export function renderFlashcards(root) {
       <button class="button" data-step="1">下一張</button>
     </div>
     <section class="flashcard-index" aria-labelledby="flashcard-index-title">
-      <h2 id="flashcard-index-title">搜尋與選擇題目</h2>
+      <div class="flashcard-controls">
+        <h2 id="flashcard-index-title">搜尋與選擇題目</h2>
+        <button class="button secondary" type="button" data-random>隨機一題</button>
+      </div>
       <label for="flashcard-search">英文題名</label>
       <input id="flashcard-search" type="search" placeholder="例如 VSI 或 Fuel Injection">
       <p class="muted" data-result-count aria-live="polite"></p>
@@ -94,6 +97,7 @@ export function renderFlashcards(root) {
   const answerLabel = answer.querySelector('summary');
   const english = answer.querySelector('[data-english]');
   const titleHeading = panel.querySelector('[data-question]');
+  titleHeading.tabIndex = -1;
   const figure = panel.querySelector('.flashcard-figure');
   const image = figure.querySelector('img');
   const imageDialog = panel.querySelector('.flashcard-image-dialog');
@@ -136,10 +140,7 @@ export function renderFlashcards(root) {
       reference.lang = 'zh-Hant';
       reference.textContent = `第 ${page} 頁`;
       button.append(reference);
-      button.addEventListener('click', () => {
-        positions[deckIndex] = index;
-        draw();
-      });
+      button.addEventListener('click', () => jumpToCard(index));
       resultButtons.set(index, button);
       item.append(button);
       items.push(item);
@@ -213,6 +214,18 @@ export function renderFlashcards(root) {
     panel.querySelector('[data-source]').textContent = `${deck.name} · PDF 第 ${page} 頁`;
     markCurrentResult();
   };
+  const jumpToCard = index => {
+    positions[deckIndex] = index;
+    draw();
+    titleHeading.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+  panel.querySelector('[data-random]').addEventListener('click', () => {
+    const length = decks[deckIndex].cards.length;
+    const current = positions[deckIndex];
+    const candidate = Math.floor(Math.random() * (length - 1));
+    jumpToCard(candidate < current ? candidate : Math.min(candidate + 1, length - 1));
+  });
   select.addEventListener('change', () => {
     deckIndex = Number(select.value);
     search.value = '';
@@ -228,8 +241,7 @@ export function renderFlashcards(root) {
   });
   panel.querySelectorAll('[data-step]').forEach(button => button.addEventListener('click', () => {
     const length = decks[deckIndex].cards.length;
-    positions[deckIndex] = (positions[deckIndex] + Number(button.dataset.step) + length) % length;
-    draw();
+    jumpToCard((positions[deckIndex] + Number(button.dataset.step) + length) % length);
   }));
   draw();
   searchResults();
