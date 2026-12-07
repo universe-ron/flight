@@ -55,8 +55,12 @@ const supplemental = {
 };
 
 export function mountDA40Reference(root, instruments, mountSimulator) {
+  const touchLayout = window.matchMedia('(hover: none)').matches;
+  const guidance = touchLayout
+    ? 'Tap an instrument for its function. Tap PFD or MFD twice to open the close-up.'
+    : 'Hover over an instrument or control to see what it does. Select the PFD or MFD for a close-up.';
   root.innerHTML = `<h2 id="da40-instrument-title">DA40 Cockpit Instruments</h2>
-    <p>Hover over an instrument or control to see what it does. Select the PFD or MFD for a close-up.</p>
+    <p>${guidance}</p>
     <div class="da40-scenarios" aria-label="Instrument views">
       ${Object.entries(artwork).map(([id, view]) => `<button type="button" class="button secondary" data-reference-view="${id}">${view.label}</button>`).join('')}
       <button type="button" class="button secondary" data-reference-view="live">Live Simulation</button>
@@ -76,11 +80,13 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
   const switches = [...root.querySelectorAll('[data-reference-view]')];
 
   let activeSpot;
+  let touchSpot;
   function hideTooltip(spot = activeSpot) {
     if (!spot || spot !== activeSpot) return;
     detail.hidden = true;
     activeSpot.removeAttribute('aria-describedby');
     activeSpot = undefined;
+    touchSpot = undefined;
   }
 
   function placeTooltip(x, y) {
@@ -95,20 +101,22 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
     detail.style.top = Math.max(edge, Math.min(top, viewportHeight - height - edge)) + 'px';
   }
 
-  function describe(spot, event) {
+  function describe(spot, event, touch = false) {
     hideTooltip();
     activeSpot = spot;
+    if (touch) touchSpot = spot;
     const key = spot.dataset.referenceSpot;
     [heading.textContent, description.textContent] = artwork[key]
-      ? [artwork[key].label, 'Select to open the original close-up.']
+      ? [artwork[key].label, touch ? 'Tap again to open the original close-up.' : 'Select to open the original close-up.']
       : instruments[key] ?? supplemental[key];
     detail.hidden = false;
     spot.setAttribute('aria-describedby', detail.id);
     if (event) {
       placeTooltip(event.clientX, event.clientY);
     } else {
-      const {right, top} = spot.getBoundingClientRect();
-      placeTooltip(right, top);
+      const {left, right, top, bottom} = spot.getBoundingClientRect();
+      if (touch) placeTooltip((left + right) / 2, bottom);
+      else placeTooltip(right, top);
     }
   }
 
@@ -135,6 +143,9 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
         style="left:${x}%;top:${y}%;width:${width}%;height:${height}%"></button>`).join('')}
     </figure>`;
     for (const spot of figure.querySelectorAll('[data-reference-spot]')) {
+      let touchDown = false;
+      spot.addEventListener('pointerdown', event => { touchDown = event.pointerType === 'touch'; });
+      spot.addEventListener('pointercancel', () => { touchDown = false; });
       spot.addEventListener('pointerenter', event => {
         if (event.pointerType !== 'touch') describe(spot, event);
       });
@@ -142,27 +153,39 @@ export function mountDA40Reference(root, instruments, mountSimulator) {
         if (event.pointerType !== 'touch' && activeSpot === spot) placeTooltip(event.clientX, event.clientY);
       });
       spot.addEventListener('pointerleave', event => {
-        if (event.pointerType !== 'touch') hideTooltip(spot);
+        if (event.pointerType !== 'touch' && touchSpot !== spot) hideTooltip(spot);
       });
       spot.addEventListener('focus', () => {
-        if (spot.matches(':focus-visible')) describe(spot);
+        if (!touchDown && spot.matches(':focus-visible')) describe(spot);
       });
-      spot.addEventListener('blur', () => hideTooltip(spot));
+      spot.addEventListener('blur', () => {
+        if (touchSpot !== spot) hideTooltip(spot);
+      });
       spot.addEventListener('keydown', event => {
         if (event.key === 'Escape') hideTooltip(spot);
       });
       spot.addEventListener('click', event => {
         const key = spot.dataset.referenceSpot;
-        if (artwork[key]) {
+        const touch = event.pointerType === 'touch' || Boolean(event.sourceCapabilities?.firesTouchEvents)
+          || touchDown || (touchLayout && event.detail > 0 && !event.pointerType);
+        touchDown = false;
+        if (touch && touchSpot !== spot) {
+          describe(spot, undefined, true);
+        } else if (artwork[key]) {
           show(key);
           switches.find(control => control.dataset.referenceView === key).focus();
-        } else if (event.pointerType === 'touch' || event.detail === 0) {
+        } else if (touch) {
+          hideTooltip(spot);
+        } else if (event.detail === 0) {
           describe(spot);
         }
       });
     }
   }
 
+  root.addEventListener('click', event => {
+    if (!event.target.closest('[data-reference-spot]')) hideTooltip();
+  });
   for (const control of switches) control.addEventListener('click', () => show(control.dataset.referenceView));
   show('cockpit');
 }
