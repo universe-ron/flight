@@ -16,6 +16,7 @@ jobs:
       - name: Check JavaScript and run tests
         run: |
           node --check app.js
+          node --check flashcards.js
           node --check da40-training.js
           node --check da40-instruments.js
           node --check data.js
@@ -39,6 +40,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html style.css da40-instruments.css app.js da40-training.js da40-instruments.js data.js lessons.js study.js study-core.js phak.js phak-summary.js phak-ch*.js caa.js caa-ui.js caa-state.js caa-*-questions.js caa-ppl.js caa-cpl.js caa-atpl.js caa-ir.js caa-mpl.js _site/
+          cp flashcards.js flashcards.enc.json _site/
           cp -R assets _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v4

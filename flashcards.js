@@ -1,0 +1,236 @@
+let decks;
+let deckIndex = 0;
+let positions = [];
+
+async function unlock(password) {
+  const response = await fetch(new URL('./flashcards.enc.json', import.meta.url));
+  if (!response.ok) throw new Error('資料載入失敗，請再試一次。');
+  const { salt, iv, ciphertext } = await response.json();
+  const bytes = value => Uint8Array.from(atob(value), char => char.charCodeAt(0));
+  const subtle = globalThis.crypto?.subtle;
+  if (!subtle) throw new Error('請透過 HTTPS 網站或 localhost 開啟此頁。');
+  const material = await subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+  const key = await subtle.deriveKey({
+    name: 'PBKDF2', salt: bytes(salt), iterations: 250000, hash: 'SHA-256',
+  }, material, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+  let payload;
+  try {
+    payload = await subtle.decrypt({ name: 'AES-GCM', iv: bytes(iv) }, key, bytes(ciphertext));
+  } catch {
+    throw new Error('密碼不正確，請再試一次。');
+  }
+  return JSON.parse(new TextDecoder().decode(payload));
+}
+
+export function renderFlashcards(root) {
+  root.innerHTML = `<div class="section-heading"><h1>考試記憶卡</h1></div>
+    <section class="panel flashcard-panel"></section>`;
+  const panel = root.querySelector('.flashcard-panel');
+  if (!decks) {
+    panel.innerHTML = `<form class="flashcard-gate">
+      <label for="flashcard-password">輸入密碼以開始複習</label>
+      <input id="flashcard-password" type="password" autocomplete="current-password" required>
+      <button class="button">解鎖</button>
+      <p role="status"></p>
+    </form>`;
+    const form = panel.querySelector('form');
+    const input = form.querySelector('input');
+    const button = form.querySelector('button');
+    const status = form.querySelector('[role="status"]');
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (button.disabled) return;
+      button.disabled = true;
+      status.textContent = '解鎖中…';
+      try {
+        decks = await unlock(input.value);
+        positions = decks.map(() => 0);
+        if (panel.isConnected) {
+          renderFlashcards(root);
+          root.querySelector('select').focus();
+        }
+      } catch (error) {
+        status.textContent = error.message;
+        input.select();
+      } finally {
+        button.disabled = false;
+      }
+    });
+    return;
+  }
+  panel.innerHTML = `<div class="flashcard-controls">
+    <label>選擇牌組 <select></select></label>
+    <button class="text-button" data-lock>鎖定</button>
+    </div>
+    <p class="muted" data-position aria-live="polite"></p>
+    <h2 data-question lang="en"></h2>
+    <p class="muted" data-prompt lang="en"></p>
+    <figure class="flashcard-figure" hidden>
+      <button type="button" aria-haspopup="dialog" aria-label="放大原圖"><img alt=""></button>
+      <figcaption class="muted">點圖片放大原圖</figcaption>
+    </figure>
+    <dialog class="flashcard-image-dialog" aria-label="記憶卡原圖">
+      <form method="dialog"><button class="button secondary">關閉</button></form>
+      <img alt="">
+    </dialog>
+    <details class="flashcard-answer">
+      <summary>顯示答案</summary>
+      <div data-english lang="en"></div>
+    </details>
+    <p class="muted" data-source></p>
+    <div class="flashcard-pagination">
+      <button class="button secondary" data-step="-1">上一張</button>
+      <button class="button" data-step="1">下一張</button>
+    </div>
+    <section class="flashcard-index" aria-labelledby="flashcard-index-title">
+      <h2 id="flashcard-index-title">搜尋與選擇題目</h2>
+      <label for="flashcard-search">英文題名</label>
+      <input id="flashcard-search" type="search" placeholder="例如 VSI 或 Fuel Injection">
+      <p class="muted" data-result-count aria-live="polite"></p>
+      <ul></ul>
+    </section>`;
+  const select = panel.querySelector('select');
+  const answer = panel.querySelector('.flashcard-answer');
+  const answerLabel = answer.querySelector('summary');
+  const english = answer.querySelector('[data-english]');
+  const titleHeading = panel.querySelector('[data-question]');
+  const figure = panel.querySelector('.flashcard-figure');
+  const image = figure.querySelector('img');
+  const imageDialog = panel.querySelector('.flashcard-image-dialog');
+  const enlargedImage = imageDialog.querySelector('img');
+  figure.querySelector('button').addEventListener('click', () => {
+    enlargedImage.src = image.src;
+    enlargedImage.alt = image.alt;
+    imageDialog.showModal();
+  });
+  imageDialog.addEventListener('close', () => enlargedImage.removeAttribute('src'));
+  decks.forEach((deck, index) => select.add(new Option(`${deck.name}（${deck.cards.length} 張）`, index)));
+  const indexPanel = panel.querySelector('.flashcard-index');
+  const search = indexPanel.querySelector('input');
+  const list = indexPanel.querySelector('ul');
+  let resultButtons = new Map();
+  let currentResult;
+  const markCurrentResult = () => {
+    currentResult?.removeAttribute('aria-current');
+    currentResult = resultButtons.get(positions[deckIndex]);
+    if (!currentResult) return;
+    currentResult.setAttribute('aria-current', 'true');
+    const viewport = list.getBoundingClientRect();
+    const row = currentResult.getBoundingClientRect();
+    if (row.top < viewport.top) list.scrollTop += row.top - viewport.top;
+    else if (row.bottom > viewport.bottom) list.scrollTop += row.bottom - viewport.bottom;
+  };
+  const searchResults = () => {
+    const query = search.value.trim().toLowerCase().split(/\s+/);
+    const deck = decks[deckIndex];
+    const items = [];
+    resultButtons = new Map();
+    deck.cards.forEach(([title, , page], index) => {
+      if (!query.every(word => title.toLowerCase().includes(word))) return;
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.lang = 'en';
+      button.textContent = title;
+      const reference = document.createElement('small');
+      reference.lang = 'zh-Hant';
+      reference.textContent = `第 ${page} 頁`;
+      button.append(reference);
+      button.addEventListener('click', () => {
+        positions[deckIndex] = index;
+        draw();
+      });
+      resultButtons.set(index, button);
+      item.append(button);
+      items.push(item);
+    });
+    list.replaceChildren(...items);
+    list.scrollTop = 0;
+    indexPanel.querySelector('[data-result-count]').textContent =
+      items.length ? `${items.length} 個項目` : '找不到符合的題目';
+    markCurrentResult();
+  };
+  search.addEventListener('input', searchResults);
+  answer.addEventListener('toggle', () => {
+    answerLabel.textContent = answer.open ? '收合答案' : '顯示答案';
+  });
+  const draw = () => {
+    const deck = decks[deckIndex];
+    const index = positions[deckIndex];
+    const [title, text, page, figureId] = deck.cards[index];
+    select.value = deckIndex;
+    panel.querySelector('[data-position]').textContent = `第 ${index + 1} 張／共 ${deck.cards.length} 張`;
+    titleHeading.textContent = title;
+    panel.querySelector('[data-prompt]').textContent = title === 'VSI'
+      ? 'What does it indicate, and how does it work?'
+      : /\b(?:Check|Procedure)\b/i.test(title)
+        ? 'Recall the steps and any limits.'
+        : 'Recall the key points before revealing the answer.';
+    const lines = text.split('\n');
+    english.replaceChildren(...lines.map((line, lineIndex) => {
+      const row = document.createElement('div');
+      const step = line.match(/^\s*(?:\d+[.)]|[①-⑳]|[-·•])\s+/);
+      const isHeading = !step && line.length <= 50 && (
+        /[:：]$/.test(line) || /\b(?:Causes|Countermeasures|Pump|Valve|Nozzle|Unit)$/.test(line) ||
+        /^(?:Pros|Cons)$/.test(line)
+      );
+      const body = document.createElement(isHeading ? 'strong' : 'span');
+      const textStart = step?.[0].length ?? 0;
+      const fragments = line.slice(textStart).split(/([−+±-]?\d[\d,.]*(?:\s*[–-]\s*\d[\d,.]*)?\s*(?:RPM|MHz|kHz|inHg|ft\/min|ft|kt|psi|ppm|GPH|NM|°[CF]|°|%)(?!\w))/gi);
+      body.append(...fragments.map((fragment, index) => {
+        if (index % 2 === 0) return fragment;
+        const highlight = document.createElement('strong');
+        highlight.textContent = fragment;
+        return highlight;
+      }));
+      row.classList.toggle('flashcard-answer-space', !line.trim());
+      row.classList.toggle('flashcard-answer-heading', isHeading);
+      if (step) {
+        row.classList.add('flashcard-answer-step');
+        const marker = document.createElement('span');
+        marker.textContent = step[0];
+        row.append(marker);
+      }
+      row.append(body);
+      if (lineIndex < lines.length - 1) row.append('\n');
+      return row;
+    }));
+    answer.open = false;
+    const artwork = deck.figures?.[figureId];
+    figure.hidden = !artwork;
+    if (['PFD', 'MFD', 'Knobs and Keys', 'Instrument Panel', 'Audio Panel'].includes(title)) {
+      answer.before(figure);
+    } else {
+      answer.append(figure);
+    }
+    if (artwork) {
+      image.src = artwork.src;
+      image.alt = artwork.alt;
+    } else {
+      image.removeAttribute('src');
+      image.alt = '';
+    }
+    panel.querySelector('[data-source]').textContent = `${deck.name} · PDF 第 ${page} 頁`;
+    markCurrentResult();
+  };
+  select.addEventListener('change', () => {
+    deckIndex = Number(select.value);
+    search.value = '';
+    searchResults();
+    draw();
+  });
+  panel.querySelector('[data-lock]').addEventListener('click', () => {
+    decks = undefined;
+    deckIndex = 0;
+    positions = [];
+    renderFlashcards(root);
+    root.querySelector('input').focus();
+  });
+  panel.querySelectorAll('[data-step]').forEach(button => button.addEventListener('click', () => {
+    const length = decks[deckIndex].cards.length;
+    positions[deckIndex] = (positions[deckIndex] + Number(button.dataset.step) + length) % length;
+    draw();
+  }));
+  draw();
+  searchResults();
+}
