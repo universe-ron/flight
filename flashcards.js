@@ -136,7 +136,7 @@ export function renderFlashcards(root) {
       button.textContent = title;
       const reference = document.createElement('small');
       reference.lang = 'zh-Hant';
-      reference.textContent = `第 ${page} 頁`;
+      reference.textContent = Number.isInteger(page) ? `第 ${page} 頁` : page;
       button.append(reference);
       button.addEventListener('click', () => jumpToCard(index));
       resultButtons.set(index, button);
@@ -209,7 +209,8 @@ export function renderFlashcards(root) {
       image.removeAttribute('src');
       image.alt = '';
     }
-    panel.querySelector('[data-source]').textContent = `${deck.name} · PDF 第 ${page} 頁`;
+    const source = Number.isInteger(page) ? `PDF 第 ${page} 頁` : page;
+    panel.querySelector('[data-source]').textContent = `${deck.name} · ${source}`;
     markCurrentResult();
   };
   const jumpToCard = index => {
