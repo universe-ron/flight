@@ -145,6 +145,19 @@ function renderWhiteboard(root) {
     expand.textContent = '全螢幕';
     expand.focus({ preventScroll: true });
   });
+  return () => {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    const activePointer = pointerId;
+    pointerId = null;
+    if (activePointer !== null && canvas.hasPointerCapture(activePointer)) {
+      canvas.releasePointerCapture(activePointer);
+    }
+    ink.clearRect(0, 0, canvas.width, canvas.height);
+    strokes.length = 0;
+    redraw();
+    board.querySelector('textarea').value = '';
+  };
 }
 
 async function unlock(password) {
@@ -298,9 +311,17 @@ export function renderFlashcards(root) {
   answer.addEventListener('toggle', () => {
     answerLabel.textContent = answer.open ? '收合答案' : '顯示答案';
   });
+  const resetWhiteboard = renderWhiteboard(root);
+  let displayedDeck;
+  let displayedIndex;
   const draw = () => {
     const deck = decks[deckIndex];
     const index = positions[deckIndex];
+    if (displayedDeck !== deckIndex || displayedIndex !== index) {
+      if (displayedDeck !== undefined) resetWhiteboard();
+      displayedDeck = deckIndex;
+      displayedIndex = index;
+    }
     const [title, text, page, figureId] = deck.cards[index];
     select.value = deckIndex;
     panel.querySelector('[data-position]').textContent = `第 ${index + 1} 張／共 ${deck.cards.length} 張`;
@@ -389,5 +410,4 @@ export function renderFlashcards(root) {
   }));
   draw();
   searchResults();
-  renderWhiteboard(root);
 }
