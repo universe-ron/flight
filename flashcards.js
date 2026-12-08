@@ -14,7 +14,10 @@ function renderWhiteboard(root) {
           </div>
           <button type="button" class="button secondary" data-expand>全螢幕</button>
         </div>
-        <canvas width="1800" height="1200" aria-label="可用滑鼠、手指或觸控筆書寫的白板"></canvas>
+        <div class="whiteboard-surface">
+          <canvas width="1800" height="1200" aria-hidden="true"></canvas>
+          <canvas class="whiteboard-ink" width="1800" height="1200" aria-label="可用滑鼠、手指或觸控筆書寫的白板"></canvas>
+        </div>
         <textarea class="whiteboard-notes" aria-label="複習筆記" placeholder="在這裡輸入複習筆記"></textarea>
       </div>
     </div>
@@ -23,8 +26,10 @@ function renderWhiteboard(root) {
   const section = root.querySelector('.flashcard-whiteboard');
   const home = section.querySelector('.whiteboard-home');
   const board = section.querySelector('.whiteboard');
-  const canvas = board.querySelector('canvas');
-  const context = canvas.getContext('2d', { desynchronized: true });
+  const surface = board.querySelector('.whiteboard-surface');
+  const canvas = surface.querySelector('.whiteboard-ink');
+  const ink = canvas.getContext('2d');
+  const paper = surface.querySelector('canvas').getContext('2d');
   const dialog = section.querySelector('dialog');
   const expand = board.querySelector('[data-expand]');
   const undo = board.querySelector('[data-undo]');
@@ -33,18 +38,21 @@ function renderWhiteboard(root) {
   let pointerId = null;
   let frame = 0;
   let paintedPoints = 0;
+  let bounds;
   const updateButtons = () => {
     undo.disabled = clear.disabled = pointerId !== null || strokes.length === 0;
   };
-  const point = (event, rect) => [
-    (event.clientX - rect.left) * canvas.width / rect.width,
-    (event.clientY - rect.top) * canvas.height / rect.height,
+  const point = event => [
+    (event.clientX + window.scrollX - bounds.left) * bounds.scaleX,
+    (event.clientY + window.scrollY - bounds.top) * bounds.scaleY,
   ];
-  context.lineWidth = 6;
-  context.lineCap = 'round';
-  context.lineJoin = 'round';
-  context.strokeStyle = context.fillStyle = '#172e29';
-  const paint = (stroke, start = 0) => {
+  for (const layer of [paper, ink]) {
+    layer.lineWidth = 6;
+    layer.lineCap = 'round';
+    layer.lineJoin = 'round';
+    layer.strokeStyle = layer.fillStyle = '#172e29';
+  }
+  const paint = (context, stroke, start = 0) => {
     if (start >= stroke.length) return;
     context.beginPath();
     if (stroke.length > 1) {
@@ -61,31 +69,37 @@ function renderWhiteboard(root) {
   const flushStroke = () => {
     frame = 0;
     const stroke = strokes.at(-1);
-    paint(stroke, paintedPoints);
+    paint(ink, stroke, paintedPoints);
     paintedPoints = stroke.length;
   };
   const redraw = () => {
-    context.clearRect(0, 0, canvas.width, canvas.height);
-    strokes.forEach(stroke => paint(stroke));
+    paper.clearRect(0, 0, canvas.width, canvas.height);
+    strokes.forEach(stroke => paint(paper, stroke));
     updateButtons();
   };
   canvas.addEventListener('pointerdown', event => {
     if (event.button !== 0 || pointerId !== null) return;
     pointerId = event.pointerId;
     canvas.setPointerCapture(pointerId);
-    const stroke = [point(event, canvas.getBoundingClientRect())];
+    const rect = canvas.getBoundingClientRect();
+    bounds = {
+      left: rect.left + window.scrollX,
+      top: rect.top + window.scrollY,
+      scaleX: canvas.width / rect.width,
+      scaleY: canvas.height / rect.height,
+    };
+    const stroke = [point(event)];
     strokes.push(stroke);
-    paint(stroke);
+    paint(ink, stroke);
     paintedPoints = 1;
     updateButtons();
   });
   canvas.addEventListener('pointermove', event => {
     if (event.pointerId !== pointerId) return;
     const stroke = strokes.at(-1);
-    const rect = canvas.getBoundingClientRect();
     const events = event.getCoalescedEvents?.();
     for (const sample of events?.length ? events : [event]) {
-      stroke.push(point(sample, rect));
+      stroke.push(point(sample));
     }
     if (!frame) frame = requestAnimationFrame(flushStroke);
   });
@@ -93,11 +107,13 @@ function renderWhiteboard(root) {
     if (event.pointerId !== pointerId) return;
     if (event.type === 'pointerup') {
       const stroke = strokes.at(-1);
-      const last = point(event, canvas.getBoundingClientRect());
+      const last = point(event);
       if (last[0] !== stroke.at(-1)[0] || last[1] !== stroke.at(-1)[1]) stroke.push(last);
     }
     if (frame) cancelAnimationFrame(frame);
-    flushStroke();
+    frame = 0;
+    paint(paper, strokes.at(-1));
+    ink.clearRect(0, 0, canvas.width, canvas.height);
     pointerId = null;
     updateButtons();
   };
