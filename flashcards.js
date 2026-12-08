@@ -8,13 +8,14 @@ function renderWhiteboard(root) {
     <div class="whiteboard-home">
       <div class="whiteboard">
         <div class="flashcard-controls whiteboard-tools">
-          <div>
+          <div class="whiteboard-drawing-tools">
             <button type="button" class="button secondary" data-undo disabled>復原</button>
             <button type="button" class="button secondary" data-clear disabled>清空</button>
           </div>
           <button type="button" class="button secondary" data-expand>全螢幕</button>
         </div>
         <canvas width="1800" height="1200" aria-label="可用滑鼠、手指或觸控筆書寫的白板"></canvas>
+        <textarea class="whiteboard-notes" aria-label="複習筆記" placeholder="在這裡輸入複習筆記"></textarea>
       </div>
     </div>
     <dialog class="whiteboard-dialog" aria-label="全螢幕手寫白板"></dialog>
