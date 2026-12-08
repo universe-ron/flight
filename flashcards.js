@@ -24,63 +24,80 @@ function renderWhiteboard(root) {
   const home = section.querySelector('.whiteboard-home');
   const board = section.querySelector('.whiteboard');
   const canvas = board.querySelector('canvas');
-  const context = canvas.getContext('2d');
+  const context = canvas.getContext('2d', { desynchronized: true });
   const dialog = section.querySelector('dialog');
   const expand = board.querySelector('[data-expand]');
   const undo = board.querySelector('[data-undo]');
   const clear = board.querySelector('[data-clear]');
   const strokes = [];
   let pointerId = null;
+  let frame = 0;
+  let paintedPoints = 0;
   const updateButtons = () => {
     undo.disabled = clear.disabled = pointerId !== null || strokes.length === 0;
   };
-  const point = event => {
-    const rect = canvas.getBoundingClientRect();
-    return [
-      (event.clientX - rect.left) * canvas.width / rect.width,
-      (event.clientY - rect.top) * canvas.height / rect.height,
-    ];
-  };
+  const point = (event, rect) => [
+    (event.clientX - rect.left) * canvas.width / rect.width,
+    (event.clientY - rect.top) * canvas.height / rect.height,
+  ];
   context.lineWidth = 6;
   context.lineCap = 'round';
+  context.lineJoin = 'round';
   context.strokeStyle = context.fillStyle = '#172e29';
-  const mark = ([x, y], previous) => {
+  const paint = (stroke, start = 0) => {
+    if (start >= stroke.length) return;
     context.beginPath();
-    if (previous) {
-      context.moveTo(...previous);
-      context.lineTo(x, y);
+    if (stroke.length > 1) {
+      context.moveTo(...stroke[Math.max(0, start - 1)]);
+      for (let index = Math.max(1, start); index < stroke.length; index++) {
+        context.lineTo(...stroke[index]);
+      }
       context.stroke();
     } else {
-      context.arc(x, y, context.lineWidth / 2, 0, 2 * Math.PI);
+      context.arc(...stroke[0], context.lineWidth / 2, 0, 2 * Math.PI);
       context.fill();
     }
   };
+  const flushStroke = () => {
+    frame = 0;
+    const stroke = strokes.at(-1);
+    paint(stroke, paintedPoints);
+    paintedPoints = stroke.length;
+  };
   const redraw = () => {
     context.clearRect(0, 0, canvas.width, canvas.height);
-    strokes.forEach(stroke => stroke.forEach((position, index) => mark(position, stroke[index - 1])));
+    strokes.forEach(stroke => paint(stroke));
     updateButtons();
   };
   canvas.addEventListener('pointerdown', event => {
     if (event.button !== 0 || pointerId !== null) return;
     pointerId = event.pointerId;
     canvas.setPointerCapture(pointerId);
-    const position = point(event);
-    strokes.push([position]);
-    mark(position);
+    const stroke = [point(event, canvas.getBoundingClientRect())];
+    strokes.push(stroke);
+    paint(stroke);
+    paintedPoints = 1;
     updateButtons();
   });
   canvas.addEventListener('pointermove', event => {
     if (event.pointerId !== pointerId) return;
     const stroke = strokes.at(-1);
+    const rect = canvas.getBoundingClientRect();
     const events = event.getCoalescedEvents?.();
     for (const sample of events?.length ? events : [event]) {
-      const position = point(sample);
-      mark(position, stroke.at(-1));
-      stroke.push(position);
+      stroke.push(point(sample, rect));
     }
+    if (!frame) frame = requestAnimationFrame(flushStroke);
   });
   const endStroke = event => {
     if (event.pointerId !== pointerId) return;
+    if (event.type === 'pointerup') {
+      const stroke = strokes.at(-1);
+      const last = point(event, canvas.getBoundingClientRect());
+      if (last[0] !== stroke.at(-1)[0] || last[1] !== stroke.at(-1)[1]) stroke.push(last);
+    }
+    if (frame) cancelAnimationFrame(frame);
+    flushStroke();
     pointerId = null;
     updateButtons();
   };
