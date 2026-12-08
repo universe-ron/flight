@@ -3,7 +3,7 @@ let deckIndex = 0;
 let positions = [];
 
 function renderWhiteboard(root) {
-  root.insertAdjacentHTML('beforeend', `<details class="panel flashcard-whiteboard">
+  root.querySelector('.flashcard-pagination').insertAdjacentHTML('beforebegin', `<details class="flashcard-whiteboard">
     <summary>手寫白板</summary>
     <div class="whiteboard-home">
       <div class="whiteboard">

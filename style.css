@@ -48,7 +48,7 @@
 .flashcard-image-dialog img{display:block;max-width:100%;height:auto}
 .flashcard-pagination{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .flashcard-pagination .button{width:100%;min-height:56px;font-size:17px}
-.flashcard-pagination [data-random]{grid-column:1/-1}
+.flashcard-pagination [data-random]{grid-column:1/-1;justify-content:center;text-align:center}
 .flashcard-index{margin-top:36px}
 .flashcard-index ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px;padding:0;list-style:none}
 .flashcard-index button{width:100%;height:100%;min-height:48px;padding:10px 12px;border:1px solid #cedad1;border-radius:7px;background:#fff;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -70,7 +70,7 @@
 .flashcard-index ul{max-height:290px;overflow-y:auto;grid-template-columns:1fr;overscroll-behavior:contain}
 .flashcard-index button{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .flashcard-index button small{flex:none;color:#496257}
-.flashcard-whiteboard{margin-bottom:28px}
+.flashcard-whiteboard{margin-bottom:16px;padding:16px;border:1px solid #d5e0d7;border-radius:8px;background:#f5f8f5}
 .flashcard-whiteboard summary{cursor:pointer;font-weight:700}
 .whiteboard{display:grid;grid-template-rows:auto minmax(0,1fr);gap:12px}
 .whiteboard-home{margin-top:14px}
