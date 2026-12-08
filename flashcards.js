@@ -11,6 +11,7 @@ function renderWhiteboard(root) {
           <div class="whiteboard-drawing-tools">
             <button type="button" class="button secondary" data-undo disabled>復原</button>
             <button type="button" class="button secondary" data-clear disabled>清空</button>
+            <label class="whiteboard-touch-option"><input type="checkbox">允許手指書寫</label>
           </div>
           <button type="button" class="button secondary" data-expand>全螢幕</button>
         </div>
@@ -34,6 +35,7 @@ function renderWhiteboard(root) {
   const expand = board.querySelector('[data-expand]');
   const undo = board.querySelector('[data-undo]');
   const clear = board.querySelector('[data-clear]');
+  const allowTouch = board.querySelector('.whiteboard-touch-option input');
   const strokes = [];
   let pointerId = null;
   let frame = 0;
@@ -78,7 +80,7 @@ function renderWhiteboard(root) {
     updateButtons();
   };
   canvas.addEventListener('pointerdown', event => {
-    if (event.button !== 0 || pointerId !== null) return;
+    if (event.button !== 0 || pointerId !== null || (event.pointerType === 'touch' && !allowTouch.checked)) return;
     pointerId = event.pointerId;
     canvas.setPointerCapture(pointerId);
     const rect = canvas.getBoundingClientRect();

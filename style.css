@@ -75,6 +75,7 @@
 .whiteboard{display:grid;grid-template-rows:auto minmax(0,1fr);gap:12px}
 .whiteboard-home{margin-top:14px}
 .whiteboard-tools>div{display:flex;gap:8px;flex-wrap:wrap}
+.whiteboard-touch-option{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;font-size:14px}
 .whiteboard-surface{position:relative;height:clamp(480px,72dvh,760px);overflow:hidden;border:1px solid #cbd8cc;border-radius:8px;background:#fff}
 .whiteboard-surface canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
 .whiteboard-ink{cursor:crosshair;touch-action:none;transform:translateZ(0)}
