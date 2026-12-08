@@ -70,3 +70,12 @@
 .flashcard-index ul{max-height:290px;overflow-y:auto;grid-template-columns:1fr;overscroll-behavior:contain}
 .flashcard-index button{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .flashcard-index button small{flex:none;color:#496257}
+.flashcard-whiteboard{margin-bottom:28px}
+.flashcard-whiteboard summary{cursor:pointer;font-weight:700}
+.whiteboard{display:grid;grid-template-rows:auto minmax(0,1fr);gap:12px}
+.whiteboard-home{margin-top:14px}
+.whiteboard-tools>div{display:flex;gap:8px;flex-wrap:wrap}
+.whiteboard canvas{display:block;width:100%;height:clamp(480px,72dvh,760px);border:1px solid #cbd8cc;border-radius:8px;background:#fff;cursor:crosshair;touch-action:none}
+.whiteboard-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:clamp(10px,2vw,24px);border:0;background:#f5f8f5}
+.whiteboard-dialog .whiteboard{height:100%}
+.whiteboard-dialog canvas{height:100%}

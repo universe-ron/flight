@@ -2,6 +2,115 @@ let decks;
 let deckIndex = 0;
 let positions = [];
 
+function renderWhiteboard(root) {
+  root.insertAdjacentHTML('beforeend', `<details class="panel flashcard-whiteboard">
+    <summary>手寫白板</summary>
+    <div class="whiteboard-home">
+      <div class="whiteboard">
+        <div class="flashcard-controls whiteboard-tools">
+          <div>
+            <button type="button" class="button secondary" data-undo disabled>復原</button>
+            <button type="button" class="button secondary" data-clear disabled>清空</button>
+          </div>
+          <button type="button" class="button secondary" data-expand>全螢幕</button>
+        </div>
+        <canvas width="1800" height="1200" aria-label="可用滑鼠、手指或觸控筆書寫的白板"></canvas>
+      </div>
+    </div>
+    <dialog class="whiteboard-dialog" aria-label="全螢幕手寫白板"></dialog>
+  </details>`);
+  const section = root.querySelector('.flashcard-whiteboard');
+  const home = section.querySelector('.whiteboard-home');
+  const board = section.querySelector('.whiteboard');
+  const canvas = board.querySelector('canvas');
+  const context = canvas.getContext('2d');
+  const dialog = section.querySelector('dialog');
+  const expand = board.querySelector('[data-expand]');
+  const undo = board.querySelector('[data-undo]');
+  const clear = board.querySelector('[data-clear]');
+  const strokes = [];
+  let pointerId = null;
+  const updateButtons = () => {
+    undo.disabled = clear.disabled = pointerId !== null || strokes.length === 0;
+  };
+  const point = event => {
+    const rect = canvas.getBoundingClientRect();
+    return [
+      (event.clientX - rect.left) * canvas.width / rect.width,
+      (event.clientY - rect.top) * canvas.height / rect.height,
+    ];
+  };
+  context.lineWidth = 6;
+  context.lineCap = 'round';
+  context.strokeStyle = context.fillStyle = '#172e29';
+  const mark = ([x, y], previous) => {
+    context.beginPath();
+    if (previous) {
+      context.moveTo(...previous);
+      context.lineTo(x, y);
+      context.stroke();
+    } else {
+      context.arc(x, y, context.lineWidth / 2, 0, 2 * Math.PI);
+      context.fill();
+    }
+  };
+  const redraw = () => {
+    context.clearRect(0, 0, canvas.width, canvas.height);
+    strokes.forEach(stroke => stroke.forEach((position, index) => mark(position, stroke[index - 1])));
+    updateButtons();
+  };
+  canvas.addEventListener('pointerdown', event => {
+    if (event.button !== 0 || pointerId !== null) return;
+    pointerId = event.pointerId;
+    canvas.setPointerCapture(pointerId);
+    const position = point(event);
+    strokes.push([position]);
+    mark(position);
+    updateButtons();
+  });
+  canvas.addEventListener('pointermove', event => {
+    if (event.pointerId !== pointerId) return;
+    const stroke = strokes.at(-1);
+    const events = event.getCoalescedEvents?.();
+    for (const sample of events?.length ? events : [event]) {
+      const position = point(sample);
+      mark(position, stroke.at(-1));
+      stroke.push(position);
+    }
+  });
+  const endStroke = event => {
+    if (event.pointerId !== pointerId) return;
+    pointerId = null;
+    updateButtons();
+  };
+  canvas.addEventListener('pointerup', endStroke);
+  canvas.addEventListener('pointercancel', endStroke);
+  canvas.addEventListener('lostpointercapture', endStroke);
+  undo.addEventListener('click', () => {
+    strokes.pop();
+    redraw();
+  });
+  clear.addEventListener('click', () => {
+    strokes.length = 0;
+    redraw();
+  });
+  expand.addEventListener('click', () => {
+    if (dialog.open) {
+      dialog.close();
+      return;
+    }
+    dialog.append(board);
+    expand.textContent = '結束全螢幕';
+    dialog.showModal();
+    expand.focus();
+  });
+  dialog.addEventListener('close', () => {
+    home.append(board);
+    expand.textContent = '全螢幕';
+    expand.focus({ preventScroll: true });
+  });
+}
+
 async function unlock(password) {
   const response = await fetch(new URL('./flashcards.enc.json', import.meta.url));
   if (!response.ok) throw new Error('資料載入失敗，請再試一次。');
@@ -244,4 +353,5 @@ export function renderFlashcards(root) {
   }));
   draw();
   searchResults();
+  renderWhiteboard(root);
 }
