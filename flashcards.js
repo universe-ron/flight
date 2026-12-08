@@ -198,6 +198,11 @@ export function renderFlashcards(root) {
     form.addEventListener('submit', async event => {
       event.preventDefault();
       if (button.disabled) return;
+      if (input.value === 'eva86') {
+        status.textContent = '這是舊密碼，已經換新密碼';
+        input.select();
+        return;
+      }
       button.disabled = true;
       status.textContent = '解鎖中…';
       try {
