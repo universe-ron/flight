@@ -63,6 +63,12 @@ Object.assign(sources, {
     "url": "https://aviationweather.gov/help/data/#metars",
     "section": "METARs / Date and Time / Winds / Visibility / Sky Condition / Altimeter",
     "version": "線上說明，查閱 2026-09-06；本文採美式報告慣例"
+  },
+  "lesson_metar-taiwan": {
+    "title": "英國氣象局 Met Office · How to decode a METAR",
+    "url": "https://docs.mavis.metoffice.gov.uk/guidance/metar-decode/",
+    "section": "Visibility / RVR / Cloud / Trend",
+    "version": "MAVIS 官方線上解碼指南，查閱 2026-12-12"
   }
 });
 questions.push(...[
@@ -293,5 +299,43 @@ questions.push(...[
     "kind": "自編示範題",
     "reviewed": "2026-09-06",
     "effective": "概念練習；無獨立法規生效日"
+  },
+  {
+    id: 'n13',
+    track: 'COMMON',
+    subject: '航空氣象',
+    title: 'METAR 中的 1200 R05L/1000U 分別表示什麼？',
+    options: [
+      '盛行能見度 1,200 公尺，05L 跑道視程 1,000 公尺且上升',
+      '盛行能見度 1,000 公尺，05L 跑道視程 1,200 公尺且上升',
+      '盛行能見度 1,200 公尺，05L 跑道視程 1,000 公尺且下降',
+      '05L 跑道視程介於 1,000 和 1,200 公尺'
+    ],
+    answer: 0,
+    explanation: '1200 是盛行能見度，R05L/1000U 是指定跑道的視程。U 表示上升趨勢。',
+    source: 'lesson_metar-taiwan',
+    term: 'RVR · 跑道視程',
+    kind: '自編示範題',
+    reviewed: '2026-12-12',
+    effective: '概念練習；無獨立法規生效日'
+  },
+  {
+    id: 'n14',
+    track: 'COMMON',
+    subject: '航空氣象',
+    title: 'METAR 中的 -RA SCT004 BKN008 與 NOSIG 該怎麼一起讀？',
+    options: [
+      '有小雨，雲幕高度 400 呎 AGL，兩小時內預期無顯著變化',
+      '有小雨，雲幕高度 800 呎 AGL，兩小時內預期無顯著變化',
+      '有小雨，雲幕高度 800 呎 AGL，兩小時內預期轉晴',
+      '有小雨，雲幕高度 800 呎 MSL，兩小時內預期無顯著變化'
+    ],
+    answer: 1,
+    explanation: 'BKN008 給出雲幕高度 800 呎 AGL。NOSIG 是兩小時趨勢預報，表示預期無顯著變化。',
+    source: 'lesson_metar-taiwan',
+    term: 'Ceiling · 雲幕高度',
+    kind: '自編示範題',
+    reviewed: '2026-12-12',
+    effective: '概念練習；無獨立法規生效日'
   }
 ]);

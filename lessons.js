@@ -532,6 +532,106 @@ lessons.push(...[
         ]
       ]
     }
+  },
+  {
+    id: 'metar-taiwan',
+    track: 'COMMON',
+    subject: '航空氣象',
+    title: 'METAR 進階判讀：以臺灣桃園國際機場為例',
+    summary: '逐段讀完一份桃園機場自編電報，再比較公尺能見度、跑道視程、雲幕與美式欄位。',
+    minutes: 9,
+    updated: '2026-12-12',
+    terms: ['RVR · 跑道視程', 'Ceiling · 雲幕高度', 'QNH · 高度表設定', 'TREND · 趨勢預報'],
+    objectives: [
+      '把觀測時間由 UTC 換算為臺灣時間，並處理跨日',
+      '分辨盛行能見度、跑道視程與雲幕高度',
+      '辨識公尺與法定英里、hPa 與 inHg，並讀出 NOSIG 的含義'
+    ],
+    prerequisite: '建議先讀〈逐段讀 METAR：從一串字母到天氣摘要〉。',
+    sections: [
+      {
+        title: '先看報告類型與時間',
+        text: '自編教學電報（虛構觀測）：METAR RCTP 121630Z 05012G22KT 020V080 1200 R05L/1000U -RA BR SCT004 BKN008 19/18 Q1016 NOSIG。RCTP 是臺灣桃園國際機場；121630Z 是該月 12 日 16:30 UTC，加 8 小時後是臺灣時間 13 日 00:30。METAR 是例行觀測，SPECI 在達到特定條件時發布，TAF 提供指定有效時段內的機場預報。',
+        ref: 0
+      },
+      {
+        title: '風向、陣風與方向變化',
+        text: '05012G22KT 讀作風從真北基準 050° 吹來，平均風速 12 kt，陣風 22 kt。020V080 表示觀測期間風向在 020° 至 080° 間變動。把陣風與變向分開讀，前者描述風速，後者描述風向。',
+        ref: 1
+      },
+      {
+        title: '盛行能見度、跑道視程與現象',
+        text: '1200 表示盛行能見度 1,200 公尺；R05L/1000U 表示 05L 跑道視程為 1,000 公尺，U 代表上升趨勢。兩個數字各有自己的觀測範圍。接著讀現象：-RA 是小雨，BR 是輕霧。若只看到 9999，能確認盛行能見度至少 10 公里，仍要繼續讀天氣與雲況欄。',
+        ref: 1
+      },
+      {
+        title: '雲底、雲幕高度與 CAVOK',
+        text: 'SCT004 是 400 呎 AGL 的疏雲，BKN008 是 800 呎 AGL 的多雲。最低的 BKN 或 OVC 層決定雲幕高度；天空遭遮蔽時，依報告的垂直能見度（VV）判讀。本例雲幕高度為 800 呎 AGL。CAVOK 同時要求能見度至少 10 公里、無顯著天氣，也無低於 5,000 呎或最高最低扇區高度（取較高者）的雲，且無積雨雲（CB）或濃積雲（TCU）。',
+        ref: 1
+      },
+      {
+        title: '溫度、氣壓與兩小時趨勢',
+        text: '19/18 表示氣溫 19°C、露點 18°C；若看到 02/M01，則是氣溫 2°C、露點 −1°C。Q1016 表示 QNH 1016 hPa。最後的 NOSIG 屬於趨勢預報，表示自報告時間起兩小時內預期不會有顯著變化。套回本例，現況已經有小雨、輕霧和低雲，NOSIG 只說明預期變化。',
+        ref: 1
+      },
+      {
+        title: '換到美式電報，先認單位',
+        text: '美式 METAR 的 10SM 表示 10 法定英里，A2992 表示高度表設定 29.92 inHg。美式跑道視程範例 R04/P6000FT 表示 04 跑道視程超過 6,000 呎。看到 SM、FT、A 或 Q 時先讀出單位，再比較數值。',
+        ref: 2
+      },
+      {
+        title: '到臺灣官方手冊核對報文',
+        text: '飛航服務總臺的 AES 手冊 §4.4 提供一份桃園機場報文範例，可找出其中的 9999、Q1015、NOSIG 和 RMK A3000。RMK 標示備註的開始；這份桃園範例的主文以 hPa 表示 QNH，備註再列出 30.00 inHg 的高度表設定。',
+        ref: 3
+      }
+    ],
+    table: {
+      headers: ['欄位', '本課公制例子', '美式例子'],
+      rows: [
+        ['盛行能見度', '1200 · 1,200 公尺', '10SM · 10 法定英里'],
+        ['跑道視程', 'R05L/1000U · 05L，1,000 公尺，上升', 'R04/P6000FT · 04，超過 6,000 呎'],
+        ['高度表設定', 'Q1016 · 1016 hPa', 'A2992 · 29.92 inHg']
+      ]
+    },
+    misconception: {
+      claim: '看到 NOSIG，就可以把現況讀成無顯著天氣。',
+      correction: '先讀觀測欄的天氣與雲況。NOSIG 表示趨勢預報期間預期無顯著變化，所以本例的小雨、輕霧與低雲仍須列入現況摘要。'
+    },
+    selfCheck: {
+      question: '試讀這份自編電報：METAR RCTP 152000Z 04008KT 4000 -RA SCT006 OVC012 17/16 Q1021 NOSIG。臺灣時間、盛行能見度、雲幕高度、QNH 與趨勢各是什麼？',
+      answer: '臺灣時間為 16 日 04:00；盛行能見度 4,000 公尺；OVC012 給出雲幕高度 1,200 呎 AGL；QNH 1021 hPa。從報告時間起兩小時內預期無顯著變化。'
+    },
+    refs: [
+      {
+        title: '交通部民用航空局飛航服務總臺 · 航空氣象服務介紹',
+        url: 'https://www.anws.gov.tw/FlightService/Weather/Service.htm',
+        section: '機場氣象觀測、預報及警報服務 · METAR／SPECI 與 TAF',
+        version: '官方線上服務說明',
+        checked: '2026-12-12'
+      },
+      {
+        title: '英國氣象局 Met Office · How to decode a METAR',
+        url: 'https://docs.mavis.metoffice.gov.uk/guidance/metar-decode/',
+        section: 'Wind / Visibility / RVR / Present Weather / Cloud / CAVOK / QNH / Trend',
+        version: 'MAVIS 官方線上解碼指南',
+        checked: '2026-12-12'
+      },
+      {
+        title: '美國 NOAA／NWS Aviation Weather Center · Aviation Weather Data',
+        url: 'https://aviationweather.gov/help/data/#metars',
+        section: 'METARs · Visibility / Runway Visual Range / Sky Condition / Altimeter',
+        version: '官方線上產品說明',
+        checked: '2026-12-12'
+      },
+      {
+        title: '交通部民用航空局飛航服務總臺 · AES 使用手冊',
+        url: 'https://aiss.anws.gov.tw/AesRepository/pdf/AES_User_Manual_C.pdf#page=51',
+        section: '§4.4 即時氣象報文區（印刷頁 50）',
+        version: '官方中文版 PDF',
+        checked: '2026-12-12'
+      }
+    ],
+    questionIds: ['n13', 'n14']
   }
 ]);
 
