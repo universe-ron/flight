@@ -18,19 +18,31 @@ test('METAR opens interactive groups and ATIS grades and resets a copy exercise'
   const {element, events} = environment('#lesson/metar-taiwan');
   const html = element('#app').innerHTML;
   assert.match(html, /<summary><code>R05L\/1000U<\/code><\/summary>/);
-  assert.match(html, /<audio controls[^>]*atis-evergreen-bravo\.mp3/);
-  const answers = ['1', '0', '2', '1', '0', '0'];
+  assert.match(html, /<details open><summary>本篇目錄/);
+  assert.match(html, /330V030/);
+  assert.equal((html.match(/<audio controls/g) || []).length, 5);
+  assert.equal((html.match(/<fieldset data-atis-field>/g) || []).length, 70);
+  assert.equal((html.match(/type="radio"/g) || []).length, 210);
+  const groups = [{open: false}, {open: true}];
+  element('#metar-decoder').querySelectorAll = () => groups;
+  events['app:click']({target: {closest: () => ({dataset: {metarOpen: 'true'}})}});
+  assert.ok(groups.every(group => group.open));
+  events['app:click']({target: {closest: () => ({dataset: {metarOpen: 'false'}})}});
+  assert.ok(groups.every(group => !group.open));
+  const answers = ['Evergreen','Bravo','16:30 UTC','ILS RWY 04','04','050°','12 kt','22 kt','1 SM','小雨、輕霧','BKN 800 ft AGL','19°C','18°C','29.92 inHg'];
+  const feedback = {textContent: ''};
   const form = {
-    id: 'atis-copy-form',
+    dataset: {atisClip: '0'},
+    querySelector: () => feedback,
     elements: {namedItem: name => ({value: answers[Number(name.split('-')[1])]})}
   };
   events['app:submit']({target: form, preventDefault() {}});
-  assert.match(element('#atis-feedback').textContent, /5／6.*高度表設定/);
-  answers[5] = '2';
+  assert.match(feedback.textContent, /13／14.*高度表設定/);
+  answers[13] = '30.00 inHg';
   events['app:submit']({target: form, preventDefault() {}});
-  assert.match(element('#atis-feedback').textContent, /6／6/);
+  assert.match(feedback.textContent, /14／14/);
   events['app:reset']({target: form});
-  assert.equal(element('#atis-feedback').textContent, '');
+  assert.equal(feedback.textContent, '');
 });
 function environment(hash,existing,chapterStored){const elements=new Map(),events={};const element=id=>{if(!elements.has(id))elements.set(id,{innerHTML:'',textContent:'',value:id==='#lesson-track'?'all':id==='#lesson-subject'?'all':'',validity:{valid:true},addEventListener:(type,fn)=>{const key='app:'+type,previous=events[key];events[key]=event=>{previous?.(event);fn(event);};},insertAdjacentHTML(){}});return elements.get(id);};const stored=new Map([['flightdeck.v1',existing],['flightdeck.study.v1',chapterStored]]);const context={studyDocuments,cleanStudyState,chapterProgress,lessons,annexes,tracks,sources,questions,pool,score,caaA13,caaA14,caaDocuments:caaExamDocuments,caaUI,caaStore,document:{querySelector:element,querySelectorAll:()=>[],addEventListener:(type,fn)=>{const previous=events[type];events[type]=event=>{previous?.(event);fn(event);};}},location:{hash},localStorage:{getItem:key=>stored.get(key)??null,setItem:(key,value)=>{stored.set(key,value);}},window:{addEventListener:(type,fn)=>{const previous=events[type];events[type]=event=>{previous?.(event);fn(event);};},scrollTo(){}},setInterval:()=>1,clearInterval(){},console};vm.createContext(context);vm.runInContext(readFileSync('app.js','utf8').replace(/^import .*;$/gm,''),context);return {context,element,events,stored:()=>JSON.parse(stored.get('flightdeck.v1')),studyStored:()=>JSON.parse(stored.get('flightdeck.study.v1')||'null')};}
 test('article routes render sources; old quiz history survives read-progress migration',()=>{const old=JSON.stringify({track:'FAA',attempts:[{id:'i1',correct:true}],wrong:[]});const env=environment('#lesson/angle-of-attack',old);assert.match(env.element('#app').innerHTML,/官方來源與版本/);assert.equal(env.stored().attempts.length,1);env.events.click({target:{closest:()=>({dataset:{read:'angle-of-attack'}})}});assert.deepEqual(env.stored().read,['angle-of-attack']);const reload=environment('#learn',JSON.stringify(env.stored()));assert.match(reload.element('#app').innerHTML,new RegExp(`已讀 1 / ${lessons.length}`));});

@@ -106,11 +106,28 @@
 .metar-groups details[open] { background: #e4f2e8; }
 .metar-groups p { max-width: 24ch; margin: 0; padding: 0 10px 10px; line-height: 1.6; }
 #atis-practice audio { display: block; width: min(100%, 460px); margin: 16px 0; }
-.atis-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 12px; }
-.atis-fields label { display: grid; gap: 5px; color: #234435; }
-.atis-fields select { width: 100%; padding: 8px; border: 1px solid #bed3c5; border-radius: 5px; background: #fff; color: #234435; }
+.atis-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 12px; }
+.atis-fields fieldset { min-width: 0; margin: 0; padding: 10px; border: 1px solid #bed3c5; border-radius: 7px; }
+.atis-fields legend { padding: 0 4px; color: #234435; font-weight: 600; }
+.atis-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.atis-options label { display: inline-flex; align-items: center; gap: 5px; min-height: 40px; padding: 6px 8px; border: 1px solid #bed3c5; border-radius: 5px; background: #fff; color: #234435; cursor: pointer; }
+.atis-options input { margin: 0; accent-color: #286853; }
+.atis-options label:has(input:checked) { border-color: #286853; background: #e1f1e6; }
 .atis-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-#atis-feedback { min-height: 1.5em; font-weight: 600; }
+.atis-feedback { min-height: 1.5em; font-weight: 600; }
 #atis-practice details { border-top: 1px solid #bed3c5; }
 #atis-practice details p { line-height: 1.7; }
 .metar-reading > summary { cursor: pointer; color: #20533b; padding: 12px 0; }
+.metar-groups { margin: 12px 0; }
+.metar-groups p { max-width: 34ch; }
+.atis-exercise { padding-bottom: 8px; }
+.atis-exercise > summary { font-weight: 700; }
+.atis-transcript p { padding: 0 10px; }
+.sidebar-menu > summary, .article-toc summary { cursor: pointer; color: #20533b; }
+.sidebar-menu > summary { margin: 32px 0 8px; padding: 8px; }
+.sidebar-menu:not([open]) > nav { display: none; }
+.article-toc summary { padding: 6px 0; }
+@media(max-width:760px) {
+  .sidebar-menu > summary { display: list-item; margin: 8px 0 0; }
+  .sidebar-menu > nav { margin-top: 4px; }
+}
