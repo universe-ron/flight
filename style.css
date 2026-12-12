@@ -88,3 +88,29 @@
   .whiteboard-notes{display:block}
   .whiteboard-dialog .whiteboard-notes{height:100%;min-height:0;resize:none}
 }
+
+.weather-practice {
+  padding: clamp(16px, 3vw, 26px);
+  border: 1px solid #d3e4d7;
+  border-radius: 10px;
+  background: #f3f8f4;
+}
+.weather-practice h2 { margin-top: 0; }
+.metar-groups { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
+.metar-groups details {
+  border: 1px solid #bed3c5;
+  border-radius: 7px;
+  background: #fff;
+}
+.metar-groups summary, #atis-practice summary { cursor: pointer; padding: 10px; color: #20533b; }
+.metar-groups details[open] { background: #e4f2e8; }
+.metar-groups p { max-width: 24ch; margin: 0; padding: 0 10px 10px; line-height: 1.6; }
+#atis-practice audio { display: block; width: min(100%, 460px); margin: 16px 0; }
+.atis-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 12px; }
+.atis-fields label { display: grid; gap: 5px; color: #234435; }
+.atis-fields select { width: 100%; padding: 8px; border: 1px solid #bed3c5; border-radius: 5px; background: #fff; color: #234435; }
+.atis-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+#atis-feedback { min-height: 1.5em; font-weight: 600; }
+#atis-practice details { border-top: 1px solid #bed3c5; }
+#atis-practice details p { line-height: 1.7; }
+.metar-reading > summary { cursor: pointer; color: #20533b; padding: 12px 0; }

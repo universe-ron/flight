@@ -170,15 +170,76 @@ app.addEventListener('change',e=>{if(e.target.id==='caa-subject'){caaSubject=e.t
 app.addEventListener('input',e=>{if(e.target.id==='search'){query=e.target.value;drawList();}if(e.target.id==='caa-search'){caaQuery=e.target.value;drawCaa();}});
 window.addEventListener('hashchange',()=>{if(session&&!session.done){if(session.mode==='exam'){finish();return;}clearInterval(clock);session=null;}render();});
 window.addEventListener('beforeunload',e=>{if(session&&!session.done&&session.mode==='exam'){e.preventDefault();e.returnValue='';}});
-render();
 
 function lessonCards(items){return items.map(l=>`<article class="lesson-card"><div><span class="tag">${l.track==='COMMON'?'共通基礎':l.track}</span><span class="tag">${l.subject}</span><span class="read-status">${saved.read.includes(l.id)?'✓ 已讀':''}</span></div><h2>${l.title}</h2><p class="muted">${l.summary}</p>${l.objectives?'<p class="lesson-features">學習目標 · 例題 · 誤解辨析 · 自我檢核</p>':''}<div class="lesson-meta"><span>${l.minutes} 分鐘 · ${l.refs.length} 個官方來源</span><button class="text-button" data-lesson="${l.id}">閱讀教材 →</button></div></article>`).join('');}
 function learningPage(){app.innerHTML=heading('先理解，再練習。','閱讀完整入門文章，從概念、例題到官方出處，建立自己的知識脈絡。')+`<p><a class="button secondary" href="#icao">ICAO 知識專區 · 完整主題地圖 →</a> <a class="button secondary" href="#phak">PHAK · 17 章飛行知識 →</a> <a class="button secondary" href="#da40" lang="en">DA40 Training →</a></p><div class="reading-banner"><div><div class="eyebrow">GROUND SCHOOL / READING ROOM</div><h2>從飛行原理，到讀懂天氣電報</h2><p>已讀 ${saved.read.length} / ${lessons.length} 篇 · 閱讀進度保存在此裝置</p></div><span class="reading-symbol" aria-hidden="true">▤</span></div><div class="filters"><select id="lesson-track" aria-label="文章適用體系"><option value="all">所有體系</option><option value="COMMON">共通基礎</option>${tracks.map(t=>`<option value="${t.id}" ${saved.track===t.id?'selected':''}>${t.name}</option>`).join('')}</select><select id="lesson-subject" aria-label="文章主題"><option value="all">所有主題</option>${[...new Set(lessons.map(l=>l.subject))].map(subject=>`<option value="${subject}">${subject}</option>`).join('')}</select><input id="lesson-search" aria-label="搜尋教材" placeholder="搜尋教材、主題或英文術語…"></div><div class="learning-route"><b>建議入門順序</b><span>飛行原理 → 飛行操縱 → 儀表 → 重量與性能 → 航空氣象 → 導航與機場 → 各地制度</span><p>依主題逐步閱讀；已讀表示完成閱讀，不代表已通過能力評量。</p></div><p id="lesson-count" class="muted">共 ${lessons.length} 篇教材</p><div id="lesson-grid" class="lesson-grid">${lessonCards(lessons)}</div><p class="muted">內容為本站繁中改寫與自編例子，非官方翻譯。共通文章使用 FAA 教材說明原理；各地制度文章另標適用範圍。</p>`;filterLessons();}
-function lessonPage(id){const inIcao=location.hash.startsWith('#icao/');const l=lessons.find(l=>l.id===id);if(!l){app.innerHTML='<div class="empty"><h1>找不到這篇文章</h1><button class="button" data-action="learn">返回學習教室</button></div>';return;}app.innerHTML=`<button class="text-button" data-action="${inIcao?'icao':'learn'}">← 返回${inIcao?'ICAO 知識專區':'學習教室'}</button><div class="article-layout"><aside class="article-toc"><div class="eyebrow">IN THIS LESSON</div>${l.sections.map((s,i)=>`<button class="text-button" data-section="section-${i}">${String(i+1).padStart(2,'0')} ${s.title}</button>`).join('')}<button class="text-button" data-section="lesson-sources">官方來源與版本</button></aside><article class="article-body"><span class="tag">${l.track==='COMMON'?'共通基礎':l.track}</span><span class="tag">${l.subject}</span><h1>${l.title}</h1><p class="article-deck">${l.summary}</p><div class="article-byline">FLIGHTDECK 編寫 · 約 ${l.minutes} 分鐘 · 整理日期 ${l.updated ?? '2026-09-06'}</div>${l.objectives?`<section class="learning-goals"><div class="eyebrow">AFTER THIS LESSON</div><h2>這一課，你會學到</h2><ul>${l.objectives.map(g=>`<li>${g}</li>`).join('')}</ul><p class="muted">${l.prerequisite}</p></section>`:''}<div class="terms">${l.terms.map(t=>`<span>${t}</span>`).join('')}</div>${l.sections.map((s,i)=>`<section id="section-${i}"><h2><small>${String(i+1).padStart(2,'0')}</small>${s.title}</h2><p>${s.text}</p><a class="inline-source" href="${l.refs[s.ref].url}" target="_blank" rel="noopener noreferrer">[${s.ref+1}] ${l.refs[s.ref].title} ↗</a></section>`).join('')}${lessonExtras(l)}${l.calculator?`<section class="calculator"><h2>試算看看：風改變了什麼？</h2><p class="muted">僅示範正頂風／順風。頂風填正值，順風填負值。</p><div class="calc-fields"><label>真空速（kt）<input id="tas" type="number" value="100" min="1" max="1000"></label><label>頂風（kt）<input id="wind" type="number" value="20" min="-500" max="500"></label><label>距離（NM）<input id="distance" type="number" value="60" min="0.1" max="10000"></label></div><output id="calc-result" aria-live="polite"></output></section>`:''}<section id="lesson-sources" class="article-sources"><h2>官方來源與版本</h2><p class="muted">以下列出本文參考文件。整理與查閱日期不等於法規生效日；本文不提供完整證照考綱或個人資格判定。</p>${l.refs.map((r,i)=>`<div class="source-card"><a href="${r.url}" target="_blank" rel="noopener noreferrer">[${i+1}] ${r.title} ↗</a><p class="muted">章節：${r.section}<br>版本：${r.version}<br>查閱日期：${r.checked}</p></div>`).join('')}</section><div class="lesson-end"><h2>把剛讀到的知識，留在腦海裡。</h2><div class="quiz-actions"><button class="button secondary" data-read="${l.id}" aria-pressed="${saved.read.includes(l.id)}">${saved.read.includes(l.id)?'✓ 已讀完（取消標記）':'標記為已讀'}</button>${l.questionIds.length?`<button class="button" data-lesson-quiz="${l.id}">章末練習 · ${l.questionIds.length} 題 →</button>`:'<span class="muted">本章可先完成文中的紙上練習</span>'}</div></div></article></div>`;if(l.calculator)calculate();}
+function lessonPage(id){const inIcao=location.hash.startsWith('#icao/');const l=lessons.find(l=>l.id===id);if(!l){app.innerHTML='<div class="empty"><h1>找不到這篇文章</h1><button class="button" data-action="learn">返回學習教室</button></div>';return;}app.innerHTML=`<button class="text-button" data-action="${inIcao?'icao':'learn'}">← 返回${inIcao?'ICAO 知識專區':'學習教室'}</button><div class="article-layout"><aside class="article-toc"><div class="eyebrow">IN THIS LESSON</div>${l.id==='metar-taiwan'?`<button class="text-button" data-section="metar-decoder">互動解碼</button>`:''}${l.id==='metar-taiwan'?'':l.sections.map((s,i)=>`<button class="text-button" data-section="section-${i}">${String(i+1).padStart(2,'0')} ${s.title}</button>`).join('')}${l.id==='metar-taiwan'?`<button class="text-button" data-section="atis-practice">ATIS 英文聽力</button>`:''}<button class="text-button" data-section="lesson-sources">官方來源與版本</button></aside><article class="article-body"><span class="tag">${l.track==='COMMON'?'共通基礎':l.track}</span><span class="tag">${l.subject}</span><h1>${l.title}</h1><p class="article-deck">${l.summary}</p><div class="article-byline">FLIGHTDECK 編寫 · 約 ${l.minutes} 分鐘 · 整理日期 ${l.updated ?? '2026-09-06'}</div>${l.id==='metar-taiwan'?metarDecoder():''}${l.objectives?`<section class="learning-goals"><div class="eyebrow">AFTER THIS LESSON</div><h2>這一課，你會學到</h2><ul>${l.objectives.map(g=>`<li>${g}</li>`).join('')}</ul><p class="muted">${l.prerequisite}</p></section>`:''}<div class="terms">${l.terms.map(t=>`<span>${t}</span>`).join('')}</div>${l.id==='metar-taiwan'?'<details class="metar-reading"><summary>展開 METAR 詳解與對照表</summary>':''}${l.sections.map((s,i)=>`<section id="section-${i}"><h2><small>${String(i+1).padStart(2,'0')}</small>${s.title}</h2><p>${s.text}</p><a class="inline-source" href="${l.refs[s.ref].url}" target="_blank" rel="noopener noreferrer">[${s.ref+1}] ${l.refs[s.ref].title} ↗</a></section>`).join('')}${lessonExtras(l)}${l.id==='metar-taiwan'?'</details>':''}${l.calculator?`<section class="calculator"><h2>試算看看：風改變了什麼？</h2><p class="muted">僅示範正頂風／順風。頂風填正值，順風填負值。</p><div class="calc-fields"><label>真空速（kt）<input id="tas" type="number" value="100" min="1" max="1000"></label><label>頂風（kt）<input id="wind" type="number" value="20" min="-500" max="500"></label><label>距離（NM）<input id="distance" type="number" value="60" min="0.1" max="10000"></label></div><output id="calc-result" aria-live="polite"></output></section>`:''}<section id="lesson-sources" class="article-sources"><h2>官方來源與版本</h2><p class="muted">以下列出本文參考文件。整理與查閱日期不等於法規生效日；本文不提供完整證照考綱或個人資格判定。</p>${l.refs.map((r,i)=>`<div class="source-card"><a href="${r.url}" target="_blank" rel="noopener noreferrer">[${i+1}] ${r.title} ↗</a><p class="muted">章節：${r.section}<br>版本：${r.version}<br>查閱日期：${r.checked}</p></div>`).join('')}</section><div class="lesson-end"><h2>把剛讀到的知識，留在腦海裡。</h2><div class="quiz-actions"><button class="button secondary" data-read="${l.id}" aria-pressed="${saved.read.includes(l.id)}">${saved.read.includes(l.id)?'✓ 已讀完（取消標記）':'標記為已讀'}</button>${l.questionIds.length?`<button class="button" data-lesson-quiz="${l.id}">章末練習 · ${l.questionIds.length} 題 →</button>`:'<span class="muted">本章可先完成文中的紙上練習</span>'}</div></div>${l.id==='metar-taiwan'?atisPractice():''}</article></div>`;if(l.calculator)calculate();}
 function filterLessons(){const t=$('#lesson-track').value,subject=$('#lesson-subject').value,q=$('#lesson-search').value.trim().toLowerCase();const items=lessons.filter(l=>(t==='all'||l.track===t||(t!=='COMMON'&&l.track==='COMMON'))&&(subject==='all'||l.subject===subject)&&(l.title+l.summary+l.subject+l.terms.join(' ')+l.sections.map(s=>s.text).join(' ')).toLowerCase().includes(q));$('#lesson-count').textContent=`共 ${items.length} 篇教材`;$('#lesson-grid').innerHTML=items.length?lessonCards(items):'<div class="empty"><h2>沒有符合的文章</h2><p class="muted">請更換體系或搜尋關鍵字。</p></div>';}
 function calculate(){const ids=['tas','wind','distance'];if(ids.some(id=>!$('#'+id).value||!$('#'+id).validity.valid)){$('#calc-result').textContent='請填入範圍內的有效數值。';return;}const gs=Number($('#tas').value)-Number($('#wind').value);$('#calc-result').textContent=gs>0?`地速 ${gs.toFixed(1)} kt · 所需時間 ${(Number($('#distance').value)/gs*60).toFixed(1)} 分鐘`:'地速需大於 0，才能計算此方向的航程時間。';}
 app.addEventListener('input',e=>{if(e.target.id==='lesson-search')filterLessons();if(['tas','wind','distance'].includes(e.target.id))calculate();});
 app.addEventListener('change',e=>{if(['lesson-track','lesson-subject'].includes(e.target.id))filterLessons();});
+
+const atisTranscript = 'Evergreen arrival information Bravo. One six three zero Zulu. I L S runway zero four approach in use. Landing runway zero four. Wind zero five zero at one two, gust two two. Visibility one. Light rain, mist. Ceiling eight hundred broken. Temperature one niner, dew point one eight. Altimeter three zero zero zero. Advise on initial contact you have Bravo.';
+const metarGroups = [
+  ['RCTP', '觀測站', '臺灣桃園國際機場。'],
+  ['121630Z', '觀測時間', '12 日 16:30 UTC，臺灣時間 13 日 00:30。'],
+  ['05012G22KT', '地面風', '真北 050°，12 節，陣風 22 節。'],
+  ['020V080', '風向變化', '風向在真北 020° 到 080° 之間變化。'],
+  ['1200', '盛行能見度', '1,200 公尺。'],
+  ['R05L/1000U', '跑道視程', '05L 跑道視程 1,000 公尺，趨勢上升。'],
+  ['-RA BR', '天氣現象', '小雨、輕霧。'],
+  ['SCT004 BKN008', '雲況', '400 呎疏雲，800 呎多雲，雲幕高度 800 呎 AGL。'],
+  ['19/18', '溫度與露點', '氣溫 19°C，露點 18°C。'],
+  ['Q1016', '高度表設定', 'QNH 1016 hPa。'],
+  ['NOSIG', '趨勢預報', '接下來兩小時內預期無顯著變化。']
+];
+const atisFields = [
+  ['資訊代碼', ['Alpha', 'Bravo', 'Charlie'], 1],
+  ['觀測時間', ['16:30 UTC', '13:06 UTC', '06:30 UTC'], 0],
+  ['降落跑道', ['22', '04 左', '04'], 2],
+  ['陣風風速', ['12 節', '22 節', '50 節'], 1],
+  ['雲幕高度', ['800 呎 AGL', '1,800 呎 AGL', '8,000 呎 AGL'], 0],
+  ['高度表設定', ['29.92 inHg', '30.30 inHg', '30.00 inHg'], 2]
+];
+
+function metarDecoder() {
+  return `<section id="metar-decoder" class="weather-practice"><h2>點電報，逐段解碼</h2>
+    <p>自編桃園 METAR。先想一下每組代碼的意思，再點開核對。</p>
+    <div class="metar-groups">${metarGroups.map(([code, label, meaning]) => `<details>
+      <summary><code>${code}</code></summary><p><strong>${label}</strong> · ${meaning}</p>
+    </details>`).join('')}</div></section>`;
+}
+
+function atisPractice() {
+  return `<section id="atis-practice" class="weather-practice"><h2>ATIS 英文聽力：抄收到場資訊</h2>
+    <p>這是虛構的 Evergreen 機場、採美式用語的到場 ATIS。先聽語音，填完六個欄位後再對答案。</p>
+    <audio controls preload="none" aria-label="英文到場 ATIS 模擬語音" src="./assets/atis-evergreen-bravo.mp3"></audio>
+    <form id="atis-copy-form">
+      <div class="atis-fields">${atisFields.map(([label, options], i) => `<label>${label}
+        <select name="field-${i}" required><option value="">請選擇</option>${options.map((option, j) => `<option value="${j}">${option}</option>`).join('')}</select>
+      </label>`).join('')}</div>
+      <div class="atis-actions"><button class="button" type="submit">核對抄收</button><button class="button secondary" type="reset">再練一次</button></div>
+      <p id="atis-feedback" role="status"></p>
+    </form>
+    <details><summary>展開英文逐字稿</summary><p lang="en">${atisTranscript}</p></details>
+    <p>ATIS 還提供資訊代碼、使用跑道和進場方式。初次聯絡航管時，報出收到的 ATIS 代碼。</p>
+    <a class="inline-source" href="https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html" target="_blank" rel="noopener noreferrer">FAA AIM §4-1-13 · Automatic Terminal Information Service ↗</a>
+  </section>`;
+}
+
+app.addEventListener('submit', event => {
+  const form = event.target;
+  if (form.id !== 'atis-copy-form') return;
+  event.preventDefault();
+  const missed = atisFields.filter(([, , answer], i) => form.elements.namedItem('field-' + i).value !== String(answer));
+  const score = atisFields.length - missed.length;
+  $('#atis-feedback').textContent = missed.length
+    ? `答對 ${score}／${atisFields.length}。重聽並確認 ${missed.map(([label]) => label).join('、')}。`
+    : `答對 ${score}／${atisFields.length}。六個欄位都抄收正確。`;
+});
+app.addEventListener('reset', event => {
+  if (event.target.id === 'atis-copy-form') $('#atis-feedback').textContent = '';
+});
 
 function lessonExtras(l){return `${l.table?`<section class="lesson-table"><h2>把資訊放在一起看</h2><div class="table-scroll" role="region" aria-label="${l.title} 對照表" tabindex="0"><table><thead><tr>${l.table.headers.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${l.table.rows.map(row=>`<tr>${row.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="muted">本站依本章來源整理；數值例題為自編教學情境。</p></section>`:''}${l.misconception?`<section class="misconception"><div class="eyebrow">COMMON MISCONCEPTION</div><h2>這個想法，少了什麼？</h2><p class="myth-claim">「${l.misconception.claim}」</p><p>${l.misconception.correction}</p></section>`:''}${l.selfCheck?`<section class="self-check"><div class="eyebrow">PAUSE & EXPLAIN</div><h2>先用自己的話回答</h2><p>${l.selfCheck.question}</p><details><summary>展開參考答案</summary><p>${l.selfCheck.answer}</p></details><p class="muted">口頭解釋後再比對答案；下方章末練習會另行記錄答題結果。</p></section>`:''}`;}
 
@@ -214,3 +275,5 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 app.addEventListener('input',e=>{if(e.target.id==='study-notes'&&findChapter(e.target.dataset.chapter)){studyState.notes[e.target.dataset.chapter]=e.target.value.slice(0,6000);const ok=saveStudy();$('#study-save-status').textContent=ok?'✓ 筆記已儲存於此瀏覽器':'儲存失敗，請自行保留筆記。';}});
 
 document.addEventListener('click',e=>{const button=e.target.closest('button');if(button?.dataset.detailTarget){const section=document.getElementById(button.dataset.detailTarget);if(section){section.setAttribute('tabindex','-1');section.focus({preventScroll:true});section.scrollIntoView({block:'start'});}}});
+
+render();
