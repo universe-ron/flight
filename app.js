@@ -55,7 +55,7 @@ let includeCommon=false,subject='all',query='',session=null,clock=null;
 const persist=()=>{try{localStorage.setItem('flightdeck.v1',JSON.stringify(saved));}catch{storageOK=false;}updateReviewBadge();};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const track=()=>tracks.find(t=>t.id===saved.track);
-const titles={flashcards:'考試記憶卡',da40:'DA40 Training',home:'學習總覽',icao:'ICAO 知識專區',caa:'考試準備',review:'我的複習',phak:'PHAK 飛行知識',documents:'官方文件學習庫',learn:'學習教室',practice:'主題題庫',exam:'模擬考試',mistakes:'我的錯題本',sources:'參考資料庫'};
+const titles={met:'MET 填充練習',flashcards:'考試記憶卡',da40:'DA40 Training',home:'學習總覽',icao:'ICAO 知識專區',caa:'考試準備',review:'我的複習',phak:'PHAK 飛行知識',documents:'官方文件學習庫',learn:'學習教室',practice:'主題題庫',exam:'模擬考試',mistakes:'我的錯題本',sources:'參考資料庫'};
 function questionOriginHTML(q){const official=q.track==='CAA',source=official?caaDoc(q.code):sources[q.source];const number=official?`官方題號 ${esc(q.orig)} · ${q.subjectCode||q.code} PDF 第 ${q.pdfQuestion||q.seq} 題 · ${q.lang==='zh'?'中文':'英文'}`:`自編題號 ${esc(q.id)}`;return `<p class="muted question-origin">${number}<br>${official?'題目來源':'命題參考來源'}：<a href="${esc(official?source.fileUrl+(q.sourcePage?'#page='+q.sourcePage:''):source.url)}" target="_blank" rel="noopener noreferrer">${esc(official?source.authorityName+' · '+source.subject+' '+source.subjectName:source.title)} ↗</a></p>`;}
 function questionFiguresHTML(q){return (q.sourceNote?`<p class="muted">${esc(q.sourceNote)}</p>`:'')+(q.figures||[]).map((figure,i)=>`<figure class="official-question-figure"><a href="${esc(figure.src)}" target="_blank" rel="noopener noreferrer"><img src="${esc(figure.src)}" width="${figure.width}" height="${figure.height}" alt="${q.subjectCode||q.code} 官方題號 ${q.orig} 附圖 ${i+1}" loading="lazy"></a><figcaption>官方題目附圖 · PDF 第 ${figure.page} 頁 · 點圖放大</figcaption></figure>`).join('');}
 function sourceHTML(q){if(q.track==='CAA'){const d=caaDoc(q.code);if(!d)return'';return `<div class="muted">${esc(q.term)} · ${q.difficulty?'難易度：'+q.difficulty:''}<br>官方題目範例：<a href="${d.fileUrl}" target="_blank" rel="noopener noreferrer">${d.authorityName} · (${d.subject}) ${d.subjectName} ↗</a><br>版本：${d.fileVersion} · 來源清單：<a href="${d.sourceUrl}" target="_blank" rel="noopener noreferrer">學科檢定題目範例 ↗</a><br>官方答案僅供對照；本站不提供自編解析，不推定答案唯一性。</div>`;}const s=sources[q.source];return `<div class="muted">${esc(q.term)}<br>參考：<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title} ↗</a><br>${s.section} · ${s.version}<br>示範題整理日期：${q.reviewed} · ${q.effective}</div>`;}
@@ -107,7 +107,7 @@ function setDA40Language(english) {
     if (label) element.setAttribute('aria-label', english ? element.dataset.da40EnLabel : label);
   }
 }
-function render(){renderVersion++;const route=location.hash.slice(1)||'home';if(session&&!session.done)return;setDA40Language(route==='da40');if(route==='phak'||route==='documents'||route.startsWith('document/')||route.startsWith('chapter/'))return studyRoute(route);const view=route.startsWith('caa/')?'caa':route.startsWith('icao/')?'icao':route.startsWith('lesson/')?'learn':route;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.dataset.view===(['icao','learn'].includes(view)?'learn':['practice','exam'].includes(view)?'caa':view==='mistakes'?'review':view)));$('#page-name').textContent=titles[view]||titles.home;persist();if(route.startsWith('icao/'))lessonPage(route.slice(5));else if(route.startsWith('lesson/'))lessonPage(route.slice(7));else if(view==='icao')icaoPage();else if(view==='caa')caaPage();else if(view==='flashcards')renderFlashcards(app);else if(view==='review')reviewPage();else if(view==='learn')learningPage();else if(view==='da40')renderDA40Training(app);else if(view==='practice')list();else if(view==='mistakes')list(true);else if(view==='exam')examPage();else if(view==='sources')sourcePage();else home();if(!storageOK)app.insertAdjacentHTML('afterbegin',view==='da40'?'<p class="storage-warning">This browser could not save your progress. You can still use the exercises during this visit.</p>':'<p class="storage-warning">瀏覽器無法儲存紀錄；本次練習仍可使用，但關閉頁面後可能遺失。</p>');}
+function render(){renderVersion++;const route=location.hash.slice(1)||'home';if(session&&!session.done)return;setDA40Language(route==='da40');if(route==='phak'||route==='documents'||route.startsWith('document/')||route.startsWith('chapter/'))return studyRoute(route);const view=route.startsWith('caa/')?'caa':route.startsWith('icao/')?'icao':route.startsWith('lesson/')?'learn':route;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.dataset.view===(['icao','learn'].includes(view)?'learn':['practice','exam'].includes(view)?'caa':view==='mistakes'?'review':view)));$('#page-name').textContent=titles[view]||titles.home;persist();if(route.startsWith('icao/'))lessonPage(route.slice(5));else if(route.startsWith('lesson/'))lessonPage(route.slice(7));else if(view==='icao')icaoPage();else if(view==='caa')caaPage();else if(view==='met')renderMet();else if(view==='flashcards')renderFlashcards(app);else if(view==='review')reviewPage();else if(view==='learn')learningPage();else if(view==='da40')renderDA40Training(app);else if(view==='practice')list();else if(view==='mistakes')list(true);else if(view==='exam')examPage();else if(view==='sources')sourcePage();else home();if(!storageOK)app.insertAdjacentHTML('afterbegin',view==='da40'?'<p class="storage-warning">This browser could not save your progress. You can still use the exercises during this visit.</p>':'<p class="storage-warning">瀏覽器無法儲存紀錄；本次練習仍可使用，但關閉頁面後可能遺失。</p>');}
 function studyRoute(route){const version=renderVersion;if(study)return dispatchStudy(route);app.innerHTML='<section class="panel"><p class="muted">載入學習資料…</p></section>';return ensureStudy().then(()=>{if(version===renderVersion)return dispatchStudy(route);}).catch(()=>{if(version!==renderVersion)return;app.innerHTML='<div class="empty"><div class="symbol">⚠</div><h2>無法載入學習資料</h2><p class="muted">請重新整理頁面再試一次。</p></div>';});}
 function dispatchStudy(route){restoreStudyState();persist();const routeDoc=route.startsWith('document/')?study.docs.find(d=>d.id===route.slice(9)):route.startsWith('chapter/')?findChapter(route.slice(8))?.d:null;const view=routeDoc?(routeDoc.authority==='FAA'?'phak':'icao'):route;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.dataset.view==='learn'));$('#page-name').textContent=titles[view]||titles.home;if(route==='phak')documentPage('phak25c');else if(route==='documents')documentLibrary();else if(route.startsWith('document/'))documentPage(route.slice(9));else if(route.startsWith('chapter/'))chapterPage(route.slice(8));if(!storageOK)app.insertAdjacentHTML('afterbegin','<p class="storage-warning">瀏覽器無法儲存紀錄；本次練習仍可使用，但關閉頁面後可能遺失。</p>');}
 function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -451,3 +451,69 @@ app.addEventListener('input',e=>{if(e.target.id==='study-notes'&&findChapter(e.t
 document.addEventListener('click',e=>{const button=e.target.closest('button');if(button?.dataset.detailTarget){const section=document.getElementById(button.dataset.detailTarget);if(section){section.setAttribute('tabindex','-1');section.focus({preventScroll:true});section.scrollIntoView({block:'start'});}}});
 
 render();
+
+async function renderMet() {
+  const version = renderVersion;
+  app.innerHTML = '<section class="panel met-practice">正在讀取 MET 題庫…</section>';
+  const panel = app.firstElementChild;
+  let bank;
+  try {
+    const response = await fetch('./assets/met.json', {cache:'no-cache'});
+    if (!response.ok) throw Error();
+    bank = await response.json();
+    if (!bank.length) throw Error();
+  } catch {
+    panel.textContent = '目前無法讀取 MET 題庫，請重新整理再試。';
+    return;
+  }
+  if (version !== renderVersion) return;
+  const normalize = value => value.normalize('NFKC').trim().replace(/−/g,'-').toLowerCase();
+  function practice(items) {
+    panel.innerHTML = `<div class="eyebrow">MET · AVIATION WEATHER</div>
+      <h1>航空氣象填充練習</h1>
+      <p class="muted">共 ${items.length} 題，英文不分大小寫。送出後可查看解析。</p>
+      <form><div class="met-actions"><button class="button">核對答案</button>
+      <strong role="status"></strong></div></form>`;
+    const form = panel.querySelector('form');
+    const actions = form.lastElementChild;
+    const rows = items.map(({prompt}, i) => {
+      const row = document.createElement('div');
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.autocomplete = 'off';
+      input.spellcheck = false;
+      input.setAttribute('aria-label', '第 ' + (i+1) + ' 題答案');
+      const [before, after] = prompt.split('___');
+      label.append((i+1) + '. ' + before, input, after);
+      const result = document.createElement('div');
+      row.append(label, result);
+      form.insertBefore(row, actions);
+      return {input, result};
+    });
+    form.onsubmit = event => {
+      event.preventDefault();
+      const missed = items.filter(({answers,note}, i) => {
+        const {input,result} = rows[i];
+        const correct = answers.some(a => normalize(a) === normalize(input.value));
+        input.readOnly = true;
+        result.className = correct ? 'met-ok' : 'met-error';
+        result.textContent = (correct ? '✓ 正確' : '✗ 答案為 ' + answers[0]) + '。' + note;
+        return !correct;
+      });
+      actions.querySelector('button').remove();
+      actions.querySelector('strong').textContent = '答對 ' + (items.length-missed.length) + ' / ' + items.length + ' 題';
+      function retry(label, questions) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'button';
+        button.textContent = label;
+        button.onclick = () => { practice(questions); panel.querySelector('input').focus(); };
+        actions.append(button);
+      }
+      if (missed.length) retry('重練錯題', missed);
+      retry('全部重練', bank);
+      actions.scrollIntoView({block:'nearest'});
+    };
+  }
+  practice(bank);
+}
