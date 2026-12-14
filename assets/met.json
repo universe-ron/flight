@@ -802,5 +802,142 @@
     ],
     "note": "紫外線傷害皮膚細胞及DNA。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17"
+  },
+  {
+    "id": "Q161",
+    "type": "fill",
+    "prompt": "According to the textbook, a 1% decrease in ozone increases UV radiation by approximately ___%.",
+    "translation": "依教材，臭氧減少1%，紫外線輻射約增加百分之多少？",
+    "answers": [
+      "2",
+      "2%"
+    ],
+    "note": "教材給出的近似關係為臭氧減少1%，UV增加約2%；不是所有情況都適用的精確定律。",
+    "original": "Each 1% decreases O3 ….increases the amount of UV radiation by about 2%.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.18 — The Ozone problem",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q162",
+    "type": "fill",
+    "prompt": "The international agreement signed in 1987 to protect the ozone layer is the ___ Protocol.",
+    "translation": "1987年簽署的臭氧層保護國際議定書名稱為何？",
+    "answers": [
+      "Montreal",
+      "Montréal"
+    ],
+    "note": "蒙特婁議定書旨在管制消耗臭氧層的物質。",
+    "original": "《關於消耗臭氧層物質的蒙特利爾議定書》",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.19 — Ozone protection",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q163",
+    "type": "fill",
+    "prompt": "The standard sea-level pressure is ___ inHg.",
+    "translation": "標準海平面氣壓是多少英吋汞柱？",
+    "answers": [
+      "29.92"
+    ],
+    "note": "1013.25 hPa ÷ 33.8639 hPa/inHg ≈ 29.92 inHg。",
+    "original": "29.92 inches of mercury (inHg).",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.23 — The Standard Atmosphere",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q164",
+    "type": "fill",
+    "prompt": "The standard sea-level pressure expressed in bar is ___ bar.",
+    "translation": "標準海平面氣壓以bar表示是多少？",
+    "answers": [
+      "1.01325"
+    ],
+    "note": "1 bar = 1000 hPa，因此1013.25 ÷ 1000 = 1.01325 bar。",
+    "original": "Sea level pressure: 1013.25 hectopascals (hPa). 手寫：1.01325 bar。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.23 — The Standard Atmosphere",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q165",
+    "type": "fill",
+    "prompt": "One inch is equal to exactly ___ cm.",
+    "translation": "一英吋精確等於多少公分？",
+    "answers": [
+      "2.54"
+    ],
+    "note": "英吋與公分的固定長度換算，也可用於汞柱高度換算。",
+    "original": "手寫：1 inch = 2.54 cm。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.23 — The Standard Atmosphere",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q166",
+    "type": "fill",
+    "prompt": "The abbreviation psi stands for pounds per square ___.",
+    "translation": "psi代表每平方何種長度單位的磅力？",
+    "answers": [
+      "inch",
+      "in"
+    ],
+    "note": "psi 是 pounds-force per square inch，即每平方英吋的磅力。",
+    "original": "手寫：psi pound square inch。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.23 — The Standard Atmosphere",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q167",
+    "type": "fill",
+    "prompt": "The standard atmosphere provides a fixed standard for ___.",
+    "translation": "標準大氣提供固定標準作為何種用途？",
+    "answers": [
+      "reference"
+    ],
+    "note": "實際大氣隨時空變化，因此需要共同的參考基準進行儀表校準與性能計算。",
+    "original": "a fixed Standard for reference.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.24 — The Standard Atmosphere",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q168",
+    "type": "fill",
+    "prompt": "At 18,289 ft in the ICAO standard atmosphere, the density is ___% of the sea-level density.",
+    "translation": "ICAO標準大氣中，18,289 ft的密度為海平面密度的百分之多少？",
+    "answers": [
+      "56.4",
+      "56.4%"
+    ],
+    "note": "查第26頁表格，500 mb高度18,289 ft對應密度56.4%。",
+    "original": "18,289 | -21.2 | 500 | 48 ft | 56.4",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.26 — The ICAO International Standard Atmosphere",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q169",
+    "type": "fill",
+    "prompt": "At 30,065 ft, a pressure change of 1 mb corresponds to a height change of approximately ___ ft.",
+    "translation": "30,065 ft高度附近，1 mb氣壓變化約對應多少英呎高度變化？",
+    "answers": [
+      "73"
+    ],
+    "note": "高空密度較低，相同氣壓差對應較大的高度差。第26頁表格數值為73 ft。",
+    "original": "30,065 | -44.4 | 300 | 73 ft | 36.8",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.26 — The ICAO International Standard Atmosphere",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q170",
+    "type": "fill",
+    "prompt": "At 17,500 ft with an OAT of −18°C, the ISA deviation is ___ °C (use 2°C/1,000 ft).",
+    "translation": "17,500 ft的外界氣溫為−18°C，使用每千呎2°C的遞減率，ISA偏差是多少？",
+    "answers": [
+      "+2",
+      "2",
+      "2.0",
+      "+2.0"
+    ],
+    "note": "ISA T = 15 − 2 × 17.5 = −20°C；ISA deviation = OAT − ISA T = −18 − (−20) = +2°C。",
+    "original": "第28頁：ISA deviation = OAT - ISA T for the height；第29頁：17,500 | -18。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29 — ISA Deviation",
+    "kind": "教材自編填充題"
   }
 ]
