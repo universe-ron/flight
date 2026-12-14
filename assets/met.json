@@ -939,5 +939,142 @@
     "original": "第28頁：ISA deviation = OAT - ISA T for the height；第29頁：17,500 | -18。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29 — ISA Deviation",
     "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q171",
+    "type": "fill",
+    "prompt": "At 1,500 ft with an OAT of +28°C, the ISA deviation is ___ °C (use 2°C/1,000 ft).",
+    "translation": "1,500 ft 外界氣溫+28°C，ISA偏差是多少？",
+    "answers": [
+      "+16",
+      "16"
+    ],
+    "note": "ISA T = 15 − 2 × 1.5 = 12°C；ΔISA = 28 − 12 = +16°C。",
+    "original": "1,500 | +28；Ron 手寫：12、16。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29 — ISA Deviation",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q172",
+    "type": "fill",
+    "prompt": "At 24,000 ft with an OAT of −35°C, the ISA deviation is ___ °C (use 2°C/1,000 ft).",
+    "translation": "24,000 ft 外界氣溫−35°C，ISA偏差是多少？",
+    "answers": [
+      "-2",
+      "−2"
+    ],
+    "note": "ISA T = 15 − 2 × 24 = −33°C；ΔISA = −35 − (−33) = −2°C。",
+    "original": "24,000 | −35；Ron 手寫：−33、−2。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29 — ISA Deviation",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q173",
+    "type": "fill",
+    "prompt": "At 9,500 ft with an OAT of −5°C, the ISA deviation is ___ °C (use 2°C/1,000 ft).",
+    "translation": "9,500 ft 外界氣溫−5°C，ISA偏差是多少？",
+    "answers": [
+      "-1",
+      "−1"
+    ],
+    "note": "ISA T = 15 − 2 × 9.5 = −4°C；ΔISA = −5 − (−4) = −1°C。",
+    "original": "9,500 | −5；Ron 手寫：−4、−1。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29 — ISA Deviation",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q174",
+    "type": "fill",
+    "prompt": "At 57,000 ft with an OAT of −67°C, the ISA deviation is ___ °C.",
+    "translation": "57,000 ft 外界氣溫−67°C，ISA偏差是多少？",
+    "answers": [
+      "-10.5",
+      "−10.5"
+    ],
+    "note": "57,000 ft 位於 ISA 等溫層，ISA T = −56.5°C；ΔISA = −67 − (−56.5) = −10.5°C。不可繼續使用每千呎2°C遞減率。",
+    "original": "57,000 | −67；Ron 手寫：−56.5、−10.5。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29 — ISA Deviation",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q175",
+    "type": "fill",
+    "prompt": "At 3,500 ft, the ISA temperature before applying an ISA+12 deviation is ___ °C (use 2°C/1,000 ft).",
+    "translation": "3,500 ft 在加上ISA+12偏差之前，標準溫度是多少？",
+    "answers": [
+      "8",
+      "+8"
+    ],
+    "note": "ISA T = 15 − 2 × 3.5 = 8°C。這題問標準溫度，不是 OAT；OAT 才是8+12=20°C。",
+    "original": "If the deviation at 3,500 ft is +12, what is the OAT? Ron 手寫：15 − 2 × 3.5 = 8。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.30 — Exercise",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q176",
+    "type": "fill",
+    "prompt": "In Ron's diagram, the station pressure at an elevation of 500 ft is ___ hPa.",
+    "translation": "Ron 筆記圖中，海拔500 ft的測站氣壓是多少？",
+    "answers": [
+      "1018"
+    ],
+    "note": "圖中 Ground 處標示1018 hPa，這是測站氣壓，不是海平面修正氣壓。",
+    "original": "手寫：station pressure 1018 hPa；Ground；500 ft elevation。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q177",
+    "type": "fill",
+    "prompt": "If the station pressure is 1018 hPa at 500 ft elevation, the estimated QNH is ___ hPa (use 30 ft/hPa and round to one decimal place).",
+    "translation": "海拔500 ft測站氣壓1018 hPa，以30 ft/hPa估算QNH，四捨五入至小數第一位。",
+    "answers": [
+      "1034.7"
+    ],
+    "note": "向下修正至海平面須增加氣壓：500 ÷ 30 = 16.6667 hPa；QNH ≈ 1018 + 16.6667 = 1034.7 hPa。筆記圖約標1034 hPa；本題指定近似換算及取位。",
+    "original": "手寫：1018 hPa、500 ft elevation、QNH 1034 hPa、ISA condition。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q178",
+    "type": "fill",
+    "prompt": "When the actual air column is warmer than ISA, the sea-level pressure correction used for QFF is ___ than the ISA-based correction used for QNH (positive elevation).",
+    "translation": "正海拔測站上，實際氣柱較ISA暖時，QFF所用海平面氣壓修正量比QNH大或小？",
+    "answers": [
+      "smaller",
+      "less",
+      "lower"
+    ],
+    "note": "暖氣柱密度較低，相同高度差所對應的氣壓增加量較小，因此QFF修正量較小。這是先前QFF比較考點的換角度複習。",
+    "original": "手寫：ΔT > 0；QFF < QNH；if hot → MSL pressure ↓。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "教材自編填充題・重點複習"
+  },
+  {
+    "id": "Q179",
+    "type": "fill",
+    "prompt": "The abbreviation MSL stands for Mean ___ Level.",
+    "translation": "MSL全稱中的中間單字是什麼？",
+    "answers": [
+      "sea"
+    ],
+    "note": "Mean Sea Level（平均海平面）是海拔高度及海平面氣壓修正的參考基準。",
+    "original": "手寫圖：Ground、elevation、MSL。全稱為術語補充。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q180",
+    "type": "fill",
+    "prompt": "GMT stands for Greenwich ___ Time.",
+    "translation": "GMT全稱中的中間單字是什麼？",
+    "answers": [
+      "mean"
+    ],
+    "note": "Greenwich Mean Time（格林威治平均時間）。UTC與GMT在一般航空時間換算中通常使用相同時刻，但兩者定義不同。",
+    "original": "手寫：GMT、格林威治、mean time。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "教材自編填充題"
   }
 ]
