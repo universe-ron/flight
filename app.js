@@ -469,20 +469,21 @@ async function renderMet() {
     input.disabled = true;
     message.textContent = '解鎖中…';
     try {
+      // This gate only controls the practice UI. The JSON is public.
+      const material = await crypto.subtle.importKey('raw',new TextEncoder().encode(input.value),'PBKDF2',false,['deriveBits']);
+      const salt = Uint8Array.from(atob('ZlvgNT8h/yGVtMcQg1CCZQ=='), c=>c.charCodeAt(0));
+      const bits = await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},material,256);
+      if (btoa(String.fromCharCode(...new Uint8Array(bits))) !== '8cssNjqRu4v+sl4BUUGKdmsTDRmSzSw/kTpymnMBkAI=') {
+        message.textContent = '密碼錯誤，請再試一次。';
+        return;
+      }
       const response = await fetch('./assets/met.json',{cache:'no-store'});
       if (!response.ok) throw Error();
-      const data = await response.json();
-      const bytes = value => Uint8Array.from(atob(value), c=>c.charCodeAt(0));
-      const material = await crypto.subtle.importKey('raw',new TextEncoder().encode(input.value),'PBKDF2',false,['deriveKey']);
-      const key = await crypto.subtle.deriveKey(
-        {name:'PBKDF2',salt:bytes(data.salt),iterations:600000,hash:'SHA-256'},
-        material,{name:'AES-GCM',length:256},false,['decrypt']);
-      const plain = await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(data.iv)},key,bytes(data.ciphertext));
-      const bank = JSON.parse(new TextDecoder().decode(plain));
+      const bank = await response.json();
       if (!Array.isArray(bank) || !bank.length) throw Error();
       if (version === renderVersion) showMet(panel,bank);
     } catch (error) {
-      message.textContent = error.name === 'OperationError' ? '密碼錯誤，請再試一次。' : '無法讀取題庫，請重新整理。';
+      message.textContent = '無法讀取題庫，請重新整理。';
     } finally {
       input.value = '';
       input.disabled = false;
