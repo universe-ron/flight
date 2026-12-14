@@ -55,7 +55,7 @@ let includeCommon=false,subject='all',query='',session=null,clock=null;
 const persist=()=>{try{localStorage.setItem('flightdeck.v1',JSON.stringify(saved));}catch{storageOK=false;}updateReviewBadge();};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const track=()=>tracks.find(t=>t.id===saved.track);
-const titles={met:'MET 填充練習',flashcards:'考試記憶卡',da40:'DA40 Training',home:'學習總覽',icao:'ICAO 知識專區',caa:'考試準備',review:'我的複習',phak:'PHAK 飛行知識',documents:'官方文件學習庫',learn:'學習教室',practice:'主題題庫',exam:'模擬考試',mistakes:'我的錯題本',sources:'參考資料庫'};
+const titles={met:'MET 航空氣象練習',flashcards:'考試記憶卡',da40:'DA40 Training',home:'學習總覽',icao:'ICAO 知識專區',caa:'考試準備',review:'我的複習',phak:'PHAK 飛行知識',documents:'官方文件學習庫',learn:'學習教室',practice:'主題題庫',exam:'模擬考試',mistakes:'我的錯題本',sources:'參考資料庫'};
 function questionOriginHTML(q){const official=q.track==='CAA',source=official?caaDoc(q.code):sources[q.source];const number=official?`官方題號 ${esc(q.orig)} · ${q.subjectCode||q.code} PDF 第 ${q.pdfQuestion||q.seq} 題 · ${q.lang==='zh'?'中文':'英文'}`:`自編題號 ${esc(q.id)}`;return `<p class="muted question-origin">${number}<br>${official?'題目來源':'命題參考來源'}：<a href="${esc(official?source.fileUrl+(q.sourcePage?'#page='+q.sourcePage:''):source.url)}" target="_blank" rel="noopener noreferrer">${esc(official?source.authorityName+' · '+source.subject+' '+source.subjectName:source.title)} ↗</a></p>`;}
 function questionFiguresHTML(q){return (q.sourceNote?`<p class="muted">${esc(q.sourceNote)}</p>`:'')+(q.figures||[]).map((figure,i)=>`<figure class="official-question-figure"><a href="${esc(figure.src)}" target="_blank" rel="noopener noreferrer"><img src="${esc(figure.src)}" width="${figure.width}" height="${figure.height}" alt="${q.subjectCode||q.code} 官方題號 ${q.orig} 附圖 ${i+1}" loading="lazy"></a><figcaption>官方題目附圖 · PDF 第 ${figure.page} 頁 · 點圖放大</figcaption></figure>`).join('');}
 function sourceHTML(q){if(q.track==='CAA'){const d=caaDoc(q.code);if(!d)return'';return `<div class="muted">${esc(q.term)} · ${q.difficulty?'難易度：'+q.difficulty:''}<br>官方題目範例：<a href="${d.fileUrl}" target="_blank" rel="noopener noreferrer">${d.authorityName} · (${d.subject}) ${d.subjectName} ↗</a><br>版本：${d.fileVersion} · 來源清單：<a href="${d.sourceUrl}" target="_blank" rel="noopener noreferrer">學科檢定題目範例 ↗</a><br>官方答案僅供對照；本站不提供自編解析，不推定答案唯一性。</div>`;}const s=sources[q.source];return `<div class="muted">${esc(q.term)}<br>參考：<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title} ↗</a><br>${s.section} · ${s.version}<br>示範題整理日期：${q.reviewed} · ${q.effective}</div>`;}
@@ -461,59 +461,54 @@ async function renderMet() {
     const response = await fetch('./assets/met.json', {cache:'no-cache'});
     if (!response.ok) throw Error();
     bank = await response.json();
-    if (!bank.length) throw Error();
-  } catch {
-    panel.textContent = '目前無法讀取 MET 題庫，請重新整理再試。';
-    return;
-  }
+    if (!Array.isArray(bank) || !bank.length) throw Error();
+  } catch { panel.textContent = '目前無法讀取 MET 題庫，請重新整理再試。'; return; }
   if (version !== renderVersion) return;
-  const normalize = value => value.normalize('NFKC').trim().replace(/−/g,'-').toLowerCase();
-  function practice(items) {
-    panel.innerHTML = `<div class="eyebrow">MET · AVIATION WEATHER</div>
-      <h1>航空氣象填充練習</h1>
-      <p class="muted">共 ${items.length} 題，英文不分大小寫。送出後可查看解析。</p>
-      <form><div class="met-actions"><button class="button">核對答案</button>
-      <strong role="status"></strong></div></form>`;
-    const form = panel.querySelector('form');
-    const actions = form.lastElementChild;
-    const rows = items.map(({prompt}, i) => {
-      const row = document.createElement('div');
-      const label = document.createElement('label');
-      const input = document.createElement('input');
-      input.autocomplete = 'off';
-      input.spellcheck = false;
-      input.setAttribute('aria-label', '第 ' + (i+1) + ' 題答案');
-      const [before, after] = prompt.split('___');
-      label.append((i+1) + '. ' + before, input, after);
-      const result = document.createElement('div');
-      row.append(label, result);
-      form.insertBefore(row, actions);
-      return {input, result};
-    });
-    form.onsubmit = event => {
-      event.preventDefault();
-      const missed = items.filter(({answers,note}, i) => {
-        const {input,result} = rows[i];
-        const correct = answers.some(a => normalize(a) === normalize(input.value));
-        input.readOnly = true;
-        result.className = correct ? 'met-ok' : 'met-error';
-        result.textContent = (correct ? '✓ 正確' : '✗ 答案為 ' + answers[0]) + '。' + note;
-        return !correct;
-      });
-      actions.querySelector('button').remove();
-      actions.querySelector('strong').textContent = '答對 ' + (items.length-missed.length) + ' / ' + items.length + ' 題';
-      function retry(label, questions) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'button';
-        button.textContent = label;
-        button.onclick = () => { practice(questions); panel.querySelector('input').focus(); };
-        actions.append(button);
+  const normalize = value => String(value).normalize('NFKC').trim().replace(/−/g,'-').replace(/^\+/,'').toLowerCase();
+  const key = q => q.id || q.prompt;
+  const type = q => q.type || (q.prompt.includes('___') ? 'fill' : 'short');
+  let mastery = {};
+  try { mastery = JSON.parse(localStorage.getItem('flight-met-mastery-v1') || '{}') || {}; } catch {}
+  const save = () => { try { localStorage.setItem('flight-met-mastery-v1',JSON.stringify(mastery)); } catch {} };
+  const el = (tag, text, cls) => { const node=document.createElement(tag); if(text!=null) node.textContent=text; if(cls) node.className=cls; return node; };
+  const btn = (text, action, cls='button secondary') => { const b=el('button',text,cls); b.type='button'; b.onclick=action; return b; };
+  const results = new Map();
+  let filter='all';
+  function practice() {
+    panel.replaceChildren();
+    panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),el('h1','航空氣象練習'));
+    const status=el('p','','muted'); status.setAttribute('role','status'); panel.append(status);
+    const controls=el('div',null,'quiz-actions'); panel.append(controls);
+    const select=el('select'); select.setAttribute('aria-label','題型篩選');
+    for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['review','需要複習']]) { const o=el('option',t); o.value=v; select.append(o); }
+    select.value=filter; select.onchange=()=>{filter=select.value;practice();};
+    controls.append(select,btn('重新練習',()=>{results.clear();practice();}));
+    const items=bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||results.get(key(q))===false):type(q)===filter));
+    const refresh=()=>{status.textContent='共 '+bank.length+' 題｜本頁 '+items.length+' 題｜已核對 '+results.size+'｜答對 '+[...results.values()].filter(Boolean).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length;};
+    refresh();
+    for(const [i,q] of items.entries()){
+      const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
+      const k=key(q), t=type(q);
+      row.append(el('p',(q.id||'第 '+(i+1)+' 題')+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
+      if(q.translation)row.append(el('p',q.translation));
+      const feedback=el('p'); feedback.setAttribute('role','status');
+      const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
+      answer.append(el('strong','Answer｜英文答案'),el('p',(q.answers||[])[0]||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
+      if(q.original)answer.append(el('strong','Original Text｜教材原文'),el('p',q.original));
+      if(q.source)answer.append(el('p','出處：'+q.source,'muted'));
+      const marks=el('div',null,'quiz-actions');
+      const mark=el('span',mastery[k]==='yes'?'已熟練':mastery[k]==='no'?'需要複習':'尚未標記','muted');
+      for(const [v,label] of [['no','需要複習'],['yes','已熟練']])marks.append(btn(label,()=>{mastery[k]=v;save();mark.textContent=label;refresh();}));
+      marks.append(mark);answer.append(marks);
+      const reveal=btn('顯示答案與解析',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案與解析':'隱藏答案';});
+      function check(value){const ok=(q.answers||[]).some(a=>normalize(a)===normalize(value));results.set(k,ok);feedback.className=ok?'met-ok':'met-error';feedback.textContent=ok?'✓ Correct — 正確':'✗ Incorrect — 再複習';answer.hidden=false;reveal.textContent='隱藏答案';if(!ok){mastery[k]='no';save();mark.textContent='需要複習';}refresh();}
+      if(t==='choice'){
+        const group=el('div'); for(const [j,opt] of (q.options||[]).entries()){const label=el('label');label.style.display='block';label.style.margin='10px 0';const radio=el('input');radio.type='radio';radio.name='met-choice-'+i;radio.value=opt;radio.style.width='auto';radio.onchange=()=>check(opt);label.append(radio,' '+String.fromCharCode(65+j)+'. '+opt);group.append(label);}row.append(group);
+      }else if(t==='fill'){
+        const form=el('form');const input=el('input');input.autocomplete='off';input.spellcheck=false;input.placeholder='輸入英文答案或數值';input.setAttribute('aria-label','填充答案');const submit=el('button','確認答案','button');submit.type='submit';form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(input.value.trim())check(input.value);};row.append(form);
       }
-      if (missed.length) retry('重練錯題', missed);
-      retry('全部重練', bank);
-      actions.scrollIntoView({block:'nearest'});
-    };
+      row.append(feedback,reveal,answer);panel.append(row);
+    }
   }
-  practice(bank);
+  practice();
 }
