@@ -491,7 +491,7 @@ async function renderMet() {
     const start = (page - 1) * pageSize;
     const visible = items.slice(start, start + pageSize);
     function pagination(position) {
-      if (pages < 2) return;
+      if (!pages) return;
       const bar = el('div', null, 'met-pages');
       bar.setAttribute('role', 'navigation');
       bar.setAttribute('aria-label', position + '分頁');
@@ -511,11 +511,15 @@ async function renderMet() {
       link('上一頁', page - 1);
       for (let n = 1; n <= pages; n++) link(String(n), n);
       link('下一頁', page + 1);
-      panel.append(bar);
+      if (position === '上方') controls.before(bar);
+      else panel.append(bar);
     }
+    const range = items.length ? '第 '+page+' / '+pages+' 頁 · 第 '+(start+1)+'–'+(start+visible.length)+' 題' : '沒有題目';
+    const summary = el('strong', range+'（共 '+items.length+' 題，每頁 10 題）','met-range');
+    controls.before(summary);
     pagination('上方');
     if (!items.length) panel.append(el('p','目前沒有符合的題目。','muted'));
-    refresh=()=>{status.textContent='共 '+bank.length+' 題｜本頁 '+visible.length+' 題｜已核對 '+results.size+'｜答對 '+[...results.values()].filter(Boolean).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length;};
+    refresh=()=>{status.textContent='全題庫 '+bank.length+' 題｜已核對 '+results.size+'｜答對 '+[...results.values()].filter(Boolean).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length;};
     refresh();
     for(const [offset,q] of visible.entries()){
       if (rows.has(q)) {
@@ -525,7 +529,7 @@ async function renderMet() {
       const i = start + offset;
       const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
       const k=key(q), t=type(q);
-      row.append(el('p',(q.id||'第 '+(i+1)+' 題')+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
+      row.append(el('p',('第 '+(i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
       if(q.translation)row.append(el('p',q.translation));
       const feedback=el('p'); feedback.setAttribute('role','status');
       const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';

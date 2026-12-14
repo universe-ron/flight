@@ -145,3 +145,4 @@
 .met-pages button:disabled:not([aria-current]){opacity:.5}
 .met-pages button[aria-current]{opacity:1;background:var(--green);color:white}
 .met-practice{scroll-margin-top:90px}
+.met-range{display:block;margin-top:16px;line-height:1.7;color:var(--green)}
