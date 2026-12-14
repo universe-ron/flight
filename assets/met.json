@@ -58,5 +58,151 @@
       "−56.5"
     ],
     "note": "ISA 在 11 km（36,000 ft）的標準溫度為 −56.5°C。出處：PPT 1_Ron，Standard Atmosphere，第 13 頁。"
+  },
+  {
+    "prompt": "At 18,289 ft in the ICAO standard atmosphere, the pressure is ___ hPa.",
+    "answers": [
+      "500"
+    ],
+    "note": "ISA 表格直接查得500 hPa。PPT 1 p.26"
+  },
+  {
+    "prompt": "At sea level in the ICAO standard atmosphere, a pressure change of 1 mb corresponds to approximately ___ ft.",
+    "answers": [
+      "27"
+    ],
+    "note": "教材表格海平面為27 ft/mb，30是常用粗估。PPT 1 p.26"
+  },
+  {
+    "prompt": "At 8,000 ft with an OAT of −10°C, the ISA deviation is ___ °C (use 2°C/1,000 ft).",
+    "answers": [
+      "-9",
+      "−9"
+    ],
+    "note": "ISA=15−16=−1，偏差=−10−(−1)=−9。PPT 1 p.28"
+  },
+  {
+    "prompt": "At 5,000 ft, the maximum operating temperature for an ISA+10 limit is ___ °C (use 2°C/1,000 ft).",
+    "answers": [
+      "15"
+    ],
+    "note": "標準氣溫5°C，加10得15°C。PPT 1 p.30"
+  },
+  {
+    "prompt": "Pressure is force divided by ___.",
+    "answers": [
+      "area"
+    ],
+    "note": "P=F/A，單位面積承受的力。PPT 1_Ron p.31 筆記"
+  },
+  {
+    "prompt": "The pressure setting that makes an altimeter read zero at the aerodrome reference datum is ___.",
+    "answers": [
+      "QFE"
+    ],
+    "note": "QFE以機場基準面為零。PPT 1_Ron p.31 筆記延伸"
+  },
+  {
+    "prompt": "The pressure reduced to mean sea level using standard atmosphere conditions for altimeter setting is ___.",
+    "answers": [
+      "QNH"
+    ],
+    "note": "QNH採標準大氣換算。PPT 1_Ron p.31 筆記"
+  },
+  {
+    "prompt": "The sea-level pressure used on synoptic weather charts, accounting for actual temperature conditions, is ___.",
+    "answers": [
+      "QFF"
+    ],
+    "note": "天氣圖使用QFF，考慮實際溫度條件。PPT 1_Ron p.31 筆記"
+  },
+  {
+    "prompt": "At an airport above MSL, if the air column is warmer than ISA, QFF is ___ than QNH.",
+    "answers": [
+      "lower",
+      "less",
+      "smaller"
+    ],
+    "note": "暖空氣密度較低，向下換算氣壓增加較少。PPT 1_Ron p.31 筆記"
+  },
+  {
+    "prompt": "At an airport above MSL, if the air column is colder than ISA, QFF is ___ than QNH.",
+    "answers": [
+      "higher",
+      "greater",
+      "larger"
+    ],
+    "note": "冷空氣密度較高，向下換算氣壓增加較多。PPT 1_Ron p.31 筆記延伸"
+  },
+  {
+    "prompt": "The vertical distance of an aerodrome above mean sea level is called its ___.",
+    "answers": [
+      "elevation"
+    ],
+    "note": "Elevation為機場標高。PPT 1_Ron p.31 筆記"
+  },
+  {
+    "prompt": "The internationally recognized time standard abbreviated UTC is Coordinated Universal ___.",
+    "answers": [
+      "Time"
+    ],
+    "note": "UTC正確全稱為Coordinated Universal Time。PPT 1_Ron p.31 筆記術語校正"
+  },
+  {
+    "prompt": "A temperature of 28°C is equivalent to ___ °F.",
+    "answers": [
+      "82.4"
+    ],
+    "note": "28×9/5+32=82.4。PPT 1 p.43"
+  },
+  {
+    "prompt": "The wavelength of maximum radiation is inversely related to an object's ___.",
+    "answers": [
+      "temperature"
+    ],
+    "note": "溫度越高，峰值波長越短。PPT 1 p.46"
+  },
+  {
+    "prompt": "The Earth's wavelength of maximum radiation is centered in the ___ spectrum.",
+    "answers": [
+      "infrared",
+      "IR"
+    ],
+    "note": "地球主要放射長波紅外線。PPT 1 p.46"
+  },
+  {
+    "prompt": "Heat transfer through direct contact with or through a substance is called ___.",
+    "answers": [
+      "conduction"
+    ],
+    "note": "傳導藉由物質接觸傳熱。PPT 1 p.50"
+  },
+  {
+    "prompt": "Because air is a poor thermal conductor, ___ plays a vital role in atmospheric heat transfer.",
+    "answers": [
+      "convection"
+    ],
+    "note": "空氣流動可有效輸送熱量。PPT 1 p.53"
+  },
+  {
+    "prompt": "An atmospheric ___ is a plot of the vertical profile of atmospheric parameters above a fixed location.",
+    "answers": [
+      "sounding"
+    ],
+    "note": "探空圖呈現氣溫、露點、風等垂直分布。PPT 1 p.55"
+  },
+  {
+    "prompt": "The principal characteristic of a temperature inversion is marked ___.",
+    "answers": [
+      "stability"
+    ],
+    "note": "上升氣塊冷卻後相對環境較冷，抑制垂直運動。PPT 1 p.63"
+  },
+  {
+    "prompt": "The emission of outgoing ___ radiation causes cooling.",
+    "answers": [
+      "terrestrial"
+    ],
+    "note": "地球向外放射長波輻射而失去能量。PPT 1 p.67"
   }
 ]
