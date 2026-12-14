@@ -456,14 +456,42 @@ async function renderMet() {
   const version = renderVersion;
   app.innerHTML = '<section class="panel met-practice">正在讀取 MET 題庫…</section>';
   const panel = app.firstElementChild;
-  let bank;
-  try {
-    const response = await fetch('./assets/met.json', {cache:'no-cache'});
-    if (!response.ok) throw Error();
-    bank = await response.json();
-    if (!Array.isArray(bank) || !bank.length) throw Error();
-  } catch { panel.textContent = '目前無法讀取 MET 題庫，請重新整理再試。'; return; }
-  if (version !== renderVersion) return;
+  panel.innerHTML = `<div class="eyebrow">MET · AVIATION WEATHER</div>
+    <h1>航空氣象練習</h1>
+    <form><label>題庫密碼 <input type="password" required autocomplete="current-password" style="width:14em"></label>
+    <button class="button" type="submit">解鎖練習</button><p role="status"></p></form>`;
+  const form = panel.querySelector('form');
+  const input = form.querySelector('input');
+  const message = form.querySelector('p');
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (input.disabled) return;
+    input.disabled = true;
+    message.textContent = '解鎖中…';
+    try {
+      const response = await fetch('./assets/met.json',{cache:'no-store'});
+      if (!response.ok) throw Error();
+      const data = await response.json();
+      const bytes = value => Uint8Array.from(atob(value), c=>c.charCodeAt(0));
+      const material = await crypto.subtle.importKey('raw',new TextEncoder().encode(input.value),'PBKDF2',false,['deriveKey']);
+      const key = await crypto.subtle.deriveKey(
+        {name:'PBKDF2',salt:bytes(data.salt),iterations:600000,hash:'SHA-256'},
+        material,{name:'AES-GCM',length:256},false,['decrypt']);
+      const plain = await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(data.iv)},key,bytes(data.ciphertext));
+      const bank = JSON.parse(new TextDecoder().decode(plain));
+      if (!Array.isArray(bank) || !bank.length) throw Error();
+      if (version === renderVersion) showMet(panel,bank);
+    } catch (error) {
+      message.textContent = error.name === 'OperationError' ? '密碼錯誤，請再試一次。' : '無法讀取題庫，請重新整理。';
+    } finally {
+      input.value = '';
+      input.disabled = false;
+      if (input.isConnected) input.focus();
+    }
+  };
+}
+
+function showMet(panel,bank) {
   const normalize = value => String(value).normalize('NFKC').trim().replace(/−/g,'-').replace(/^\+/,'').toLowerCase();
   const key = q => q.id || q.prompt;
   const type = q => q.type || (q.prompt.includes('___') ? 'fill' : 'short');
@@ -484,7 +512,7 @@ async function renderMet() {
     const select=el('select'); select.setAttribute('aria-label','題型篩選');
     for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['review','需要複習']]) { const o=el('option',t); o.value=v; select.append(o); }
     select.value=filter; select.onchange=()=>{filter=select.value;page=1;practice();};
-    controls.append(select,btn('重新練習',()=>{results.clear();rows.clear();page=1;practice();}));
+    controls.append(select,btn('重新上鎖',renderMet),btn('重新練習',()=>{results.clear();rows.clear();page=1;practice();}));
     const items=bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||results.get(key(q))===false):type(q)===filter));
     const pages = Math.ceil(items.length / pageSize);
     page = Math.min(page, pages || 1);
