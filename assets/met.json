@@ -1032,5 +1032,141 @@
     "original": "手寫：GMT、格林威治、mean time。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
     "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q211",
+    "type": "fill",
+    "prompt": "Imbalances in the rate of heating and cooling create temperature ___.",
+    "translation": "加熱與冷卻速率不平衡會形成什麼溫度現象？",
+    "answers": [
+      "gradients",
+      "gradient"
+    ],
+    "note": "不同地區的淨加熱速率不同，形成空間上的溫度差異。",
+    "original": "Imbalances in the rate of heating and cooling create temperature gradients.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.67 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q212",
+    "type": "fill",
+    "prompt": "A spatial difference in atmospheric pressure is described by a pressure ___.",
+    "translation": "描述氣壓隨空間位置變化的術語是什麼？",
+    "answers": [
+      "gradient"
+    ],
+    "note": "氣壓梯度代表氣壓隨距離的變化率；氣壓梯度力可促使空氣運動。",
+    "original": "Ron 手寫：pressure gradient。定義為補充解釋。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.67 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q213",
+    "type": "fill",
+    "prompt": "The absorption of incoming ___ radiation causes heating.",
+    "translation": "吸收哪種入射輻射會造成加熱？",
+    "answers": [
+      "solar"
+    ],
+    "note": "地球吸收太陽輻射而獲得能量。",
+    "original": "The absorption of incoming solar radiation causes heating.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.67 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q214",
+    "type": "fill",
+    "prompt": "When the Earth-atmosphere energy budget is balanced, the Earth maintains a stable average ___.",
+    "translation": "地球與大氣能量收支平衡時，地球維持穩定的平均什麼？",
+    "answers": [
+      "temperature"
+    ],
+    "note": "長期平均吸收能量與向太空放出的能量相等時，系統平均溫度可維持穩定。",
+    "original": "Earth maintains a stable average temperature.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.69 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q215",
+    "type": "fill",
+    "prompt": "According to the textbook, the average surface temperature of the Earth is ___ °C.",
+    "translation": "依教材，地球平均地表溫度是多少攝氏度？",
+    "answers": [
+      "15",
+      "+15"
+    ],
+    "note": "教材以15°C作為地球平均地表溫度的近似值。",
+    "original": "The average surface temperature of the earth is 15 °C (59 °F).",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.69 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q216",
+    "type": "fill",
+    "prompt": "According to the textbook, water vapor accounts for approximately ___% of the greenhouse effect.",
+    "translation": "依教材，水氣約占溫室效應的百分之多少？",
+    "answers": [
+      "60",
+      "60%"
+    ],
+    "note": "這是教材列出的溫室效應貢獻近似值，不是大氣水氣體積百分比。",
+    "original": "greenhouse effect: 1. 60% water vapor",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.70 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q217",
+    "type": "fill",
+    "prompt": "According to the textbook, carbon dioxide accounts for approximately ___% of the greenhouse effect.",
+    "translation": "依教材，二氧化碳約占溫室效應的百分之多少？",
+    "answers": [
+      "20",
+      "20%"
+    ],
+    "note": "這是教材列出的近似貢獻比例，並非固定不變的物理常數。",
+    "original": "2. 20% carbon dioxide (CO2)",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.70 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q218",
+    "type": "fill",
+    "prompt": "The greenhouse effect is a warming of the Earth's surface and ___ atmosphere.",
+    "translation": "溫室效應使地球表面及哪一部分的大氣增暖？",
+    "answers": [
+      "lower"
+    ],
+    "note": "溫室氣體吸收並重新放射部分地球紅外線，使地表與低層大氣增暖。",
+    "original": "The greenhouse effect, is a warming of the Earth's surface and lower atmosphere.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.71 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q219",
+    "type": "fill",
+    "prompt": "According to Figure 7-1's accompanying diagram, approximately one ___ of the solar energy hits the surface of the Earth.",
+    "translation": "依教材能量平衡圖，約多少比例的太陽能量抵達地表？",
+    "answers": [
+      "half",
+      "1/2",
+      "50%"
+    ],
+    "note": "教材圖示採用約一半的近似值，實際比例會受雲量與大氣條件影響。",
+    "original": "one half of the solar energy hits the surface of the earth",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.72 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q220",
+    "type": "fill",
+    "prompt": "At night, cloud cover generally reduces net radiational ___.",
+    "translation": "夜間雲層通常會減少何種淨輻射過程？",
+    "answers": [
+      "cooling"
+    ],
+    "note": "雲層吸收並向下重新放射部分紅外線，減少地表淨輻射能量損失。",
+    "original": "Figure 7-2. Greenhouse Effect on Nighttime Radiational Cooling; Trap energy of earth of green house effect.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.73 — Chapter 7. Earth-Atmosphere Heat Imbalances",
+    "kind": "教材改編填充題・重點複習"
   }
 ]
