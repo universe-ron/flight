@@ -5,7 +5,8 @@
       "1013.25",
       "1013.250"
     ],
-    "note": "ISA 海平面標準氣壓為 1013.25 hPa。出處：PPT 1_Ron，Standard Atmosphere，第 13 頁。"
+    "note": "ISA 海平面標準氣壓為 1013.25 hPa。出處：PPT 1_Ron，Standard Atmosphere，第 13 頁。",
+    "type": "fill"
   },
   {
     "prompt": "Under ISA conditions, the temperature at 36,000 ft is ___ °C.",
@@ -13,21 +14,24 @@
       "-56.5",
       "−56.5"
     ],
-    "note": "ISA 在 11 km（36,000 ft）的標準溫度為 −56.5°C。出處：PPT 1_Ron，Standard Atmosphere，第 13 頁。"
+    "note": "ISA 在 11 km（36,000 ft）的標準溫度為 −56.5°C。出處：PPT 1_Ron，Standard Atmosphere，第 13 頁。",
+    "type": "fill"
   },
   {
     "prompt": "At 18,289 ft in the ICAO standard atmosphere, the pressure is ___ hPa.",
     "answers": [
       "500"
     ],
-    "note": "ISA 表格直接查得500 hPa。PPT 1 p.26"
+    "note": "ISA 表格直接查得500 hPa。PPT 1 p.26",
+    "type": "fill"
   },
   {
     "prompt": "At sea level in the ICAO standard atmosphere, a pressure change of 1 mb corresponds to approximately ___ ft.",
     "answers": [
       "27"
     ],
-    "note": "教材表格海平面為27 ft/mb，30是常用粗估。PPT 1 p.26"
+    "note": "教材表格海平面為27 ft/mb，30是常用粗估。PPT 1 p.26",
+    "type": "fill"
   },
   {
     "prompt": "At 8,000 ft with an OAT of −10°C, the ISA deviation is ___ °C (use 2°C/1,000 ft).",
@@ -35,42 +39,48 @@
       "-9",
       "−9"
     ],
-    "note": "ISA=15−16=−1，偏差=−10−(−1)=−9。PPT 1 p.28"
+    "note": "ISA=15−16=−1，偏差=−10−(−1)=−9。PPT 1 p.28",
+    "type": "fill"
   },
   {
     "prompt": "At 5,000 ft, the maximum operating temperature for an ISA+10 limit is ___ °C (use 2°C/1,000 ft).",
     "answers": [
       "15"
     ],
-    "note": "標準氣溫5°C，加10得15°C。PPT 1 p.30"
+    "note": "標準氣溫5°C，加10得15°C。PPT 1 p.30",
+    "type": "fill"
   },
   {
     "prompt": "Pressure is force divided by ___.",
     "answers": [
       "area"
     ],
-    "note": "P=F/A，單位面積承受的力。PPT 1_Ron p.31 筆記"
+    "note": "P=F/A，單位面積承受的力。PPT 1_Ron p.31 筆記",
+    "type": "fill"
   },
   {
     "prompt": "The pressure setting that makes an altimeter read zero at the aerodrome reference datum is ___.",
     "answers": [
       "QFE"
     ],
-    "note": "QFE以機場基準面為零。PPT 1_Ron p.31 筆記延伸"
+    "note": "QFE以機場基準面為零。PPT 1_Ron p.31 筆記延伸",
+    "type": "fill"
   },
   {
     "prompt": "The pressure reduced to mean sea level using standard atmosphere conditions for altimeter setting is ___.",
     "answers": [
       "QNH"
     ],
-    "note": "QNH採標準大氣換算。PPT 1_Ron p.31 筆記"
+    "note": "QNH採標準大氣換算。PPT 1_Ron p.31 筆記",
+    "type": "fill"
   },
   {
     "prompt": "The sea-level pressure used on synoptic weather charts, accounting for actual temperature conditions, is ___.",
     "answers": [
       "QFF"
     ],
-    "note": "天氣圖使用QFF，考慮實際溫度條件。PPT 1_Ron p.31 筆記"
+    "note": "天氣圖使用QFF，考慮實際溫度條件。PPT 1_Ron p.31 筆記",
+    "type": "fill"
   },
   {
     "prompt": "At an airport above MSL, if the air column is warmer than ISA, QFF is ___ than QNH.",
@@ -79,7 +89,8 @@
       "less",
       "smaller"
     ],
-    "note": "暖空氣密度較低，向下換算氣壓增加較少。PPT 1_Ron p.31 筆記"
+    "note": "暖空氣密度較低，向下換算氣壓增加較少。PPT 1_Ron p.31 筆記",
+    "type": "fill"
   },
   {
     "prompt": "At an airport above MSL, if the air column is colder than ISA, QFF is ___ than QNH.",
@@ -88,35 +99,40 @@
       "greater",
       "larger"
     ],
-    "note": "冷空氣密度較高，向下換算氣壓增加較多。PPT 1_Ron p.31 筆記延伸"
+    "note": "冷空氣密度較高，向下換算氣壓增加較多。PPT 1_Ron p.31 筆記延伸",
+    "type": "fill"
   },
   {
     "prompt": "The vertical distance of an aerodrome above mean sea level is called its ___.",
     "answers": [
       "elevation"
     ],
-    "note": "Elevation為機場標高。PPT 1_Ron p.31 筆記"
+    "note": "Elevation為機場標高。PPT 1_Ron p.31 筆記",
+    "type": "fill"
   },
   {
     "prompt": "The internationally recognized time standard abbreviated UTC is Coordinated Universal ___.",
     "answers": [
       "Time"
     ],
-    "note": "UTC正確全稱為Coordinated Universal Time。PPT 1_Ron p.31 筆記術語校正"
+    "note": "UTC正確全稱為Coordinated Universal Time。PPT 1_Ron p.31 筆記術語校正",
+    "type": "fill"
   },
   {
     "prompt": "A temperature of 28°C is equivalent to ___ °F.",
     "answers": [
       "82.4"
     ],
-    "note": "28×9/5+32=82.4。PPT 1 p.43"
+    "note": "28×9/5+32=82.4。PPT 1 p.43",
+    "type": "fill"
   },
   {
     "prompt": "The wavelength of maximum radiation is inversely related to an object's ___.",
     "answers": [
       "temperature"
     ],
-    "note": "溫度越高，峰值波長越短。PPT 1 p.46"
+    "note": "溫度越高，峰值波長越短。PPT 1 p.46",
+    "type": "fill"
   },
   {
     "prompt": "The Earth's wavelength of maximum radiation is centered in the ___ spectrum.",
@@ -124,640 +140,1134 @@
       "infrared",
       "IR"
     ],
-    "note": "地球主要放射長波紅外線。PPT 1 p.46"
+    "note": "地球主要放射長波紅外線。PPT 1 p.46",
+    "type": "fill"
   },
   {
     "prompt": "Heat transfer through direct contact with or through a substance is called ___.",
     "answers": [
       "conduction"
     ],
-    "note": "傳導藉由物質接觸傳熱。PPT 1 p.50"
+    "note": "傳導藉由物質接觸傳熱。PPT 1 p.50",
+    "type": "fill"
   },
   {
     "prompt": "Because air is a poor thermal conductor, ___ plays a vital role in atmospheric heat transfer.",
     "answers": [
       "convection"
     ],
-    "note": "空氣流動可有效輸送熱量。PPT 1 p.53"
+    "note": "空氣流動可有效輸送熱量。PPT 1 p.53",
+    "type": "fill"
   },
   {
     "prompt": "An atmospheric ___ is a plot of the vertical profile of atmospheric parameters above a fixed location.",
     "answers": [
       "sounding"
     ],
-    "note": "探空圖呈現氣溫、露點、風等垂直分布。PPT 1 p.55"
+    "note": "探空圖呈現氣溫、露點、風等垂直分布。PPT 1 p.55",
+    "type": "fill"
   },
   {
     "prompt": "The principal characteristic of a temperature inversion is marked ___.",
     "answers": [
       "stability"
     ],
-    "note": "上升氣塊冷卻後相對環境較冷，抑制垂直運動。PPT 1 p.63"
+    "note": "上升氣塊冷卻後相對環境較冷，抑制垂直運動。PPT 1 p.63",
+    "type": "fill"
   },
   {
     "prompt": "The emission of outgoing ___ radiation causes cooling.",
     "answers": [
       "terrestrial"
     ],
-    "note": "地球向外放射長波輻射而失去能量。PPT 1 p.67"
+    "note": "地球向外放射長波輻射而失去能量。PPT 1 p.67",
+    "type": "fill"
   },
   {
     "id": "Q091",
-    "type": "short",
-    "prompt": "Why do pilots need to know the tropopause?",
-    "translation": "為什麼飛行員需要知道對流層頂？",
+    "type": "fill",
+    "prompt": "Almost all weather occurs in the ___.",
+    "translation": "大部分天氣活動發生在哪一層？",
     "answers": [
-      "Almost all weather occurs in the troposphere."
+      "troposphere"
     ],
     "note": "大部分天氣活動位於對流層。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.10；EVA 57 p.1"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.10；EVA 57 p.1",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Why do pilots need to know the tropopause?",
+      "translation": "為什麼飛行員需要知道對流層頂？",
+      "answers": [
+        "Almost all weather occurs in the troposphere."
+      ]
+    }
   },
   {
     "id": "Q092",
-    "type": "short",
-    "prompt": "Compare the height of the tropopause at the Equator, 50° latitude, and the poles.",
-    "translation": "比較赤道、緯度50°及極地的對流層頂高度。",
+    "type": "fill",
+    "prompt": "At the Equator, 50° latitude and the poles, the tropopause heights are approximately 18–20 km, 9 km and ___ km, respectively.",
+    "translation": "赤道、緯度50°與極地的對流層頂高度分別約18–20、9及多少公里？",
     "answers": [
-      "Equator: 18–20 km; 50°: 9 km; poles: 6 km."
+      "6"
     ],
     "note": "赤道對流層較厚，極地較薄。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Compare the height of the tropopause at the Equator, 50° latitude, and the poles.",
+      "translation": "比較赤道、緯度50°及極地的對流層頂高度。",
+      "answers": [
+        "Equator: 18–20 km; 50°: 9 km; poles: 6 km."
+      ]
+    }
   },
   {
     "id": "Q093",
-    "type": "short",
-    "prompt": "Where are jet streams commonly located in relation to the tropopause?",
-    "translation": "噴射氣流通常位於對流層頂的什麼位置？",
+    "type": "fill",
+    "prompt": "Jet streams are commonly located near ___ in the tropopause.",
+    "translation": "噴射氣流通常位於對流層頂的何種位置附近？",
     "answers": [
-      "Near breaks in the tropopause."
+      "breaks",
+      "break"
     ],
     "note": "氣團交界的水平溫度梯度有利於高空強風形成。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.14"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.14",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Where are jet streams commonly located in relation to the tropopause?",
+      "translation": "噴射氣流通常位於對流層頂的什麼位置？",
+      "answers": [
+        "Near breaks in the tropopause."
+      ]
+    }
   },
   {
     "id": "Q094",
-    "type": "choice",
-    "prompt": "Can severe turbulence occur in the stratosphere despite its generally calm conditions?",
-    "translation": "平流層通常平穩，但仍可能發生嚴重亂流嗎？",
+    "type": "fill",
+    "prompt": "Severe turbulence in the stratosphere may be caused by convective ___.",
+    "translation": "平流層嚴重亂流可能由哪種對流現象造成？",
     "answers": [
-      "Yes, due to convective overshoot."
+      "overshoot"
     ],
     "note": "強烈對流可能穿越對流層頂。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15",
-    "options": [
-      "Yes, due to convective overshoot.",
-      "No, because there is no water vapor.",
-      "No, because temperature increases with height."
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "Can severe turbulence occur in the stratosphere despite its generally calm conditions?",
+      "translation": "平流層通常平穩，但仍可能發生嚴重亂流嗎？",
+      "answers": [
+        "Yes, due to convective overshoot."
+      ],
+      "options": [
+        "Yes, due to convective overshoot.",
+        "No, because there is no water vapor.",
+        "No, because temperature increases with height."
+      ]
+    }
   },
   {
     "id": "Q095",
-    "type": "short",
-    "prompt": "Why does the temperature increase with height in the stratosphere?",
-    "translation": "為什麼平流層氣溫會隨高度上升而增加？",
+    "type": "fill",
+    "prompt": "Temperature increases with height in the stratosphere because ozone absorbs ___ radiation from the Sun.",
+    "translation": "平流層氣溫隨高度增加是因臭氧吸收太陽哪種輻射？",
     "answers": [
-      "Because ozone absorbs ultraviolet radiation from the Sun."
+      "ultraviolet",
+      "UV"
     ],
     "note": "臭氧吸收紫外線並轉換為熱能。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Why does the temperature increase with height in the stratosphere?",
+      "translation": "為什麼平流層氣溫會隨高度上升而增加？",
+      "answers": [
+        "Because ozone absorbs ultraviolet radiation from the Sun."
+      ]
+    }
   },
   {
     "id": "Q096",
-    "type": "choice",
-    "prompt": "Which tropopause is colder, the tropical tropopause or the polar tropopause?",
-    "translation": "熱帶與極地的對流層頂，哪一個溫度較低？",
+    "type": "fill",
+    "prompt": "The ___ tropopause is generally colder than the polar tropopause.",
+    "translation": "哪個地區的對流層頂通常比極地對流層頂冷？",
     "answers": [
-      "Tropical tropopause"
+      "tropical",
+      "equatorial"
     ],
     "note": "熱帶對流層頂較高，通常較冷。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.22",
-    "options": [
-      "Tropical tropopause",
-      "Polar tropopause",
-      "Both must have the same temperature."
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "Which tropopause is colder, the tropical tropopause or the polar tropopause?",
+      "translation": "熱帶與極地的對流層頂，哪一個溫度較低？",
+      "answers": [
+        "Tropical tropopause"
+      ],
+      "options": [
+        "Tropical tropopause",
+        "Polar tropopause",
+        "Both must have the same temperature."
+      ]
+    }
   },
   {
     "id": "Q097",
-    "type": "short",
-    "prompt": "What are the standard sea-level pressure and temperature, and what is the purpose of the standard atmosphere?",
-    "translation": "標準海平面氣壓、氣溫是多少？標準大氣的用途是什麼？",
+    "type": "fill",
+    "prompt": "The standard sea-level pressure is 1013.25 hPa (29.92 inHg), and the standard temperature is ___ °C. These provide a fixed reference for altimeter calibration and aircraft performance calculations.",
+    "translation": "標準海平面氣壓為1013.25 hPa，標準氣溫是多少攝氏度？",
     "answers": [
-      "1013.25 hPa (29.92 inHg), 15°C. A fixed reference for altimeter calibration and aircraft performance calculations."
+      "15",
+      "+15"
     ],
     "note": "共同標準供儀表校準與性能比較。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.23"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.23",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What are the standard sea-level pressure and temperature, and what is the purpose of the standard atmosphere?",
+      "translation": "標準海平面氣壓、氣溫是多少？標準大氣的用途是什麼？",
+      "answers": [
+        "1013.25 hPa (29.92 inHg), 15°C. A fixed reference for altimeter calibration and aircraft performance calculations."
+      ]
+    }
   },
   {
     "id": "Q098",
-    "type": "short",
-    "prompt": "Convert 1 bar into hPa and Pa. How many hPa are equivalent to 1 millibar?",
-    "translation": "將1 bar換算為hPa及Pa，並說明1 millibar等於多少hPa。",
+    "type": "fill",
+    "prompt": "1 bar equals 1,000 hPa or ___ Pa; 1 millibar equals 1 hPa.",
+    "translation": "1 bar等於1,000 hPa或多少Pa？",
     "answers": [
-      "1 bar = 1,000 hPa = 100,000 Pa; 1 millibar = 1 hPa."
+      "100000",
+      "100,000"
     ],
     "note": "Milli為千分之一，hecto為100。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.25"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.25",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Convert 1 bar into hPa and Pa. How many hPa are equivalent to 1 millibar?",
+      "translation": "將1 bar換算為hPa及Pa，並說明1 millibar等於多少hPa。",
+      "answers": [
+        "1 bar = 1,000 hPa = 100,000 Pa; 1 millibar = 1 hPa."
+      ]
+    }
   },
   {
     "id": "Q099",
-    "type": "short",
-    "prompt": "10000ft = FL? = ?hPa",
-    "translation": "標準氣壓高度10,000 ft相當於多少Flight Level及氣壓？",
+    "type": "fill",
+    "prompt": "A standard pressure altitude of 10,000 ft corresponds to FL100 and ___ hPa.",
+    "translation": "標準氣壓高度10,000 ft對應FL100及多少hPa？",
     "answers": [
-      "FL100; 696.8 hPa."
+      "696.8"
     ],
     "note": "10,000÷100=100；氣壓查ISA表。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.26；EVA 57 p.1"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.26；EVA 57 p.1",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "10000ft = FL? = ?hPa",
+      "translation": "標準氣壓高度10,000 ft相當於多少Flight Level及氣壓？",
+      "answers": [
+        "FL100; 696.8 hPa."
+      ]
+    }
   },
   {
     "id": "Q100",
-    "type": "choice",
-    "prompt": "Does the height change per millibar increase or decrease with altitude?",
-    "translation": "每下降1 millibar所對應的高度變化，會隨海拔增加而增大還是減小？",
+    "type": "fill",
+    "prompt": "The height change corresponding to a pressure change of 1 mb ___ with increasing altitude.",
+    "translation": "每1 mb氣壓變化所對應的高度差，隨高度增加如何變化？",
     "answers": [
-      "Increase"
+      "increases",
+      "increase"
     ],
     "note": "高空密度較低，氣壓下降1 hPa需要較大高度差。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.26",
-    "options": [
-      "Increase",
-      "Decrease",
-      "Remain constant at 30 ft"
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "Does the height change per millibar increase or decrease with altitude?",
+      "translation": "每下降1 millibar所對應的高度變化，會隨海拔增加而增大還是減小？",
+      "answers": [
+        "Increase"
+      ],
+      "options": [
+        "Increase",
+        "Decrease",
+        "Remain constant at 30 ft"
+      ]
+    }
   },
   {
     "id": "Q101",
-    "type": "short",
-    "prompt": "Calculate the ISA deviation at 37,000 ft when the OAT is −45°C.",
-    "translation": "37,000 ft的實際外界氣溫為−45°C，求ISA Deviation。",
+    "type": "fill",
+    "prompt": "At 37,000 ft with an OAT of −45°C, the ISA deviation is ___ °C.",
+    "translation": "37,000 ft外界氣溫−45°C，ISA偏差是多少？",
     "answers": [
-      "ISA +11.5°C."
+      "+11.5",
+      "11.5"
     ],
     "note": "−45−(−56.5)=+11.5°C。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.29",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Calculate the ISA deviation at 37,000 ft when the OAT is −45°C.",
+      "translation": "37,000 ft的實際外界氣溫為−45°C，求ISA Deviation。",
+      "answers": [
+        "ISA +11.5°C."
+      ]
+    }
   },
   {
     "id": "Q102",
-    "type": "short",
-    "prompt": "If the deviation at 3,500 ft is +12, what is the OAT?",
-    "translation": "3,500 ft的ISA偏差為+12°C，實際外界氣溫是多少？",
+    "type": "fill",
+    "prompt": "At 3,500 ft with an ISA deviation of +12°C, the OAT is ___ °C (use 2°C/1,000 ft).",
+    "translation": "3,500 ft的ISA偏差+12°C，外界氣溫是多少？",
     "answers": [
-      "20°C."
+      "20",
+      "+20"
     ],
     "note": "15−2×3.5+12=20。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.30"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.30",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "If the deviation at 3,500 ft is +12, what is the OAT?",
+      "translation": "3,500 ft的ISA偏差為+12°C，實際外界氣溫是多少？",
+      "answers": [
+        "20°C."
+      ]
+    }
   },
   {
     "id": "Q103",
-    "type": "short",
-    "prompt": "An airport has an elevation of 500 ft and a QFE of 1018 hPa. Estimate its QNH using 30 ft per hPa.",
-    "translation": "機場標高500 ft，QFE 1018 hPa，以30 ft/hPa估算QNH。",
+    "type": "fill",
+    "prompt": "At an airport with an elevation of 500 ft and a QFE of 1018 hPa, the estimated QNH is ___ hPa (use 30 ft/hPa and round to one decimal place).",
+    "translation": "機場標高500 ft、QFE 1018 hPa，以30 ft/hPa估算QNH至小數第一位。",
     "answers": [
-      "Approximately 1034.7 hPa."
+      "1034.7"
     ],
     "note": "1018+500/30=1034.67。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "An airport has an elevation of 500 ft and a QFE of 1018 hPa. Estimate its QNH using 30 ft per hPa.",
+      "translation": "機場標高500 ft，QFE 1018 hPa，以30 ft/hPa估算QNH。",
+      "answers": [
+        "Approximately 1034.7 hPa."
+      ]
+    }
   },
   {
     "id": "Q104",
-    "type": "choice",
-    "prompt": "At an airport above mean sea level, if the air column is colder than ISA, which is greater, QFF or QNH?",
-    "translation": "正海拔機場，空氣柱比ISA冷，QFF與QNH何者較大？",
+    "type": "fill",
+    "prompt": "At an airport above mean sea level, if the air column is colder than ISA, QFF is ___ than QNH.",
+    "translation": "正海拔機場，氣柱比ISA冷時，QFF比QNH如何？",
     "answers": [
-      "QFF > QNH"
+      "greater",
+      "higher",
+      "larger"
     ],
     "note": "冷空氣密度較大，向下換算氣壓增加較多。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31",
-    "options": [
-      "QFF > QNH",
-      "QFF < QNH",
-      "QFF = QNH"
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "At an airport above mean sea level, if the air column is colder than ISA, which is greater, QFF or QNH?",
+      "translation": "正海拔機場，空氣柱比ISA冷，QFF與QNH何者較大？",
+      "answers": [
+        "QFF > QNH"
+      ],
+      "options": [
+        "QFF > QNH",
+        "QFF < QNH",
+        "QFF = QNH"
+      ]
+    }
   },
   {
     "id": "Q105",
-    "type": "short",
-    "prompt": "In which degree will the °C = °F?",
-    "translation": "攝氏與華氏在什麼溫度時數值相同？",
+    "type": "fill",
+    "prompt": "The Celsius and Fahrenheit scales have the same numerical value at ___ °C.",
+    "translation": "攝氏及華氏在多少攝氏度時數值相同？",
     "answers": [
-      "−40°C = −40°F."
+      "-40",
+      "−40"
     ],
     "note": "x=9x/5+32，解得−40。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.43；EVA Midterm Q5"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.43；EVA Midterm Q5",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "In which degree will the °C = °F?",
+      "translation": "攝氏與華氏在什麼溫度時數值相同？",
+      "answers": [
+        "−40°C = −40°F."
+      ]
+    }
   },
   {
     "id": "Q106",
-    "type": "choice",
-    "prompt": "Is a temperature interval of 1°C greater than a temperature interval of 1°F?",
-    "translation": "攝氏1度的溫度變化量是否大於華氏1度？",
+    "type": "fill",
+    "prompt": "A temperature interval of 1°C is equivalent to ___ °F.",
+    "translation": "攝氏1度的溫差相當於多少華氏度？",
     "answers": [
-      "Yes"
+      "1.8"
     ],
     "note": "1°C的溫差等於1.8°F。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.43",
-    "options": [
-      "Yes",
-      "No",
-      "They are equal."
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "Is a temperature interval of 1°C greater than a temperature interval of 1°F?",
+      "translation": "攝氏1度的溫度變化量是否大於華氏1度？",
+      "answers": [
+        "Yes"
+      ],
+      "options": [
+        "Yes",
+        "No",
+        "They are equal."
+      ]
+    }
   },
   {
     "id": "Q107",
-    "type": "short",
-    "prompt": "Why is the annual temperature range generally greater in continental climates than in maritime climates?",
-    "translation": "為什麼大陸型氣候年溫差通常較大？",
+    "type": "fill",
+    "prompt": "Continental climates generally have a greater annual temperature range because water has a higher ___ heat capacity than land.",
+    "translation": "大陸型氣候年溫差通常較大，因為水的何種熱容量比陸地大？",
     "answers": [
-      "Because water has a higher specific heat capacity than land."
+      "specific"
     ],
     "note": "水比熱較大，相同熱量造成的溫度變化較小。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.52"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.52",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Why is the annual temperature range generally greater in continental climates than in maritime climates?",
+      "translation": "為什麼大陸型氣候年溫差通常較大？",
+      "answers": [
+        "Because water has a higher specific heat capacity than land."
+      ]
+    }
   },
   {
     "id": "Q108",
-    "type": "short",
-    "prompt": "At what UTC times are routine radiosondes launched, and what are the corresponding local times in Taiwan?",
-    "translation": "例行探空施放UTC時間及台灣時間？",
+    "type": "fill",
+    "prompt": "Routine radiosondes are launched at 0000 and ___ UTC, corresponding to 0800 and 2000 Taiwan time.",
+    "translation": "例行探空施放時間為0000及哪個UTC時間？",
     "answers": [
-      "0000 and 1200 UTC; 0800 and 2000 Taiwan time."
+      "1200",
+      "12:00"
     ],
     "note": "台灣UTC+8。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.61"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.61",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "At what UTC times are routine radiosondes launched, and what are the corresponding local times in Taiwan?",
+      "translation": "例行探空施放UTC時間及台灣時間？",
+      "answers": [
+        "0000 and 1200 UTC; 0800 and 2000 Taiwan time."
+      ]
+    }
   },
   {
     "id": "Q109",
-    "type": "short",
-    "prompt": "Ground inversion preferable conditions?",
-    "translation": "哪些條件有利於地面逆溫？",
+    "type": "fill",
+    "prompt": "Clear nights and light or calm winds favor ground inversion through strong ___ cooling of the ground.",
+    "translation": "晴夜及微風或無風有利於地面透過何種冷卻形成逆溫？",
     "answers": [
-      "Clear nights, light or calm winds, and strong radiational cooling of the ground."
+      "radiational",
+      "radiative",
+      "radiation"
     ],
     "note": "晴夜地表散熱，微風減少混合。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.64；EVA 57 p.1"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.64；EVA 57 p.1",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Ground inversion preferable conditions?",
+      "translation": "哪些條件有利於地面逆溫？",
+      "answers": [
+        "Clear nights, light or calm winds, and strong radiational cooling of the ground."
+      ]
+    }
   },
   {
     "id": "Q110",
-    "type": "short",
-    "prompt": "The temperature at 2,000 ft is +10°C and at 5,000 ft is +15°C. Calculate the ELR and identify the temperature profile.",
-    "translation": "求ELR及溫度分布。",
+    "type": "fill",
+    "prompt": "With temperatures of +10°C at 2,000 ft and +15°C at 5,000 ft, the ELR is ___ °C/1,000 ft (round to two decimal places), indicating a temperature inversion.",
+    "translation": "2,000 ft氣溫+10°C、5,000 ft氣溫+15°C，求ELR至小數第二位。",
     "answers": [
-      "−1.67°C/1,000 ft; temperature inversion."
+      "-1.67",
+      "−1.67"
     ],
     "note": "(10−15)/3=−1.67。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.66"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.66",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "The temperature at 2,000 ft is +10°C and at 5,000 ft is +15°C. Calculate the ELR and identify the temperature profile.",
+      "translation": "求ELR及溫度分布。",
+      "answers": [
+        "−1.67°C/1,000 ft; temperature inversion."
+      ]
+    }
   },
   {
     "id": "Q131",
-    "type": "short",
-    "prompt": "Why does atmospheric density generally decrease with increasing altitude?",
-    "translation": "為什麼大氣密度通常隨高度增加而降低？",
+    "type": "fill",
+    "prompt": "Atmospheric density generally decreases with altitude because atmospheric ___ decreases and the air is less compressed.",
+    "translation": "大氣密度通常隨高度降低，是因哪種大氣性質降低而使空氣受到較少壓縮？",
     "answers": [
-      "Because atmospheric pressure decreases with altitude, and the air is less compressed."
+      "pressure"
     ],
     "note": "上方空氣柱重量減少，壓縮減少。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.4"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.4",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Why does atmospheric density generally decrease with increasing altitude?",
+      "translation": "為什麼大氣密度通常隨高度增加而降低？",
+      "answers": [
+        "Because atmospheric pressure decreases with altitude, and the air is less compressed."
+      ]
+    }
   },
   {
     "id": "Q132",
-    "type": "choice",
-    "prompt": "Which of the following substances can be found in the Earth's atmosphere?",
-    "translation": "地球大氣中包含哪些物質？",
+    "type": "fill",
+    "prompt": "The Earth's atmosphere contains gases, moisture, and suspended ___.",
+    "translation": "大氣包含氣體、水氣及懸浮的什麼？",
     "answers": [
-      "Gases, moisture, and suspended particles"
+      "particles",
+      "particulates"
     ],
     "note": "包含氣體、水氣、雲滴及懸浮物。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.4",
-    "options": [
-      "Gases only",
-      "Gases and water vapor only",
-      "Gases, moisture, and suspended particles",
-      "Oxygen and nitrogen only"
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "Which of the following substances can be found in the Earth's atmosphere?",
+      "translation": "地球大氣中包含哪些物質？",
+      "answers": [
+        "Gases, moisture, and suspended particles"
+      ],
+      "options": [
+        "Gases only",
+        "Gases and water vapor only",
+        "Gases, moisture, and suspended particles",
+        "Oxygen and nitrogen only"
+      ]
+    }
   },
   {
     "id": "Q133",
-    "type": "short",
-    "prompt": "Why does carbon dioxide act like a blanket in the atmosphere?",
-    "translation": "為什麼二氧化碳像毯子？",
+    "type": "fill",
+    "prompt": "Carbon dioxide acts like a blanket by absorbing and re-emitting terrestrial ___ radiation.",
+    "translation": "二氧化碳透過吸收及重新放射哪種地球輻射而像毯子？",
     "answers": [
-      "Because carbon dioxide absorbs and re-emits terrestrial infrared radiation, reducing the net loss of heat to space."
+      "infrared",
+      "IR",
+      "longwave",
+      "long-wave"
     ],
     "note": "吸收並重新放射紅外線，降低淨散熱。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.6"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.6",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Why does carbon dioxide act like a blanket in the atmosphere?",
+      "translation": "為什麼二氧化碳像毯子？",
+      "answers": [
+        "Because carbon dioxide absorbs and re-emits terrestrial infrared radiation, reducing the net loss of heat to space."
+      ]
+    }
   },
   {
     "id": "Q134",
-    "type": "short",
-    "prompt": "Why must an air parcel be large enough to contain many molecules?",
-    "translation": "為什麼氣塊必須包含足夠多的分子？",
+    "type": "fill",
+    "prompt": "An air parcel must contain many molecules so that its ___ atmospheric properties can be meaningfully defined.",
+    "translation": "氣塊必須含有許多分子，才能有意義地定義其何種尺度的大氣性質？",
     "answers": [
-      "So that its macroscopic atmospheric properties can be meaningfully defined."
+      "macroscopic",
+      "bulk"
     ],
     "note": "溫度與氣壓是大量分子的統計性質。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.7"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.7",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Why must an air parcel be large enough to contain many molecules?",
+      "translation": "為什麼氣塊必須包含足夠多的分子？",
+      "answers": [
+        "So that its macroscopic atmospheric properties can be meaningfully defined."
+      ]
+    }
   },
   {
     "id": "Q135",
-    "type": "choice",
-    "prompt": "Why must an air parcel be sufficiently small?",
-    "translation": "為什麼氣塊又必須足夠小？",
+    "type": "fill",
+    "prompt": "An air parcel must be sufficiently small so that its properties are approximately ___.",
+    "translation": "氣塊必須足夠小，使其內部性質大致如何？",
     "answers": [
-      "To ensure that its properties are approximately uniform."
+      "uniform",
+      "homogeneous"
     ],
     "note": "避免內部性質差異過大。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.7",
-    "options": [
-      "To ensure that it contains no water vapor.",
-      "To ensure that its properties are approximately uniform.",
-      "To prevent it from expanding.",
-      "To maintain a constant temperature at all altitudes."
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "Why must an air parcel be sufficiently small?",
+      "translation": "為什麼氣塊又必須足夠小？",
+      "answers": [
+        "To ensure that its properties are approximately uniform."
+      ],
+      "options": [
+        "To ensure that it contains no water vapor.",
+        "To ensure that its properties are approximately uniform.",
+        "To prevent it from expanding.",
+        "To maintain a constant temperature at all altitudes."
+      ]
+    }
   },
   {
     "id": "Q136",
-    "type": "choice",
-    "prompt": "Does an air parcel have a precisely defined numerical volume?",
-    "translation": "氣塊是否具有精確規定的體積？",
+    "type": "fill",
+    "prompt": "An air parcel has no precisely defined numerical ___.",
+    "translation": "氣塊沒有精確規定的何種數值？",
     "answers": [
-      "No, it has no precise numerical definition."
+      "volume"
     ],
     "note": "氣塊是理想化模型。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.7",
-    "options": [
-      "Yes, exactly one cubic centimeter.",
-      "Yes, exactly one cubic meter.",
-      "No, it has no precise numerical definition."
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "Does an air parcel have a precisely defined numerical volume?",
+      "translation": "氣塊是否具有精確規定的體積？",
+      "answers": [
+        "No, it has no precise numerical definition."
+      ],
+      "options": [
+        "Yes, exactly one cubic centimeter.",
+        "Yes, exactly one cubic meter.",
+        "No, it has no precise numerical definition."
+      ]
+    }
   },
   {
     "id": "Q137",
-    "type": "short",
-    "prompt": "What atmospheric properties are used to distinguish the vertical layers of the atmosphere?",
-    "translation": "教材依據哪些性質區分大氣垂直分層？",
+    "type": "fill",
+    "prompt": "The textbook distinguishes atmospheric layers using average air temperature changes, chemical composition, movement, and ___.",
+    "translation": "教材依平均氣溫變化、化學組成、運動及何種性質區分大氣層？",
     "answers": [
-      "Average air temperature changes, chemical composition, movement, and density."
+      "density"
     ],
     "note": "熱力分層主要依氣溫垂直變化。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.8"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.8",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What atmospheric properties are used to distinguish the vertical layers of the atmosphere?",
+      "translation": "教材依據哪些性質區分大氣垂直分層？",
+      "answers": [
+        "Average air temperature changes, chemical composition, movement, and density."
+      ]
+    }
   },
   {
     "id": "Q138",
-    "type": "choice",
-    "prompt": "At approximately what altitude is the stratopause located according to the textbook diagram?",
-    "translation": "依教材圖示，平流層頂約多高？",
+    "type": "fill",
+    "prompt": "According to the textbook diagram, the stratopause is at approximately ___ km.",
+    "translation": "依教材圖示，平流層頂約多少公里？",
     "answers": [
-      "48 km"
+      "48"
     ],
     "note": "教材圖示近似值。",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.9",
-    "options": [
-      "11 km",
-      "48 km",
-      "85 km",
-      "120 km"
-    ]
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "choice",
+      "prompt": "At approximately what altitude is the stratopause located according to the textbook diagram?",
+      "translation": "依教材圖示，平流層頂約多高？",
+      "answers": [
+        "48 km"
+      ],
+      "options": [
+        "11 km",
+        "48 km",
+        "85 km",
+        "120 km"
+      ]
+    }
   },
   {
     "id": "Q139",
-    "type": "short",
-    "prompt": "Which two atmospheric layers are separated by the mesopause?",
-    "translation": "中氣層頂分隔哪兩層？",
+    "type": "fill",
+    "prompt": "The mesopause separates the mesosphere from the ___.",
+    "translation": "中氣層頂分隔中氣層與哪一層？",
     "answers": [
-      "The mesosphere and the thermosphere."
+      "thermosphere",
+      "the thermosphere"
     ],
     "note": "教材標示約85 km。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.9"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.9",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Which two atmospheric layers are separated by the mesopause?",
+      "translation": "中氣層頂分隔哪兩層？",
+      "answers": [
+        "The mesosphere and the thermosphere."
+      ]
+    }
   },
   {
     "id": "Q140",
-    "type": "short",
-    "prompt": "Using the textbook values of 15°C at sea level and −56.5°C at 11 km, calculate the average temperature lapse rate.",
-    "translation": "計算平均溫度遞減率。",
+    "type": "fill",
+    "prompt": "Using 15°C at sea level and −56.5°C at 11 km, the average temperature lapse rate is ___ °C/km.",
+    "translation": "使用海平面15°C及11 km的−56.5°C，求平均氣溫遞減率。",
     "answers": [
-      "6.5°C/km, approximately 2°C per 1,000 ft."
+      "6.5"
     ],
     "note": "71.5÷11=6.5；乘0.3048得1.9812。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.9"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.9",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Using the textbook values of 15°C at sea level and −56.5°C at 11 km, calculate the average temperature lapse rate.",
+      "translation": "計算平均溫度遞減率。",
+      "answers": [
+        "6.5°C/km, approximately 2°C per 1,000 ft."
+      ]
+    }
   },
   {
     "id": "Q141",
-    "type": "short",
-    "prompt": "What two factors are closely associated with variations in the depth of the troposphere?",
-    "translation": "哪兩個因素與對流層厚度變化密切相關？",
+    "type": "fill",
+    "prompt": "Variations in tropospheric depth are closely associated with latitude and ___.",
+    "translation": "對流層厚度變化與緯度及什麼密切相關？",
     "answers": [
-      "Latitude and season."
+      "season",
+      "seasons"
     ],
     "note": "不同緯度及季節受熱程度不同。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What two factors are closely associated with variations in the depth of the troposphere?",
+      "translation": "哪兩個因素與對流層厚度變化密切相關？",
+      "answers": [
+        "Latitude and season."
+      ]
+    }
   },
   {
     "id": "Q142",
-    "type": "short",
-    "prompt": "At 50° north or south latitude, what is the approximate height of the tropopause in feet?",
-    "translation": "南北緯50度的對流層頂約多少英呎？",
+    "type": "fill",
+    "prompt": "At 50° north or south latitude, the tropopause is approximately ___ ft (round to the nearest 10,000 ft).",
+    "translation": "南北緯50度的對流層頂約多少英呎？取至最接近的萬呎。",
     "answers": [
-      "Approximately 30,000 ft."
+      "30000",
+      "30,000"
     ],
     "note": "9,000×3.28084≈29,528 ft。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "At 50° north or south latitude, what is the approximate height of the tropopause in feet?",
+      "translation": "南北緯50度的對流層頂約多少英呎？",
+      "answers": [
+        "Approximately 30,000 ft."
+      ]
+    }
   },
   {
     "id": "Q143",
-    "type": "short",
-    "prompt": "At the Equator, what is the approximate height of the tropopause in feet?",
-    "translation": "赤道對流層頂約多少英呎？",
+    "type": "fill",
+    "prompt": "At the Equator, the tropopause is approximately ___ ft (use the lower end of the 18–20 km range and round to the nearest 10,000 ft).",
+    "translation": "赤道對流層頂約多少英呎？使用18–20 km下限並取至最接近的萬呎。",
     "answers": [
-      "Approximately 60,000 ft (59,000–66,000 ft)."
+      "60000",
+      "60,000"
     ],
     "note": "18–20 km換算約59,055–65,617 ft。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "At the Equator, what is the approximate height of the tropopause in feet?",
+      "translation": "赤道對流層頂約多少英呎？",
+      "answers": [
+        "Approximately 60,000 ft (59,000–66,000 ft)."
+      ]
+    }
   },
   {
     "id": "Q144",
-    "type": "short",
-    "prompt": "Which two regions are collectively known as the lower atmosphere in this textbook?",
-    "translation": "依教材哪兩個區域合稱低層大氣？",
+    "type": "fill",
+    "prompt": "According to the textbook, the troposphere and the ___ are collectively known as the lower atmosphere.",
+    "translation": "依教材，對流層與什麼合稱低層大氣？",
     "answers": [
-      "The troposphere and the tropopause."
+      "tropopause"
     ],
     "note": "依本教材分類用語。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Which two regions are collectively known as the lower atmosphere in this textbook?",
+      "translation": "依教材哪兩個區域合稱低層大氣？",
+      "answers": [
+        "The troposphere and the tropopause."
+      ]
+    }
   },
   {
     "id": "Q145",
-    "type": "short",
-    "prompt": "At the same latitude, why is the tropopause generally higher in summer?",
-    "translation": "相同緯度下，為什麼夏季對流層頂較高？",
+    "type": "fill",
+    "prompt": "At the same latitude, warmer summer conditions are associated with a ___ troposphere than in winter.",
+    "translation": "相同緯度下，較暖的夏季對流層比冬季如何？",
     "answers": [
-      "Because warmer atmospheric conditions are associated with a deeper troposphere."
+      "deeper",
+      "thicker"
     ],
     "note": "暖空氣柱通常較厚。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.11",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "At the same latitude, why is the tropopause generally higher in summer?",
+      "translation": "相同緯度下，為什麼夏季對流層頂較高？",
+      "answers": [
+        "Because warmer atmospheric conditions are associated with a deeper troposphere."
+      ]
+    }
   },
   {
     "id": "Q146",
-    "type": "short",
-    "prompt": "What is the approximate upper boundary of the stratosphere?",
-    "translation": "平流層上界約多少公里？",
+    "type": "fill",
+    "prompt": "According to the textbook description on page 15, the stratosphere extends up to approximately ___ km.",
+    "translation": "依教材第15頁，平流層延伸至約多少公里？",
     "answers": [
-      "Approximately 50 km."
+      "50"
     ],
     "note": "第15頁約50 km，第9頁圖示48 km。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What is the approximate upper boundary of the stratosphere?",
+      "translation": "平流層上界約多少公里？",
+      "answers": [
+        "Approximately 50 km."
+      ]
+    }
   },
   {
     "id": "Q147",
-    "type": "short",
-    "prompt": "Why is the stratosphere generally a calm layer?",
-    "translation": "為什麼平流層通常較平穩？",
+    "type": "fill",
+    "prompt": "The stratosphere is generally calm because it is stably stratified and contains very little water ___.",
+    "translation": "平流層通常平穩，因其分層穩定且含有極少的什麼？",
     "answers": [
-      "Because it is generally stably stratified and contains very little water vapor."
+      "vapor",
+      "vapour"
     ],
     "note": "穩定分層抑制對流，水氣少。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Why is the stratosphere generally a calm layer?",
+      "translation": "為什麼平流層通常較平穩？",
+      "answers": [
+        "Because it is generally stably stratified and contains very little water vapor."
+      ]
+    }
   },
   {
     "id": "Q148",
-    "type": "short",
-    "prompt": "List three disadvantages of flying in the stratosphere according to the textbook.",
-    "translation": "依教材列出平流層飛行三項缺點。",
+    "type": "fill",
+    "prompt": "According to the textbook, disadvantages of flying in the stratosphere include increased fuel consumption due to warmer temperatures, increased radiation levels, and increased concentration of ___.",
+    "translation": "依教材，平流層飛行缺點包括較暖氣溫造成燃油消耗增加、輻射增加及哪種物質濃度增加？",
     "answers": [
-      "Increased fuel consumption due to warmer temperatures, increased levels of radiation, and increased concentration of ozone."
+      "ozone",
+      "O3",
+      "O₃"
     ],
     "note": "燃油消耗仍視飛機及飛行條件而定。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "List three disadvantages of flying in the stratosphere according to the textbook.",
+      "translation": "依教材列出平流層飛行三項缺點。",
+      "answers": [
+        "Increased fuel consumption due to warmer temperatures, increased levels of radiation, and increased concentration of ozone."
+      ]
+    }
   },
   {
     "id": "Q149",
-    "type": "short",
-    "prompt": "Does very little water vapor guarantee that the stratosphere is free of turbulence?",
-    "translation": "平流層水氣少是否代表一定沒有亂流？",
+    "type": "fill",
+    "prompt": "Despite very little water vapor, the stratosphere may experience ___ turbulence due to convective overshoot.",
+    "translation": "即使水氣很少，平流層仍可能因對流超越而發生何種強度的亂流？",
     "answers": [
-      "No. Convective overshoot can cause severe turbulence."
+      "severe"
     ],
     "note": "強烈對流可穿越對流層頂。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Does very little water vapor guarantee that the stratosphere is free of turbulence?",
+      "translation": "平流層水氣少是否代表一定沒有亂流？",
+      "answers": [
+        "No. Convective overshoot can cause severe turbulence."
+      ]
+    }
   },
   {
     "id": "Q150",
-    "type": "short",
-    "prompt": "What is meant by convective overshoot?",
-    "translation": "什麼是對流超越現象？",
+    "type": "fill",
+    "prompt": "Convective overshoot occurs when strong convection penetrates beyond its ___ level.",
+    "translation": "強烈對流穿越哪種高度時，稱為對流超越？",
     "answers": [
-      "Strong convection penetrating beyond its equilibrium level, potentially into the stratosphere."
+      "equilibrium",
+      "neutral buoyancy"
     ],
     "note": "上升氣流因慣性越過浮力平衡高度。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.15",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What is meant by convective overshoot?",
+      "translation": "什麼是對流超越現象？",
+      "answers": [
+        "Strong convection penetrating beyond its equilibrium level, potentially into the stratosphere."
+      ]
+    }
   },
   {
     "id": "Q151",
-    "type": "short",
-    "prompt": "What is the chemical formula of ozone?",
+    "type": "fill",
+    "prompt": "The chemical formula of ozone is ___.",
     "translation": "臭氧的化學式是什麼？",
     "answers": [
-      "O₃."
+      "O3",
+      "O₃"
     ],
     "note": "臭氧由三個氧原子組成。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What is the chemical formula of ozone?",
+      "translation": "臭氧的化學式是什麼？",
+      "answers": [
+        "O₃."
+      ]
+    }
   },
   {
     "id": "Q152",
-    "type": "short",
-    "prompt": "What happens to an oxygen molecule during the first stage of ozone formation?",
-    "translation": "臭氧形成第一階段氧氣分子如何變化？",
+    "type": "fill",
+    "prompt": "During ozone formation, ultraviolet radiation dissociates an oxygen molecule into ___ oxygen atoms.",
+    "translation": "臭氧形成時，紫外線將一個氧氣分子分解成幾個氧原子？",
     "answers": [
-      "An oxygen molecule is dissociated into two oxygen atoms by ultraviolet radiation."
+      "two",
+      "2"
     ],
     "note": "O₂吸收紫外線分解為兩個O。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What happens to an oxygen molecule during the first stage of ozone formation?",
+      "translation": "臭氧形成第一階段氧氣分子如何變化？",
+      "answers": [
+        "An oxygen molecule is dissociated into two oxygen atoms by ultraviolet radiation."
+      ]
+    }
   },
   {
     "id": "Q153",
-    "type": "short",
-    "prompt": "How is ozone formed from atomic oxygen and molecular oxygen?",
-    "translation": "氧原子如何與氧氣形成臭氧？",
+    "type": "fill",
+    "prompt": "An oxygen atom combines with an oxygen molecule to form ___.",
+    "translation": "氧原子與氧氣分子結合形成什麼？",
     "answers": [
-      "An oxygen atom combines with an oxygen molecule to form ozone."
+      "ozone",
+      "O3",
+      "O₃"
     ],
     "note": "O+O₂→O₃，實際需第三體。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "How is ozone formed from atomic oxygen and molecular oxygen?",
+      "translation": "氧原子如何與氧氣形成臭氧？",
+      "answers": [
+        "An oxygen atom combines with an oxygen molecule to form ozone."
+      ]
+    }
   },
   {
     "id": "Q154",
-    "type": "short",
-    "prompt": "What are the products when an ozone molecule dissociates into atomic and molecular oxygen?",
-    "translation": "臭氧分解的產物是什麼？",
+    "type": "fill",
+    "prompt": "When ozone dissociates into atomic and molecular oxygen, the products are O and ___.",
+    "translation": "臭氧分解成氧原子及氧氣時，產物為O及什麼？",
     "answers": [
-      "One oxygen atom and one oxygen molecule."
+      "O2",
+      "O₂"
     ],
     "note": "O₃→O+O₂。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.16",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What are the products when an ozone molecule dissociates into atomic and molecular oxygen?",
+      "translation": "臭氧分解的產物是什麼？",
+      "answers": [
+        "One oxygen atom and one oxygen molecule."
+      ]
+    }
   },
   {
     "id": "Q155",
-    "type": "short",
-    "prompt": "At what altitude range are ozone concentrations greatest according to the textbook?",
-    "translation": "臭氧濃度最高高度範圍？",
+    "type": "fill",
+    "prompt": "According to the textbook, ozone concentrations are greatest between approximately 20 and ___ km.",
+    "translation": "依教材，臭氧濃度最高的區域約為20至多少公里？",
     "answers": [
-      "Approximately 20–40 km."
+      "40"
     ],
     "note": "依教材數值。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "At what altitude range are ozone concentrations greatest according to the textbook?",
+      "translation": "臭氧濃度最高高度範圍？",
+      "answers": [
+        "Approximately 20–40 km."
+      ]
+    }
   },
   {
     "id": "Q156",
-    "type": "short",
-    "prompt": "What is the approximate vertical extent of the ozone-containing region described in the textbook?",
-    "translation": "教材描述臭氧分布範圍？",
+    "type": "fill",
+    "prompt": "According to the textbook, the ozone-containing region extends from approximately 10 to ___ km.",
+    "translation": "依教材，臭氧分布區域約從10至多少公里？",
     "answers": [
-      "Approximately 10–50 km."
+      "50"
     ],
     "note": "分布範圍不同於最高濃度範圍20–40 km。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What is the approximate vertical extent of the ozone-containing region described in the textbook?",
+      "translation": "教材描述臭氧分布範圍？",
+      "answers": [
+        "Approximately 10–50 km."
+      ]
+    }
   },
   {
     "id": "Q157",
-    "type": "short",
-    "prompt": "Would the total atmospheric ozone form a thick layer if compressed to sea-level pressure?",
-    "translation": "臭氧全部壓縮至海平面氣壓會形成厚層嗎？",
+    "type": "fill",
+    "prompt": "If compressed to sea-level pressure, total atmospheric ozone would form a layer only a few ___ thick.",
+    "translation": "全部大氣臭氧壓縮至海平面氣壓後，厚度僅為幾個什麼單位？",
     "answers": [
-      "No. It would be only a few millimeters thick."
+      "millimeters",
+      "millimetres",
+      "mm"
     ],
     "note": "臭氧總量相對少。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Would the total atmospheric ozone form a thick layer if compressed to sea-level pressure?",
+      "translation": "臭氧全部壓縮至海平面氣壓會形成厚層嗎？",
+      "answers": [
+        "No. It would be only a few millimeters thick."
+      ]
+    }
   },
   {
     "id": "Q158",
-    "type": "short",
-    "prompt": "Does the thickness of the ozone layer remain constant throughout the year and across all locations?",
-    "translation": "臭氧層厚度是否全年全球相同？",
+    "type": "fill",
+    "prompt": "The thickness of the ozone layer varies seasonally and ___.",
+    "translation": "臭氧層厚度隨季節及什麼變化？",
     "answers": [
-      "No. It varies seasonally and geographically."
+      "geographically"
     ],
     "note": "生成、分解及輸送隨季節地理位置改變。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "Does the thickness of the ozone layer remain constant throughout the year and across all locations?",
+      "translation": "臭氧層厚度是否全年全球相同？",
+      "answers": [
+        "No. It varies seasonally and geographically."
+      ]
+    }
   },
   {
     "id": "Q159",
-    "type": "short",
-    "prompt": "What type of biologically harmful radiation does ozone absorb?",
-    "translation": "臭氧吸收哪種有害輻射？",
+    "type": "fill",
+    "prompt": "Ozone absorbs biologically harmful ___ radiation emitted by the Sun.",
+    "translation": "臭氧吸收太陽發出的哪種對生物有害的輻射？",
     "answers": [
-      "Ultraviolet (UV) radiation."
+      "ultraviolet",
+      "UV"
     ],
     "note": "吸收部分太陽紫外線。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What type of biologically harmful radiation does ozone absorb?",
+      "translation": "臭氧吸收哪種有害輻射？",
+      "answers": [
+        "Ultraviolet (UV) radiation."
+      ]
+    }
   },
   {
     "id": "Q160",
-    "type": "short",
-    "prompt": "What two harmful effects of excessive ultraviolet exposure are mentioned in the textbook?",
-    "translation": "過度紫外線暴露的兩種傷害？",
+    "type": "fill",
+    "prompt": "Excessive ultraviolet exposure can cause sunburn and some forms of skin ___.",
+    "translation": "過度紫外線暴露可能造成曬傷及某些形式的皮膚什麼？",
     "answers": [
-      "Sunburn and some forms of skin cancer."
+      "cancer"
     ],
     "note": "紫外線傷害皮膚細胞及DNA。",
-    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17"
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.17",
+    "kind": "歷史題改編填充題",
+    "previous_question": {
+      "type": "short",
+      "prompt": "What two harmful effects of excessive ultraviolet exposure are mentioned in the textbook?",
+      "translation": "過度紫外線暴露的兩種傷害？",
+      "answers": [
+        "Sunburn and some forms of skin cancer."
+      ]
+    }
   },
   {
     "id": "Q161",
