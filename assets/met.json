@@ -1678,5 +1678,278 @@
     "original": "Figure 7-2. Greenhouse Effect on Nighttime Radiational Cooling; Trap energy of earth of green house effect.",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.73 — Chapter 7. Earth-Atmosphere Heat Imbalances",
     "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q231",
+    "type": "fill",
+    "prompt": "At an airport below MSL, when the mean actual air-column temperature is higher than the ISA value, QFF is ___ than QNH.",
+    "translation": "機場低於平均海平面，氣柱平均實際溫度高於ISA時，QFF比QNH如何？",
+    "answers": [
+      "higher",
+      "greater",
+      "larger"
+    ],
+    "note": "向上修正至MSL須扣除氣壓；暖氣柱密度較低，扣除量較小，因此QFF較高。",
+    "original": "Ron 手寫：ΔT > 0；QFF < QNH（正海拔圖）。負海拔關係為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q232",
+    "type": "fill",
+    "prompt": "At an airport below MSL, when the mean actual air-column temperature is lower than the ISA value, QFF is ___ than QNH.",
+    "translation": "機場低於MSL，氣柱平均實際溫度低於ISA時，QFF比QNH如何？",
+    "answers": [
+      "lower",
+      "less",
+      "smaller"
+    ],
+    "note": "冷氣柱密度較高，向上修正須扣除較多氣壓，所以QFF較低。",
+    "original": "Ron 第31頁正海拔修正圖；負海拔關係為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q233",
+    "type": "fill",
+    "prompt": "At an airport below MSL, if actual air-column conditions match the ISA assumptions, QFF is ___ to QNH.",
+    "translation": "機場低於MSL，實際氣柱條件符合ISA假設時，QFF與QNH有何關係？",
+    "answers": [
+      "equal",
+      "equivalent"
+    ],
+    "note": "在相同修正模型、氣柱溫度及其他假設一致時，兩者修正量相同。",
+    "original": "Ron 手寫：QNH、一般標準的（ISA condition）。負海拔為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q234",
+    "type": "fill",
+    "prompt": "For an airport below MSL with positive mean air-column temperature deviation from ISA, QFF lies between QNH and ___ (using QFE as station pressure).",
+    "translation": "機場低於MSL且氣柱平均溫度偏差為正時，QFF介於QNH與何種氣壓之間？假設QFE等於測站氣壓。",
+    "answers": [
+      "QFE"
+    ],
+    "note": "在簡化模型下，QNH < QFF < QFE；兩種海平面修正都須扣除氣壓，但QFF扣得較少。",
+    "original": "Ron 第31頁：station pressure、QFE、QNH、MSL；負海拔排序為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q235",
+    "type": "fill",
+    "prompt": "For an airport below MSL with negative mean air-column temperature deviation from ISA, ___ is the lowest of QFF, QNH and QFE (using QFE as station pressure).",
+    "translation": "機場低於MSL且氣柱平均溫度偏差為負時，QFF、QNH、QFE何者最低？假設QFE等於測站氣壓。",
+    "answers": [
+      "QFF"
+    ],
+    "note": "冷氣柱向上修正扣除量較大，故QFF < QNH < QFE。",
+    "original": "Ron 第31頁正海拔修正圖；負海拔排序為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q236",
+    "type": "fill",
+    "prompt": "At an airport 300 ft below MSL with a station pressure of 1025 hPa, the estimated QNH is ___ hPa (use 30 ft/hPa).",
+    "translation": "機場低於MSL 300 ft，測站氣壓1025 hPa，使用30 ft/hPa估算QNH。",
+    "answers": [
+      "1015"
+    ],
+    "note": "MSL比機場高300 ft，向上修正須減壓。1025 − 300/30 = 1015 hPa。",
+    "original": "Ron 第31頁500 ft正海拔、1018 hPa案例；本題為反向近似計算。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q237",
+    "type": "fill",
+    "prompt": "An airport is 600 ft below MSL and its QNH is 1010 hPa. Its estimated station pressure is ___ hPa (use 30 ft/hPa).",
+    "translation": "機場低於MSL 600 ft，QNH為1010 hPa，估算測站氣壓。",
+    "answers": [
+      "1030"
+    ],
+    "note": "向下回到機場須加壓。1010 + 600/30 = 1030 hPa。",
+    "original": "Ron 第31頁正海拔修正圖；本題為反向近似計算。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q238",
+    "type": "fill",
+    "prompt": "At an airport 400 ft below MSL, an ideal altimeter set to QNH on the ground indicates ___ ft.",
+    "translation": "機場低於MSL 400 ft，地面理想高度表設定QNH後指示多少ft？",
+    "answers": [
+      "-400",
+      "−400"
+    ],
+    "note": "QNH使地面高度表指示機場標高；低於海平面時為負值。",
+    "original": "Ron 第31頁：Ground、MSL、elevation、QNH；負標高為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q239",
+    "type": "fill",
+    "prompt": "At an airport below MSL, an ideal altimeter set to the aerodrome-datum QFE reads ___ ft at that datum.",
+    "translation": "機場低於MSL，高度表設定機場基準面的QFE，在基準面讀多少ft？",
+    "answers": [
+      "0",
+      "zero"
+    ],
+    "note": "QFE以選定機場基準面為零，不論該基準面在MSL上方或下方。",
+    "original": "Ron 第31頁：Ground、QFE；高度表指示為補充應用。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q240",
+    "type": "fill",
+    "prompt": "At an airport exactly at MSL, the elevation correction from station pressure to mean sea level is ___ hPa in the simplified QNH/QFF model.",
+    "translation": "機場恰在MSL時，簡化QNH/QFF模型中的標高氣壓修正量是多少hPa？",
+    "answers": [
+      "0",
+      "zero"
+    ],
+    "note": "高度差為零，沒有氣柱需要向上或向下修正。",
+    "original": "Ron 第31頁：station pressure、Ground、MSL；零標高為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q241",
+    "type": "fill",
+    "prompt": "According to the Clear vs Overcast graph, a clear day has a larger diurnal temperature ___ than an overcast day.",
+    "translation": "依晴天與陰天比較圖，晴天的哪種日氣溫特性較大？",
+    "answers": [
+      "range",
+      "variation"
+    ],
+    "note": "晴天白天升溫及夜間降溫較顯著，最高與最低氣溫差較大。",
+    "original": "Clear vs Overcast 圖：Clear Day 實線振幅大於 Overcast Day 虛線。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.74 — Clear vs Overcast",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q242",
+    "type": "fill",
+    "prompt": "A rising bubble of warm air formed above a heated surface is called a ___.",
+    "translation": "受熱地表上方形成的上升暖氣泡稱為什麼？",
+    "answers": [
+      "thermal"
+    ],
+    "note": "暖空氣密度低於周圍冷空氣時會受浮力上升，形成熱氣流。",
+    "original": "Figure 7-3. Development of a Thermal；圖中標示 Hot Air、Cool Air、Hot Surface、Thermal。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.75 — Figure 7-3. Development of a Thermal",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q243",
+    "type": "fill",
+    "prompt": "During cloud formation, when water vapor changes state, latent heat is ___ into the atmosphere.",
+    "translation": "雲形成時，水氣相變化使潛熱如何進入大氣？",
+    "answers": [
+      "released",
+      "liberated"
+    ],
+    "note": "水氣凝結為液態水時釋放潛熱，將能量傳給周圍大氣。",
+    "original": "During cloud formation, the water vapor changes state, and latent heat is released into the atmosphere.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.77 — 7.3.2 Latent Heat",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q244",
+    "type": "fill",
+    "prompt": "At higher latitudes, the annual rate of ___ exceeds the rate of warming.",
+    "translation": "較高緯度地區，全年哪種速率大於增暖速率？",
+    "answers": [
+      "cooling"
+    ],
+    "note": "高緯度年平均吸收太陽輻射較少，形成淨輻射能量虧損。",
+    "original": "At higher latitudes, the annual rate of cooling exceeds the rate of warming.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.78 — 7.4 Heat Imbalance Variations with Latitude",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q245",
+    "type": "fill",
+    "prompt": "Compared with equatorial regions, solar radiation at high latitudes travels a ___ distance through the atmosphere.",
+    "translation": "相較赤道，高緯度太陽輻射穿過大氣的路徑距離如何？",
+    "answers": [
+      "longer",
+      "greater"
+    ],
+    "note": "太陽高度較低時，光線以較斜角穿越大氣，路徑較長。",
+    "original": "Figure 7-5. Solar Zenith Angle Variations with Latitude；圖示 long distance / short。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.79 — Figure 7-5. Solar Zenith Angle Variations with Latitude",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q246",
+    "type": "fill",
+    "prompt": "The Earth's rotational axis is tilted by approximately ___ degrees from the perpendicular to its orbital plane.",
+    "translation": "地球自轉軸相對公轉軌道平面的垂直方向傾斜約幾度？",
+    "answers": [
+      "23.5",
+      "23½",
+      "23 1/2"
+    ],
+    "note": "地軸傾斜使不同季節的太陽高度與日照長度改變。",
+    "original": "The earth’s rotational axis is tilted by 23½° from the perpendicular to the plane of the earth’s orbit.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.81 — 7.5 Seasons",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q247",
+    "type": "fill",
+    "prompt": "The vernal and autumnal equinoxes have approximately ___ hours of daylight worldwide according to the textbook.",
+    "translation": "依教材，春分與秋分全球日照時間約多少小時？",
+    "answers": [
+      "12"
+    ],
+    "note": "春分秋分太陽直射赤道，理想化日夜各12小時；實際日照受折射等因素影響。",
+    "original": "Day and night are of equal length (12 hours) worldwide on the vernal equinox ... and the autumnal equinox.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.81 — 7.5 Seasons",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q248",
+    "type": "fill",
+    "prompt": "The warmest days of the year generally occur ___ the summer solstice due to thermal lag.",
+    "translation": "因熱量傳遞延遲，一年最熱的日子通常出現在夏至之前或之後？",
+    "answers": [
+      "after"
+    ],
+    "note": "夏至後一段時間仍可維持淨能量增加，地表平均氣溫繼續升高。",
+    "original": "Note that the warmest (coldest days) of the year occur after the summer (winter) solstice.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.83 — Figure 7-7. Average Seasonal Temperature Variation",
+    "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q249",
+    "type": "fill",
+    "prompt": "An instrument that continuously records temperature is called a ___.",
+    "translation": "連續記錄氣溫的儀器稱為什麼？",
+    "answers": [
+      "thermograph"
+    ],
+    "note": "Thermograph 可記錄氣溫隨時間的變化，與只讀取當下溫度的溫度計功能不同。",
+    "original": "Thermograph – records temperature.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.84 — Thermograph",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q250",
+    "type": "fill",
+    "prompt": "According to the textbook, the daily minimum temperature generally occurs after ___.",
+    "translation": "依教材，一日最低氣溫通常出現在什麼時刻之後？",
+    "answers": [
+      "sunrise"
+    ],
+    "note": "日出後初期吸收太陽能仍可能小於地表散失能量，氣溫繼續下降片刻。",
+    "original": "Minimum temperature happens after sunrise.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.87 — Lag of the Maximum",
+    "kind": "教材改編填充題・重點複習"
   }
 ]
