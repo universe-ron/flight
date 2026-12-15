@@ -39,7 +39,7 @@ jobs:
       - name: Prepare public website files
         run: |
           mkdir -p _site
-          cp pages-redirect.html _site/index.html
+          echo '<!doctype html><meta name="robots" content="noindex"><title>404</title>404 Not Found' > _site/404.html
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         with:
