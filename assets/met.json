@@ -1951,5 +1951,88 @@
     "original": "Minimum temperature happens after sunrise.",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.87 — Lag of the Maximum",
     "kind": "教材改編填充題・重點複習"
+  },
+  {
+    "id": "Q261",
+    "type": "fill",
+    "prompt": "The sea-level pressure used to draw isobars on a surface weather chart is ___.",
+    "translation": "地面天氣圖繪製等壓線使用哪種海平面氣壓？",
+    "answers": [
+      "QFF"
+    ],
+    "note": "QFF考慮實際氣柱溫度進行海平面修正，便於比較不同測站的氣壓分布。",
+    "original": "Ron 手寫：天氣圖 QFF。",
+    "source": "PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記改編填空題"
+  },
+  {
+    "id": "Q262",
+    "type": "fill",
+    "prompt": "In a METAR, the pressure group Q1018 indicates a ___ of 1018 hPa.",
+    "translation": "METAR中的Q1018代表哪種氣壓為1018 hPa？",
+    "answers": [
+      "QNH"
+    ],
+    "note": "METAR的Q氣壓組以整數hPa報告QNH，供高度表設定。",
+    "original": "教材筆記：QNH、ISA condition；METAR編碼為補充應用。",
+    "source": "PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題"
+  },
+  {
+    "id": "Q263",
+    "type": "fill",
+    "prompt": "An ideal altimeter set to ___ indicates the aerodrome elevation at the aerodrome reference datum.",
+    "translation": "理想高度表設定哪種氣壓，在機場基準面顯示機場標高？",
+    "answers": [
+      "QNH"
+    ],
+    "note": "QNH以平均海平面為高度參考，在機場基準面指示標高。",
+    "original": "Ron 筆記圖：QNH、MSL、elevation；高度表用途為補充應用。",
+    "source": "PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題・重點複習"
+  },
+  {
+    "id": "Q264",
+    "type": "fill",
+    "prompt": "An ideal altimeter set to ___ reads zero at the selected aerodrome pressure datum.",
+    "translation": "理想高度表設定哪種氣壓，在選定的機場氣壓基準面顯示零？",
+    "answers": [
+      "QFE"
+    ],
+    "note": "QFE是選定基準面的氣壓，以該基準面為零高度。",
+    "original": "Ron 筆記圖：QFE、Ground；高度表用途為補充應用。",
+    "source": "PPT 1_Ron.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "筆記延伸應用題・重點複習"
+  },
+  {
+    "id": "Q265",
+    "type": "fill",
+    "prompt": "When flying at a flight level, the standard altimeter pressure setting is ___ hPa.",
+    "translation": "使用飛航空層時，高度表標準氣壓設定是多少hPa？",
+    "answers": [
+      "1013.25",
+      "1013.2"
+    ],
+    "note": "使用標準氣壓設定可建立共同氣壓高度基準；QNE嚴格而言是標準設定下在指定地點的高度表指示，而非氣壓值本身。",
+    "original": "第31頁換算圖含 Pressure-Altitude、Altimeter Setting；飛航空層用途為補充應用。",
+    "source": "PPT 1.pdf p.31 — Appendix B. Standard Conversion Chart",
+    "kind": "教材延伸應用題"
+  },
+  {
+    "id": "Q266",
+    "type": "fill",
+    "prompt": "If an airport reports QNH 1020 hPa, a high-pressure center cannot be identified without comparing the pressure with that of ___ areas.",
+    "translation": "機場報告QNH 1020 hPa，若未比較哪些地區的氣壓，就不能判定為高壓中心？",
+    "answers": [
+      "surrounding",
+      "nearby",
+      "neighboring",
+      "neighbouring",
+      "adjacent"
+    ],
+    "note": "高壓中心是相對周圍氣壓較高的區域，不能單憑1020 hPa或高於ISA標準氣壓判定；地面天氣圖通常比較QFF。",
+    "original": "If the airport is given QNH 1020hPa, will there shown a high pressure H?(Yes/No)；RCTP high or low pressure? • Can’t decide, lack of reference.",
+    "source": "EVA __MET_Midterm.pdf p.1 Q9; EVA 57_MET_Midterm_2.pdf p.1; PPT 1_Ron.pdf p.31",
+    "kind": "考古改編填空題"
   }
 ]
