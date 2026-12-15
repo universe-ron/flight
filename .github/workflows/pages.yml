@@ -1,4 +1,4 @@
-name: Publish Flightdeck to GitHub Pages
+name: Check Flightdeck
 on:
   push:
     branches: [main]
@@ -36,26 +36,3 @@ jobs:
           node --check caa-ir.js
           node --check caa-mpl.js
           npm test
-      - name: Prepare public website files
-        run: |
-          mkdir -p _site
-          echo '<!doctype html><meta name="robots" content="noindex"><title>404</title>404 Not Found' > _site/404.html
-          touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: _site
-  deploy:
-    if: github.ref == 'refs/heads/main'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/configure-pages@v5
-      - name: Deploy website
-        id: deployment
-        uses: actions/deploy-pages@v4
