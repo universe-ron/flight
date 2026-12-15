@@ -2173,5 +2173,150 @@
     "original": "Isotherms - east and west.",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
     "kind": "教材延伸應用題"
+  },
+  {
+    "id": "Q277",
+    "type": "fill",
+    "prompt": "The Earth's atmosphere is held around the Earth by its ___.",
+    "translation": "地球大氣靠什麼力量維持在地球周圍？",
+    "answers": [
+      "gravity",
+      "gravitational pull",
+      "gravitational force"
+    ],
+    "note": "重力吸引氣體，使大氣維持在地球周圍。",
+    "original": "Held by the earth’s gravitational pull.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.4 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題・重點複習"
+  },
+  {
+    "id": "Q278",
+    "type": "fill",
+    "prompt": "The atmospheric gas essential for human respiration is ___.",
+    "translation": "人體呼吸所必需的大氣氣體是什麼？",
+    "answers": [
+      "oxygen",
+      "O2",
+      "O₂"
+    ],
+    "note": "氧氣參與細胞呼吸，使人體能有效利用能量。",
+    "original": "Oxygen is used by all living things and is essential for respiration.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.6 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題"
+  },
+  {
+    "id": "Q279",
+    "type": "fill",
+    "prompt": "Plants use ___ to make oxygen during photosynthesis.",
+    "translation": "植物光合作用利用哪種氣體製造氧氣？",
+    "answers": [
+      "carbon dioxide",
+      "CO2",
+      "CO₂"
+    ],
+    "note": "植物吸收二氧化碳進行光合作用；釋出的氧氣實際來自水的分解。",
+    "original": "Plants use carbon dioxide to make oxygen.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.6 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題"
+  },
+  {
+    "id": "Q280",
+    "type": "fill",
+    "prompt": "An air parcel is an ___ volume of air used to describe atmospheric processes.",
+    "translation": "氣塊是用來描述大氣過程的哪種性質的空氣體積？",
+    "answers": [
+      "imaginary",
+      "hypothetical",
+      "idealized",
+      "idealised"
+    ],
+    "note": "氣塊是分析用的假想空氣體積，不需要實體容器。",
+    "original": "An air parcel is an imaginary volume of air",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.7 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題・重點複習"
+  },
+  {
+    "id": "Q281",
+    "type": "fill",
+    "prompt": "The atmosphere is divided into ___ concentric layers in the textbook classification.",
+    "translation": "教材將大氣分成幾個同心層？",
+    "answers": [
+      "5",
+      "five"
+    ],
+    "note": "依垂直結構分為對流層、平流層、中氣層、熱氣層及外氣層。",
+    "original": "Five concentric layers",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.8 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題・重點複習"
+  },
+  {
+    "id": "Q282",
+    "type": "fill",
+    "prompt": "According to the textbook diagram, the mesopause is at approximately ___ km.",
+    "translation": "依教材圖示，中氣層頂約在多少公里？",
+    "answers": [
+      "85"
+    ],
+    "note": "中氣層頂是中氣層與熱氣層的交界；85 km是教材示意值。",
+    "original": "Mesospause - 85 km",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.9 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題"
+  },
+  {
+    "id": "Q283",
+    "type": "fill",
+    "prompt": "Between 11 km and 20 km in the standard atmosphere, the temperature lapse rate is ___ °C per 1,000 ft.",
+    "translation": "標準大氣11至20公里間的氣溫遞減率是多少°C/1000 ft？",
+    "answers": [
+      "0",
+      "0.00",
+      "zero"
+    ],
+    "note": "兩端溫度均為−56.5°C，溫差為零，因此遞減率為零。",
+    "original": "11 km: −56.5; 20 km: −56.5; Lapse Rate: 0.00",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.13 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題"
+  },
+  {
+    "id": "Q284",
+    "type": "fill",
+    "prompt": "According to the standard atmosphere table, pressure at 20 km is ___ hPa.",
+    "translation": "依標準大氣表，20公里高度的氣壓是多少hPa？",
+    "answers": [
+      "54.7",
+      "54.70"
+    ],
+    "note": "直接查表；即使該層氣溫不變，氣壓仍隨高度降低。",
+    "original": "20 km; −56.5; 54.70",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.13 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題"
+  },
+  {
+    "id": "Q285",
+    "type": "fill",
+    "prompt": "A tropopause break may occur between polar cold air and ___ warm air.",
+    "translation": "對流層頂斷層可能出現在極地冷空氣與哪種暖空氣之間？",
+    "answers": [
+      "subtropical",
+      "sub-tropical",
+      "sub tropical"
+    ],
+    "note": "不同溫度氣團的對流層厚度不同，交界處可能出現對流層頂高度急變。",
+    "original": "polar cold air and sub-tropical warm air",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.14 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題"
+  },
+  {
+    "id": "Q286",
+    "type": "fill",
+    "prompt": "The other tropopause break described in the textbook separates subtropical warm air from ___ warm air.",
+    "translation": "教材所述另一處對流層頂斷層，分隔副熱帶暖空氣與哪種暖空氣？",
+    "answers": [
+      "tropical"
+    ],
+    "note": "副熱帶與熱帶氣團的熱力結構不同，對流層頂高度也可能不同。",
+    "original": "subtropical and tropical warm air",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.14 — Chapter 4. The Earth’s Atmosphere",
+    "kind": "教材自編填空題"
   }
 ]
