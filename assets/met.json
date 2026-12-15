@@ -2034,5 +2034,144 @@
     "original": "If the airport is given QNH 1020hPa, will there shown a high pressure H?(Yes/No)；RCTP high or low pressure? • Can’t decide, lack of reference.",
     "source": "EVA __MET_Midterm.pdf p.1 Q9; EVA 57_MET_Midterm_2.pdf p.1; PPT 1_Ron.pdf p.31",
     "kind": "考古改編填空題"
+  },
+  {
+    "id": "Q267",
+    "type": "fill",
+    "prompt": "Lines connecting points of equal temperature are called ___.",
+    "translation": "連接相同氣溫各點的線稱為什麼？",
+    "answers": [
+      "isotherms"
+    ],
+    "note": "等溫線連接同溫各點，與連接同氣壓的等壓線不同。",
+    "original": "Isotherms - east and west.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材延伸應用題"
+  },
+  {
+    "id": "Q268",
+    "type": "fill",
+    "prompt": "On a global scale, isotherms generally extend in an east–___ direction.",
+    "translation": "全球尺度下，等溫線通常沿東至哪個方向延伸？",
+    "answers": [
+      "west"
+    ],
+    "note": "氣溫主要隨緯度變化，因此等溫線大致沿緯線延伸。",
+    "original": "Isotherms - east and west.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q269",
+    "type": "fill",
+    "prompt": "On average, temperature decreases toward the ___.",
+    "translation": "平均而言，氣溫朝向哪個地理區域降低？",
+    "answers": [
+      "poles",
+      "pole"
+    ],
+    "note": "高緯度太陽高度較低，單位面積接收的太陽能較少。",
+    "original": "Decrease in T poleward.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q270",
+    "type": "fill",
+    "prompt": "The latitudinal migration of global isotherms is primarily associated with changes in the ___.",
+    "translation": "全球等溫線的緯度遷移主要與什麼週期變化有關？",
+    "answers": [
+      "seasons",
+      "season"
+    ],
+    "note": "季節改變太陽直射位置與日照長度，使溫度帶移動。",
+    "original": "Latitudinal shifting of by seasonal migration.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q271",
+    "type": "fill",
+    "prompt": "Global isotherms are generally more regular in the ___ Hemisphere.",
+    "translation": "全球等溫線通常在哪個半球較規則？",
+    "answers": [
+      "Southern",
+      "South"
+    ],
+    "note": "南半球海洋比例較高，海水調節氣溫，使同緯度溫差較小。",
+    "original": "Isotherms in Southern hemisphere are much more regular.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q272",
+    "type": "fill",
+    "prompt": "The seasonal north–south migration of isotherms is greater over continents than over ___.",
+    "translation": "等溫線季節性南北遷移在大陸上比在哪種地表上更大？",
+    "answers": [
+      "oceans",
+      "ocean",
+      "seas"
+    ],
+    "note": "陸地升降溫較快，海洋熱容量大，季節性溫度變化較小。",
+    "original": "North-south migration of greater over the continent than over the oceans.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材自編填充題"
+  },
+  {
+    "id": "Q273",
+    "type": "fill",
+    "prompt": "In Northern Hemisphere summer, global temperature belts generally shift toward the ___.",
+    "translation": "北半球夏季，全球溫度帶通常朝哪個方向移動？",
+    "answers": [
+      "north"
+    ],
+    "note": "北半球夏季太陽直射位置偏北，溫度帶一般隨之北移；此為教材季節遷移概念的延伸。",
+    "original": "Latitudinal shifting of by seasonal migration.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材延伸應用題"
+  },
+  {
+    "id": "Q274",
+    "type": "fill",
+    "prompt": "In Northern Hemisphere winter, global temperature belts generally shift toward the ___.",
+    "translation": "北半球冬季，全球溫度帶通常朝哪個方向移動？",
+    "answers": [
+      "south"
+    ],
+    "note": "北半球冬季太陽直射位置偏南，溫度帶一般南移；此為補充推導。",
+    "original": "Latitudinal shifting of by seasonal migration.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材延伸應用題"
+  },
+  {
+    "id": "Q275",
+    "type": "fill",
+    "prompt": "If the temperature changes by 12°C over a horizontal distance of 300 km, the magnitude of the temperature gradient is ___ °C per 100 km.",
+    "translation": "水平距離300 km內氣溫相差12°C，溫度梯度大小為每100 km多少°C？",
+    "answers": [
+      "4",
+      "4.0"
+    ],
+    "note": "梯度大小＝溫差除以距離，12÷300×100＝4°C/100 km。數值為自編應用。",
+    "original": "Isotherms - east and west.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材延伸應用題"
+  },
+  {
+    "id": "Q276",
+    "type": "fill",
+    "prompt": "On a temperature map with equal contour intervals, closely spaced isotherms indicate a ___ horizontal temperature gradient.",
+    "translation": "等溫線間隔數值相同的氣溫圖上，等溫線密集代表水平溫度梯度如何？",
+    "answers": [
+      "large",
+      "strong",
+      "steep",
+      "high"
+    ],
+    "note": "相同溫差出現在較短距離內，溫差除以距離的數值較大。此為等溫線判讀的補充推導。",
+    "original": "Isotherms - east and west.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.102 — World Distribution of Temperature",
+    "kind": "教材延伸應用題"
   }
 ]
