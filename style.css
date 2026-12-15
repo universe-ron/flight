@@ -146,3 +146,17 @@
 .met-pages button[aria-current]{opacity:1;background:var(--green);color:white}
 .met-practice{scroll-margin-top:90px}
 .met-range{display:block;margin-top:16px;line-height:1.7;color:var(--green)}
+
+#sidebar-toggle { display:none }
+@media (min-width:761px) {
+  .sidebar-collapsed .sidebar { display:none }
+  .sidebar-collapsed .workspace { margin-left:0 }
+  .breadcrumb { display:flex; align-items:center }
+  #sidebar-toggle {
+    display:inline-grid; place-items:center; width:38px; height:38px;
+    margin-right:14px; border:1px solid var(--line); border-radius:8px;
+    color:var(--green); background:white; cursor:pointer;
+  }
+  #sidebar-toggle:hover, #sidebar-toggle:focus-visible { background:#edf3e6 }
+  .sidebar-collapsed .sidebar-arrow { transform:translateX(31px) scaleX(-1) }
+}

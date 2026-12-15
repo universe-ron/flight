@@ -97,9 +97,34 @@ const da40Chrome = [...document.querySelectorAll('[data-da40-en]')].map(element 
 }));
 const defaultPageTitle = document.title;
 let da40EnglishActive = false;
+const sidebarToggle = $('#sidebar-toggle');
+const sidebarPreference = 'flightdeck.sidebar.collapsed';
+function updateSidebarLabel() {
+  if (!sidebarToggle?.getAttribute) return;
+  const expanded = sidebarToggle.getAttribute('aria-expanded') === 'true';
+  const label = da40EnglishActive
+    ? (expanded ? 'Collapse sidebar' : 'Expand sidebar')
+    : (expanded ? '收合側邊欄' : '展開側邊欄');
+  sidebarToggle.setAttribute('aria-label', label);
+  sidebarToggle.title = label;
+}
+if (sidebarToggle?.getAttribute) {
+  const setCollapsed = collapsed => {
+    document.documentElement.classList.toggle('sidebar-collapsed', collapsed);
+    sidebarToggle.setAttribute('aria-expanded', String(!collapsed));
+    updateSidebarLabel();
+  };
+  try { setCollapsed(localStorage.getItem(sidebarPreference) === 'true'); } catch {}
+  sidebarToggle.addEventListener('click', () => {
+    const collapsed = sidebarToggle.getAttribute('aria-expanded') === 'true';
+    setCollapsed(collapsed);
+    try { localStorage.setItem(sidebarPreference, String(collapsed)); } catch {}
+  });
+}
 function setDA40Language(english) {
   if (da40EnglishActive === english) return;
   da40EnglishActive = english;
+  updateSidebarLabel();
   document.documentElement.lang = english ? 'en' : 'zh-Hant';
   document.title = english ? 'DA40 Training | Flightdeck' : defaultPageTitle;
   for (const {element, text, label} of da40Chrome) {
