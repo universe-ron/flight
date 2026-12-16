@@ -2318,5 +2318,144 @@
     "original": "subtropical and tropical warm air",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.14 — Chapter 4. The Earth’s Atmosphere",
     "kind": "教材自編填空題"
+  },
+  {
+    "id": "Q317",
+    "type": "fill",
+    "prompt": "The steam point on the Fahrenheit scale is ___ °F.",
+    "translation": "華氏溫標的蒸汽點是多少°F？",
+    "answers": [
+      "212"
+    ],
+    "note": "標準大氣壓下水的沸點為100°C，100×9/5+32=212°F。",
+    "original": "Boiling point of water (the steam point) - 212.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.39 — Temperature Scales",
+    "kind": "溫標・換角度複習"
+  },
+  {
+    "id": "Q318",
+    "type": "fill",
+    "prompt": "The original name given by Celsius to his temperature scale was ___.",
+    "translation": "Celsius 最初給其溫標的名稱是什麼？",
+    "answers": [
+      "Centigrade"
+    ],
+    "note": "兩固定點間分為100等份，因此稱為Centigrade。",
+    "original": "He named it Centigrade.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.40 — Temperature Scales",
+    "kind": "教材自編"
+  },
+  {
+    "id": "Q319",
+    "type": "fill",
+    "prompt": "The fixed point at 0°C used by Celsius is the ___ point of ice.",
+    "translation": "Celsius 使用的0°C固定點是冰的什麼點？",
+    "answers": [
+      "melting"
+    ],
+    "note": "教材強調冰的熔點；液態水可能過冷而未結冰，因此熔點是較可靠的固定點。",
+    "original": "Ron文字擷取：Melting point of ice；p.40: melting temperature and not the freezing temperature.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.43 — Temperature Scales",
+    "kind": "筆記改編"
+  },
+  {
+    "id": "Q320",
+    "type": "fill",
+    "prompt": "A temperature of 68°F corresponds to ___ °C.",
+    "translation": "68°F相當於多少°C？",
+    "answers": [
+      "20"
+    ],
+    "note": "C=(68−32)×5/9=20°C。",
+    "original": "28°C = _____ °F（教材原練習，反向改編）。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.43 — Temperature Scales",
+    "kind": "計算改編"
+  },
+  {
+    "id": "Q321",
+    "type": "fill",
+    "prompt": "A temperature of 0°C corresponds to ___ K.",
+    "translation": "0°C相當於多少K？",
+    "answers": [
+      "273.15"
+    ],
+    "note": "K=0+273.15。Ron文字擷取的Kelvin數字疑似辨識錯誤，不採用。",
+    "original": "Freezing temperature（教材原練習）。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.43 — Temperature Scales",
+    "kind": "筆記考點・計算"
+  },
+  {
+    "id": "Q322",
+    "type": "fill",
+    "prompt": "Heat transfer by bulk movement of warm, less dense air is called ___.",
+    "translation": "較暖、密度較低的空氣整體移動所造成的熱傳稱為什麼？",
+    "answers": [
+      "convection"
+    ],
+    "note": "暖空氣在適當浮力條件下上升，流體整體運動搬運熱量。",
+    "original": "5.6.3 Convection；Ron文字擷取：hotlight、cold heavy（字距不完整）。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.44 — 5.6 Heat Transfer",
+    "kind": "筆記延伸"
+  },
+  {
+    "id": "Q323",
+    "type": "fill",
+    "prompt": "Unlike conduction and convection, radiation can transfer energy through empty ___.",
+    "translation": "與傳導和對流不同，輻射能穿越空無物質的什麼？",
+    "answers": [
+      "space",
+      "vacuum"
+    ],
+    "note": "電磁波不需要物質介質，因此能穿越真空。",
+    "original": "This transmitted radiation passes through entities such as air, water, or space.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.46 — 5.6.1 Radiation",
+    "kind": "教材自編"
+  },
+  {
+    "id": "Q324",
+    "type": "fill",
+    "prompt": "As an object's absolute temperature doubles, its wavelength of maximum radiation becomes ___ of its original value.",
+    "translation": "物體絕對溫度加倍時，最大輻射波長變成原來的多少？",
+    "answers": [
+      "half",
+      "one half",
+      "1/2",
+      "0.5",
+      "50%"
+    ],
+    "note": "依維恩位移定律，峰值波長與絕對溫度成反比，因此變為一半。",
+    "original": "An object’s wavelength of maximum radiation is inversely related to its temperature.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.46 — 5.6.1 Radiation",
+    "kind": "公式延伸"
+  },
+  {
+    "id": "Q325",
+    "type": "fill",
+    "prompt": "Radiation emitted by the Earth is commonly called ___ radiation.",
+    "translation": "地球放出的輻射通常稱為什麼輻射？",
+    "answers": [
+      "terrestrial",
+      "terrestrial longwave",
+      "longwave terrestrial"
+    ],
+    "note": "地球溫度遠低於太陽，主要以長波紅外線放出能量。",
+    "original": "Ron文字擷取：terrestrial radiation；p.46: infrared spectrum.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.47 — 5.6.1 Radiation",
+    "kind": "筆記改編・重點複習"
+  },
+  {
+    "id": "Q326",
+    "type": "fill",
+    "prompt": "When the Sun is directly overhead, the solar zenith angle is ___ degrees.",
+    "translation": "太陽位於正頭頂時，太陽天頂角是多少度？",
+    "answers": [
+      "0",
+      "zero",
+      "0°"
+    ],
+    "note": "天頂角是太陽方向與當地鉛直向上方向的夾角，正頭頂時兩方向重合。",
+    "original": "Solar zenith angle is the angle measured from the Earth’s surface between the Sun and the zenith (i.e., directly overhead).",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.48 — 5.6.1.2 Solar Zenith Angle",
+    "kind": "定義應用"
   }
 ]
