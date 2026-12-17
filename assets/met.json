@@ -2457,5 +2457,160 @@
     "original": "Solar zenith angle is the angle measured from the Earth’s surface between the Sun and the zenith (i.e., directly overhead).",
     "source": "PPT 1.pdf / PPT 1_Ron.pdf p.48 — 5.6.1.2 Solar Zenith Angle",
     "kind": "定義應用"
+  },
+  {
+    "id": "Q397",
+    "type": "fill",
+    "prompt": "At a normal body temperature of 37°C, the Fahrenheit reading is ___ °F.",
+    "translation": "正常體溫37°C換算成華氏為多少？",
+    "answers": [
+      "98.6",
+      "98.60",
+      "98.6 °F"
+    ],
+    "note": "37×9/5+32=98.6°F。",
+    "original": "筆記擷取：98.6°F。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.43 Temperature Scales",
+    "kind": "筆記改編"
+  },
+  {
+    "id": "Q398",
+    "type": "fill",
+    "prompt": "In the absence of other energy exchanges, an object absorbing radiation ___ heat energy.",
+    "translation": "若無其他能量交換，吸收輻射的物體會如何改變熱能？",
+    "answers": [
+      "gains",
+      "acquires",
+      "receives"
+    ],
+    "note": "吸收輻射使物體獲得能量；放射則使物體失去能量。",
+    "original": "教材：the absorbing object gains heat energy.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.46 5.6.1 Radiation",
+    "kind": "教材改編・補充推導"
+  },
+  {
+    "id": "Q399",
+    "type": "fill",
+    "prompt": "The Sun's peak radiation lies in the ___ spectrum.",
+    "translation": "太陽輻射峰值位於哪個光譜？",
+    "answers": [
+      "visible",
+      "visible light",
+      "visible-light"
+    ],
+    "note": "太陽溫度高，峰值波長較短，位於可見光範圍。",
+    "original": "教材：centered in the visible spectrum.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.46 5.6.1 Radiation",
+    "kind": "教材改編・補充推導"
+  },
+  {
+    "id": "Q400",
+    "type": "fill",
+    "prompt": "If the solar elevation angle is 25°, the solar zenith angle is ___ degrees.",
+    "translation": "太陽仰角25°，天頂角為多少度？",
+    "answers": [
+      "65",
+      "65°",
+      "65 degrees"
+    ],
+    "note": "天頂角與仰角互補：90°−25°=65°。",
+    "original": "教材定義：太陽方向與天頂的夾角；計算為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.48–49 5.6.1.2 Solar Zenith Angle",
+    "kind": "教材改編・補充推導"
+  },
+  {
+    "id": "Q401",
+    "type": "fill",
+    "prompt": "Ignoring atmospheric attenuation, a horizontal surface receives ___% of the direct normal solar irradiance when the solar zenith angle is 60°.",
+    "translation": "忽略大氣衰減，天頂角60°時水平面接收的直射輻照度為垂直光束平面的百分之多少？",
+    "answers": [
+      "50",
+      "50%",
+      "50 percent"
+    ],
+    "note": "水平面投影因子為 cos 60°=0.5，因此為50%。",
+    "original": "教材說明 insolation 隨天頂角改變；餘弦公式為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.48–49 5.6.1.2 Solar Zenith Angle",
+    "kind": "教材改編・補充推導"
+  },
+  {
+    "id": "Q402",
+    "type": "fill",
+    "prompt": "For two identical conducting slabs, doubling the temperature difference across a slab ___ the steady conductive heat transfer rate.",
+    "translation": "兩塊相同導熱板，若溫差加倍，穩態熱傳導速率如何改變？",
+    "answers": [
+      "doubles",
+      "is doubled",
+      "increases twofold"
+    ],
+    "note": "固定厚度、面積及導熱係數時，傅立葉定律給出熱傳率與溫差成正比。",
+    "original": "教材：larger temperature differences；倍數為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.50 5.6.2 Conduction",
+    "kind": "教材改編・補充推導"
+  },
+  {
+    "id": "Q403",
+    "type": "fill",
+    "prompt": "The SI unit of mass-specific heat capacity is ___.",
+    "translation": "質量比熱容的SI單位為何？",
+    "answers": [
+      "J/(kg·K)",
+      "J/kg/K",
+      "J/(kg K)",
+      "J kg^-1 K^-1",
+      "J/kg·K",
+      "joules per kilogram per kelvin"
+    ],
+    "note": "比熱容 c=Q/(mΔT)，因此單位為 J/(kg·K)。",
+    "original": "教材：加熱單位量物質所需能量；SI單位為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.51 Figure 5-6 Specific Heat Capacity",
+    "kind": "教材改編・補充推導"
+  },
+  {
+    "id": "Q404",
+    "type": "fill",
+    "prompt": "A 2 kg sample with a specific heat capacity of 500 J/(kg·K) absorbs 3000 J of heat without a phase change. Its temperature rises by ___ K.",
+    "translation": "2 kg物質比熱500 J/(kg·K)，吸熱3000 J且無相變，升溫多少K？",
+    "answers": [
+      "3",
+      "3 K",
+      "3.0"
+    ],
+    "note": "ΔT=Q/(mc)=3000 J/(2 kg×500 J/(kg·K))=3 K。",
+    "original": "教材比熱定義；數值為補充推導。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.51 Figure 5-6 Specific Heat Capacity",
+    "kind": "教材改編・補充推導"
+  },
+  {
+    "id": "Q405",
+    "type": "fill",
+    "prompt": "Compared with St. Louis, maritime San Francisco generally exhibits a ___ annual temperature range.",
+    "translation": "相較聖路易，海洋型氣候的舊金山年溫差通常較大或較小？",
+    "answers": [
+      "smaller",
+      "lower",
+      "narrower",
+      "less"
+    ],
+    "note": "水的比熱較大，海洋熱慣性使沿海氣溫季節變化較小。",
+    "original": "EVA 57_MET_Midterm_2.pdf p.1：continental annual temperature range greater than maritime；換角度。",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.52 Figure 5-7 Maritime and Continental",
+    "kind": "EVA 57 考古改編・換角度"
+  },
+  {
+    "id": "Q406",
+    "type": "fill",
+    "prompt": "Convection can transport heat through a gas because the gas can undergo bulk ___.",
+    "translation": "對流可以在氣體中傳熱，因為氣體能進行何種整體行為？",
+    "answers": [
+      "motion",
+      "movement",
+      "flow",
+      "circulation"
+    ],
+    "note": "氣體能整體流動並攜帶熱能；空氣導熱差，因此對流對大氣熱傳重要。",
+    "original": "教材：they can move freely and it is possible to set up currents within them.",
+    "source": "PPT 1.pdf / PPT 1_Ron.pdf p.53 5.6.3 Convection",
+    "kind": "教材改編・補充推導"
   }
 ]
