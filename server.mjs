@@ -1,7 +1,7 @@
 import http from 'node:http';
 import {readFile,readdir} from 'node:fs/promises';
 const names=await readdir(new URL('.',import.meta.url));
-const files={'/':'index.html','/index.html':'index.html','/flashcards.enc.json':'flashcards.enc.json'};
+const files={'/':'index.html','/index.html':'index.html','/flashcards.json':'flashcards.json'};
 files['/assets/met.json']='assets/met.json';
 for(const n of names)if((n.endsWith('.js')&&!n.endsWith('.test.js'))||n.endsWith('.css'))files['/'+n]=n;
 for(const n of await readdir(new URL('./assets/',import.meta.url)))if(/^atis-[a-z-]+\.mp3$/.test(n)||/^da40-[a-z-]+\.js$/.test(n))files['/assets/'+n]='assets/'+n;

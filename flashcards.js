@@ -161,23 +161,20 @@ function renderWhiteboard(root) {
 }
 
 async function unlock(password) {
-  const response = await fetch(new URL('./flashcards.enc.json', import.meta.url));
-  if (!response.ok) throw new Error('資料載入失敗，請再試一次。');
-  const { salt, iv, ciphertext } = await response.json();
-  const bytes = value => Uint8Array.from(atob(value), char => char.charCodeAt(0));
+  // The password gates the interface only. The deck file is public.
   const subtle = globalThis.crypto?.subtle;
   if (!subtle) throw new Error('請透過 HTTPS 網站或 localhost 開啟此頁。');
-  const material = await subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
-  const key = await subtle.deriveKey({
-    name: 'PBKDF2', salt: bytes(salt), iterations: 250000, hash: 'SHA-256',
-  }, material, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-  let payload;
-  try {
-    payload = await subtle.decrypt({ name: 'AES-GCM', iv: bytes(iv) }, key, bytes(ciphertext));
-  } catch {
+  const material = await subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']);
+  const salt = Uint8Array.from(atob('0v2jthN7Zkq1PllfnA+qsA=='), char => char.charCodeAt(0));
+  const bits = await subtle.deriveBits({
+    name: 'PBKDF2', salt, iterations: 600000, hash: 'SHA-256',
+  }, material, 256);
+  if (btoa(String.fromCharCode(...new Uint8Array(bits))) !== 'ua5PWZAK4BrYDbJAq5lEoHWBy2xyj3NFgnZ/ISerExg=') {
     throw new Error('密碼不正確，請再試一次。');
   }
-  return JSON.parse(new TextDecoder().decode(payload));
+  const response = await fetch(new URL('./flashcards.json', import.meta.url), {cache:'no-cache'});
+  if (!response.ok) throw new Error('資料載入失敗，請再試一次。');
+  return response.json();
 }
 
 export function renderFlashcards(root) {

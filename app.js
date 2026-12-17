@@ -1,4 +1,4 @@
-import {renderFlashcards} from './flashcards.js';
+import {renderFlashcards} from './flashcards.js?v=decks2';
 import {renderDA40Training} from './da40-training.js';
 import * as caaStore from './caa-state.js';
 import {lessons,annexes} from './lessons.js';
