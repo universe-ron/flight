@@ -117,7 +117,7 @@ function showPof(panel,allBank,quizDecks) {
       const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
       const k=key(q), t=type(q);
       row.append(el('p',('第 '+(q.number||i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題',drawing:'繪圖題'}[t]||t)+(q.kind?'｜'+q.kind:''),'muted'),el('h3',q.prompt));
-      if(q.translation)row.append(el('p',q.translation)); if(q.completion)row.append(el('p','補全說明：'+q.completion,'muted')); if(q.quiz_source)row.append(el('p','題本：'+q.quiz_source,'muted'));
+      if(q.translation)row.append(el('p',q.translation)); if(q.completion)row.append(el('p','補全說明：'+q.completion,'muted')); if(q.source)row.append(el('p','出處｜上課講義：'+q.source,'muted'));
       const feedback=el('p'); feedback.setAttribute('role','status'); if(results.has(k)){feedback.className=results.get(k)?'met-ok':'met-error';feedback.textContent=results.get(k)?'上次作答：正確':'上次作答：需複習';}
       const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
       answer.append(el('strong','Answer｜英文答案'),el('p',q.answers?.[0]||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
