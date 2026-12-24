@@ -503,8 +503,8 @@ async function renderMet() {
         return;
       }
       const [response, quizResponse] = await Promise.all([
-        fetch('./assets/met.json',{cache:'no-store'}),
-        fetch('./assets/met-quizzes.json',{cache:'no-store'})
+        fetch('./assets/met.json?v='+Date.now(),{cache:'no-store'}),
+        fetch('./assets/met-quizzes.json?v='+Date.now(),{cache:'no-store'})
       ]);
       if (!response.ok || !quizResponse.ok) throw Error();
       const [bank,quizDecks] = await Promise.all([response.json(),quizResponse.json()]);
