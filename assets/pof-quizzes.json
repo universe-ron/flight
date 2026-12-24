@@ -1,0 +1,1355 @@
+[
+  {
+    "name": "pof_trim_blank(1).pdf",
+    "questions": [
+      {
+        "id": "POF-TRIM-01",
+        "number": 1,
+        "chapter": "1",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Briefly describe the definition for TAS and IAS. Briefly compare TAS and IAS when aircraft flies higher than mean sea level.",
+        "translation": "簡述 TAS 與 IAS 的定義，並比較高於平均海平面時的兩者。",
+        "answers": [
+          "TAS: actual speed relative to the air. IAS: airspeed displayed by the indicator. In standard conditions at altitude, TAS is generally higher than IAS."
+        ],
+        "type": "short",
+        "note": "同一動壓下，密度降低時真空速較高；比較需假設標準大氣、忽略儀表與壓縮性誤差。",
+        "original": "It is the actual flight speed of an airplane relative to the air.",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.44–48",
+        "quiz_source": "pof_trim_blank(1).pdf · Q1"
+      },
+      {
+        "id": "POF-TRIM-02",
+        "number": 2,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Which drag component is dominant for an airfoil at low angle of attack?",
+        "translation": "翼型在低攻角時，哪一種阻力占主導？",
+        "answers": [
+          "Skin friction drag",
+          "skin friction",
+          "friction drag"
+        ],
+        "type": "fill",
+        "note": "低攻角時流動多附著，表面黏滯剪力是主要翼型阻力；不是在比較整架飛機的低速 induced drag。",
+        "original": "Skin friction drag",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.13–21",
+        "quiz_source": "pof_trim_blank(1).pdf · Q2"
+      },
+      {
+        "id": "POF-TRIM-03",
+        "number": 3,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Which drag component is dominant for an airfoil at complete stall?",
+        "translation": "翼型完全失速時哪種阻力占主導？",
+        "answers": [
+          "Form drag",
+          "pressure drag",
+          "form drag (pressure drag)"
+        ],
+        "type": "fill",
+        "note": "大範圍流動分離造成前後壓差。",
+        "original": "Form drag (Pressure drag)",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.4, 9–14",
+        "quiz_source": "pof_trim_blank(1).pdf · Q3"
+      },
+      {
+        "id": "POF-TRIM-04",
+        "number": 4,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Compare the parasite drag for aircraft flying at speed of 70 knots and 105 knots",
+        "translation": "比較以 70 與 105 kt 飛行時的寄生阻力。",
+        "answers": [
+          "4:9",
+          "4 : 9",
+          "1:2.25"
+        ],
+        "type": "fill",
+        "note": "假設密度、構型及寄生阻力係數不變，Dₚ ∝ V²；70²:105² = 4:9。",
+        "original": "Parasite drag — relationship between parasite drag and speed",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.30",
+        "quiz_source": "pof_trim_blank(1).pdf · Q4"
+      },
+      {
+        "id": "POF-TRIM-05",
+        "number": 5,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Compare the induced drag for aircraft flying at speed of 70 knots and 105 knots",
+        "translation": "比較以 70 與 105 kt 飛行時的誘導阻力。",
+        "answers": [
+          "9:4",
+          "9 : 4",
+          "2.25:1",
+          "2.25"
+        ],
+        "type": "fill",
+        "note": "同重量穩定平飛、密度及構型不變，Dᵢ ∝ 1/V²；105²:70² = 9:4。",
+        "original": "Induced drag — induced drag and airspeed",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.43",
+        "quiz_source": "pof_trim_blank(1).pdf · Q5"
+      },
+      {
+        "id": "POF-TRIM-06",
+        "number": 6,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Briefly explain why winglets are installed at wing tips of aircraft",
+        "translation": "簡述為何翼尖安裝 winglets。",
+        "answers": [
+          "Winglets reduce wingtip vortex effects and induced drag by improving span efficiency."
+        ],
+        "type": "short",
+        "note": "翼尖高壓氣流向低壓區流動形成渦流，winglet 減少渦流引起的誘導阻力。",
+        "original": "Induced drag result from wing tip vortex.",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–34, 40, 44",
+        "quiz_source": "pof_trim_blank(1).pdf · Q6"
+      },
+      {
+        "id": "POF-TRIM-07",
+        "number": 7,
+        "chapter": "6",
+        "kind": "補全題",
+        "prompt": "The lift equation is [formula blank]. Explain how icing on the wings can affect the stall speed. Why?",
+        "translation": "寫出升力公式，解釋翼面結冰如何影響失速速度及原因。",
+        "answers": [
+          "L = ½ρV²SCₗ. Icing reduces Cₗmax and increases stall speed."
+        ],
+        "type": "short",
+        "note": "冰破壞翼面氣流，使最大升力係數下降。在重量及密度等條件不變時，Vs = √(2W/ρSCₗmax)。",
+        "original": "Icing will increase stalling speed due to worsen aerodynamic efficiency.",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.31, 34",
+        "quiz_source": "pof_trim_blank(1).pdf · Q7",
+        "completion": "原檔公式符號缺失，依講義補全。"
+      },
+      {
+        "id": "POF-TRIM-08",
+        "number": 8,
+        "chapter": "3",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Explain why “flap down, nose down” is required for any aircraft. Explain why “flap up, nose up” is required for any aircraft.",
+        "translation": "說明伸出及收回襟翼時的俯仰修正原因。",
+        "answers": [
+          "At constant speed and lift, flap extension requires lower AOA; retraction requires higher AOA."
+        ],
+        "type": "short",
+        "note": "此題原文 any aircraft 過度概括。保持速度及高度時，襟翼改變升力係數，需修正 AOA；實際瞬間 pitching moment 隨機型而異。",
+        "original": "The retraction of flaps requires an increase in angle of attack.",
+        "source": "EVA MPL POF - 3 High lift devices(1).pdf · PDF p.24–30",
+        "quiz_source": "pof_trim_blank(1).pdf · Q8"
+      },
+      {
+        "id": "POF-TRIM-09",
+        "number": 9,
+        "chapter": "1",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Write down the continuity equation and Bernoulli’s equation",
+        "translation": "寫出連續方程式與伯努力方程式。",
+        "answers": [
+          "ρ₁A₁V₁ = ρ₂A₂V₂ = constant; Pₜ = Pₛ + ½ρV² = constant."
+        ],
+        "type": "short",
+        "note": "連續方程描述質量流率守恆；穩定、不可壓縮、忽略高度差與損失的流線上，總壓守恆。",
+        "original": "V₁A₁ = V₂A₂ = constant; Pₜ = Pₛ + q",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.30–32, 36",
+        "quiz_source": "pof_trim_blank(1).pdf · Q9"
+      },
+      {
+        "id": "POF-TRIM-10",
+        "number": 10,
+        "chapter": "1",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Aircraft cruises at 150 KIAS at 6,000ft AGL, then its TAS is higher/ lower than 150 kts",
+        "translation": "飛機在 6,000 ft AGL 以 150 KIAS 巡航，TAS 較高或較低？",
+        "answers": [
+          "Higher"
+        ],
+        "type": "choice",
+        "options": [
+          "Higher",
+          "Lower"
+        ],
+        "note": "以標準大氣且忽略空速量測誤差為前提；AGL 不是壓力高度，單憑題目不能求精確 TAS。",
+        "original": "True airspeed (TAS)",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.47–48",
+        "quiz_source": "pof_trim_blank(1).pdf · Q10",
+        "completion": "原題 AGL 無法確定壓力高度；此題以 ISA 及理想空速量測假設作答。"
+      },
+      {
+        "id": "POF-TRIM-11",
+        "number": 11,
+        "chapter": "2",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Lift is a component of total pressure, which is perpendicular/ parallel to the relative wind",
+        "translation": "升力是氣動合力中與相對風垂直或平行的分量？",
+        "answers": [
+          "Perpendicular"
+        ],
+        "type": "choice",
+        "options": [
+          "Perpendicular",
+          "Parallel"
+        ],
+        "note": "Lift 垂直 relative wind，drag 平行 relative wind。原題 total pressure 用詞不精確，指 aerodynamic force。",
+        "original": "Lift: The force component perpendicular (normal) to the relative wind.",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.36–38",
+        "quiz_source": "pof_trim_blank(1).pdf · Q11"
+      },
+      {
+        "id": "POF-TRIM-12",
+        "number": 12,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Compare aircraft cruising at speed of 80 knots and 160 knots. The ratio of the induced drag is ___. The ratio of the parasite drag is ___.",
+        "translation": "比較 80 與 160 kt 時的誘導及寄生阻力，各求前者比後者。",
+        "answers": [
+          "4:1; 1:4",
+          "4 : 1; 1 : 4"
+        ],
+        "type": "fill",
+        "note": "Dᵢ ∝ 1/V²，(160/80)²=4；Dₚ ∝ V²，(80/160)²=1/4。假設穩定平飛、同重量及密度。",
+        "original": "Induced drag and airspeed; parasite drag and speed",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.30, 43",
+        "quiz_source": "pof_trim_blank(1).pdf · Q12",
+        "multi": true
+      },
+      {
+        "id": "POF-TRIM-13",
+        "number": 13,
+        "chapter": "2",
+        "kind": "補全題",
+        "prompt": "Stall is defined to occur at an angle of attack with Cₗ higher than/ equal to/ lower than Cₗmax.",
+        "translation": "失速臨界攻角所對應之升力係數與最大升力係數的關係？",
+        "answers": [
+          "Equal to"
+        ],
+        "type": "choice",
+        "options": [
+          "Higher than",
+          "Equal to",
+          "Lower than"
+        ],
+        "note": "臨界失速攻角對應 Cₗmax；攻角繼續增加後 Cₗ 下降。",
+        "original": "Lift coefficient",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.43–45",
+        "quiz_source": "pof_trim_blank(1).pdf · Q13",
+        "completion": "原檔 Cₗmax 下標缺失，依講義補全。"
+      },
+      {
+        "id": "POF-TRIM-14",
+        "number": 14,
+        "chapter": "6",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "The stall speed of aircraft with flaps up is 80 KIAS, then stall speed with flaps full down will be higher than/ equal to/ lower than 80 KIAS.",
+        "translation": "收襟翼失速速度 80 KIAS，全伸襟翼時會較高、相等或較低？",
+        "answers": [
+          "Lower than"
+        ],
+        "type": "choice",
+        "options": [
+          "Higher than",
+          "Equal to",
+          "Lower than"
+        ],
+        "note": "Flap-down 提高 Cₗmax，因此相同重量與條件下 Vs 下降。",
+        "original": "Flap-down will decrease stall speed.",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.33",
+        "quiz_source": "pof_trim_blank(1).pdf · Q14"
+      },
+      {
+        "id": "POF-TRIM-15",
+        "number": 15,
+        "chapter": "6",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Procedures for stall recovery are?",
+        "translation": "失速改出的基本原則為何？",
+        "answers": [
+          "Reduce angle of attack first, regain positive control, then recover according to the approved aircraft procedure."
+        ],
+        "type": "short",
+        "note": "此為地面理論考點，解除失速須先降低 AOA；實際操作依適用 AFM/POH 及教官指示。",
+        "original": "Regain positive control of the aircraft is the primary consideration after a stall occurs.",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.9–10",
+        "quiz_source": "pof_trim_blank(1).pdf · Q15"
+      },
+      {
+        "id": "POF-TRIM-16",
+        "number": 16,
+        "chapter": "6",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Procedures for spin recovery are?",
+        "translation": "螺旋失速改出的講義重點為何？",
+        "answers": [
+          "Apply opposite rudder as required, release back pressure, and recover from the dive per the approved aircraft procedure."
+        ],
+        "type": "short",
+        "note": "講義概述旋轉停止與解除失速、俯衝改出；各機型有不同程序與限制，不可作為實飛 checklist。",
+        "original": "Apply opposite rudder; Release the back pressure; Ease the airplane from diving",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.16–19",
+        "quiz_source": "pof_trim_blank(1).pdf · Q16"
+      },
+      {
+        "id": "POF-TRIM-17",
+        "number": 17,
+        "chapter": "3",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Discuss how balloon effect can be avoided when extending the trailing edge flaps down",
+        "translation": "討論伸出後緣襟翼時，如何避免 balloon effect。",
+        "answers": [
+          "Reduce angle of attack appropriately to maintain the intended flight path."
+        ],
+        "type": "short",
+        "note": "伸襟翼在同攻角下增加升力；保持預期航跡需相應調整攻角，依機型與操作程序修正。",
+        "original": "The extension of flaps require an decrease in angle of attack.",
+        "source": "EVA MPL POF - 3 High lift devices(1).pdf · PDF p.28–30",
+        "quiz_source": "pof_trim_blank(1).pdf · Q17"
+      },
+      {
+        "id": "POF-TRIM-18",
+        "number": 18,
+        "chapter": "2b",
+        "kind": "補全題",
+        "prompt": "Ground effect can cause the aircraft to have less/ the same/ larger lift and less/ the same/ larger drag",
+        "translation": "相同速度及攻角時，地面效應使升力與阻力如何變化？",
+        "answers": [
+          "Larger lift; less induced drag"
+        ],
+        "type": "short",
+        "note": "同攻角下 downwash 減小，有效 AOA 增加，升力係數提高；誘導阻力減少。若穩定平飛，升力仍須等於重量。",
+        "original": "Increased lift in ground effect; total drag curve in ground effect",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.48–54",
+        "quiz_source": "pof_trim_blank(1).pdf · Q18",
+        "completion": "補充條件：比較相同速度／攻角的地面效應；等高平飛的升力仍等於重量。"
+      },
+      {
+        "id": "POF-TRIM-19",
+        "number": 19,
+        "chapter": "5",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Briefly discuss how we can arrange an aircraft to have a positive longitudinal stability",
+        "translation": "簡述如何使飛機具有正縱向穩定性。",
+        "answers": [
+          "Keep CG within the approved range, ahead of the neutral point, with a stabilizing horizontal tail."
+        ],
+        "type": "short",
+        "note": "傳統配置講義以 CG 位於升力作用線之前、尾翼下壓力平衡力矩解釋；更一般的判斷為 CG 在 neutral point 之前且 dCm/dα < 0。",
+        "original": "The longitudinal stability is primarily determined by the location of the center of gravity in relation to the center of lift (pressure) of aircraft.",
+        "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.13–23",
+        "quiz_source": "pof_trim_blank(1).pdf · Q19"
+      },
+      {
+        "id": "POF-TRIM-20",
+        "number": 20,
+        "chapter": "5",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Discuss how aircraft can have positive lateral stability, regarding keel effect",
+        "translation": "以 keel effect 解釋正橫向穩定性。",
+        "answers": [
+          "Place more side area above the CG so sideslip produces a restoring rolling moment."
+        ],
+        "type": "short",
+        "note": "側滑時側面氣動力在 CG 上方形成力臂，使飛機朝恢復平衡方向滾轉。",
+        "original": "Laterally stable aircraft are constructed with greater portion of the area above the CG.",
+        "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.36–37",
+        "quiz_source": "pof_trim_blank(1).pdf · Q20"
+      },
+      {
+        "id": "POF-TRIM-21",
+        "number": 21,
+        "chapter": "7",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Aircraft in a level flight is with load factor 1 and stalling speed 60 KIAS. In a level turn, the load factor is less than/ equal to / larger than 1 and stalling speed is less than/ equal to / larger than 60 KIAS",
+        "translation": "平飛荷重因數為 1、失速速度 60 KIAS；協調平飛轉彎時兩者如何變化？",
+        "answers": [
+          "Larger than 1; larger than 60 KIAS"
+        ],
+        "type": "short",
+        "note": "非零坡度時 n=1/cosφ；Vs,turn=60√n，所以失速速度提高。",
+        "original": "The stalling speed is increased with bank angle (i.e., load factor) for any flap setting",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.10–13",
+        "quiz_source": "pof_trim_blank(1).pdf · Q21"
+      },
+      {
+        "id": "POF-TRIM-22",
+        "number": 22,
+        "chapter": "7",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "How rudder pedal is being applied to cause a right Level turn with slipping to occur? To make the turn coordinated, we can step more on the right/ left rudder pedal.",
+        "translation": "右側 slip 平飛轉彎時方向舵如何不協調？應使用哪側腳舵修正？",
+        "answers": [
+          "Insufficient right rudder for the bank; right rudder."
+        ],
+        "type": "short",
+        "note": "右轉滑入內側表示轉彎率相對坡度不足，球向右；理論修正為 kick the ball。",
+        "original": "Kick the ball to coordinate the turn by use of either rudder pedal.",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.17–19",
+        "quiz_source": "pof_trim_blank(1).pdf · Q22"
+      },
+      {
+        "id": "POF-TRIM-23",
+        "number": 23,
+        "chapter": "1",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "In a venture tube, the continuity equation states that the mass flow rate of air flow will decrease/ increase/ to be unchanged when cross-section area is getting larger",
+        "translation": "文氏管截面增加，質量流率如何變化？",
+        "answers": [
+          "Unchanged"
+        ],
+        "type": "choice",
+        "options": [
+          "Decrease",
+          "Increase",
+          "Unchanged"
+        ],
+        "note": "穩態流動質量守恆，面積增加時速度相應降低（密度不變）。",
+        "original": "It states that the mass flow is conservative (conservation of mass) in a tube or between specified streamlines.",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.30–31",
+        "quiz_source": "pof_trim_blank(1).pdf · Q23"
+      },
+      {
+        "id": "POF-TRIM-24",
+        "number": 24,
+        "chapter": "1",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "In design of airspeed indicator, dynamic pressure q is obtained by measuring the ________ at pitot head and ________ at static port",
+        "translation": "空速表如何由 pitot head 和 static port 量得動壓？",
+        "answers": [
+          "Total pressure; static pressure",
+          "pt; ps",
+          "stagnation pressure; static pressure",
+          "total pressure; static"
+        ],
+        "type": "fill",
+        "note": "q=Pₜ−Pₛ。pitot head 量總壓，static port 量靜壓。",
+        "original": "Pₜ = Pₛ + q",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.39–40",
+        "quiz_source": "pof_trim_blank(1).pdf · Q24",
+        "multi": true
+      },
+      {
+        "id": "POF-TRIM-25",
+        "number": 25,
+        "chapter": "1",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "In a venturi tube, according to Bernoulli’s equation, when local velocity decreases, the local static pressure Ps will ___, and the local dynamic pressure q will ___. The total pressure will ___.",
+        "translation": "文氏管局部流速降低時，靜壓、動壓及總壓分別如何變化？",
+        "answers": [
+          "Increase; decrease; remain constant",
+          "increase; decrease; unchanged",
+          "increase; decrease; constant"
+        ],
+        "type": "fill",
+        "note": "同一流線、忽略損失與高度差時 q 下降，Pₛ 上升，Pₜ 不變。",
+        "original": "When the velocity increases in the flow, there shows a decrease in static pressure, and vice versa.",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.36–37",
+        "quiz_source": "pof_trim_blank(1).pdf · Q25",
+        "multi": true
+      },
+      {
+        "id": "POF-TRIM-26",
+        "number": 26,
+        "chapter": "2",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Write down the lift equation and drag equation.",
+        "translation": "寫出升力與阻力方程式。",
+        "answers": [
+          "L = ½ρV²SCₗ; D = ½ρV²SCᴅ"
+        ],
+        "type": "short",
+        "note": "q=½ρV²，S 為翼面積，Cₗ、Cᴅ 為無因次係數。SI 單位：ρ kg/m³、V m/s、S m²、L/D N。",
+        "original": "Lift equation: L = q·s·Cₗ(α); Drag equation: D = q·s·Cᴅ(α)",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.41",
+        "quiz_source": "pof_trim_blank(1).pdf · Q26"
+      },
+      {
+        "id": "POF-TRIM-27",
+        "number": 27,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Compare the parasite drag for aircraft flying at speed of 60 knots and 90 knots",
+        "translation": "比較 60 與 90 kt 飛行時的寄生阻力。",
+        "answers": [
+          "4:9",
+          "4 : 9",
+          "1:2.25"
+        ],
+        "type": "fill",
+        "note": "同構型及密度下 60²:90²=4:9。",
+        "original": "Parasite drag",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.30",
+        "quiz_source": "pof_trim_blank(1).pdf · Q27"
+      },
+      {
+        "id": "POF-TRIM-28",
+        "number": 28,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Explain why ground effect can cause a landing aircraft to float over the runway.",
+        "translation": "解釋為何地面效應可使降落中的飛機在跑道上方漂浮。",
+        "answers": [
+          "Ground effect reduces induced drag and increases lift at a given AOA, allowing the aircraft to float longer."
+        ],
+        "type": "short",
+        "note": "接近地面，翼尖渦流及 downwash 減弱，誘導阻力下降；相同攻角與速度升力可提高，能量消散較慢。",
+        "original": "Ground effect and take-off and landing characteristics",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.48–55",
+        "quiz_source": "pof_trim_blank(1).pdf · Q28"
+      },
+      {
+        "id": "POF-TRIM-29",
+        "number": 29,
+        "chapter": "7",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Explain what happen in pilot’s operation to cause a left level with skidding to occur.",
+        "translation": "何種操作不協調會使左側平飛轉彎發生 skid？",
+        "answers": [
+          "Too much left rudder for the bank angle, or too little bank for the rate of turn."
+        ],
+        "type": "short",
+        "note": "左轉時轉彎率相對坡度過大，球移至外側（右）。",
+        "original": "In a skidding turn, the rate of turn is too high for the bank.",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.17–19",
+        "quiz_source": "pof_trim_blank(1).pdf · Q29"
+      },
+      {
+        "id": "POF-TRIM-30",
+        "number": 30,
+        "chapter": "7",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "What are the names of four possible reasons which cause left turning tendency for propeller driven aircraft",
+        "translation": "列出螺旋槳飛機左轉傾向的四個原因。",
+        "answers": [
+          "Torque reaction; gyroscopic precession; asymmetric thrust (P-factor); spiraling slipstream."
+        ],
+        "type": "short",
+        "note": "螺旋槳反扭矩、陀螺進動、非對稱推力、螺旋滑流；方向依旋轉方向與飛行狀態。",
+        "original": "A left turning tendency can occur in propeller driven airplanes in high-power, low-airspeed flight conditions due to four effects.",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.27–47",
+        "quiz_source": "pof_trim_blank(1).pdf · Q30"
+      },
+      {
+        "id": "POF-TRIM-31",
+        "number": 31,
+        "chapter": "2",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to show the angle of attack and pitch angle for a climbing aircraft",
+        "translation": "繪圖標示爬升飛機的攻角及俯仰角。",
+        "answers": [
+          "AOA: angle between chord line and relative wind; pitch angle: angle between longitudinal axis and horizon."
+        ],
+        "type": "drawing",
+        "note": "攻角看相對風與弦線；俯仰角看機身縱軸與地平線。爬升航跡角不是攻角。",
+        "original": "The pitch attitude angle",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.31–35",
+        "quiz_source": "pof_trim_blank(1).pdf · Q31",
+        "diagram": {
+          "label": "Climbing aircraft — angle definitions",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M30%20155L490%20155%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Ctext%20x%3D%22390%22%20y%3D%22174%22%20fill%3D%22%23163b55%22%3EHorizon%3C%2Ftext%3E%3Cpath%20d%3D%22M148.94053707673731%20193.15418702479076L332.96697394268176%2078.16170668618528%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22327.96697394268176%22%20y%3D%2270.16170668618528%22%20fill%3D%22%23198467%22%3EChord%20line%3C%2Ftext%3E%3Cpath%20d%3D%22M210%20155L388.20130483767355%2064.20190005209065%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22378.20130483767355%22%20y%3D%2280.20190005209065%22%20fill%3D%22%23a46720%22%3ELongitudinal%20axis%3C%2Ftext%3E%3Cpath%20d%3D%22M210%20155L382.1348560733464%20102.37309314990739%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22376.1348560733464%22%20y%3D%22134.3730931499074%22%20fill%3D%22%23245fa5%22%3EFlight%20path%3C%2Ftext%3E%3Cpath%20d%3D%22M363.0087609540857%20108.22052724436212L261.6404568220039%20139.21192794497222%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2240%22%20y%3D%22251%22%20fill%3D%22%23163b55%22%3ERelative%20wind%20is%20opposite%20flight%20path.%3C%2Ftext%3E%3Cpath%20d%3D%22M273.60360721173197%20115.25605518250964%20A75%2075%200%200%201%20281.72285669722766%20133.07212214579474%22%20fill%3D%22none%22%20stroke%3D%22%23c65229%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22265%22%20y%3D%22112%22%20fill%3D%22%23c65229%22%3E%CE%B1%20(AOA)%3C%2Ftext%3E%3Cpath%20d%3D%22M312.4657502816623%20102.79109252995212%20A115%20115%200%200%201%20325%20155%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22326%22%20y%3D%22142%22%20fill%3D%22%23a46720%22%3E%CE%B8%3C%2Ftext%3E%3Cpath%20d%3D%22M148.94053707673731%20193.15418702479076%20Q210%20125%20332.96697394268176%2078.16170668618528%20Q210%20168%20148.94053707673731%20193.15418702479076%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%2235%22%20y%3D%2234%22%20fill%3D%22%23163b55%22%3E%CE%B8%20%3D%20pitch%20attitude%3B%20%CE%B1%20%3D%20angle%20of%20attack%3C%2Ftext%3E%3Ctext%20x%3D%2235%22%20y%3D%2255%22%20fill%3D%22%23163b55%22%3EIllustrative%20angles%2C%20not%20to%20scale.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-32",
+        "number": 32,
+        "chapter": "2",
+        "kind": "補全題",
+        "prompt": "Draw to show the angle of attack and pitch angle for a descending aircraft",
+        "translation": "繪圖標示下降飛機的攻角及俯仰角。",
+        "answers": [
+          "AOA is between chord line and relative wind; pitch attitude is between longitudinal axis and horizon."
+        ],
+        "type": "drawing",
+        "note": "下降時航跡向下，攻角仍可為正。依 pof_trim_answer(1).pdf p.5 手寫更正，原題 climbing 改 descending。",
+        "original": "The angle of attack (AoA, α)",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.31–35",
+        "quiz_source": "pof_trim_blank(1).pdf · Q32",
+        "diagram": {
+          "label": "Descending aircraft — angle definitions",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M30%20155L490%20155%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Ctext%20x%3D%22390%22%20y%3D%22174%22%20fill%3D%22%23163b55%22%3EHorizon%3C%2Ftext%3E%3Cpath%20d%3D%22M138.53667708182482%20146.2254072748294L353.91919198799167%20172.67105479374638%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22348.91919198799167%22%20y%3D%22164.67105479374638%22%20fill%3D%22%23198467%22%3EChord%20line%3C%2Ftext%3E%3Cpath%20d%3D%22M210%20155L405.62952014676114%20196.58233816355187%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22395.62952014676114%22%20y%3D%22212.58233816355187%22%20fill%3D%22%23a46720%22%3ELongitudinal%20axis%3C%2Ftext%3E%3Cpath%20d%3D%22M210%20155L376.89309382202174%20222.42918681486418%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22370.89309382202174%22%20y%3D%22254.42918681486418%22%20fill%3D%22%23245fa5%22%3EFlight%20path%3C%2Ftext%3E%3Cpath%20d%3D%22M358.349416730686%20214.9370549465459L260.0679281466065%20175.22875604445926%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2240%22%20y%3D%22251%22%20fill%3D%22%23163b55%22%3ERelative%20wind%20is%20opposite%20flight%20path.%3C%2Ftext%3E%3Cpath%20d%3D%22M284.4409613730991%20164.14020075538605%20A75%2075%200%200%201%20279.5387890925091%20183.0954945061934%22%20fill%3D%22none%22%20stroke%3D%22%23c65229%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22265%22%20y%3D%22199%22%20fill%3D%22%23c65229%22%3E%CE%B1%20(AOA)%3C%2Ftext%3E%3Cpath%20d%3D%22M322.48697408438767%20178.90984444404233%20A115%20115%200%200%200%20325%20155%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22326%22%20y%3D%22181%22%20fill%3D%22%23a46720%22%3E%CE%B8%3C%2Ftext%3E%3Cpath%20d%3D%22M138.53667708182482%20146.2254072748294%20Q210%20125%20353.91919198799167%20172.67105479374638%20Q210%20168%20138.53667708182482%20146.2254072748294%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%2235%22%20y%3D%2234%22%20fill%3D%22%23163b55%22%3E%CE%B8%20%3D%20pitch%20attitude%3B%20%CE%B1%20%3D%20angle%20of%20attack%3C%2Ftext%3E%3Ctext%20x%3D%2235%22%20y%3D%2255%22%20fill%3D%22%23163b55%22%3EIllustrative%20angles%2C%20not%20to%20scale.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        },
+        "completion": "原文 climbing；手寫答案 p.5 明確修訂為 descending。"
+      },
+      {
+        "id": "POF-TRIM-33",
+        "number": 33,
+        "chapter": "3",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw the curves of Cₗ vs. angle of attack for both trailing edge flaps up and flaps extended",
+        "translation": "繪製收襟翼及伸襟翼的 Cₗ–AOA 曲線。",
+        "answers": [
+          "Flaps extended raise Cₗ at a given AOA and increase Cₗmax."
+        ],
+        "type": "drawing",
+        "note": "襟翼增加 camber，曲線上移，失速攻角的實際變化取決於構型。",
+        "original": "Cₗ, α graph of flaps",
+        "source": "EVA MPL POF - 3 High lift devices(1).pdf · PDF p.17",
+        "quiz_source": "pof_trim_blank(1).pdf · Q33",
+        "diagram": {
+          "label": "Lift coefficient versus angle of attack",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M65%20245L475%20245%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M82%20260L82%2035%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2295%22%20y%3D%2235%22%20fill%3D%22%23163b55%22%3EC%E2%82%97%20(dimensionless)%3C%2Ftext%3E%3Ctext%20x%3D%22355%22%20y%3D%22272%22%20fill%3D%22%23163b55%22%3EAOA%20%CE%B1%20(deg)%3C%2Ftext%3E%3Cpath%20d%3D%22M95%20245%20L270%20100%20Q300%2078%20325%20100%20T382%20155%22%20fill%3D%22none%22%20stroke%3D%22%232467b3%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%2290%22%20r%3D%224%22%20fill%3D%22%232467b3%22%2F%3E%3Ctext%20x%3D%22309%22%20y%3D%2285%22%20fill%3D%22%232467b3%22%3EC%E2%82%97max%20%2F%20stall%3C%2Ftext%3E%3Cpath%20d%3D%22M84%20215%20L250%2058%20Q282%2037%20308%2060%20T360%20120%22%20fill%3D%22none%22%20stroke%3D%22%2318835e%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22275%22%20cy%3D%2248%22%20r%3D%224%22%20fill%3D%22%2318835e%22%2F%3E%3Ctext%20x%3D%22286%22%20y%3D%2240%22%20fill%3D%22%2318835e%22%3EFlaps%20down%3C%2Ftext%3E%3Ctext%20x%3D%22367%22%20y%3D%22166%22%20fill%3D%22%232467b3%22%3EClean%3C%2Ftext%3E%3Ctext%20x%3D%2292%22%20y%3D%22290%22%20fill%3D%22%23163b55%22%3ESchematic%20only%20%E2%80%94%20stall%20angles%20vary%20with%20configuration.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-34",
+        "number": 34,
+        "chapter": "2",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw the curves of Cₗ vs. angle of attack and indicate the stall @ Cₗmax on the curve.",
+        "translation": "繪製 Cₗ–AOA 曲線並標示失速點。",
+        "answers": [
+          "Stall occurs at the critical AOA corresponding to Cₗmax."
+        ],
+        "type": "drawing",
+        "note": "攻角增加至峰值後，流動分離使 Cₗ 降低。",
+        "original": "Lift coefficient",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.43–45",
+        "quiz_source": "pof_trim_blank(1).pdf · Q34",
+        "diagram": {
+          "label": "Lift coefficient versus angle of attack",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M65%20245L475%20245%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M82%20260L82%2035%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2295%22%20y%3D%2235%22%20fill%3D%22%23163b55%22%3EC%E2%82%97%20(dimensionless)%3C%2Ftext%3E%3Ctext%20x%3D%22355%22%20y%3D%22272%22%20fill%3D%22%23163b55%22%3EAOA%20%CE%B1%20(deg)%3C%2Ftext%3E%3Cpath%20d%3D%22M95%20245%20L270%20100%20Q300%2078%20325%20100%20T382%20155%22%20fill%3D%22none%22%20stroke%3D%22%232467b3%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%2290%22%20r%3D%224%22%20fill%3D%22%232467b3%22%2F%3E%3Ctext%20x%3D%22309%22%20y%3D%2285%22%20fill%3D%22%232467b3%22%3EC%E2%82%97max%20%2F%20stall%3C%2Ftext%3E%3Ctext%20x%3D%22190%22%20y%3D%22135%22%20fill%3D%22%23163b55%22%3EStall%20warning%3C%2Ftext%3E%3Ccircle%20cx%3D%22258%22%20cy%3D%22110%22%20r%3D%223%22%20fill%3D%22%23a46720%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%22189%22%20fill%3D%22%23163b55%22%3EInitial%20buffet%3C%2Ftext%3E%3Ccircle%20cx%3D%22278%22%20cy%3D%2296%22%20r%3D%223%22%20fill%3D%22%23a46720%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22290%22%20fill%3D%22%23163b55%22%3ESchematic%20only%20%E2%80%94%20stall%20angles%20vary%20with%20configuration.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-35",
+        "number": 35,
+        "chapter": "4",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to show the position of elevator trim tab and elevator when control wheel is pushed forward",
+        "translation": "繪圖標示向前推操縱盤時 elevator 與 trim tab 的位置。",
+        "answers": [
+          "Elevator deflects down; if trimmed to maintain that position, conventional trim tab deflects up."
+        ],
+        "type": "drawing",
+        "note": "推操縱盤使 elevator 下偏。傳統獨立 trim tab 不一定隨控制盤自動偏轉；若用 trim 保持該 elevator 位置，tab 與 elevator 反向。",
+        "original": "Trim tabs",
+        "source": "EVA MPL POF - 4 Airplane control.pdf · PDF p.9–10, 24–25",
+        "quiz_source": "pof_trim_blank(1).pdf · Q35",
+        "diagram": {
+          "label": "Conventional elevator and trim tab",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20310%22%3E%3Crect%20width%3D%22520%22%20height%3D%22310%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2255%22%20y%3D%2255%22%20fill%3D%22%23163b55%22%3EForward%20control%20wheel%20%E2%86%92%20elevator%20down%3C%2Ftext%3E%3Cpath%20d%3D%22M55%20130Q160%2097%20240%20130L55%20142Z%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M240%20130L360%20190%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M360%20190L432%20153%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%2F%3E%3Ctext%20x%3D%2258%22%20y%3D%22105%22%20fill%3D%22%23163b55%22%3EHorizontal%20stabilizer%3C%2Ftext%3E%3Ctext%20x%3D%22252%22%20y%3D%22163%22%20fill%3D%22%23245fa5%22%3EElevator%20down%3C%2Ftext%3E%3Ctext%20x%3D%22350%22%20y%3D%22143%22%20fill%3D%22%23198467%22%3ETrim%20tab%20up*%3C%2Ftext%3E%3Ctext%20x%3D%2228%22%20y%3D%22258%22%20fill%3D%22%23163b55%22%3E*When%20trimmed%20to%20hold%20nose-down%20elevator%3B%3C%2Ftext%3E%3Ctext%20x%3D%2228%22%20y%3D%22280%22%20fill%3D%22%23163b55%22%3Enot%20necessarily%20an%20automatic%20linkage.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-36",
+        "number": 36,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to indicate a possible safe path and where the dangerous area to be avoided when landing behind the other departing aircraft",
+        "translation": "繪圖說明在另一架離場飛機後降落時的尾流危險區及概念航跡。",
+        "answers": [],
+        "type": "drawing",
+        "note": "目前只核對到尾流形成與強度，未找到直接對應此情境的落地航跡圖。先排除，避免用推測當作實飛程序。",
+        "original": "Induced drag; parameters influencing wake turbulence",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–36",
+        "quiz_source": "pof_trim_blank(1).pdf · Q36",
+        "unavailable": true
+      },
+      {
+        "id": "POF-TRIM-37",
+        "number": 37,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to indicate a possible safe path when landing behind the other landing aircraft",
+        "translation": "繪圖說明在其他降落飛機後降落的概念航跡。",
+        "answers": [],
+        "type": "drawing",
+        "note": "同 Q36：待核對直接教材及適用飛航程序，暫不納入。",
+        "original": "Induced drag; parameters influencing wake turbulence",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–36",
+        "quiz_source": "pof_trim_blank(1).pdf · Q37",
+        "unavailable": true
+      },
+      {
+        "id": "POF-TRIM-38",
+        "number": 38,
+        "chapter": "2",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw and indicate the lift and the drag acting on an airfoil for a given relative wind.",
+        "translation": "繪圖標示翼型相對風、升力及阻力。",
+        "answers": [
+          "Lift is perpendicular to relative wind; drag is parallel to it."
+        ],
+        "type": "drawing",
+        "note": "氣動合力依與相對風垂直及平行兩方向分解。",
+        "original": "Lift: The force component perpendicular (normal) to the relative wind.",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.36–38",
+        "quiz_source": "pof_trim_blank(1).pdf · Q38",
+        "diagram": {
+          "label": "Lift and drag relative to airflow",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M60%20175L430%20175%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%22198%22%20fill%3D%22%23245fa5%22%3ERelative%20wind%3C%2Ftext%3E%3Cpath%20d%3D%22M115%20175%20Q210%20128%20350%20175%20Q205%20200%20115%20175%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M230%20175L230%2042%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22240%22%20y%3D%2253%22%20fill%3D%22%23163b55%22%3ELift%20(L)%3C%2Ftext%3E%3Cpath%20d%3D%22M230%20175L394%20175%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22360%22%20y%3D%22160%22%20fill%3D%22%23a46720%22%3EDrag%20(D)%3C%2Ftext%3E%3Cpath%20d%3D%22M230%20175L376%2055%22%20stroke%3D%22%23c65229%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22365%22%20y%3D%2245%22%20fill%3D%22%23c65229%22%3EResultant%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-39",
+        "number": 39,
+        "chapter": "2b",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw laminar, transition and turbulent boundary layer of a flow on an airfoil at zero (2) at stall angle of attack. (3) which drag component will appear in each case",
+        "translation": "繪製零攻角和失速攻角的邊界層發展並說明阻力分量。",
+        "answers": [
+          "Attached boundary layer: laminar → transition → turbulent, with skin friction. Stall: extensive separation and high form drag."
+        ],
+        "type": "drawing",
+        "note": "兩種阻力可同時存在；失速時分離產生顯著 form drag。",
+        "original": "Skin friction drag; boundary layer separation",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.4, 15–22",
+        "quiz_source": "pof_trim_blank(1).pdf · Q39",
+        "diagram": {
+          "label": "Boundary layer and separation",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2230%22%20y%3D%2235%22%20fill%3D%22%23163b55%22%3ELow%20AOA%3A%20attached%20flow%3C%2Ftext%3E%3Cpath%20d%3D%22M40%2095%20Q120%2048%20250%2095%20Q120%20115%2040%2095%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M40%2090%20Q85%2060%20130%2072%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M130%2072%20Q180%2073%20250%2091%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%224%22%2F%3E%3Ctext%20x%3D%2255%22%20y%3D%2258%22%20fill%3D%22%23198467%22%3ELaminar%3C%2Ftext%3E%3Ctext%20x%3D%22135%22%20y%3D%2256%22%20fill%3D%22%23a46720%22%3ETurbulent%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22153%22%20fill%3D%22%23163b55%22%3EStall%20AOA%3A%20separated%20flow%3C%2Ftext%3E%3Cpath%20d%3D%22M40%20205%20Q125%20160%20250%20238%20Q125%20226%2040%20205%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M40%20198%20Q85%20150%20112%20184%20Q185%20120%20280%20180%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%223%22%2F%3E%3Ctext%20x%3D%22285%22%20y%3D%22180%22%20fill%3D%22%23163b55%22%3ESeparated%20wake%3C%2Ftext%3E%3Ccircle%20cx%3D%22112%22%20cy%3D%22184%22%20r%3D%224%22%20fill%3D%22%23c65229%22%2F%3E%3Ctext%20x%3D%22112%22%20y%3D%22163%22%20fill%3D%22%23163b55%22%3ESeparation%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22285%22%20fill%3D%22%23163b55%22%3EAttached%3A%20skin%20friction%3B%20separated%3A%20form%20drag%20increases.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-40",
+        "number": 40,
+        "chapter": "5",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw the acting forces to show an aircraft with a positive longitudinal stability. Also indicate the certified C.G. range of this aircraft.",
+        "translation": "繪圖標示正縱向穩定飛機的作用力與核准重心範圍。",
+        "answers": [
+          "CG within approved range, ahead of neutral point; wing lift and tail force balance the moments."
+        ],
+        "type": "drawing",
+        "note": "示意傳統尾翼構型；實際核准 CG 範圍必須依特定機型文件。",
+        "original": "A stable airplane requires to be loaded within the approved C.G. range",
+        "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.13–23",
+        "quiz_source": "pof_trim_blank(1).pdf · Q40",
+        "diagram": {
+          "label": "Conventional longitudinal balance",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M35%20145L482%20145%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M55%20145%20Q160%20105%20250%20145%20Q160%20165%2055%20145%20M385%20145%20L470%20145%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M178%20145L178%20251%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%22265%22%20fill%3D%22%23a46720%22%3EWeight%20W%20at%20CG%3C%2Ftext%3E%3Cpath%20d%3D%22M227%20145L227%2038%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22237%22%20y%3D%2245%22%20fill%3D%22%23245fa5%22%3EWing%20lift%20(L)%3C%2Ftext%3E%3Cpath%20d%3D%22M430%20145L430%20227%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22349%22%20y%3D%22244%22%20fill%3D%22%23198467%22%3ETail%20downforce%3C%2Ftext%3E%3Cpath%20d%3D%22M145%20190L200%20190%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M145%20180L145%20200%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M200%20180L200%20200%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22105%22%20y%3D%22217%22%20fill%3D%22%23163b55%22%3EApproved%20CG%20range*%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22286%22%20fill%3D%22%23163b55%22%3E*Illustrative%20positions%20only%3B%20actual%20limits%20from%20AFM%2FPOH.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-41",
+        "number": 41,
+        "chapter": "7",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to show the lift acting on the same aircraft in a level flight and in a level turn @bank angle of 45/60 degree. Also discuss the change in their load factors and stalling speeds.",
+        "translation": "繪圖比較平飛與 45°、60° 協調等高轉彎的升力、荷重因數和失速速度。",
+        "answers": [
+          "Level: n=1. 45°: n=1.414, Vs=1.189 Vs₀. 60°: n=2, Vs=1.414 Vs₀."
+        ],
+        "type": "drawing",
+        "note": "Lcosφ=W；n=1/cosφ；Vs=Vs₀√n。45° 与 60° 分別使失速速度增加約 19% 與 41%。",
+        "original": "The load factor “n” is the ratio of the actual lift to the weight of aircraft.",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.4, 10–13",
+        "quiz_source": "pof_trim_blank(1).pdf · Q41",
+        "diagram": {
+          "label": "Lift components in level flight and level turn",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2247%22%20y%3D%2230%22%20fill%3D%22%23163b55%22%3EWings%20level%3C%2Ftext%3E%3Cpath%20d%3D%22M120%20170L120%2052%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22132%22%20y%3D%2260%22%20fill%3D%22%23163b55%22%3EL%20%3D%20W%3C%2Ftext%3E%3Cpath%20d%3D%22M120%20170L120%20258%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22130%22%20y%3D%22255%22%20fill%3D%22%23163b55%22%3EW%3C%2Ftext%3E%3Cpath%20d%3D%22M65%20170L175%20170%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22290%22%20y%3D%2230%22%20fill%3D%22%23163b55%22%3EBanked%20flight%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L275%2085%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22242%22%20y%3D%2276%22%20fill%3D%22%23163b55%22%3EL%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L360%2080%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22367%22%20y%3D%2283%22%20fill%3D%22%23163b55%22%3EL%20cos%20%CF%86%20%3D%20W%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L275%20170%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22248%22%20y%3D%22190%22%20fill%3D%22%23163b55%22%3EL%20sin%20%CF%86%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L360%20258%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22370%22%20y%3D%22255%22%20fill%3D%22%23163b55%22%3EW%3C%2Ftext%3E%3Cpath%20d%3D%22M320%20210L400%20130%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M360%20131%20A39%2039%200%200%200%20332%20142%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22333%22%20y%3D%22121%22%20fill%3D%22%23163b55%22%3E%CF%86%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-42",
+        "number": 42,
+        "chapter": "5",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to show which dihedral angle should be larger to have the same lateral stability, high wing and low wing. Why?",
+        "translation": "繪圖比較高翼與低翼飛機為取得相同橫向穩定性所需上反角。",
+        "answers": [
+          "A low-wing aircraft generally requires greater dihedral than a high-wing aircraft."
+        ],
+        "type": "drawing",
+        "note": "側滑的機身流場對高翼較有正穩定效果；低翼需更大的 dihedral 補償。",
+        "original": "A high wing airplane requires less dihedral than a low-wing airplane in maintaining the same lateral stability.",
+        "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.30–34",
+        "quiz_source": "pof_trim_blank(1).pdf · Q42",
+        "diagram": {
+          "label": "Wing position and dihedral — front view",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2280%22%20y%3D%2233%22%20fill%3D%22%23163b55%22%3EHigh%20wing%3C%2Ftext%3E%3Ctext%20x%3D%22305%22%20y%3D%2233%22%20fill%3D%22%23163b55%22%3ELow%20wing%3C%2Ftext%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%22120%22%20r%3D%2240%22%20fill%3D%22%23d9e9ee%22%2F%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22120%22%20r%3D%2240%22%20fill%3D%22%23d9e9ee%22%2F%3E%3Cpath%20d%3D%22M30%2072%20L135%2090%20L240%2072%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M288%20112%20L390%20150%20L492%20112%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%226%22%2F%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%22126%22%20r%3D%225%22%20fill%3D%22%23163b55%22%2F%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22126%22%20r%3D%225%22%20fill%3D%22%23163b55%22%2F%3E%3Ctext%20x%3D%22145%22%20y%3D%22140%22%20fill%3D%22%23163b55%22%3ECG%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22140%22%20fill%3D%22%23163b55%22%3ECG%3C%2Ftext%3E%3Cpath%20d%3D%22M35%20197L235%20197%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M35%20187%20L135%20197%20L235%20187%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M285%20197L495%20197%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M285%20160%20L390%20197%20L495%20160%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2255%22%20y%3D%22245%22%20fill%3D%22%23163b55%22%3ESmaller%20dihedral%3C%2Ftext%3E%3Ctext%20x%3D%22303%22%20y%3D%22245%22%20fill%3D%22%23163b55%22%3ELarger%20dihedral%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22280%22%20fill%3D%22%23163b55%22%3EFor%20equivalent%20lateral%20stability%20(all%20else%20comparable).%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-43",
+        "number": 43,
+        "chapter": "7",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to show a left level turn with slipping. To make a turn coordinated, you can step more on the right/ left rudder pedal",
+        "translation": "繪製左轉 slip，指出修正方向。",
+        "answers": [
+          "Left rudder."
+        ],
+        "type": "drawing",
+        "note": "球向轉彎內側（左），轉彎率相對 bank 太小；理論修正方向 kick the ball。",
+        "original": "Kick the ball to coordinate the turn by use of either rudder pedal.",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.17–19",
+        "quiz_source": "pof_trim_blank(1).pdf · Q43",
+        "diagram": {
+          "label": "left turn — slip",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2232%22%20y%3D%2232%22%20fill%3D%22%23163b55%22%3ELEFT%20TURN%20%C2%B7%20SLIP%3C%2Ftext%3E%3Cpath%20d%3D%22M260%20112L125%20112%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2292%22%20fill%3D%22%23163b55%22%3ECentripetal%3C%2Ftext%3E%3Cpath%20d%3D%22M260%20137L395%20137%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22310%22%20y%3D%22159%22%20fill%3D%22%23a46720%22%3EApparent%20outward%20force%3C%2Ftext%3E%3Cpath%20d%3D%22M150%20200%20Q260%20270%20370%20200%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M235%20230%20L235%20251%20M285%20230%20L285%20251%22%20fill%3D%22none%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%22193%22%20cy%3D%22226%22%20r%3D%2214%22%20fill%3D%22%23163b55%22%2F%3E%3Ctext%20x%3D%22160%22%20y%3D%22282%22%20fill%3D%22%23163b55%22%3EBall%20displaced%20inside%20turn%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-TRIM-44",
+        "number": 44,
+        "chapter": "7",
+        "kind": "考古題整理（原始出題年份未確認）",
+        "prompt": "Draw to show a left level turn with slipping. To make a turn coordinated, you can step more on the right/ left rudder pedal",
+        "translation": "繪製左轉 slip，指出修正方向。",
+        "answers": [
+          "Left rudder."
+        ],
+        "type": "drawing",
+        "note": "原檔 Q43 與 Q44 相同；答案本亦保留相同題幹。依原始順序保留，不擅改成其他題。",
+        "original": "Kick the ball to coordinate the turn by use of either rudder pedal.",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.17–19",
+        "quiz_source": "pof_trim_blank(1).pdf · Q44",
+        "diagram": {
+          "label": "left turn — slip",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2232%22%20y%3D%2232%22%20fill%3D%22%23163b55%22%3ELEFT%20TURN%20%C2%B7%20SLIP%3C%2Ftext%3E%3Cpath%20d%3D%22M260%20112L125%20112%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%2292%22%20fill%3D%22%23163b55%22%3ECentripetal%3C%2Ftext%3E%3Cpath%20d%3D%22M260%20137L395%20137%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22310%22%20y%3D%22159%22%20fill%3D%22%23a46720%22%3EApparent%20outward%20force%3C%2Ftext%3E%3Cpath%20d%3D%22M150%20200%20Q260%20270%20370%20200%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M235%20230%20L235%20251%20M285%20230%20L285%20251%22%20fill%3D%22none%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%22193%22%20cy%3D%22226%22%20r%3D%2214%22%20fill%3D%22%23163b55%22%2F%3E%3Ctext%20x%3D%22160%22%20y%3D%22282%22%20fill%3D%22%23163b55%22%3EBall%20displaced%20inside%20turn%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        },
+        "completion": "原題與 Q43 重複，保留題號。"
+      }
+    ]
+  },
+  {
+    "name": "Sn MID(1).pdf",
+    "questions": [
+      {
+        "id": "POF-SN-01",
+        "number": 1,
+        "chapter": "1",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Write down the continuity and Bernoulli’s equation. Discuss the application of Bernoulli’s equation on the Pitot tube and the difference of 4 kinds of airspeed.",
+        "translation": "寫出連續及伯努力方程式、解釋 pitot tube 應用及四種空速。",
+        "answers": [
+          "ρAV = constant. Pt = Ps + ½ρV². Pitot measures Pt and static port measures Ps; IAS is indicated speed, CAS corrects instrument/position error, EAS corrects compressibility, TAS corrects density."
+        ],
+        "type": "short",
+        "note": "q=Pt−Ps，已知動壓可反推空速。四種速度依序修正誤差、壓縮性、密度。",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.30–48",
+        "original": "Pₜ = Pₛ + q; 1.6 Airspeed indicator",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q1"
+      },
+      {
+        "id": "POF-SN-02",
+        "number": 2,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Explain how would an airplane with high aspect ratio, low airspeed and light weight of wing affect vortex strength? Also explain why",
+        "translation": "說明高 aspect ratio、低空速與較輕重量如何影響翼尖渦流。",
+        "answers": [
+          "Higher aspect ratio reduces induced effects; lower speed strengthens vortices at the same lift; lighter weight reduces required lift and vortex strength."
+        ],
+        "type": "short",
+        "note": "比較條件各自保持其他變數相同：較高 AR 提升翼展效率；較低速度需要較高 Cₗ；較輕飛機所需升力較低。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–36, 40–42",
+        "original": "Parameters influencing wake turbulence",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q2"
+      },
+      {
+        "id": "POF-SN-03",
+        "number": 3,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Discuss what will happen to aircraft when the control stick is being rolled from a level turn to level flight but without releasing back pressure, also explain how would aircraft’s load factor and V’s change while rolling aircraft from level turn to level flight but do release back pressure?",
+        "translation": "說明轉彎改出未解除後拉壓力的影響，以及正確解除時荷重因數與失速速度的變化。",
+        "answers": [
+          "Without easing back pressure the aircraft tends to climb. With a coordinated level rollout, n decreases toward 1 and stall speed decreases."
+        ],
+        "type": "short",
+        "note": "轉彎中 L>W；坡度減少時若維持升力，垂直分量增加，造成爬升趨勢。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.3–13",
+        "original": "As the bank decreases, ease off the back-pressure.",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q3"
+      },
+      {
+        "id": "POF-SN-04",
+        "number": 4,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Compare the ratio of drag for aircraft cruising at speed of 76 and 152 kTAS, the ratio of the induced drag is",
+        "translation": "比較 76 與 152 kTAS 飛行時的誘導阻力比。",
+        "answers": [
+          "4:1"
+        ],
+        "type": "short",
+        "note": "同重量、構型及密度穩定平飛，Dᵢ∝1/V²，152²:76²=4:1。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.43",
+        "original": "Induced drag and airspeed",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q4"
+      },
+      {
+        "id": "POF-SN-05",
+        "number": 5,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Explain the cause of form drag with the picture below, including the change of Pt, Ps and q at the front and rear part of the object.",
+        "translation": "解釋 form drag 成因與物體前後 Pt、Ps、q 變化。",
+        "answers": [],
+        "type": "drawing",
+        "note": "原檔所指圖片缺失；講義有 form drag 圖，但不能斷言與原題相同。待補圖核對。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.9–14",
+        "original": "Form drag (Pressure drag)",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q5",
+        "unavailable": true
+      },
+      {
+        "id": "POF-SN-06",
+        "number": 6,
+        "chapter": "6",
+        "kind": "補全題",
+        "prompt": "Select the change in stall speed in each case: (a) aircraft maintains level flight after a heavy load is released; (b) aircraft changes from level flight to level turn; (c) passengers move toward the front; (d) aircraft descends to a lower flight level.",
+        "translation": "判斷各情況失速速度變化：卸除重量、進入等高轉彎、乘客向前移動、下降至較低飛行高度。",
+        "answers": [
+          "(a) Decreases; (b) increases; (c) generally increases; (d) TAS stall speed generally decreases as density rises, IAS stall speed remains approximately unchanged."
+        ],
+        "type": "short",
+        "note": "原檔 d 未區分 IAS、TAS；固定重量構型時須分辨。a/c 情境簡化，物理考點不變。",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.31–36",
+        "original": "Stall speed and factors",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q6",
+        "completion": "原題情境簡化；d 補充 IAS / TAS 區別。"
+      },
+      {
+        "id": "POF-SN-07",
+        "number": 7,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Draw to indicate a safe path and method of a small aircraft which is departing behind a departing large aircraft on the same runway. Draw and indicate the dangerous area due to wake turbulence behind large aircraft",
+        "translation": "繪製同跑道大機離場後小機的尾流危險區與概念航跡。",
+        "answers": [],
+        "type": "drawing",
+        "note": "尾流形成頁可核對，但具體避讓圖仍待找到直接教材來源。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–36",
+        "original": "Parameters influencing wake turbulence",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q7",
+        "unavailable": true
+      },
+      {
+        "id": "POF-SN-08",
+        "number": 8,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "(A) Discuss the radius of turn at constant speed and bank angle with aircraft DA40 and B747. (B) When flying at a constant angle of bank with varying airspeed, discuss the radius of turn. (C) In a dog fight, how to increase your radius of turn? Assume all of them are in coordinated turn.",
+        "translation": "等速等坡度角比較兩機型的轉彎半徑；固定坡度角變速的影響；如何增大半徑？",
+        "answers": [
+          "(A) Same radius (same TAS and bank). (B) Radius increases with TAS squared. (C) Increase TAS or decrease bank angle."
+        ],
+        "type": "short",
+        "note": "R=V²/(g tanφ)，理想協調等高轉彎下與機重無直接關係。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.14–16",
+        "original": "Rate and radius of turn",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q8"
+      },
+      {
+        "id": "POF-SN-09",
+        "number": 9,
+        "chapter": "6",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "List 2 methods of A/C design to avoid wing tip stall first. Explain how it could prevent tip stall and why we prevent it. Without that design, how could we recover from the phenomenon that comes after?",
+        "translation": "列舉兩種避免翼尖先失速的設計、原因及不對稱失速後的改出原則。",
+        "answers": [
+          "Washout and stall strips promote root-first stall, retaining aileron effectiveness and reducing spin risk. Recovery is aircraft-specific: reduce AOA and follow the approved procedure."
+        ],
+        "type": "short",
+        "note": "根部先失速使外翼副翼維持效果，減少不對稱失速及自旋；不可將通用理論當實飛程序。",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.21–27, 16–19",
+        "original": "Washout; Stall Strip; Spin recovery procedure",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q9"
+      },
+      {
+        "id": "POF-SN-10",
+        "number": 10,
+        "chapter": "5",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Select which factor provide negative lateral stability: Low wing, Anhedral. Also draw and explain how it provides negative lateral stability?",
+        "translation": "判斷 low wing、anhedral 對橫向穩定的影響，繪圖說明。",
+        "answers": [
+          "Both can contribute negative lateral stability. Dihedral compensates for the low-wing contribution."
+        ],
+        "type": "drawing",
+        "note": "側滑時低翼附近流場及負上反角可產生不利的滾轉力矩；其他設計仍可使整機穩定。",
+        "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.30–34",
+        "original": "Wing position; A high wing airplane requires less dihedral than a low-wing airplane in maintaining the same lateral stability.",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q10",
+        "diagram": {
+          "label": "Wing position and dihedral — front view",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2280%22%20y%3D%2233%22%20fill%3D%22%23163b55%22%3EHigh%20wing%3C%2Ftext%3E%3Ctext%20x%3D%22305%22%20y%3D%2233%22%20fill%3D%22%23163b55%22%3ELow%20wing%3C%2Ftext%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%22120%22%20r%3D%2240%22%20fill%3D%22%23d9e9ee%22%2F%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22120%22%20r%3D%2240%22%20fill%3D%22%23d9e9ee%22%2F%3E%3Cpath%20d%3D%22M30%2072%20L135%2090%20L240%2072%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M288%20112%20L390%20150%20L492%20112%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%226%22%2F%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%22126%22%20r%3D%225%22%20fill%3D%22%23163b55%22%2F%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22126%22%20r%3D%225%22%20fill%3D%22%23163b55%22%2F%3E%3Ctext%20x%3D%22145%22%20y%3D%22140%22%20fill%3D%22%23163b55%22%3ECG%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22140%22%20fill%3D%22%23163b55%22%3ECG%3C%2Ftext%3E%3Cpath%20d%3D%22M35%20197L235%20197%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M35%20187%20L135%20197%20L235%20187%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M285%20197L495%20197%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M285%20160%20L390%20197%20L495%20160%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2255%22%20y%3D%22245%22%20fill%3D%22%23163b55%22%3ESmaller%20dihedral%3C%2Ftext%3E%3Ctext%20x%3D%22303%22%20y%3D%22245%22%20fill%3D%22%23163b55%22%3ELarger%20dihedral%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22280%22%20fill%3D%22%23163b55%22%3EFor%20equivalent%20lateral%20stability%20(all%20else%20comparable).%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-SN-11",
+        "number": 11,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Draw to indicate the induced drag and explain how is it formed for a level flight aircraft",
+        "translation": "繪製平飛誘導阻力並解釋形成原因。",
+        "answers": [
+          "Downwash tilts the effective lift vector rearward, producing induced drag."
+        ],
+        "type": "drawing",
+        "note": "翼尖渦流與下洗使局部相對風向下傾斜；相對於自由流方向，升力向量的後向分量即 induced drag。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–39",
+        "original": "Definition of the induced angle of attack",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q11",
+        "diagram": {
+          "label": "Induced drag from downwash — vector construction",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20310%22%3E%3Crect%20width%3D%22520%22%20height%3D%22310%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M42%20182H480%22%20fill%3D%22none%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Ctext%20x%3D%2238%22%20y%3D%22172%22%20fill%3D%22%23163b55%22%3EFree-stream%20reference%3C%2Ftext%3E%3Cpath%20d%3D%22M70%20160L380%20215%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%22142%22%20fill%3D%22%23245fa5%22%3EEffective%20relative%20wind%3C%2Ftext%3E%3Cpath%20d%3D%22M230%20188L253%2058%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22258%22%20y%3D%2259%22%20fill%3D%22%23198467%22%3ETotal%20aerodynamic%20lift%3C%2Ftext%3E%3Cpath%20d%3D%22M230%20188V58%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22130%22%20y%3D%2253%22%20fill%3D%22%23163b55%22%3EUseful%20lift%3C%2Ftext%3E%3Cpath%20d%3D%22M230%2058H253%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22270%22%20y%3D%2292%22%20fill%3D%22%23a46720%22%3EInduced%20drag%20component%3C%2Ftext%3E%3Cpath%20d%3D%22M85%20188Q160%20155%20335%20188Q160%20211%2085%20188%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2225%22%20y%3D%22280%22%20fill%3D%22%23163b55%22%3EWind%20flows%20left%20to%20right%3B%20downwash%20tilts%20the%20lift%20vector%20aft.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-SN-12",
+        "number": 12,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "When a pilot applied left turn with too much centrifugal force, a skidding turn can happen. To make the above mentioned turn coordinated, the pilot shall apply more right rudder pedal. Why do we usually use rudders to rectify uncoordinated turns rather than adjust bank angle?",
+        "translation": "說明左轉 skid、修正腳舵及為何通常使用 rudder 修正協調性。",
+        "answers": [
+          "A skid has too much turn rate for bank; the ball is outside. Right rudder corrects left skid while preserving the intended bank."
+        ],
+        "type": "short",
+        "note": "rudder 可直接修正偏航及轉彎協調性；實際操作由教官指導。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.17–19",
+        "original": "In a skidding turn, the rate of turn is too high for the bank.",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q12"
+      },
+      {
+        "id": "POF-SN-13",
+        "number": 13,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Explain which engine is the critical engine for twin engine clockwise prop aircraft (detail of factors) and why could it affect Vmc.",
+        "translation": "說明雙發順時針螺旋槳的 critical engine 與 Vmc 之關係。",
+        "answers": [
+          "The left engine is critical for conventional same-direction clockwise propellers. Losing it leaves the right engine with a larger asymmetric thrust moment; greater rudder effectiveness (and speed) is needed."
+        ],
+        "type": "short",
+        "note": "P-factor 下右發動機推力作用線距 CG 較遠，左發失效的不利偏航力矩較大。依機型及認證條件而定。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.38–44",
+        "original": "For twin engine airplanes with clockwise turning propellers, the left engine is called critical engine.",
+        "quiz_source": "Sn MID(1).pdf · PDF p.1 · Q13"
+      }
+    ]
+  },
+  {
+    "name": "Sean mid共筆(1).pdf",
+    "questions": [
+      {
+        "id": "POF-SEAN-01",
+        "number": 1,
+        "chapter": "1",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Bernoulli’s equation, how to measure airspeed by pitot tube and explain 4 airspeed.",
+        "translation": "寫出伯努力方程、解釋空速測量及四種空速。",
+        "answers": [
+          "ρAV = constant. Pt = Ps + ½ρV². Pitot measures Pt and static port measures Ps; IAS is indicated speed, CAS corrects instrument/position error, EAS corrects compressibility, TAS corrects density."
+        ],
+        "type": "short",
+        "note": "q=Pt−Ps，已知動壓可反推空速。四種速度依序修正誤差、壓縮性、密度。",
+        "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.32–48",
+        "original": "Pₜ = Pₛ + q",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q1"
+      },
+      {
+        "id": "POF-SEAN-02",
+        "number": 2,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "How weight, speed, planform affect vortices.",
+        "translation": "重量、速度與翼平面形狀如何影響渦流？",
+        "answers": [
+          "Heavier aircraft and lower airspeed require greater lift coefficient and generally produce stronger vortices; higher aspect ratio reduces induced effects."
+        ],
+        "type": "short",
+        "note": "同一比較條件下討論；翼展、載重分布及構型也會影響渦流強度。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–36, 40–42",
+        "original": "Parameters influencing wake turbulence",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q2"
+      },
+      {
+        "id": "POF-SEAN-03",
+        "number": 3,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "What will happen if you make a level turn without pitch up? At the same time what will happen to the load factor and stall speed. Level turn to level without release back pressure.",
+        "translation": "說明進入轉彎未增加後拉壓力、荷重因數與失速速度及改出未解除後拉壓力的影響。",
+        "answers": [
+          "Without sufficient back pressure, the aircraft tends to descend. In an established coordinated level turn, n and Vs increase. Rolling out without easing back pressure tends to cause a climb."
+        ],
+        "type": "short",
+        "note": "只有等高協調轉彎才能用 n=1/cosφ；若下降，不能直接套用等高公式。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.3–13",
+        "original": "The lift required; Roll out of a right turn",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q3"
+      },
+      {
+        "id": "POF-SEAN-04",
+        "number": 4,
+        "chapter": "5",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "A. What is a sweepback angle? B. (definition) How does sweepback affect directional stability.",
+        "translation": "定義後掠角，並說明後掠翼對方向穩定性影響。",
+        "answers": [
+          "Sweepback is the backward angle of the wing (conventionally quarter-chord line, relative to a line perpendicular to the root chord). In yaw, the forward wing generates more drag, producing a restoring yaw moment."
+        ],
+        "type": "short",
+        "note": "後掠翼在偏航時，兩翼有效後掠角不同；前進側阻力增大形成恢復力矩。定義另見 Ch.2(a) PDF p.28。",
+        "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.38–39, 46",
+        "original": "Sweepback wing can improvement directional stability by an increase in lift accompanies an increase in drag on the forward going wing.",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q4"
+      },
+      {
+        "id": "POF-SEAN-05",
+        "number": 5,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Why does power off stall present left turning tendency and asymmetric thrust.",
+        "translation": "為何 power-off stall 可能呈現左轉傾向與不對稱推力？",
+        "answers": [
+          "P-factor may occur at high AOA when the propeller produces thrust, but is weaker at low power. Left yaw is not inevitable in power-off stall."
+        ],
+        "type": "short",
+        "note": "原題前提需限定。P-factor 在高功率、高 AOA 最明顯；怠速時作用較弱。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.27, 38–41",
+        "original": "The effect of P-factor is most pronounced at a high power setting.",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q5"
+      },
+      {
+        "id": "POF-SEAN-06",
+        "number": 6,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "What are the four left turning tendency?",
+        "translation": "列出螺旋槳飛機左轉傾向的四個原因。",
+        "answers": [
+          "Torque reaction; gyroscopic precession; asymmetric thrust (P-factor); spiraling slipstream."
+        ],
+        "type": "short",
+        "note": "螺旋槳反扭矩、陀螺進動、非對稱推力、螺旋滑流；方向依旋轉方向與飛行狀態。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.27–47",
+        "original": "A left turning tendency can occur in propeller driven airplanes in high-power, low-airspeed flight conditions due to four effects.",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q6"
+      },
+      {
+        "id": "POF-SEAN-07",
+        "number": 7,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "A. Draw a safer area when departing after a departing big aircraft on the same runway. B. Also draw a dangerous area and wake turbulence when a big aircraft is landing.",
+        "translation": "繪製大機離場後小機的避讓航跡及大機降落時尾流危險區。",
+        "answers": [],
+        "type": "drawing",
+        "note": "待直接課程圖及程序核對。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.31–36",
+        "original": "Parameters influencing wake turbulence",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q7",
+        "unavailable": true
+      },
+      {
+        "id": "POF-SEAN-08",
+        "number": 8,
+        "chapter": "5",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "What two types of wing are good for lateral stability, draw and explain why?",
+        "translation": "哪兩種機翼設計有助於橫向穩定？繪圖說明。",
+        "answers": [
+          "High wing and positive dihedral. Both can provide restoring rolling moments during sideslip."
+        ],
+        "type": "drawing",
+        "note": "高翼的側滑局部流場有利穩定，上反角使迎風側機翼升力增加。",
+        "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.30–34",
+        "original": "Dihedral; Wing position",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q8",
+        "diagram": {
+          "label": "Wing position and dihedral — front view",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2280%22%20y%3D%2233%22%20fill%3D%22%23163b55%22%3EHigh%20wing%3C%2Ftext%3E%3Ctext%20x%3D%22305%22%20y%3D%2233%22%20fill%3D%22%23163b55%22%3ELow%20wing%3C%2Ftext%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%22120%22%20r%3D%2240%22%20fill%3D%22%23d9e9ee%22%2F%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22120%22%20r%3D%2240%22%20fill%3D%22%23d9e9ee%22%2F%3E%3Cpath%20d%3D%22M30%2072%20L135%2090%20L240%2072%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M288%20112%20L390%20150%20L492%20112%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%226%22%2F%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%22126%22%20r%3D%225%22%20fill%3D%22%23163b55%22%2F%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22126%22%20r%3D%225%22%20fill%3D%22%23163b55%22%2F%3E%3Ctext%20x%3D%22145%22%20y%3D%22140%22%20fill%3D%22%23163b55%22%3ECG%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22140%22%20fill%3D%22%23163b55%22%3ECG%3C%2Ftext%3E%3Cpath%20d%3D%22M35%20197L235%20197%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M35%20187%20L135%20197%20L235%20187%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M285%20197L495%20197%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M285%20160%20L390%20197%20L495%20160%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2255%22%20y%3D%22245%22%20fill%3D%22%23163b55%22%3ESmaller%20dihedral%3C%2Ftext%3E%3Ctext%20x%3D%22303%22%20y%3D%22245%22%20fill%3D%22%23163b55%22%3ELarger%20dihedral%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22280%22%20fill%3D%22%23163b55%22%3EFor%20equivalent%20lateral%20stability%20(all%20else%20comparable).%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-SEAN-09",
+        "number": 9,
+        "chapter": "2",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "When accelerating the airplane, what should you do to maintain level flight? Draw and explain.",
+        "translation": "加速時，如何維持平飛？繪圖與解釋。",
+        "answers": [
+          "Decrease AOA to maintain L = W as airspeed increases."
+        ],
+        "type": "drawing",
+        "note": "固定重量與密度，動壓隨速度平方增加，因此需減少 Cₗ 和 AOA，保持升力等於重量。",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.48–51",
+        "original": "W = L = q·s·Cₗ(α)",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q9",
+        "diagram": {
+          "label": "Level flight acceleration — AOA decreases",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20310%22%3E%3Crect%20width%3D%22520%22%20height%3D%22310%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2220%22%20y%3D%2225%22%20fill%3D%22%23163b55%22%3EBefore%3A%20lower%20V%2C%20higher%20AOA%3C%2Ftext%3E%3Cpath%20d%3D%22M40%2095H240%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M110%2093L225%2060%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M150%2095V40%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22160%22%20y%3D%2245%22%20fill%3D%22%23163b55%22%3EL%20%3D%20W%3C%2Ftext%3E%3Ctext%20x%3D%2220%22%20y%3D%22155%22%20fill%3D%22%23163b55%22%3EAfter%3A%20higher%20V%2C%20lower%20AOA%3C%2Ftext%3E%3Cpath%20d%3D%22M40%20218H415%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M110%20217L225%20207%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M150%20218V163%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22160%22%20y%3D%22167%22%20fill%3D%22%23163b55%22%3EL%20%3D%20W%3C%2Ftext%3E%3Ctext%20x%3D%2228%22%20y%3D%22278%22%20fill%3D%22%23163b55%22%3EV%20%E2%86%91%20%E2%86%92%20q%20%E2%86%91%20%E2%86%92%20lower%20C%E2%82%97%20(reduce%20%CE%B1)%3C%2Ftext%3E%3Ctext%20x%3D%22315%22%20y%3D%22237%22%20fill%3D%22%23163b55%22%3EFlight%20path%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-SEAN-10",
+        "number": 10,
+        "chapter": "2",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Draw the curve of CL vs. AOA, indicate initial buffet, stall warning, stall.",
+        "translation": "繪製升力係數與攻角曲線，標示 initial buffet、stall warning、stall。",
+        "answers": [
+          "Stall warning precedes initial buffet normally; Cₗ reaches maximum at the critical AOA."
+        ],
+        "type": "drawing",
+        "note": "講義 p.45：一般先 stall warning，後 initial buffet，再到最大 Cₗ。示意圖並非 DA40 的實際攻角數值。",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.43–45",
+        "original": "Stall warning device is activated before initial buffet",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q10",
+        "diagram": {
+          "label": "Cₗ vs AOA — warning, buffet and stall",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20310%22%3E%3Crect%20width%3D%22520%22%20height%3D%22310%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M58%20250H475%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M70%20260V25%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2282%22%20y%3D%2234%22%20fill%3D%22%23163b55%22%3EC%E2%82%97%3C%2Ftext%3E%3Ctext%20x%3D%22340%22%20y%3D%22279%22%20fill%3D%22%23163b55%22%3EAOA%20(deg)%3C%2Ftext%3E%3Cpath%20d%3D%22M85%20245L270%20100Q305%2068%20333%2090T400%20175%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M240%20120V250%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M273%2098V250%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Cpath%20d%3D%22M309%2084V250%22%20fill%3D%22none%22%20stroke%3D%22%23c65229%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Ctext%20x%3D%22132%22%20y%3D%22145%22%20fill%3D%22%23198467%22%3EStall%20warning%3C%2Ftext%3E%3Ctext%20x%3D%22191%22%20y%3D%2280%22%20fill%3D%22%23a46720%22%3EInitial%20buffet%3C%2Ftext%3E%3Ctext%20x%3D%22319%22%20y%3D%2275%22%20fill%3D%22%23c65229%22%3EStall%20%2F%20C%E2%82%97max%3C%2Ftext%3E%3Ctext%20x%3D%2270%22%20y%3D%22298%22%20fill%3D%22%23163b55%22%3ESchematic%3B%20actual%20AOA%20and%20warning%20thresholds%20vary.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-SEAN-11",
+        "number": 11,
+        "chapter": "6",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Procedure for spin recovery?",
+        "translation": "螺旋失速改出程序的講義重點？",
+        "answers": [
+          "Apply opposite rudder as required, release back pressure, and recover from the dive per the approved aircraft procedure."
+        ],
+        "type": "short",
+        "note": "講義概述旋轉停止與解除失速、俯衝改出；各機型有不同程序與限制，不可作為實飛 checklist。",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.16–19",
+        "original": "Apply opposite rudder; Release the back pressure; Ease the airplane from diving",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q11"
+      },
+      {
+        "id": "POF-SEAN-12",
+        "number": 12,
+        "chapter": "2",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Draw the lift and drag on a descending airfoil (including relative wind and pressure force)",
+        "translation": "繪製下降翼型升力、阻力、相對風與氣動合力。",
+        "answers": [
+          "Lift is perpendicular to relative wind; drag is parallel to relative wind. Their vector sum is the aerodynamic resultant."
+        ],
+        "type": "drawing",
+        "note": "相對風與下降航跡方向相反；力的方向取決於相對風，不是地平線。",
+        "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.36–40",
+        "original": "Lift; Drag",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q12",
+        "diagram": {
+          "label": "Descending airfoil — lift, drag and resultant",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20310%22%3E%3Crect%20width%3D%22520%22%20height%3D%22310%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22rotate(20%20240%20145)%22%3E%3Cpath%20d%3D%22M65%20145H415%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2265%22%20y%3D%22173%22%20fill%3D%22%23245fa5%22%3ERelative%20wind%3C%2Ftext%3E%3Cpath%20d%3D%22M120%20145Q230%20105%20350%20145Q230%20168%20120%20145%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M240%20145V43%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22252%22%20y%3D%2252%22%20fill%3D%22%23163b55%22%3EL%3C%2Ftext%3E%3Cpath%20d%3D%22M240%20145H385%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22360%22%20y%3D%22132%22%20fill%3D%22%23163b55%22%3ED%3C%2Ftext%3E%3Cpath%20d%3D%22M240%20145L385%2043%22%20fill%3D%22none%22%20stroke%3D%22%23c65229%22%20stroke-width%3D%223%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22320%22%20y%3D%2232%22%20fill%3D%22%23c65229%22%3EResultant%3C%2Ftext%3E%3C%2Fg%3E%3Ctext%20x%3D%2230%22%20y%3D%22287%22%20fill%3D%22%23163b55%22%3ELift%20normal%20to%20relative%20wind%3B%20drag%20parallel%20to%20it.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-SEAN-13",
+        "number": 13,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "How to reduce radius of turn?",
+        "translation": "如何減少轉彎半徑？",
+        "answers": [
+          "Decrease TAS or increase bank angle, within approved operating limits."
+        ],
+        "type": "short",
+        "note": "R=V²/(g tanφ)。等高協調轉彎中速度降低或坡度增加，可縮小理論轉彎半徑。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.14–16",
+        "original": "Rate and radius of turn",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q13"
+      },
+      {
+        "id": "POF-SEAN-14",
+        "number": 14,
+        "chapter": "6",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "List two design to let the wing root stall first",
+        "translation": "列出兩種促成翼根先失速的設計。",
+        "answers": [
+          "Washout and stall strips."
+        ],
+        "type": "short",
+        "note": "翼根先失速讓翼尖與副翼較晚失效。",
+        "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.21–27",
+        "original": "Washout; Stall Strip",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q14"
+      },
+      {
+        "id": "POF-SEAN-15",
+        "number": 15,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Compare parasite drag and induced drag when speed is 66 kts and 132 kts",
+        "translation": "比較 66 與 132 kt 的寄生阻力與誘導阻力。",
+        "answers": [
+          "Parasite drag 1:4; induced drag 4:1."
+        ],
+        "type": "short",
+        "note": "固定重量、構型與密度之穩定平飛，Dₚ∝V²，Dᵢ∝1/V²。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.30, 43",
+        "original": "Parasite drag; Induced drag and airspeed",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q15"
+      },
+      {
+        "id": "POF-SEAN-16",
+        "number": 16,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "The rate of turn (definition), the radius of turn (definition), explain slip/skid",
+        "translation": "定義轉彎率與轉彎半徑，說明 slip/skid。",
+        "answers": [
+          "Rate: heading change per unit time. Radius: radius of the circular flight path. Slip: rate too low for bank, ball inside; skid: rate too high for bank, ball outside."
+        ],
+        "type": "short",
+        "note": "轉彎率常用 deg/s；半徑用長度單位。比較 bank 與轉彎率的匹配。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.14–19",
+        "original": "Rate and radius of turn; Uncoordinated turn",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q16"
+      },
+      {
+        "id": "POF-SEAN-17",
+        "number": 17,
+        "chapter": "2b",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Drag curve in ground effect, lift curve in ground effect.",
+        "translation": "繪製地面效應中的阻力曲線與升力曲線。",
+        "answers": [
+          "In ground effect, total drag is lower at low speed and Cₗ is higher at a given AOA."
+        ],
+        "type": "drawing",
+        "note": "地面阻擋下洗與翼尖渦流，使誘導阻力減少，且同攻角下有效 AOA 增加。",
+        "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.48–54",
+        "original": "Total drag curve in ground effect; Increased lift in ground effect",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q17",
+        "diagram": {
+          "label": "Ground effect — drag and lift curves",
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20310%22%3E%3Crect%20width%3D%22520%22%20height%3D%22310%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2235%22%20y%3D%2225%22%20fill%3D%22%23163b55%22%3ETotal%20drag%20vs%20speed%3C%2Ftext%3E%3Cpath%20d%3D%22M35%20245H245%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M35%20245V45%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M45%2065Q86%20190%20135%20158Q175%20129%20232%2065%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M45%20142Q90%20214%20135%20184Q175%20152%20232%2070%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%2F%3E%3Ctext%20x%3D%2272%22%20y%3D%2251%22%20fill%3D%22%23245fa5%22%3EOut%20of%20GE%3C%2Ftext%3E%3Ctext%20x%3D%2265%22%20y%3D%22230%22%20fill%3D%22%23198467%22%3EIn%20GE%3C%2Ftext%3E%3Ctext%20x%3D%22125%22%20y%3D%22266%22%20fill%3D%22%23163b55%22%3ESpeed%3C%2Ftext%3E%3Ctext%20x%3D%22280%22%20y%3D%2225%22%20fill%3D%22%23163b55%22%3EC%E2%82%97%20vs%20AOA%3C%2Ftext%3E%3Cpath%20d%3D%22M275%20245H501%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M275%20245V45%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M289%20235L465%2099%22%20fill%3D%22none%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M289%20207L465%2063%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%2F%3E%3Ctext%20x%3D%22350%22%20y%3D%2255%22%20fill%3D%22%23198467%22%3EIn%20GE%3C%2Ftext%3E%3Ctext%20x%3D%22385%22%20y%3D%22160%22%20fill%3D%22%23245fa5%22%3EOut%20of%20GE%3C%2Ftext%3E%3Ctext%20x%3D%22418%22%20y%3D%22267%22%20fill%3D%22%23163b55%22%3EAOA%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22295%22%20fill%3D%22%23163b55%22%3EGE%20%3D%20ground%20effect%3B%20schematic%2C%20same%20configuration.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        }
+      },
+      {
+        "id": "POF-SEAN-18",
+        "number": 18,
+        "chapter": "4",
+        "kind": "補全題",
+        "prompt": "Why roll due to yaw?",
+        "translation": "解釋偏航造成滾轉的理由。",
+        "answers": [
+          "Yaw increases the speed and lift of the advancing wing relative to the retreating wing, causing roll."
+        ],
+        "type": "short",
+        "note": "偏航使兩翼相對氣流速度不同，升力差形成 roll。",
+        "source": "EVA MPL POF - 4 Airplane control.pdf · PDF p.15",
+        "original": "Aircraft yaws with one wing moving forward and the other one moving backward.",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q18",
+        "completion": "原文 raw due to yaw；依 Ch.4 p.15 修訂為 roll due to yaw。"
+      },
+      {
+        "id": "POF-SEAN-19",
+        "number": 19,
+        "chapter": "7",
+        "kind": "考古題回憶整理（未確認原考卷）",
+        "prompt": "Vmc V.S. critical engine.",
+        "translation": "說明 Vmc 與 critical engine 的關係。",
+        "answers": [
+          "The left engine is critical for conventional same-direction clockwise propellers. Losing it leaves the right engine with a larger asymmetric thrust moment; greater rudder effectiveness (and speed) is needed."
+        ],
+        "type": "short",
+        "note": "P-factor 下右發動機推力作用線距 CG 較遠，左發失效的不利偏航力矩較大。依機型及認證條件而定。",
+        "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.42–44",
+        "original": "The directional control speed is higher with the loss of critical engine.",
+        "quiz_source": "Sean mid共筆(1).pdf · PDF p.1 · Q19"
+      }
+    ]
+  }
+]

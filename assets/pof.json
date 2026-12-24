@@ -1,0 +1,229 @@
+[
+  {
+    "id": "POF-BANK-001",
+    "number": 1,
+    "chapter": "1",
+    "kind": "教材自編",
+    "prompt": "In an incompressible flow, the throat area is half the inlet area. Compare throat velocity with inlet velocity.",
+    "translation": "不可壓縮流中喉部截面積為入口的一半，比較流速。",
+    "answers": [
+      "2 times",
+      "2",
+      "twice",
+      "2x"
+    ],
+    "type": "fill",
+    "note": "A₁V₁=A₂V₂；A₂=0.5A₁，因此 V₂=2V₁。",
+    "original": "V₁·A₁ = V₂·A₂ = constant",
+    "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.30–31"
+  },
+  {
+    "id": "POF-BANK-002",
+    "number": 2,
+    "chapter": "1",
+    "kind": "教材自編",
+    "prompt": "What corrections are applied to IAS to obtain CAS, EAS and TAS?",
+    "translation": "由 IAS 得到 CAS、EAS 與 TAS，分別需修正什麼？",
+    "answers": [
+      "IAS → CAS: instrument and position errors; CAS → EAS: compressibility; EAS → TAS: air density."
+    ],
+    "type": "short",
+    "note": "校正順序：儀表與位置誤差、壓縮性、密度。",
+    "original": "Indicated airspeed (IAS); Calibrated airspeed (CAS); True airspeed (TAS)",
+    "source": "EVA MPL POF - 1 Ch.1 (1).pdf · PDF p.44–48"
+  },
+  {
+    "id": "POF-BANK-003",
+    "number": 3,
+    "chapter": "2",
+    "kind": "教材自編",
+    "prompt": "An aircraft has a wingspan of 12 m and wing area of 18 m². Calculate its aspect ratio.",
+    "translation": "翼展 12 m、翼面積 18 m²，求 aspect ratio。",
+    "answers": [
+      "8",
+      "8.0"
+    ],
+    "type": "fill",
+    "note": "AR=b²/S=12²/18=8，無因次。",
+    "original": "AR = b²/S",
+    "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.22–23"
+  },
+  {
+    "id": "POF-BANK-004",
+    "number": 4,
+    "chapter": "2",
+    "kind": "教材自編",
+    "prompt": "What is MAC, and why is it used in weight and balance calculations?",
+    "translation": "MAC 的全稱為何？為何用於重量平衡計算？",
+    "answers": [
+      "Mean Aerodynamic Chord; it provides a reference for expressing CG position as a percentage of MAC."
+    ],
+    "type": "short",
+    "note": "CG 位置可用相對 MAC 前緣的百分比表示。",
+    "original": "The MAC is drawn on the airplane and is a parameter to indicate the location of C.G.(%MAC)",
+    "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.29"
+  },
+  {
+    "id": "POF-BANK-005",
+    "number": 5,
+    "chapter": "2",
+    "kind": "教材自編",
+    "prompt": "An aircraft accelerates in straight-and-level flight. What change in AOA is generally needed?",
+    "translation": "飛機維持直線平飛並加速，通常須如何調整攻角？",
+    "answers": [
+      "Decrease AOA."
+    ],
+    "type": "short",
+    "note": "V 增加令 q 增加；L=W 不變，因此需降低 Cₗ，於未失速正常區域降低 AOA。",
+    "original": "W = L = q·s·Cₗ(α)",
+    "source": "EVA MPL POF - 2 Ch.2(a) (1).pdf · PDF p.50–51"
+  },
+  {
+    "id": "POF-BANK-006",
+    "number": 6,
+    "chapter": "2b",
+    "kind": "教材自編",
+    "prompt": "Name the three components of parasite drag.",
+    "translation": "列出寄生阻力的三個組成。",
+    "answers": [
+      "Form drag, skin friction drag, interference drag."
+    ],
+    "type": "short",
+    "note": "前後壓差、表面黏滯剪力及接合部流場干擾。",
+    "original": "Parasite drag on an aircraft",
+    "source": "EVA MPL POF - 2b Ch.2(b) (1).pdf · PDF p.29"
+  },
+  {
+    "id": "POF-BANK-007",
+    "number": 7,
+    "chapter": "3",
+    "kind": "教材自編",
+    "prompt": "Compare the lift-enhancing mechanisms of slotted and Fowler flaps.",
+    "translation": "比較 slotted flap 與 Fowler flap 的增升機制。",
+    "answers": [
+      "Slotted flaps increase camber and boundary-layer energy; Fowler flaps increase camber and wing area."
+    ],
+    "type": "short",
+    "note": "縫翼後緣襟翼透過槽讓氣流補充上翼面的邊界層能量；Fowler 向後延伸增加翼面積。",
+    "original": "The system combines an increase in camber and an increase in wing’s area to lower stall speeds.",
+    "source": "EVA MPL POF - 3 High lift devices(1).pdf · PDF p.12–13"
+  },
+  {
+    "id": "POF-BANK-008",
+    "number": 8,
+    "chapter": "3",
+    "kind": "教材自編",
+    "prompt": "Why might a full landing flap setting reduce climb angle despite reducing liftoff speed?",
+    "translation": "為何全降落襟翼雖降低離地速度，卻可能降低爬升角？",
+    "answers": [
+      "Large flap extension increases drag and reduces excess thrust, decreasing climb angle."
+    ],
+    "type": "short",
+    "note": "爬升角與剩餘推力相關，襟翼過度伸出阻力增加，不能只看離地速度。",
+    "original": "Small extension of trailing edge flap provides more increase in lift than increase in drag.",
+    "source": "EVA MPL POF - 3 High lift devices(1).pdf · PDF p.18–20"
+  },
+  {
+    "id": "POF-BANK-009",
+    "number": 9,
+    "chapter": "4",
+    "kind": "教材自編",
+    "prompt": "Explain adverse yaw and name two aileron designs used to reduce it.",
+    "translation": "解釋 adverse yaw 並列舉兩種改善設計。",
+    "answers": [
+      "The down-going aileron increases lift and drag, yawing the aircraft opposite to the intended roll. Frise and differential ailerons reduce it."
+    ],
+    "type": "short",
+    "note": "外側上升翼的阻力較大，機頭反向偏航；Frise 增加上偏副翼阻力，differential 減少下偏副翼偏角。",
+    "original": "Different types of aileron design are used on the wing to compensate adverse yaw",
+    "source": "EVA MPL POF - 4 Airplane control.pdf · PDF p.18–23"
+  },
+  {
+    "id": "POF-BANK-010",
+    "number": 10,
+    "chapter": "5",
+    "kind": "教材自編",
+    "prompt": "Distinguish positive static stability from positive dynamic stability.",
+    "translation": "區分正靜穩定與正動穩定。",
+    "answers": [
+      "Positive static stability is the initial tendency to return; positive dynamic stability means disturbances diminish with time."
+    ],
+    "type": "short",
+    "note": "static 只看受擾後的初始趨勢；dynamic 觀察時間歷程的振幅是否衰減。",
+    "original": "Dynamic stability is indicated by the behavior of the resulting motion in a time history after disturbance.",
+    "source": "EVA MPL POF - 5 Airplane Stability .pdf · PDF p.3–7"
+  },
+  {
+    "id": "POF-BANK-011",
+    "number": 11,
+    "chapter": "6",
+    "kind": "教材自編",
+    "prompt": "Name two designs that help the wing root stall before the wingtip. Explain the benefit.",
+    "translation": "列出兩種讓翼根先失速的設計並說明益處。",
+    "answers": [
+      "Washout and stall strips. They promote root-first stall and preserve aileron effectiveness longer."
+    ],
+    "type": "short",
+    "note": "Washout 降低翼尖幾何攻角或改變翼型的失速特性；stall strip 促使翼根先分離。",
+    "original": "A stall strip is a knife-edge like device, placed to induce wing root stall.",
+    "source": "EVA MPL POF - 6 Stall (Rev.01 20250730).pdf · PDF p.21–27"
+  },
+  {
+    "id": "POF-BANK-012",
+    "number": 12,
+    "chapter": "7",
+    "kind": "教材自編",
+    "prompt": "An aircraft stalls at 60 KIAS in wings-level flight. Calculate its stall speed in a coordinated 60° level bank.",
+    "translation": "飛機水平翼平飛失速速度為 60 KIAS，求 60° 協調等高轉彎的失速速度。",
+    "answers": [
+      "84.9 KIAS",
+      "84.85",
+      "84.9",
+      "84.85 kias",
+      "85",
+      "85 kias"
+    ],
+    "type": "fill",
+    "note": "n=1/cos60°=2；Vs=60√2=84.85 KIAS，約 84.9 KIAS。",
+    "original": "The stalling speed is increased with bank angle (i.e., load factor) for any flap setting",
+    "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.10–13",
+    "diagram": {
+      "label": "Lift components in level flight and level turn",
+      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20300%22%3E%3Crect%20width%3D%22520%22%20height%3D%22300%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2247%22%20y%3D%2230%22%20fill%3D%22%23163b55%22%3EWings%20level%3C%2Ftext%3E%3Cpath%20d%3D%22M120%20170L120%2052%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22132%22%20y%3D%2260%22%20fill%3D%22%23163b55%22%3EL%20%3D%20W%3C%2Ftext%3E%3Cpath%20d%3D%22M120%20170L120%20258%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22130%22%20y%3D%22255%22%20fill%3D%22%23163b55%22%3EW%3C%2Ftext%3E%3Cpath%20d%3D%22M65%20170L175%20170%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22290%22%20y%3D%2230%22%20fill%3D%22%23163b55%22%3EBanked%20flight%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L275%2085%22%20stroke%3D%22%23245fa5%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22242%22%20y%3D%2276%22%20fill%3D%22%23163b55%22%3EL%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L360%2080%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22367%22%20y%3D%2283%22%20fill%3D%22%23163b55%22%3EL%20cos%20%CF%86%20%3D%20W%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L275%20170%22%20stroke%3D%22%23198467%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22248%22%20y%3D%22190%22%20fill%3D%22%23163b55%22%3EL%20sin%20%CF%86%3C%2Ftext%3E%3Cpath%20d%3D%22M360%20170L360%20258%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%22370%22%20y%3D%22255%22%20fill%3D%22%23163b55%22%3EW%3C%2Ftext%3E%3Cpath%20d%3D%22M320%20210L400%20130%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M360%20131%20A39%2039%200%200%200%20332%20142%22%20fill%3D%22none%22%20stroke%3D%22%23a46720%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%22333%22%20y%3D%22121%22%20fill%3D%22%23163b55%22%3E%CF%86%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+    }
+  },
+  {
+    "id": "POF-BANK-013",
+    "number": 13,
+    "chapter": "7",
+    "kind": "教材自編",
+    "prompt": "At constant bank angle, what happens to turn radius and turn rate when TAS doubles?",
+    "translation": "固定坡度角下 TAS 倍增，轉彎半徑與轉彎率如何變化？",
+    "answers": [
+      "Radius quadruples; rate halves."
+    ],
+    "type": "short",
+    "note": "R=V²/(g tanφ)，ω=g tanφ/V；V 加倍，R 為四倍，ω 為一半。",
+    "original": "If flown at constant bank angle with varying speed.",
+    "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.14–16"
+  },
+  {
+    "id": "POF-BANK-014",
+    "number": 14,
+    "chapter": "7",
+    "kind": "教材自編",
+    "prompt": "Why does the V-n diagram have curved stall boundaries rather than rectangular corners?",
+    "translation": "為何 V-n diagram 的失速邊界為曲線而不是長方形？",
+    "answers": [
+      "Maximum achievable load factor before stall varies with the square of airspeed."
+    ],
+    "type": "short",
+    "note": "固定構型及重量，n=L/W，最大升力為 ½ρV²SCₗmax，故失速邊界 n∝V²；與結構限制線相交。",
+    "original": "The limit load factor is the limit an airplane can withstand without structural damage or failure.",
+    "source": "EVA MPL POF - 7 Aircraft maneuvers (Rev.00 20250818).pdf · PDF p.21–26",
+    "diagram": {
+      "label": "V–n envelope (schematic)",
+      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20520%20310%22%3E%3Crect%20width%3D%22520%22%20height%3D%22310%22%20fill%3D%22%23fff%22%2F%3E%3Cdefs%3E%3Cmarker%20id%3D%22a%22%20markerWidth%3D%227%22%20markerHeight%3D%227%22%20refX%3D%226%22%20refY%3D%223%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M0%200L6%203L0%206%22%20fill%3D%22%23163b55%22%2F%3E%3C%2Fmarker%3E%3C%2Fdefs%3E%3Cg%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23163b55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M58%20270V24%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Cpath%20d%3D%22M58%20200H485%22%20fill%3D%22none%22%20stroke%3D%22%23163b55%22%20stroke-width%3D%222.5%22%20marker-end%3D%22url(%23a)%22%2F%3E%3Ctext%20x%3D%2212%22%20y%3D%2222%22%20fill%3D%22%23163b55%22%3En%20(g)%3C%2Ftext%3E%3Ctext%20x%3D%22370%22%20y%3D%22230%22%20fill%3D%22%23163b55%22%3EAirspeed%20(IAS)%3C%2Ftext%3E%3Cpath%20d%3D%22M58%20200Q144%20191%20240%2058L450%2058L450%20252L290%20252Q145%20212%2058%20200%22%20fill%3D%22none%22%20stroke%3D%22%23198467%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M240%2058V200%22%20fill%3D%22none%22%20stroke%3D%22%238e9d9a%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%225%205%22%2F%3E%3Ctext%20x%3D%22246%22%20y%3D%22192%22%20fill%3D%22%23163b55%22%3EV%E2%82%90%3C%2Ftext%3E%3Ctext%20x%3D%22257%22%20y%3D%2250%22%20fill%3D%22%23163b55%22%3EPositive%20limit%20load%3C%2Ftext%3E%3Ctext%20x%3D%22295%22%20y%3D%22269%22%20fill%3D%22%23163b55%22%3ENegative%20limit%3C%2Ftext%3E%3Ctext%20x%3D%2282%22%20y%3D%22117%22%20fill%3D%22%23163b55%22%3EStall%20boundary%3C%2Ftext%3E%3Ctext%20x%3D%22458%22%20y%3D%2253%22%20fill%3D%22%23163b55%22%3EVNE%3C%2Ftext%3E%3Ctext%20x%3D%2215%22%20y%3D%2262%22%20fill%3D%22%23163b55%22%3E%2Bn%3C%2Ftext%3E%3Ctext%20x%3D%2222%22%20y%3D%22202%22%20fill%3D%22%23163b55%22%3E0%3C%2Ftext%3E%3Ctext%20x%3D%2215%22%20y%3D%22255%22%20fill%3D%22%23163b55%22%3E%E2%88%92n%3C%2Ftext%3E%3Ctext%20x%3D%2268%22%20y%3D%22294%22%20fill%3D%22%23163b55%22%3ESchematic%20only.%20Limits%20are%20aircraft%2Fcategory%20specific.%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+    }
+  }
+]
