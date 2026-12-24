@@ -1559,15 +1559,16 @@
       {
         "id": "MET-3-09",
         "number": 9,
-        "prompt": "Ground inversion⋯⋯ ‘radiation’ fog occurs.",
-        "translation": "地面逆溫相關的霧？",
+        "prompt": "When a ground inversion develops due to radiational cooling and the air temperature is reduced to or below its dewpoint, _____ fog may form.",
+        "translation": "當輻射冷卻造成地面逆溫，且氣溫降至露點或以下時，可能形成哪一種霧？",
         "answers": [
+          "Radiation",
           "Radiation fog"
         ],
-        "type": "short",
-        "source": "PPT 1.pdf · PDF p.63；PPT 3.pdf · PDF p.95–97",
-        "kind": "測驗檔原題",
-        "note": "原檔題幹不完整，僅供自我核對。",
+        "type": "fill",
+        "source": "PPT 1_Ron.pdf · PDF p.63；PPT 1.pdf · PDF p.63；PPT 3.pdf · PDF p.95–97",
+        "kind": "測驗檔原題（題幹依講義補全）",
+        "note": "Radiation fog（輻射霧）。晴朗夜晚、微風時，地面透過 terrestrial radiation 散熱，降溫較上方空氣快，形成 surface-based inversion（地面逆溫）。若近地面空氣冷卻至露點或以下，水氣凝結成霧。並非所有地面逆溫都會形成霧，還需足夠水氣及冷卻至飽和。\n原始題幹：Ground inversion⋯⋯ ‘radiation’ fog occurs.（原測驗題幹不完整，依講義補全，非原始完整題幹。）\nOriginal Text｜PPT 1.pdf p.63: “The ground radiates and cools much faster than the overlying air.”\nPPT 3.pdf p.95: “produced over a land area when radiational cooling reduces the air temperature to or below its dewpoint.”\nPPT 1_Ron.pdf p.63 手寫筆記：ground inversion（日夜輻射）→ radiation fog。PPT 3 p.97 列出潮濕近地面空氣、晴空、微風等有利條件。",
         "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q9",
         "source_status": "direct"
       },
