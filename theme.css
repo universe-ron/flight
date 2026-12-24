@@ -1,0 +1,59 @@
+/* Flightdeck Day / Night: use real surface colors, not image inversion. */
+#theme-toggle {
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  flex:none; min-height:42px; padding:8px 12px; border:1px solid var(--line);
+  border-radius:8px; background:#fff; color:#52675d; font-size:12px;
+  font-weight:650; white-space:nowrap; cursor:pointer; line-height:1;
+}
+#theme-toggle:hover { background:#edf3ee; border-color:#b6c9bd; }
+#theme-toggle .theme-icon { font-size:19px; line-height:1; }
+.header-right { gap:14px; flex-shrink:0; }
+header .breadcrumb { min-width:0; }
+header .breadcrumb b { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+@media(max-width:760px) {
+  header { gap:8px; padding-inline:14px; }
+  .header-right { gap:8px; }
+  #theme-toggle { padding:7px 9px; min-height:42px; }
+  header .breadcrumb { display:flex; align-items:center; white-space:nowrap; overflow:hidden; }
+  header .breadcrumb span { margin-inline:6px; }
+}
+@media(max-width:360px) { header .breadcrumb>a, header .breadcrumb>span { display:none; } }
+:root[data-theme="night"] {
+  color-scheme:dark;
+  --bg:#111918; --ink:#e4eee9; --muted:#afc0b9; --green:#286853; --line:#354941;
+  --card:#1b2825; --surface:#1b2825; --surface-raised:#23342e;
+  --accent:#a0dac0; --theme-good:#9de0b9; --theme-bad:#ffb8a9;
+}
+:root[data-theme="night"] body { background:var(--bg); color:var(--ink); }
+:root[data-theme="night"] :is(.sidebar, .workspace>header, .panel, .stat, .track-card, .question-card, .empty, .source-card, .lesson-card, .article-body, .learning-route, .exam-card, .exam-topic, .exam-source, .question-navigation, .practice-leave-menu, .flashcard-index button) {
+  background:var(--surface); color:var(--ink); border-color:var(--line);
+}
+:root[data-theme="night"] :is(.track-card.selected,.track-card:hover,.exam-card.available,.exam-topic:hover,.flashcard-index button:hover,.flashcard-index button[aria-current=true],.chapter-link.current,.practice-leave-menu button:hover) { background:#2a4238; border-color:#6d9d87; color:var(--ink); }
+:root[data-theme="night"] :is(.reading-banner,.callout,.explanation,.calculator,.learning-goals,.detail-nav,.outline-menu,.figure-guide,.inline-check,.exam-next,.flashcard-answer,.flashcard-index,.flashcard-whiteboard,.whiteboard-dialog,.weather-practice,.metar-groups details,.metar-groups details[open],.da40-detail,.ins-task,.ins-log,.ins-teaching section) {
+  background:var(--surface-raised); color:var(--ink); border-color:var(--line);
+}
+:root[data-theme="night"] :is(.sidebar nav a,.breadcrumb,.local-label,.nav-caption,.sidebar-bottom,.profile small,.stat small,.track-card .en,.track-card p,.track-meta,.subject-info small,.section-heading span,.lesson-meta,.lesson-features,.article-byline,.article-deck,.bilingual-chapter>span+span,.section-references small,.outline-menu small,.figure-guide small,.inline-check small,.question-navigation-heading p,.question-navigation-legend,.practice-leave-menu p,.flashcard-index button small,footer) { color:var(--muted); }
+:root[data-theme="night"] :is(.breadcrumb b,.article-body section>p,.learning-goals ul,.reading-prompts,.self-check details p,.reading-banner p,.learning-route span,.learning-route p,.question-number,.calc-fields label,.inline-check summary) { color:var(--ink); }
+:root[data-theme="night"] :is(.eyebrow,.text-button,.sidebar-menu>summary,.article-toc summary,.self-check summary,.inline-source,.official-pdf-link,.exam-trail a,.exam-source a,.explanation a,.source-card a,.review-row summary,.practice-leave summary,.met-range,.flashcard-answer strong,.flashcard-answer-step>span:first-child,.selected-label,.read-status,.metar-reading>summary,.metar-groups summary,#atis-practice summary,.atis-fields legend,.timer,.result-number,.topic-reset-status) { color:var(--accent); }
+:root[data-theme="night"] .sidebar nav a.active { background:#2b493f; color:var(--accent); }
+:root[data-theme="night"] :is(.avatar,.track-mark,.subject-icon,.tag,.terms span,.sidebar nav b,.option b,.ins-count) { background:#30483e; color:#c7e5d7; }
+:root[data-theme="night"] :is(.button.secondary,#sidebar-toggle,#theme-toggle,.question-number,.option,.practice-leave-menu button,.date-pill) { background:#22342d; border-color:#456054; color:#e1eee7; }
+:root[data-theme="night"] :is(#theme-toggle:hover,#sidebar-toggle:hover) { background:#345047; border-color:#81b69d; }
+:root[data-theme="night"] :is(.option.selected,.option.correct,.question-number:hover) { border-color:#70b28d; background:#244c39; color:#dff6e8; }
+:root[data-theme="night"] .option.wrong { border-color:#b8786e; background:#4a302c; color:#ffd9d1; }
+:root[data-theme="night"] :is(.question-number.answered,.met-pages button[aria-current]) { background:var(--green); color:#fff; border-color:#70b28d; }
+:root[data-theme="night"] :is(.filters select,.filters input,.exam-language select,.met-practice input,.met-practice select,.flashcard-gate input,.flashcard-controls select,.flashcard-index input,#study-notes,.calc-fields input,.whiteboard-notes) { background:#16241f; border-color:#557163; color:var(--ink); }
+:root[data-theme="night"] :is(.met-ok,.ins-good) { color:var(--theme-good); }
+:root[data-theme="night"] :is(.met-error,.ins-bad) { color:var(--theme-bad); }
+:root[data-theme="night"] :is(.misconception,.confusion-example,.topic-reset-confirm,.storage-warning,.ins-notice) { background:#433625; border-color:#735d3a; color:#f4ddae; }
+:root[data-theme="night"] .article-body .myth-claim { color:#f3d6a5; }
+:root[data-theme="night"] :is(.lesson-table th,.article-sources .source-card) { background:#293d34; color:var(--ink); }
+:root[data-theme="night"] :is(.lesson-table td,.lesson-table th,.subject-row,.self-check details[open],.chapter-confusion+.chapter-confusion,.lesson-block,.detail-part .detail-part,.atis-fields fieldset,.met-practice form>div,.ins-teaching details) { border-color:var(--line); }
+:root[data-theme="night"] :is(.atis-options label,.ins-mode button,.ins-tabs button,.ins-task button) { background:#20362d; color:var(--ink); border-color:#557163; }
+:root[data-theme="night"] :is(.atis-options label:has(input:checked),.ins-mode button.ins-active,.ins-tabs button.ins-active) { background:#2d5d48; color:#fff; border-color:#91c6ab; }
+/* Preserve lesson/aviation colors and the analog whiteboard rather than invert images. */
+:root[data-theme="night"] .met-practice figure img { background:#fff; border-radius:6px; }
+:root[data-theme="night"] .met-practice figure[style*="background"] figcaption { color:#52635a; }
+:root[data-theme="night"] .flashcard-figure button,.whiteboard-surface,.flashcard-image-dialog { background:#fff; color:#182b29; }
+:root[data-theme="night"] .ins-cockpit { color-scheme:dark; }
+
