@@ -6,7 +6,8 @@
       "1013.250"
     ],
     "note": "ISA 海平面標準氣壓為 1013.25 hPa。出處：PPT 1_Ron，Standard Atmosphere，第 13 頁。",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.13, 23"
   },
   {
     "prompt": "Under ISA conditions, the temperature at 36,000 ft is ___ °C.",
@@ -15,7 +16,8 @@
       "−56.5"
     ],
     "note": "ISA 在 11 km（36,000 ft）的標準溫度為 −56.5°C。出處：PPT 1_Ron，Standard Atmosphere，第 13 頁。",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.13, 23"
   },
   {
     "prompt": "At 18,289 ft in the ICAO standard atmosphere, the pressure is ___ hPa.",
@@ -23,7 +25,8 @@
       "500"
     ],
     "note": "ISA 表格直接查得500 hPa。PPT 1 p.26",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.26"
   },
   {
     "prompt": "At sea level in the ICAO standard atmosphere, a pressure change of 1 mb corresponds to approximately ___ ft.",
@@ -31,7 +34,8 @@
       "27"
     ],
     "note": "教材表格海平面為27 ft/mb，30是常用粗估。PPT 1 p.26",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.26"
   },
   {
     "prompt": "At 8,000 ft with an OAT of −10°C, the ISA deviation is ___ °C (use 2°C/1,000 ft).",
@@ -40,7 +44,8 @@
       "−9"
     ],
     "note": "ISA=15−16=−1，偏差=−10−(−1)=−9。PPT 1 p.28",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.28（依教材推導）"
   },
   {
     "prompt": "At 5,000 ft, the maximum operating temperature for an ISA+10 limit is ___ °C (use 2°C/1,000 ft).",
@@ -48,7 +53,8 @@
       "15"
     ],
     "note": "標準氣溫5°C，加10得15°C。PPT 1 p.30",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.30（依教材推導）"
   },
   {
     "prompt": "Pressure is force divided by ___.",
@@ -56,7 +62,8 @@
       "area"
     ],
     "note": "P=F/A，單位面積承受的力。PPT 1_Ron p.31 筆記",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 4.pdf · PDF p.69（觀念參考：壓力單位）"
   },
   {
     "prompt": "The pressure setting that makes an altimeter read zero at the aerodrome reference datum is ___.",
@@ -64,7 +71,8 @@
       "QFE"
     ],
     "note": "QFE以機場基準面為零。PPT 1_Ron p.31 筆記延伸",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 4.pdf · PDF p.71–72, 108"
   },
   {
     "prompt": "The pressure reduced to mean sea level using standard atmosphere conditions for altimeter setting is ___.",
@@ -72,7 +80,8 @@
       "QNH"
     ],
     "note": "QNH採標準大氣換算。PPT 1_Ron p.31 筆記",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 4.pdf · PDF p.77, 79, 84"
   },
   {
     "prompt": "The sea-level pressure used on synoptic weather charts, accounting for actual temperature conditions, is ___.",
@@ -80,7 +89,8 @@
       "QFF"
     ],
     "note": "天氣圖使用QFF，考慮實際溫度條件。PPT 1_Ron p.31 筆記",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 4.pdf · PDF p.79–80, 84"
   },
   {
     "prompt": "At an airport above MSL, if the air column is warmer than ISA, QFF is ___ than QNH.",
@@ -90,7 +100,8 @@
       "smaller"
     ],
     "note": "暖空氣密度較低，向下換算氣壓增加較少。PPT 1_Ron p.31 筆記",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 4.pdf · PDF p.76, 78–79, 84（依教材推導）"
   },
   {
     "prompt": "At an airport above MSL, if the air column is colder than ISA, QFF is ___ than QNH.",
@@ -100,7 +111,8 @@
       "larger"
     ],
     "note": "冷空氣密度較高，向下換算氣壓增加較多。PPT 1_Ron p.31 筆記延伸",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 4.pdf · PDF p.76, 78–79, 84（依教材推導）"
   },
   {
     "prompt": "The vertical distance of an aerodrome above mean sea level is called its ___.",
@@ -108,7 +120,8 @@
       "elevation"
     ],
     "note": "Elevation為機場標高。PPT 1_Ron p.31 筆記",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 4.pdf · PDF p.72, 92–93（觀念參考）"
   },
   {
     "prompt": "The internationally recognized time standard abbreviated UTC is Coordinated Universal ___.",
@@ -116,7 +129,8 @@
       "Time"
     ],
     "note": "UTC正確全稱為Coordinated Universal Time。PPT 1_Ron p.31 筆記術語校正",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.61（觀念參考：UTC 時間，未確認頁上全稱）"
   },
   {
     "prompt": "A temperature of 28°C is equivalent to ___ °F.",
@@ -124,7 +138,8 @@
       "82.4"
     ],
     "note": "28×9/5+32=82.4。PPT 1 p.43",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.37, 43（依教材推導）"
   },
   {
     "prompt": "The wavelength of maximum radiation is inversely related to an object's ___.",
@@ -132,7 +147,8 @@
       "temperature"
     ],
     "note": "溫度越高，峰值波長越短。PPT 1 p.46",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.46"
   },
   {
     "prompt": "The Earth's wavelength of maximum radiation is centered in the ___ spectrum.",
@@ -141,7 +157,8 @@
       "IR"
     ],
     "note": "地球主要放射長波紅外線。PPT 1 p.46",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.46"
   },
   {
     "prompt": "Heat transfer through direct contact with or through a substance is called ___.",
@@ -149,7 +166,8 @@
       "conduction"
     ],
     "note": "傳導藉由物質接觸傳熱。PPT 1 p.50",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.50"
   },
   {
     "prompt": "Because air is a poor thermal conductor, ___ plays a vital role in atmospheric heat transfer.",
@@ -157,7 +175,8 @@
       "convection"
     ],
     "note": "空氣流動可有效輸送熱量。PPT 1 p.53",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.53"
   },
   {
     "prompt": "An atmospheric ___ is a plot of the vertical profile of atmospheric parameters above a fixed location.",
@@ -165,7 +184,8 @@
       "sounding"
     ],
     "note": "探空圖呈現氣溫、露點、風等垂直分布。PPT 1 p.55",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.55"
   },
   {
     "prompt": "The principal characteristic of a temperature inversion is marked ___.",
@@ -173,7 +193,8 @@
       "stability"
     ],
     "note": "上升氣塊冷卻後相對環境較冷，抑制垂直運動。PPT 1 p.63",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.63"
   },
   {
     "prompt": "The emission of outgoing ___ radiation causes cooling.",
@@ -181,7 +202,8 @@
       "terrestrial"
     ],
     "note": "地球向外放射長波輻射而失去能量。PPT 1 p.67",
-    "type": "fill"
+    "type": "fill",
+    "source": "PPT 1.pdf · PDF p.67, 69"
   },
   {
     "id": "Q091",
