@@ -479,45 +479,24 @@ render();
 
 async function renderMet() {
   const version = renderVersion;
-  app.innerHTML = '<section class="panel met-practice">正在讀取 MET 題庫…</section>';
+  app.innerHTML = '<section class="panel met-practice"><p role="status">正在讀取 MET 題庫…</p></section>';
   const panel = app.firstElementChild;
-  panel.innerHTML = `<div class="eyebrow">MET · AVIATION WEATHER</div>
-    <h1>航空氣象練習</h1>
-    <form><label>題庫密碼 <input type="password" required autocomplete="current-password" style="width:14em"></label>
-    <button class="button" type="submit">解鎖練習</button><p role="status"></p></form>`;
-  const form = panel.querySelector('form');
-  const input = form.querySelector('input');
-  const message = form.querySelector('p');
-  form.onsubmit = async event => {
-    event.preventDefault();
-    if (input.disabled) return;
-    input.disabled = true;
-    message.textContent = '解鎖中…';
-    try {
-      // This gate only controls the practice UI. The JSON is public.
-      const material = await crypto.subtle.importKey('raw',new TextEncoder().encode(input.value),'PBKDF2',false,['deriveBits']);
-      const salt = Uint8Array.from(atob('ZlvgNT8h/yGVtMcQg1CCZQ=='), c=>c.charCodeAt(0));
-      const bits = await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},material,256);
-      if (btoa(String.fromCharCode(...new Uint8Array(bits))) !== '8cssNjqRu4v+sl4BUUGKdmsTDRmSzSw/kTpymnMBkAI=') {
-        message.textContent = '密碼錯誤，請再試一次。';
-        return;
-      }
-      const [response, quizResponse] = await Promise.all([
-        fetch('./assets/met.json?v='+Date.now(),{cache:'no-store'}),
-        fetch('./assets/met-quizzes.json?v='+Date.now(),{cache:'no-store'})
-      ]);
-      if (!response.ok || !quizResponse.ok) throw Error();
-      const [bank,quizDecks] = await Promise.all([response.json(),quizResponse.json()]);
-      if (!Array.isArray(bank) || !bank.length || !Array.isArray(quizDecks)) throw Error();
-      if (version === renderVersion) showMet(panel,bank,quizDecks);
-    } catch (error) {
-      message.textContent = '無法讀取題庫，請重新整理。';
-    } finally {
-      input.value = '';
-      input.disabled = false;
-      if (input.isConnected) input.focus();
-    }
-  };
+  try {
+    const [response, quizResponse] = await Promise.all([
+      fetch('./assets/met.json?v='+Date.now(),{cache:'no-store'}),
+      fetch('./assets/met-quizzes.json?v='+Date.now(),{cache:'no-store'})
+    ]);
+    if (!response.ok || !quizResponse.ok) throw Error();
+    const [bank,quizDecks] = await Promise.all([response.json(),quizResponse.json()]);
+    if (!Array.isArray(bank) || !bank.length || !Array.isArray(quizDecks)) throw Error();
+    if (version === renderVersion) showMet(panel,bank,quizDecks);
+  } catch (error) {
+    if (version !== renderVersion) return;
+    panel.replaceChildren();
+    const message=document.createElement('p');message.setAttribute('role','status');message.textContent='無法讀取題庫，請重試。';
+    const retry=document.createElement('button');retry.type='button';retry.className='button';retry.textContent='重新載入';retry.onclick=renderMet;
+    panel.append(message,retry);
+  }
 }
 
 function showMet(panel,allBank,quizDecks) {
@@ -554,7 +533,7 @@ function showMet(panel,allBank,quizDecks) {
     }
     const cumulative=el('section',null,'panel');cumulative.style.marginTop='24px';
     cumulative.append(el('h2','第二部分｜累積練習題庫'),el('p','保留原有題目與熟練度，後續新練習仍加到此處。','muted'),btn('全部累積題目 · '+allBank.length+' 題 →',()=>openDeck(-1),'button'));
-    panel.append(section,cumulative,btn('重新上鎖',renderMet));
+    panel.append(section,cumulative);
   }
   function practice() {
     panel.replaceChildren();
@@ -569,7 +548,7 @@ function showMet(panel,allBank,quizDecks) {
     const select=el('select'); select.setAttribute('aria-label','題型篩選');
     for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['review','需要複習']]) { const o=el('option',t); o.value=v; select.append(o); }
     select.value=filter; select.onchange=()=>{filter=select.value;page=1;practice();};
-    controls.append(select,btn('重新上鎖',renderMet),btn('重新練習',()=>{for(const q of bank) results.delete(key(q));rows.clear();page=1;practice();}));
+    controls.append(select,btn('重新練習',()=>{for(const q of bank) results.delete(key(q));rows.clear();page=1;practice();}));
     const items=bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||results.get(key(q))===false):type(q)===filter));
     const pages = Math.ceil(items.length / pageSize);
     page = Math.min(page, pages || 1);
