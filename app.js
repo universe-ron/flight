@@ -502,11 +502,14 @@ async function renderMet() {
         message.textContent = '密碼錯誤，請再試一次。';
         return;
       }
-      const response = await fetch('./assets/met.json',{cache:'no-store'});
-      if (!response.ok) throw Error();
-      const bank = await response.json();
-      if (!Array.isArray(bank) || !bank.length) throw Error();
-      if (version === renderVersion) showMet(panel,bank);
+      const [response, quizResponse] = await Promise.all([
+        fetch('./assets/met.json',{cache:'no-store'}),
+        fetch('./assets/met-quizzes.json',{cache:'no-store'})
+      ]);
+      if (!response.ok || !quizResponse.ok) throw Error();
+      const [bank,quizDecks] = await Promise.all([response.json(),quizResponse.json()]);
+      if (!Array.isArray(bank) || !bank.length || !Array.isArray(quizDecks)) throw Error();
+      if (version === renderVersion) showMet(panel,bank,quizDecks);
     } catch (error) {
       message.textContent = '無法讀取題庫，請重新整理。';
     } finally {
@@ -517,7 +520,8 @@ async function renderMet() {
   };
 }
 
-function showMet(panel,bank) {
+function showMet(panel,allBank,quizDecks) {
+  let bank=allBank, deckIndex=-1;
   const normalize = value => String(value).normalize('NFKC').trim().replace(/−/g,'-').replace(/^\+/,'').toLowerCase();
   const key = q => q.id || q.prompt;
   const type = q => q.type || (q.prompt.includes('___') ? 'fill' : 'short');
@@ -530,15 +534,42 @@ function showMet(panel,bank) {
   const rows = new Map();
   const pageSize = 10;
   let filter='all', page=1, refresh;
-  function practice() {
+  function openDeck(index) {
+    deckIndex=index;
+    bank=index===-1?allBank:quizDecks[index].questions.filter(q=>!q.unavailable);
+    filter='all'; page=1; rows.clear(); practice();
+  }
+  function menu() {
     panel.replaceChildren();
     panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),el('h1','航空氣象練習'));
+    const section=el('section',null,'panel');
+    section.style.marginTop='24px';
+    section.append(el('h2','第一部分｜老師測驗'),el('p','依照各份檔案的原題順序，獨立練習與核對。','muted'));
+    for(const [i,deck] of quizDecks.entries()){
+      const count=deck.questions.filter(q=>!q.unavailable).length;
+      const line=el('div',null,'quiz-actions');
+      line.style.margin='12px 0';
+      const b=btn(deck.name.replace('.pdf','')+' · '+count+' 題 →',()=>openDeck(i),'button secondary');
+      b.style.width='100%';b.style.textAlign='left';line.append(b);section.append(line);
+    }
+    const cumulative=el('section',null,'panel');cumulative.style.marginTop='24px';
+    cumulative.append(el('h2','第二部分｜累積練習題庫'),el('p','保留原有題目與熟練度，後續新練習仍加到此處。','muted'),btn('全部累積題目 · '+allBank.length+' 題 →',()=>openDeck(-1),'button'));
+    panel.append(section,cumulative,btn('重新上鎖',renderMet));
+  }
+  function practice() {
+    panel.replaceChildren();
+    panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),btn('← 返回 MET 分類',menu),el('h1',deckIndex===-1?'累積練習題庫':quizDecks[deckIndex].name.replace('.pdf','')));
+    if(deckIndex!==-1){
+      const missing=quizDecks[deckIndex].questions.filter(q=>q.unavailable);
+      if(missing.length) panel.append(el('p','原檔缺題：'+missing.map(q=>'Q'+q.number).join('、')+'（僅保留題號，不計分）','muted'));
+      panel.append(el('p','原題順序不變；簡答、圖示及題幹不完整題以自我核對為主。','muted'));
+    }
     const status=el('p','','muted'); status.setAttribute('role','status'); panel.append(status);
     const controls=el('div',null,'quiz-actions'); panel.append(controls);
     const select=el('select'); select.setAttribute('aria-label','題型篩選');
     for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['review','需要複習']]) { const o=el('option',t); o.value=v; select.append(o); }
     select.value=filter; select.onchange=()=>{filter=select.value;page=1;practice();};
-    controls.append(select,btn('重新上鎖',renderMet),btn('重新練習',()=>{results.clear();rows.clear();page=1;practice();}));
+    controls.append(select,btn('重新上鎖',renderMet),btn('重新練習',()=>{for(const q of bank) results.delete(key(q));rows.clear();page=1;practice();}));
     const items=bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||results.get(key(q))===false):type(q)===filter));
     const pages = Math.ceil(items.length / pageSize);
     page = Math.min(page, pages || 1);
@@ -573,7 +604,7 @@ function showMet(panel,bank) {
     controls.before(summary);
     pagination('上方');
     if (!items.length) panel.append(el('p','目前沒有符合的題目。','muted'));
-    refresh=()=>{status.textContent='全題庫 '+bank.length+' 題｜已核對 '+results.size+'｜答對 '+[...results.values()].filter(Boolean).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length;};
+    refresh=()=>{status.textContent='本題庫 '+bank.length+' 題｜已核對 '+bank.filter(q=>results.has(key(q))).length+'｜答對 '+bank.filter(q=>results.get(key(q))===true).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length;};
     refresh();
     for(const [offset,q] of visible.entries()){
       if (rows.has(q)) {
@@ -583,11 +614,11 @@ function showMet(panel,bank) {
       const i = start + offset;
       const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
       const k=key(q), t=type(q);
-      row.append(el('p',('第 '+(i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
+      row.append(el('p',('第 '+(q.number||i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
       if(q.translation)row.append(el('p',q.translation));
       const feedback=el('p'); feedback.setAttribute('role','status');
       const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
-      answer.append(el('strong','Answer｜英文答案'),el('p',(q.answers||[])[0]||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
+      answer.append(el('strong','Answer｜英文答案'),el('p',(q.answers||[]).join(' ／ ')||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
       if(q.original)answer.append(el('strong','Original Text｜教材原文'),el('p',q.original));
       if(q.source)answer.append(el('p','出處：'+q.source,'muted'));
       const marks=el('div',null,'quiz-actions');
@@ -595,16 +626,17 @@ function showMet(panel,bank) {
       for(const [v,label] of [['no','需要複習'],['yes','已熟練']])marks.append(btn(label,()=>{mastery[k]=v;save();mark.textContent=label;refresh();}));
       marks.append(mark);answer.append(marks);
       const reveal=btn('顯示答案與解析',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案與解析':'隱藏答案';});
-      function check(value){const ok=(q.answers||[]).some(a=>normalize(a)===normalize(value));results.set(k,ok);feedback.className=ok?'met-ok':'met-error';feedback.textContent=ok?'✓ Correct — 正確':'✗ Incorrect — 再複習';answer.hidden=false;reveal.textContent='隱藏答案';if(!ok){mastery[k]='no';save();mark.textContent='需要複習';}refresh();}
+      function check(value){const canonical=v=>normalize(v).replace(/\s*([;,，；])\s*/g,';').replace(/\s+/g,' ');
+        const ok=(q.answers||[]).some(a=>canonical(a)===canonical(value));results.set(k,ok);feedback.className=ok?'met-ok':'met-error';feedback.textContent=ok?'✓ Correct — 正確':'✗ Incorrect — 再複習';answer.hidden=false;reveal.textContent='隱藏答案';if(!ok){mastery[k]='no';save();mark.textContent='需要複習';}refresh();}
       if(t==='choice'){
         const group=el('div'); for(const [j,opt] of (q.options||[]).entries()){const label=el('label');label.style.display='block';label.style.margin='10px 0';const radio=el('input');radio.type='radio';radio.name='met-choice-'+bank.indexOf(q);radio.value=opt;radio.style.width='auto';radio.onchange=()=>check(opt);label.append(radio,' '+String.fromCharCode(65+j)+'. '+opt);group.append(label);}row.append(group);
       }else if(t==='fill'){
-        const form=el('form');const input=el('input');input.autocomplete='off';input.spellcheck=false;input.placeholder='輸入英文答案或數值';input.setAttribute('aria-label','填充答案');const submit=el('button','確認答案','button');submit.type='submit';form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(input.value.trim())check(input.value);};row.append(form);
+        const form=el('form');const input=el('input');input.autocomplete='off';input.spellcheck=false;input.placeholder=q.multi?'多個答案請以分號 ; 隔開':'輸入英文答案或數值';input.setAttribute('aria-label','填充答案');const submit=el('button','確認答案','button');submit.type='submit';form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(input.value.trim())check(input.value);};row.append(form);
       }
       rows.set(q,row);
       row.append(feedback,reveal,answer);panel.append(row);
     }
     pagination('下方');
   }
-  practice();
+  menu();
 }
