@@ -430,11 +430,10 @@
       {
         "id": "MET-PRED-3-A-027",
         "number": 27,
-        "type": "short",
-        "prompt": "Which vertical air motion favors hail formation: strong updrafts or downdrafts?",
-        "translation": "哪種垂直氣流有利冰雹形成：強上升或下降氣流？",
+        "type": "fill",
+        "prompt": "Strong ___ favor hail formation.",
+        "translation": "哪種強垂直氣流有利冰雹形成？",
         "answers": [
-          "strong updrafts",
           "updrafts",
           "updraft"
         ],
@@ -463,9 +462,9 @@
       {
         "id": "MET-PRED-3-A-029",
         "number": 29,
-        "type": "short",
-        "prompt": "Which precipitation can reach the surface in relatively warm conditions because of its formation process: snow or hail?",
-        "translation": "哪種降水因其形成過程而可能在較溫暖地面條件出現：雪或冰雹？",
+        "type": "fill",
+        "prompt": "Of snow and hail, ___ can reach the surface in relatively warm conditions because of its formation process.",
+        "translation": "雪與冰雹之中，哪種降水因形成過程而可能在較溫暖地面條件出現？",
         "answers": [
           "hail",
           "GR"
@@ -593,17 +592,19 @@
       {
         "id": "MET-PRED-3-A-037",
         "number": 37,
-        "type": "short",
-        "prompt": "Explain the difference between ice pellets and freezing rain.",
-        "translation": "比較冰粒與凍雨形成條件。",
+        "type": "fill",
+        "prompt": "Ice pellets refreeze within a ___ cold layer, whereas freezing rain reaches the surface through a ___ cold layer.",
+        "translation": "冰粒與凍雨分別經過何種厚度的近地面冷層？",
         "answers": [
-          "Ice pellets refreeze before reaching the surface; freezing rain remains supercooled liquid and freezes on contact."
+          "deep; shallow",
+          "thick; thin"
         ],
         "note": "冰粒的近地面冷層較深、凍雨較淺；前者在空中重新凍結，後者到物體表面才結冰。",
         "source": "PPT 3.pdf · PDF p.88",
         "original": "PPT 3 p.88 review question 5; p.70–73 formation.",
         "kind": "教材自編｜考題預測",
-        "page": "88"
+        "page": "88",
+        "multi": true
       }
     ]
   },
@@ -616,9 +617,9 @@
       {
         "id": "MET-PRED-3-B-001",
         "number": 1,
-        "type": "short",
-        "prompt": "Which obstruction consists of volcanic particles: haze, smoke or volcanic ash?",
-        "translation": "哪一種視程障礙由火山粒子構成：霾、煙或火山灰？",
+        "type": "fill",
+        "prompt": "The obstruction consisting of particles from a volcano is called ___.",
+        "translation": "由火山粒子形成的視程障礙稱為？",
         "answers": [
           "volcanic ash",
           "VA"
@@ -715,11 +716,13 @@
       {
         "id": "MET-PRED-3-B-007",
         "number": 7,
-        "type": "short",
-        "prompt": "What causes radiation fog to form over land at night?",
-        "translation": "夜晚陸地上形成輻射霧的原因？",
+        "type": "fill",
+        "prompt": "Radiation fog forms when radiational cooling reduces near-surface air temperature to or below its ___.",
+        "translation": "輻射冷卻使近地面氣溫降至哪個溫度或以下時，可能形成輻射霧？",
         "answers": [
-          "Radiational cooling reduces the near-surface air temperature to or below its dewpoint."
+          "dewpoint",
+          "dew point",
+          "Td"
         ],
         "note": "地面放射長波輻射冷卻，再冷卻接觸空氣；圖18-1示意近地層成霧，p.96為實例。",
         "source": "PPT 3.pdf · PDF p.94–96",
@@ -1056,9 +1059,9 @@
       {
         "id": "MET-PRED-3-B-028",
         "number": 28,
-        "type": "short",
-        "prompt": "According to the lecture, which usually restricts visibility more: rain or drizzle?",
-        "translation": "依講義，雨和毛毛雨何者通常更限制能見度？",
+        "type": "fill",
+        "prompt": "According to the lecture, ___ usually restricts visibility more than rain.",
+        "translation": "依講義，哪種降水通常比雨更限制能見度？",
         "answers": [
           "drizzle",
           "DZ"
@@ -1330,9 +1333,9 @@
       {
         "id": "MET-PRED-3-B-045",
         "number": 45,
-        "type": "short",
-        "prompt": "According to the lecture, how many IRVR measurement positions are normally provided on a runway?",
-        "translation": "依講義通常有幾個IRVR量測位置？",
+        "type": "fill",
+        "prompt": "According to the lecture, IRVR normally uses ___ measurement positions along a runway.",
+        "translation": "依講義，IRVR沿跑道通常設幾個量測位置？",
         "answers": [
           "3",
           "three"
@@ -1487,9 +1490,9 @@
       {
         "id": "MET-PRED-3-C-009",
         "number": 9,
-        "type": "short",
-        "prompt": "Which satellite imagery is only useful during daylight: visible or infrared?",
-        "translation": "可見光與紅外線衛星影像，何者只能在白天使用？",
+        "type": "fill",
+        "prompt": "___ satellite imagery uses reflected sunlight and is only useful during daylight.",
+        "translation": "哪種衛星影像利用反射陽光，僅能在白天使用？",
         "answers": [
           "visible",
           "VIS"
