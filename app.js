@@ -482,14 +482,15 @@ async function renderMet() {
   app.innerHTML = '<section class="panel met-practice"><p role="status">正在讀取 MET 題庫…</p></section>';
   const panel = app.firstElementChild;
   try {
-    const [response, quizResponse] = await Promise.all([
+    const [response, quizResponse, predictionDecks] = await Promise.all([
       fetch('./assets/met.json?v='+Date.now(),{cache:'no-store'}),
-      fetch('./assets/met-quizzes.json?v='+Date.now(),{cache:'no-store'})
+      fetch('./assets/met-quizzes.json?v='+Date.now(),{cache:'no-store'}),
+      fetch('./assets/met-predictions.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>Array.isArray(d)?d:null).catch(()=>null)
     ]);
     if (!response.ok || !quizResponse.ok) throw Error();
     const [bank,quizDecks] = await Promise.all([response.json(),quizResponse.json()]);
     if (!Array.isArray(bank) || !bank.length || !Array.isArray(quizDecks)) throw Error();
-    if (version === renderVersion) showMet(panel,bank,quizDecks);
+    if (version === renderVersion) showMet(panel,bank,quizDecks,predictionDecks);
   } catch (error) {
     if (version !== renderVersion) return;
     panel.replaceChildren();
@@ -499,7 +500,10 @@ async function renderMet() {
   }
 }
 
-function showMet(panel,allBank,quizDecks) {
+function showMet(panel,allBank,quizDecks,predictionDecks) {
+  const teacherCount=quizDecks.length;
+  const predictions=Array.isArray(predictionDecks)?predictionDecks:[];
+  quizDecks=[...quizDecks,...predictions];
   let bank=allBank, deckIndex=-1;
   const normalize = value => String(value).normalize('NFKC').trim().replace(/−/g,'-').replace(/^\+/,'').toLowerCase();
   const key = q => q.id || q.prompt;
@@ -524,7 +528,7 @@ function showMet(panel,allBank,quizDecks) {
     const section=el('section',null,'panel');
     section.style.marginTop='24px';
     section.append(el('h2','第一部分｜老師測驗'),el('p','依照各份檔案的原題順序，獨立練習與核對。','muted'));
-    for(const [i,deck] of quizDecks.entries()){
+    for(const [i,deck] of quizDecks.slice(0,teacherCount).entries()){
       const count=deck.questions.filter(q=>!q.unavailable).length;
       const line=el('div',null,'quiz-actions');
       line.style.margin='12px 0';
@@ -533,12 +537,25 @@ function showMet(panel,allBank,quizDecks) {
     }
     const cumulative=el('section',null,'panel');cumulative.style.marginTop='24px';
     cumulative.append(el('h2','第二部分｜累積練習題庫'),el('p','保留原有題目與熟練度，後續新練習仍加到此處。','muted'),btn('全部累積題目 · '+allBank.length+' 題 →',()=>openDeck(-1),'button'));
-    panel.append(section,cumulative);
+    const prediction=el('section',null,'panel');prediction.style.marginTop='24px';
+    prediction.append(el('h2','第三部分｜逐頁考題預測'),el('p','Quiz 4 後續課程預習。依講義頁碼順序出題；同類型圖片、目錄與無新增考點頁面合併或略過。皆為教材自編，非正式考題。','muted'));
+    if(!predictionDecks)prediction.append(el('p','預測題庫暫時無法讀取，請稍後重試。','muted'));
+    for(const [i,deck] of predictions.entries()){
+      const line=el('div',null,'quiz-actions');line.style.margin='12px 0';
+      const count=(deck.questions||[]).length;
+      if(count){const b=btn(deck.name+' · '+deck.range+' · '+count+' 題 →',()=>openDeck(teacherCount+i),'button secondary');b.style.width='100%';b.style.textAlign='left';line.append(b);}
+      else{line.append(el('p',deck.name+' · '+deck.range+' · 待逐頁整理','muted'));}
+      prediction.append(line);
+    }
+    panel.append(section,cumulative,prediction);
   }
   function practice() {
     panel.replaceChildren();
     panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),btn('← 返回 MET 分類',menu),el('h1',deckIndex===-1?'累積練習題庫':quizDecks[deckIndex].name.replace('.pdf','')));
-    if(deckIndex!==-1){
+    if(deckIndex>=teacherCount){
+      const deck=quizDecks[deckIndex];
+      panel.append(el('p','教材自編・考題預測｜'+deck.range+'｜'+(deck.coverage||''),'muted'));
+    }else if(deckIndex!==-1){
       const missing=quizDecks[deckIndex].questions.filter(q=>q.unavailable);
       if(missing.length) panel.append(el('p','原檔缺題：'+missing.map(q=>'Q'+q.number).join('、')+'（僅保留題號，不計分）','muted'));
       panel.append(el('p','原題順序不變；簡答、圖示及題幹不完整題以自我核對為主。','muted'));
