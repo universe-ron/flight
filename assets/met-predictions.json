@@ -1,0 +1,1756 @@
+[
+  {
+    "name": "PPT 3｜降水",
+    "range": "p.56–88",
+    "status": "ready",
+    "coverage": "逐頁核對；p.57、66是章節目錄，p.61、87是影片連結（未播放），p.79–81為冰雹圖片案例，併入p.78；p.65僅採可核實的 freezing level，原頁其他複習提問需結合其他頁。 p.89為章節結尾。",
+    "questions": [
+      {
+        "id": "MET-PRED-3-A-001",
+        "number": 1,
+        "type": "fill",
+        "prompt": "Water particles that fall from the atmosphere and reach the ground are called ___.",
+        "translation": "從大氣落下並到達地面的水粒子稱為？",
+        "answers": [
+          "precipitation"
+        ],
+        "note": "降水可以是液態或固態；必須到達地面。",
+        "source": "PPT 3.pdf · PDF p.56",
+        "original": "Precipitation is any of the forms of water particles, whether liquid or solid, that fall from the atmosphere and reach the ground.",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-002",
+        "number": 2,
+        "type": "fill",
+        "prompt": "The three ingredients for precipitation are water vapor, sufficient ___ and a growth process.",
+        "translation": "降水三要素：水氣、足夠的哪種運動，以及成長過程？",
+        "answers": [
+          "lift",
+          "lifting"
+        ],
+        "note": "抬升使氣塊冷卻凝結；粒子必須增大才有機會落地。",
+        "source": "PPT 3.pdf · PDF p.58",
+        "original": "sufficient lift to condense the water vapor into clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-3-A-003",
+        "number": 3,
+        "type": "fill",
+        "prompt": "According to the lecture, significant precipitation usually requires clouds at least ___ ft thick.",
+        "translation": "依講義，顯著降水通常需要至少多少英尺厚的雲？",
+        "answers": [
+          "4000",
+          "4,000",
+          "4000 ft",
+          "4,000 ft"
+        ],
+        "note": "講義給的經驗值，非所有降水的絕對門檻。",
+        "source": "PPT 3.pdf · PDF p.58",
+        "original": "Significant precipitation usually requires clouds to be at least 4,000 ft thick.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-3-A-004",
+        "number": 4,
+        "type": "fill",
+        "prompt": "The two precipitation growth processes are collision-coalescence and the ___ process.",
+        "translation": "兩種降水粒子成長過程，除了碰撞合併外，另一個是？",
+        "answers": [
+          "ice crystal",
+          "ice-crystal",
+          "Bergeron"
+        ],
+        "note": "暖雨靠液滴碰撞合併；冷雲可藉冰晶成長。",
+        "source": "PPT 3.pdf · PDF p.59",
+        "original": "The other process is called the ice crystal process.",
+        "kind": "教材自編｜考題預測",
+        "page": "59"
+      },
+      {
+        "id": "MET-PRED-3-A-005",
+        "number": 5,
+        "type": "fill",
+        "prompt": "In the warm rain process, larger falling droplets grow by colliding and ___ with smaller droplets.",
+        "translation": "暖雨過程中，大水滴下落並與小水滴碰撞及進行什麼作用？",
+        "answers": [
+          "coalescing",
+          "merging",
+          "combining"
+        ],
+        "note": "大水滴落速通常較快，撞到小水滴而合併增大。",
+        "source": "PPT 3.pdf · PDF p.60",
+        "original": "Figure 14-1. The Collision-Coalescence or Warm Rain Process",
+        "kind": "教材自編｜考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-3-A-006",
+        "number": 6,
+        "type": "fill",
+        "prompt": "Liquid water below 0°C is called ___ water.",
+        "translation": "低於 0°C 仍維持液態的水稱為？",
+        "answers": [
+          "supercooled",
+          "super-cooled"
+        ],
+        "note": "沒有足夠有效的成冰核時，水可保持過冷液態。",
+        "source": "PPT 3.pdf · PDF p.62",
+        "original": "Water in liquid state below 0°C generally referred to as Supercooled Water.",
+        "kind": "教材自編｜考題預測",
+        "page": "62"
+      },
+      {
+        "id": "MET-PRED-3-A-007",
+        "number": 7,
+        "type": "fill",
+        "prompt": "According to the slide, water can remain supercooled down to almost ___ °C.",
+        "translation": "依講義，水可保持過冷至接近多少°C？",
+        "answers": [
+          "-42",
+          "-42°C",
+          "-42 °C"
+        ],
+        "note": "數值是教材所列近似值，非所有水滴固定的凍結溫度。",
+        "source": "PPT 3.pdf · PDF p.62",
+        "original": "it can also be supercooled at almost −42°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "62"
+      },
+      {
+        "id": "MET-PRED-3-A-008",
+        "number": 8,
+        "type": "fill",
+        "prompt": "At the same subfreezing temperature, equilibrium vapor pressure over water is ___ than over ice.",
+        "translation": "同一零下溫度，水面平衡水氣壓比冰面如何？",
+        "answers": [
+          "greater",
+          "higher",
+          "larger"
+        ],
+        "note": "因此對水滴飽和的空氣，對冰晶可能過飽和。",
+        "source": "PPT 3.pdf · PDF p.63",
+        "original": "The equilibrium vapor pressure over water is greater than the saturation vapor pressure over ice, at the same temperature.",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-3-A-009",
+        "number": 9,
+        "type": "fill",
+        "prompt": "At -10°C, 100% RH with respect to water corresponds to ___% RH with respect to ice in the lecture table.",
+        "translation": "依表格，-10°C 對水相對濕度100%時，對冰相對濕度為多少？",
+        "answers": [
+          "110",
+          "110%"
+        ],
+        "note": "相同水氣量相對於較低的冰面飽和水氣壓，比例較高。",
+        "source": "PPT 3.pdf · PDF p.63",
+        "original": "Table: -10°C; Water 100%; Ice 110%.",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-3-A-010",
+        "number": 10,
+        "type": "fill",
+        "prompt": "In the Bergeron process, water vapor deposits onto ___, which grow at the expense of water droplets.",
+        "translation": "Bergeron process 中水氣直接凝華至什麼粒子，使它們成長？",
+        "answers": [
+          "ice crystals",
+          "ice crystal"
+        ],
+        "note": "水滴蒸發供應水氣，冰晶因凝華成長。",
+        "source": "PPT 3.pdf · PDF p.64",
+        "original": "water vapor to deposit directly onto the ice crystals",
+        "kind": "教材自編｜考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-3-A-011",
+        "number": 11,
+        "type": "fill",
+        "prompt": "The ice crystal process is the primary growth process in mid- and ___ latitudes according to the lecture.",
+        "translation": "講義指出冰晶成長主要出現於中緯度及何種緯度？",
+        "answers": [
+          "high",
+          "higher"
+        ],
+        "note": "中高緯度較常出現混合相冷雲。",
+        "source": "PPT 3.pdf · PDF p.64",
+        "original": "primary growth process in mid-latitudes and high latitudes.",
+        "kind": "教材自編｜考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-3-A-012",
+        "number": 12,
+        "type": "fill",
+        "prompt": "The altitude at which the air temperature is 0°C is called the ___.",
+        "translation": "氣溫等於0°C的高度稱為？",
+        "answers": [
+          "freezing level",
+          "0°C level",
+          "zero degree level"
+        ],
+        "note": "氣象報告可有多個0°C交點，需依實際垂直溫度剖面判讀。",
+        "source": "PPT 3.pdf · PDF p.65",
+        "original": "What is “freezing level”?（講義問題，答案為定義補充）",
+        "kind": "教材自編｜考題預測",
+        "page": "65"
+      },
+      {
+        "id": "MET-PRED-3-A-013",
+        "number": 13,
+        "type": "fill",
+        "prompt": "In a METAR present weather group, SH is the descriptor for ___.",
+        "translation": "METAR現象群中SH表示？",
+        "answers": [
+          "showers",
+          "shower"
+        ],
+        "note": "SH是descriptor，不是降水種類，例如 SHRA 為陣雨。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "24.4.3.8 Present Weather Group: SH Showers",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-014",
+        "number": 14,
+        "type": "fill",
+        "prompt": "In a METAR, the prefix FZ means ___.",
+        "translation": "在METAR天氣群組中FZ的意思？",
+        "answers": [
+          "freezing"
+        ],
+        "note": "例如FZRA為凍雨。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "Present Weather Group: FZ Freezing",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-015",
+        "number": 15,
+        "type": "fill",
+        "prompt": "When the temperature remains below freezing throughout the depth of the atmosphere in the lecture example, the surface precipitation is ___.",
+        "translation": "依講義的典型剖面，整層低於冰點，地面降水為何？",
+        "answers": [
+          "snow",
+          "SN"
+        ],
+        "note": "雪晶在落地前未經融化層。",
+        "source": "PPT 3.pdf · PDF p.68",
+        "original": "Snow occurs when the temperature remains below freezing throughout the entire depth of the atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "68"
+      },
+      {
+        "id": "MET-PRED-3-A-016",
+        "number": 16,
+        "type": "fill",
+        "prompt": "A precipitation temperature profile with a deep cold layer and no warm melting layer favors ___.",
+        "translation": "溫度剖面為深厚冷層且無融化暖層，有利於何種降水？",
+        "answers": [
+          "snow",
+          "SN"
+        ],
+        "note": "圖14-2中溫度曲線均在0°C以下。",
+        "source": "PPT 3.pdf · PDF p.69",
+        "original": "Figure 14-2. Snow Temperature Environment",
+        "kind": "教材自編｜考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-3-A-017",
+        "number": 17,
+        "type": "fill",
+        "prompt": "A shallow warm layer aloft and deep subfreezing surface layer favor ___ (PL).",
+        "translation": "高空淺暖層、地面深冷層有利於何種降水？",
+        "answers": [
+          "ice pellets",
+          "sleet",
+          "ice pellet"
+        ],
+        "note": "雪在暖層部分融化，在深冷層重新結冰。",
+        "source": "PPT 3.pdf · PDF p.70",
+        "original": "Ice pellets (sleet) occur when there is a shallow layer aloft with above-freezing temperatures and with a deep layer of below-freezing air based at the surface.",
+        "kind": "教材自編｜考題預測",
+        "page": "70"
+      },
+      {
+        "id": "MET-PRED-3-A-018",
+        "number": 18,
+        "type": "fill",
+        "prompt": "After partially melting in the shallow warm layer, snowflakes entering a deep cold layer ___ into pellets.",
+        "translation": "雪花經淺暖層部分融化、進入深冷層後會怎樣形成冰粒？",
+        "answers": [
+          "refreeze",
+          "freeze again",
+          "re-freeze"
+        ],
+        "note": "圖14-3的深冷層提供充分時間使水滴重新結冰。",
+        "source": "PPT 3.pdf · PDF p.71",
+        "original": "Figure 14-3. Ice Pellets Temperature Environment",
+        "kind": "教材自編｜考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-3-A-019",
+        "number": 19,
+        "type": "fill",
+        "prompt": "A deep warm layer aloft and shallow cold surface layer favor ___.",
+        "translation": "高空深暖層、地面淺冷層有利於何種降水？",
+        "answers": [
+          "freezing rain",
+          "FZRA"
+        ],
+        "note": "雪融成雨，淺冷層使水滴過冷但未及凍結，接觸物體才凍結。",
+        "source": "PPT 3.pdf · PDF p.72",
+        "original": "Freezing rain occurs when there is a deep layer aloft with above-freezing temperatures and with a shallow layer of below-freezing air at the surface.",
+        "kind": "教材自編｜考題預測",
+        "page": "72"
+      },
+      {
+        "id": "MET-PRED-3-A-020",
+        "number": 20,
+        "type": "fill",
+        "prompt": "In freezing rain conditions, liquid drops freeze on ___ with a cold exposed surface.",
+        "translation": "凍雨的液態水滴在何種情況下會凍結於冷的外露表面？",
+        "answers": [
+          "contact",
+          "impact"
+        ],
+        "note": "圖14-4顯示近地面冷層較淺；接觸表面後結冰。",
+        "source": "PPT 3.pdf · PDF p.73",
+        "original": "Figure 14-4. Freezing Rain Temperature Environment",
+        "kind": "教材自編｜考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-3-A-021",
+        "number": 21,
+        "type": "fill",
+        "prompt": "A deep layer of above-freezing air based at the surface favors ___.",
+        "translation": "地面上方有深厚高於冰點的氣層，有利於何種降水？",
+        "answers": [
+          "rain",
+          "RA"
+        ],
+        "note": "冰晶或雪花可在暖層融化成雨。",
+        "source": "PPT 3.pdf · PDF p.74",
+        "original": "Rain occurs when there is a deep layer of above freezing air based at the surface.",
+        "kind": "教材自編｜考題預測",
+        "page": "74"
+      },
+      {
+        "id": "MET-PRED-3-A-022",
+        "number": 22,
+        "type": "fill",
+        "prompt": "According to the lecture table, rain at 0.20 inch per hour is classified as ___.",
+        "translation": "依講義表格，每小時0.20英吋雨量屬何種強度？",
+        "answers": [
+          "moderate",
+          "moderate rain"
+        ],
+        "note": "0.11–0.30 in/hr 為 moderate。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "Moderate: 0.11 inch to 0.30 inch per hour.",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-3-A-023",
+        "number": 23,
+        "type": "fill",
+        "prompt": "Rain above 0.30 inch per hour is classified as ___.",
+        "translation": "依講義，每小時超過0.30英吋的雨屬何種強度？",
+        "answers": [
+          "heavy",
+          "heavy rain"
+        ],
+        "note": "此為表格門檻，非依能見度判別雨強度。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "Heavy: More than 0.30 inch per hour.",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-3-A-024",
+        "number": 24,
+        "type": "fill",
+        "prompt": "Snow or drizzle intensity is classified using surface ___ in the lecture table.",
+        "translation": "依講義，雪或毛毛雨強度是用什麼地面觀測量分類？",
+        "answers": [
+          "visibility"
+        ],
+        "note": "與雨及冰粒的 rate-of-fall 分類不同。",
+        "source": "PPT 3.pdf · PDF p.76",
+        "original": "Intensity of Snow or Drizzle Based on Surface Visibility",
+        "kind": "教材自編｜考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-3-A-025",
+        "number": 25,
+        "type": "fill",
+        "prompt": "In the lecture table, snow with surface visibility of 1/4 mile is classified as ___.",
+        "translation": "依講義表格，雪使地面能見度等於1/4英里時，屬何種強度？",
+        "answers": [
+          "heavy",
+          "heavy snow"
+        ],
+        "note": "≤1/4 mile 為heavy，邊界值也計入。",
+        "source": "PPT 3.pdf · PDF p.76",
+        "original": "Heavy: Visibility ≤ 1/4 mile.",
+        "kind": "教材自編｜考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-3-A-026",
+        "number": 26,
+        "type": "fill",
+        "prompt": "Hail with a diameter of at least ___ mm is coded GR.",
+        "translation": "冰雹直徑至少多少毫米編碼GR？",
+        "answers": [
+          "5",
+          "5 mm"
+        ],
+        "note": "小於5 mm 的小冰雹及霰依講義用GS。",
+        "source": "PPT 3.pdf · PDF p.77",
+        "original": "For hail 5 mm or greater in diameter is GR.",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-3-A-027",
+        "number": 27,
+        "type": "short",
+        "prompt": "Which vertical air motion favors hail formation: strong updrafts or downdrafts?",
+        "translation": "哪種垂直氣流有利冰雹形成：強上升或下降氣流？",
+        "answers": [
+          "strong updrafts",
+          "updrafts",
+          "updraft"
+        ],
+        "note": "上升氣流支持冰雹粒並使它接觸過冷水滴。",
+        "source": "PPT 3.pdf · PDF p.77",
+        "original": "strong updrafts",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-3-A-028",
+        "number": 28,
+        "type": "fill",
+        "prompt": "Hail can be encountered in clear air several miles from a ___.",
+        "translation": "即使在晴空中，距離哪種天氣現象數英里仍可能遇到冰雹？",
+        "answers": [
+          "thunderstorm",
+          "thunderstorms"
+        ],
+        "note": "教材p.79–81的照片為冰雹及其影響案例；危險區不一定侷限於雲內。",
+        "source": "PPT 3.pdf · PDF p.78–81",
+        "original": "Eventually, the hailstones fall and may be encountered in clear air several miles from the thunderstorm.",
+        "kind": "教材自編｜考題預測",
+        "page": "78–81"
+      },
+      {
+        "id": "MET-PRED-3-A-029",
+        "number": 29,
+        "type": "short",
+        "prompt": "Which precipitation can reach the surface in relatively warm conditions because of its formation process: snow or hail?",
+        "translation": "哪種降水因其形成過程而可能在較溫暖地面條件出現：雪或冰雹？",
+        "answers": [
+          "hail",
+          "GR"
+        ],
+        "note": "冰雹在深厚對流雲內成長，較大冰粒可在落下時尚未完全融化。",
+        "source": "PPT 3.pdf · PDF p.82",
+        "original": "Hail can occur during much warmer temperature regimes due to the process of its formation.",
+        "kind": "教材自編｜考題預測",
+        "page": "82"
+      },
+      {
+        "id": "MET-PRED-3-A-030",
+        "number": 30,
+        "type": "fill",
+        "prompt": "In the lecture METAR example, -TSRA means ___ with rain of light intensity.",
+        "translation": "講義METAR範例中，-TSRA表示輕度降雨伴隨哪種現象？",
+        "answers": [
+          "thunderstorm",
+          "thunderstorms",
+          "TS"
+        ],
+        "note": "TS為雷暴；RA為雨；減號表示輕度降水。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "METAR SAEZ ... -TSRA SCT045 FEW050CB OVC070 ...",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-031",
+        "number": 31,
+        "type": "fill",
+        "prompt": "In the lecture example, -SN represents ___ snow.",
+        "translation": "講義METAR範例中的-SN代表何種強度的雪？",
+        "answers": [
+          "light",
+          "light snow"
+        ],
+        "note": "減號表示light。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "METAR UUEE ... -SN SCT009 ...",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-032",
+        "number": 32,
+        "type": "fill",
+        "prompt": "Relatively large supercooled water droplets near 0°C favor ___ ice.",
+        "translation": "接近0°C的較大過冷水滴有利哪種積冰？",
+        "answers": [
+          "clear",
+          "glaze",
+          "clear ice",
+          "glaze ice"
+        ],
+        "note": "水滴接觸後可先流展再結冰，形成較透明緻密冰層；講義舉0至-3°C為例。",
+        "source": "PPT 3.pdf · PDF p.84",
+        "original": "Clear ice ~ Glaze ice",
+        "kind": "教材自編｜考題預測",
+        "page": "84"
+      },
+      {
+        "id": "MET-PRED-3-A-033",
+        "number": 33,
+        "type": "fill",
+        "prompt": "When small fog droplets freeze on windward surfaces, the ice pictured in the lecture is ___.",
+        "translation": "小霧滴在迎風面凍結時，講義圖示的積冰種類？",
+        "answers": [
+          "rime ice",
+          "rime"
+        ],
+        "note": "小水滴快速凍結，空隙使其較粗糙不透明。",
+        "source": "PPT 3.pdf · PDF p.85",
+        "original": "Rime ice: forms when the water droplets in fog freeze to the outer surfaces to the windward side of tree branches.",
+        "kind": "教材自編｜考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-3-A-034",
+        "number": 34,
+        "type": "fill",
+        "prompt": "The METAR abbreviation FZDZ means ___.",
+        "translation": "FZDZ代表什麼天氣？",
+        "answers": [
+          "freezing drizzle"
+        ],
+        "note": "FZ凍結＋DZ毛毛雨。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: FZDZ",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-035",
+        "number": 35,
+        "type": "fill",
+        "prompt": "The METAR abbreviation SG means ___.",
+        "translation": "SG代表什麼天氣？",
+        "answers": [
+          "snow grains",
+          "snow grain"
+        ],
+        "note": "SG為雪粒；與PL冰粒不同。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: SG",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-036",
+        "number": 36,
+        "type": "fill",
+        "prompt": "The METAR abbreviation IC means ___.",
+        "translation": "IC代表什麼天氣？",
+        "answers": [
+          "ice crystals",
+          "ice crystal"
+        ],
+        "note": "IC為冰晶。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: IC",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-037",
+        "number": 37,
+        "type": "short",
+        "prompt": "Explain the difference between ice pellets and freezing rain.",
+        "translation": "比較冰粒與凍雨形成條件。",
+        "answers": [
+          "Ice pellets refreeze before reaching the surface; freezing rain remains supercooled liquid and freezes on contact."
+        ],
+        "note": "冰粒的近地面冷層較深、凍雨較淺；前者在空中重新凍結，後者到物體表面才結冰。",
+        "source": "PPT 3.pdf · PDF p.88",
+        "original": "PPT 3 p.88 review question 5; p.70–73 formation.",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      }
+    ]
+  },
+  {
+    "name": "PPT 3｜霧與能見度",
+    "range": "p.90–134",
+    "status": "ready",
+    "coverage": "逐頁核對；p.91為目錄，p.127為結尾；圖解及照片與前後定義頁合併練習。",
+    "questions": [
+      {
+        "id": "MET-PRED-3-B-001",
+        "number": 1,
+        "type": "short",
+        "prompt": "Which obstruction consists of volcanic particles: haze, smoke or volcanic ash?",
+        "translation": "哪一種視程障礙由火山粒子構成：霾、煙或火山灰？",
+        "answers": [
+          "volcanic ash",
+          "VA"
+        ],
+        "note": "本章列出視程障礙的種類；詳細火山灰見p.124。",
+        "source": "PPT 3.pdf · PDF p.90–91",
+        "original": "Weather and obstructions to visibility include ... volcanic ash.",
+        "kind": "教材自編｜考題預測",
+        "page": "90–91"
+      },
+      {
+        "id": "MET-PRED-3-B-002",
+        "number": 2,
+        "type": "fill",
+        "prompt": "Fog reduces horizontal visibility to less than ___ m according to the lecture.",
+        "translation": "依講義，霧使水平能見度低於多少公尺？",
+        "answers": [
+          "1000",
+          "1,000",
+          "1000 m",
+          "1 km"
+        ],
+        "note": "霧的定義為小於1 km；薄霧依ICAO有不同範圍。",
+        "source": "PPT 3.pdf · PDF p.92",
+        "original": "less than 5/8 sm (1 km)",
+        "kind": "教材自編｜考題預測",
+        "page": "92"
+      },
+      {
+        "id": "MET-PRED-3-B-003",
+        "number": 3,
+        "type": "fill",
+        "prompt": "Fog differs from a cloud because its base is at the Earth's ___.",
+        "translation": "霧與雲的差別：霧底位於地球的何處？",
+        "answers": [
+          "surface",
+          "ground"
+        ],
+        "note": "基本微物理相似，但霧接觸地表。",
+        "source": "PPT 3.pdf · PDF p.92",
+        "original": "its base must be at the Earth’s surface",
+        "kind": "教材自編｜考題預測",
+        "page": "92"
+      },
+      {
+        "id": "MET-PRED-3-B-004",
+        "number": 4,
+        "type": "fill",
+        "prompt": "Fog composed of ice crystals is termed ___.",
+        "translation": "由冰晶構成的霧稱為？",
+        "answers": [
+          "ice fog"
+        ],
+        "note": "與由過冷液態水滴構成的 freezing fog 不同。",
+        "source": "PPT 3.pdf · PDF p.92",
+        "original": "When fog is composed of ice crystals, it is termed ice fog.",
+        "kind": "教材自編｜考題預測",
+        "page": "92"
+      },
+      {
+        "id": "MET-PRED-3-B-005",
+        "number": 5,
+        "type": "fill",
+        "prompt": "Fog seldom forms with a temperature-dewpoint spread greater than ___ °C according to the lecture.",
+        "translation": "依講義，氣溫露點差大於多少°C時很少形成霧？",
+        "answers": [
+          "2",
+          "2°C",
+          "2 °C"
+        ],
+        "note": "接近飽和利於形成霧，這是經驗敘述。",
+        "source": "PPT 3.pdf · PDF p.93",
+        "original": "Fog seldom forms when the spread is greater than 2 °C (4 °F).",
+        "kind": "教材自編｜考題預測",
+        "page": "93"
+      },
+      {
+        "id": "MET-PRED-3-B-006",
+        "number": 6,
+        "type": "fill",
+        "prompt": "Frontal fog and steam fog may form by adding moisture and raising the ___.",
+        "translation": "鋒面霧及蒸氣霧可能透過增加水氣而提高哪個溫度？",
+        "answers": [
+          "dewpoint",
+          "dew point",
+          "Td"
+        ],
+        "note": "增加水氣提高露點，直到空氣飽和。",
+        "source": "PPT 3.pdf · PDF p.93",
+        "original": "by adding moisture and thereby elevating the dewpoint",
+        "kind": "教材自編｜考題預測",
+        "page": "93"
+      },
+      {
+        "id": "MET-PRED-3-B-007",
+        "number": 7,
+        "type": "short",
+        "prompt": "What causes radiation fog to form over land at night?",
+        "translation": "夜晚陸地上形成輻射霧的原因？",
+        "answers": [
+          "Radiational cooling reduces the near-surface air temperature to or below its dewpoint."
+        ],
+        "note": "地面放射長波輻射冷卻，再冷卻接觸空氣；圖18-1示意近地層成霧，p.96為實例。",
+        "source": "PPT 3.pdf · PDF p.94–96",
+        "original": "Radiation fog: produced over a land area when radiational cooling reduces the air temperature to or below its dewpoint.",
+        "kind": "教材自編｜考題預測",
+        "page": "94–96"
+      },
+      {
+        "id": "MET-PRED-3-B-008",
+        "number": 8,
+        "type": "fill",
+        "prompt": "Radiation fog is favored by moist surface air, clear skies and ___ surface winds.",
+        "translation": "地面潮濕、晴空及哪種地面風速有利輻射霧？",
+        "answers": [
+          "light",
+          "weak",
+          "light winds"
+        ],
+        "note": "強風會混合較深空氣層，可能使霧消散或變成層雲。",
+        "source": "PPT 3.pdf · PDF p.97",
+        "original": "light surface winds",
+        "kind": "教材自編｜考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-3-B-009",
+        "number": 9,
+        "type": "fill",
+        "prompt": "Ground fog usually dissipates rapidly after ___.",
+        "translation": "地面霧通常在什麼時間之後迅速消散？",
+        "answers": [
+          "sunrise",
+          "sun rise"
+        ],
+        "note": "日照加熱近地面空氣使相對濕度下降。",
+        "source": "PPT 3.pdf · PDF p.97",
+        "original": "Ground fog usually burns off rather rapidly after sunrise.",
+        "kind": "教材自編｜考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-3-B-010",
+        "number": 10,
+        "type": "fill",
+        "prompt": "Radiation fog viewed from above may be relatively ___, even while visibility within it is poor.",
+        "translation": "從上方觀察輻射霧時，霧層可能相對如何，即使霧內能見度很差？",
+        "answers": [
+          "shallow",
+          "thin"
+        ],
+        "note": "p.98航照與p.95的relatively shallow描述相符。",
+        "source": "PPT 3.pdf · PDF p.98",
+        "original": "Radiation fog (photo); p.95: Radiation fog is relatively shallow fog.",
+        "kind": "教材自編｜考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-3-B-011",
+        "number": 11,
+        "type": "fill",
+        "prompt": "Valley fog forms when dense, cooled air sinks from mountain slopes into ___.",
+        "translation": "山坡上冷卻的高密度空氣下沉並匯集於何處形成山谷霧？",
+        "answers": [
+          "valleys",
+          "valley"
+        ],
+        "note": "冷空氣沿坡流入低地，由下往上累積；達飽和形成霧。",
+        "source": "PPT 3.pdf · PDF p.99–101",
+        "original": "The denser, cooler air on mountaintops sinks into valleys and collects there.",
+        "kind": "教材自編｜考題預測",
+        "page": "99–101"
+      },
+      {
+        "id": "MET-PRED-3-B-012",
+        "number": 12,
+        "type": "fill",
+        "prompt": "Mountain or valley fog is often densest around ___.",
+        "translation": "山谷霧通常在什麼時間最濃？",
+        "answers": [
+          "sunrise",
+          "sun rise"
+        ],
+        "note": "日出前後地表氣溫常最低。",
+        "source": "PPT 3.pdf · PDF p.100",
+        "original": "densest around sunrise when surface temperatures are often lowest.",
+        "kind": "教材自編｜考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-3-B-013",
+        "number": 13,
+        "type": "fill",
+        "prompt": "When moist air moves horizontally over a colder surface, ___ fog may form.",
+        "translation": "潮濕空氣水平移過較冷表面，可能形成哪種霧？",
+        "answers": [
+          "advection",
+          "advection fog"
+        ],
+        "note": "暖濕空氣被冷表面冷卻到露點。p.103形成圖、p.104–105海岸實例。",
+        "source": "PPT 3.pdf · PDF p.102–105",
+        "original": "When moist air moves over a colder surface",
+        "kind": "教材自編｜考題預測",
+        "page": "102–105"
+      },
+      {
+        "id": "MET-PRED-3-B-014",
+        "number": 14,
+        "type": "fill",
+        "prompt": "Advection fog deepens as wind speed increases up to about ___ kt according to the lecture.",
+        "translation": "依講義，平流霧通常在風速增加至約多少節前加深？",
+        "answers": [
+          "15",
+          "15 kt"
+        ],
+        "note": "較強的風可能將霧抬升成低層雲。",
+        "source": "PPT 3.pdf · PDF p.102",
+        "original": "Advection fog deepens as wind speed increases up to about 15 kt.",
+        "kind": "教材自編｜考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-3-B-015",
+        "number": 15,
+        "type": "fill",
+        "prompt": "At sea, advection fog is called ___.",
+        "translation": "海上形成的平流霧也稱為？",
+        "answers": [
+          "sea fog"
+        ],
+        "note": "濕空氣越過較冷海面。",
+        "source": "PPT 3.pdf · PDF p.102",
+        "original": "At sea, it is called sea fog.",
+        "kind": "教材自編｜考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-3-B-016",
+        "number": 16,
+        "type": "fill",
+        "prompt": "Compared with radiation fog, advection fog is generally more extensive and more ___.",
+        "translation": "相較輻射霧，平流霧通常範圍更廣且特性如何？",
+        "answers": [
+          "persistent",
+          "long-lasting",
+          "lasting"
+        ],
+        "note": "平流可持續輸送濕空氣，且不受日夜限制。",
+        "source": "PPT 3.pdf · PDF p.106",
+        "original": "Advection fog is usually more extensive and much more persistent than radiation fog.",
+        "kind": "教材自編｜考題預測",
+        "page": "106"
+      },
+      {
+        "id": "MET-PRED-3-B-017",
+        "number": 17,
+        "type": "fill",
+        "prompt": "Moist stable air moving up sloping terrain and cooling adiabatically to its dewpoint forms ___ fog.",
+        "translation": "潮濕穩定空氣沿地形上升並絕熱冷卻至露點，形成哪種霧？",
+        "answers": [
+          "upslope",
+          "upslope fog"
+        ],
+        "note": "地形抬升降壓膨脹冷卻，圖18-7顯示迎風坡。",
+        "source": "PPT 3.pdf · PDF p.107–108",
+        "original": "Forms as a result of moist, stable air being adiabatically cooled to or below its dewpoint as it moves up sloping terrain.",
+        "kind": "教材自編｜考題預測",
+        "page": "107–108"
+      },
+      {
+        "id": "MET-PRED-3-B-018",
+        "number": 18,
+        "type": "fill",
+        "prompt": "The favorable wind-speed range for upslope fog in the lecture is ___ kt.",
+        "translation": "講義中山坡霧最有利的風速範圍？",
+        "answers": [
+          "5–15",
+          "5-15",
+          "5 to 15",
+          "5 to 15 kt",
+          "5-15 kt"
+        ],
+        "note": "較強風可能將霧抬成低層雲。",
+        "source": "PPT 3.pdf · PDF p.107",
+        "original": "Winds speeds of 5 to 15 kt are most favorable.",
+        "kind": "教材自編｜考題預測",
+        "page": "107"
+      },
+      {
+        "id": "MET-PRED-3-B-019",
+        "number": 19,
+        "type": "fill",
+        "prompt": "When precipitation evaporates into underlying cold air near saturation, ___ fog may form.",
+        "translation": "降水在接近飽和的下層冷空氣中蒸發，可能形成哪種霧？",
+        "answers": [
+          "frontal",
+          "frontal fog"
+        ],
+        "note": "水氣增加使冷空氣達飽和；常見於暖鋒，但不限於暖鋒。",
+        "source": "PPT 3.pdf · PDF p.109–110",
+        "original": "evaporation (or sublimation) from the precipitation may saturate the cold air and form fog",
+        "kind": "教材自編｜考題預測",
+        "page": "109–110"
+      },
+      {
+        "id": "MET-PRED-3-B-020",
+        "number": 20,
+        "type": "fill",
+        "prompt": "Very cold air moving across relatively warm water may produce ___ fog.",
+        "translation": "很冷的空氣越過相對較暖的水面，可能形成哪種霧？",
+        "answers": [
+          "steam",
+          "steam fog"
+        ],
+        "note": "暖水蒸發供應水氣，使冷空氣飽和；圖18-9箭頭顯示地表蒸發。",
+        "source": "PPT 3.pdf · PDF p.111–112",
+        "original": "When very cold air moves across relatively warm water",
+        "kind": "教材自編｜考題預測",
+        "page": "111–112"
+      },
+      {
+        "id": "MET-PRED-3-B-021",
+        "number": 21,
+        "type": "fill",
+        "prompt": "Steam fog is associated with a shallow layer of ___ air.",
+        "translation": "蒸氣霧與淺層何種穩定度的空氣有關？",
+        "answers": [
+          "unstable",
+          "unstable air"
+        ],
+        "note": "下暖上冷有利對流，不同於典型穩定的輻射霧。",
+        "source": "PPT 3.pdf · PDF p.111",
+        "original": "Steam fog is associated with a shallow layer of unstable air.",
+        "kind": "教材自編｜考題預測",
+        "page": "111"
+      },
+      {
+        "id": "MET-PRED-3-B-022",
+        "number": 22,
+        "type": "fill",
+        "prompt": "Supercooled liquid fog droplets that freeze on contact with cold surfaces are associated with ___ fog.",
+        "translation": "過冷的液態霧滴遇冷表面即凍結，屬於何種霧？",
+        "answers": [
+          "freezing",
+          "freezing fog",
+          "FZFG"
+        ],
+        "note": "過冷液滴遇冰點以下表面結冰，圖18-10示例樹枝覆冰。",
+        "source": "PPT 3.pdf · PDF p.113–114",
+        "original": "Freezing Fog FZFG",
+        "kind": "教材自編｜考題預測",
+        "page": "113–114"
+      },
+      {
+        "id": "MET-PRED-3-B-023",
+        "number": 23,
+        "type": "fill",
+        "prompt": "According to ICAO criteria quoted in the lecture, BR is reported when visibility is at least 1000 m and no more than ___ m.",
+        "translation": "依講義引用的ICAO標準，BR能見度至少1000 m且最多多少m？",
+        "answers": [
+          "5000",
+          "5,000",
+          "5000 m",
+          "5 km"
+        ],
+        "note": "注意講義同頁亦列美國單位範圍；本題明確指定ICAO。",
+        "source": "PPT 3.pdf · PDF p.115",
+        "original": "Mist BR — Reported when visibility is at least 1,000 m but not more than 5,000 m.",
+        "kind": "教材自編｜考題預測",
+        "page": "115"
+      },
+      {
+        "id": "MET-PRED-3-B-024",
+        "number": 24,
+        "type": "fill",
+        "prompt": "The METAR abbreviation HZ represents ___.",
+        "translation": "METAR中的HZ代表？",
+        "answers": [
+          "haze"
+        ],
+        "note": "霾主要是極細懸浮粒子，和霧的水滴不同。",
+        "source": "PPT 3.pdf · PDF p.116",
+        "original": "Haze HZ",
+        "kind": "教材自編｜考題預測",
+        "page": "116"
+      },
+      {
+        "id": "MET-PRED-3-B-025",
+        "number": 25,
+        "type": "fill",
+        "prompt": "Within a haze layer, air-to-ground slant-range visibility is generally ___.",
+        "translation": "位於霾層內時，空對地斜距能見度通常如何？",
+        "answers": [
+          "poor",
+          "reduced",
+          "low"
+        ],
+        "note": "斜向視線需穿過懸浮微粒。",
+        "source": "PPT 3.pdf · PDF p.116",
+        "original": "At or below this level, the slant range (air-to-ground) visibility is poor.",
+        "kind": "教材自編｜考題預測",
+        "page": "116"
+      },
+      {
+        "id": "MET-PRED-3-B-026",
+        "number": 26,
+        "type": "fill",
+        "prompt": "The METAR code FU refers to ___.",
+        "translation": "METAR代碼FU代表何種視程障礙？",
+        "answers": [
+          "smoke"
+        ],
+        "note": "燃燒產生細微粒，可降低能見度；p.118為景觀照片。",
+        "source": "PPT 3.pdf · PDF p.117–118",
+        "original": "Smoke FU",
+        "kind": "教材自編｜考題預測",
+        "page": "117–118"
+      },
+      {
+        "id": "MET-PRED-3-B-027",
+        "number": 27,
+        "type": "fill",
+        "prompt": "Daytime heating may improve visibility near the surface by convective ___.",
+        "translation": "日間加熱可能透過何種對流現象改善地面能見度？",
+        "answers": [
+          "mixing",
+          "air mixing"
+        ],
+        "note": "垂直混合降低近地面煙霾的濃度。",
+        "source": "PPT 3.pdf · PDF p.117",
+        "original": "Heating during the day may cause convective mixing",
+        "kind": "教材自編｜考題預測",
+        "page": "117"
+      },
+      {
+        "id": "MET-PRED-3-B-028",
+        "number": 28,
+        "type": "short",
+        "prompt": "According to the lecture, which usually restricts visibility more: rain or drizzle?",
+        "translation": "依講義，雨和毛毛雨何者通常更限制能見度？",
+        "answers": [
+          "drizzle",
+          "DZ"
+        ],
+        "note": "大量細小水滴會使光散射，講義指出毛毛雨通常比雨更限制視程。",
+        "source": "PPT 3.pdf · PDF p.119",
+        "original": "Drizzle usually restricts visibility to a greater degree than rain.",
+        "kind": "教材自編｜考題預測",
+        "page": "119"
+      },
+      {
+        "id": "MET-PRED-3-B-029",
+        "number": 29,
+        "type": "fill",
+        "prompt": "Blowing snow is coded ___ in a METAR.",
+        "translation": "METAR中的吹雪如何編碼？",
+        "answers": [
+          "BLSN"
+        ],
+        "note": "BL為blowing、SN為snow。",
+        "source": "PPT 3.pdf · PDF p.120",
+        "original": "Blowing Snow BLSN",
+        "kind": "教材自編｜考題預測",
+        "page": "120"
+      },
+      {
+        "id": "MET-PRED-3-B-030",
+        "number": 30,
+        "type": "fill",
+        "prompt": "When suspended blowing snow obscures the sky and reduces visibility nearly to zero, it is called a ___.",
+        "translation": "風吹雪遮蔽天空、地面能見度接近零時，稱為？",
+        "answers": [
+          "whiteout",
+          "white-out"
+        ],
+        "note": "地表與天空的對比消失，視線受阻。",
+        "source": "PPT 3.pdf · PDF p.120",
+        "original": "it is called a whiteout.",
+        "kind": "教材自編｜考題預測",
+        "page": "120"
+      },
+      {
+        "id": "MET-PRED-3-B-031",
+        "number": 31,
+        "type": "fill",
+        "prompt": "The METAR code DS stands for ___.",
+        "translation": "METAR代碼DS為何？",
+        "answers": [
+          "dust storm"
+        ],
+        "note": "強風揚起大量塵埃，可快速使視程接近零。",
+        "source": "PPT 3.pdf · PDF p.121",
+        "original": "Dust Storm DS",
+        "kind": "教材自編｜考題預測",
+        "page": "121"
+      },
+      {
+        "id": "MET-PRED-3-B-032",
+        "number": 32,
+        "type": "fill",
+        "prompt": "A dust storm or sandstorm produced by cold downdrafts from a thunderstorm is called a ___.",
+        "translation": "雷暴冷下沉氣流揚起沙塵形成的沙塵暴稱為？",
+        "answers": [
+          "haboob"
+        ],
+        "note": "下沉冷空氣向外擴散，形成圖18-11的大型塵牆。",
+        "source": "PPT 3.pdf · PDF p.122–123",
+        "original": "A haboob is a dust storm or sandstorm that forms as cold downdrafts from a thunderstorm turbulently lift dust and sand into the air.",
+        "kind": "教材自編｜考題預測",
+        "page": "122–123"
+      },
+      {
+        "id": "MET-PRED-3-B-033",
+        "number": 33,
+        "type": "fill",
+        "prompt": "Volcanic ash is composed of ___ (glass), according to the lecture.",
+        "translation": "依講義，火山灰含有哪種玻璃性物質？",
+        "answers": [
+          "silica",
+          "silicon dioxide",
+          "SiO2"
+        ],
+        "note": "細小岩石碎屑可能長時間懸浮，且不一定肉眼可見。",
+        "source": "PPT 3.pdf · PDF p.124",
+        "original": "Volcanic ash is composed of silica (glass).",
+        "kind": "教材自編｜考題預測",
+        "page": "124"
+      },
+      {
+        "id": "MET-PRED-3-B-034",
+        "number": 34,
+        "type": "fill",
+        "prompt": "The cloud most frequently associated with a low ceiling is ___.",
+        "translation": "最常與低雲幕相關的雲屬為何？",
+        "answers": [
+          "stratus",
+          "ST",
+          "stratus clouds"
+        ],
+        "note": "層雲低而廣布，可能嚴重限制飛行視程。",
+        "source": "PPT 3.pdf · PDF p.125",
+        "original": "Stratus is the most frequent cloud associated with low ceilings.",
+        "kind": "教材自編｜考題預測",
+        "page": "125"
+      },
+      {
+        "id": "MET-PRED-3-B-035",
+        "number": 35,
+        "type": "fill",
+        "prompt": "Mountains obscured by clouds, precipitation or smoke are described as mountain ___.",
+        "translation": "山岳被雲、降水或煙霧遮蔽的現象稱為？",
+        "answers": [
+          "obscuration",
+          "mountain obscuration"
+        ],
+        "note": "山形與地形障礙不易目視辨識。",
+        "source": "PPT 3.pdf · PDF p.125",
+        "original": "A mountain obscuration is a condition in which mountains or mountain ridges are obscured",
+        "kind": "教材自編｜考題預測",
+        "page": "125"
+      },
+      {
+        "id": "MET-PRED-3-B-036",
+        "number": 36,
+        "type": "fill",
+        "prompt": "If the sky is obscured by a surface-based layer and no cloud base is distinguishable, an ___ ceiling is reported using vertical visibility.",
+        "translation": "若近地遮蔽層使天空不可見、無法辨識雲底，以垂直能見度表示哪類雲幕？",
+        "answers": [
+          "indefinite",
+          "indefinite ceiling"
+        ],
+        "note": "與可辨識在空中雲底的 layer aloft ceiling 不同。",
+        "source": "PPT 3.pdf · PDF p.126",
+        "original": "Layer Aloft Ceiling Versus Indefinite Ceiling (diagram)",
+        "kind": "教材自編｜考題預測",
+        "page": "126"
+      },
+      {
+        "id": "MET-PRED-3-B-037",
+        "number": 37,
+        "type": "fill",
+        "prompt": "The distance along the ground between the point beneath the aircraft and its farthest visible object is called ___ visibility.",
+        "translation": "飛機正下方至最遠可見物體的地面距離稱為哪種視程？",
+        "answers": [
+          "oblique",
+          "oblique visibility"
+        ],
+        "note": "用傾斜視線看到地面物體，再表示其水平距離。",
+        "source": "PPT 3.pdf · PDF p.128",
+        "original": "Oblique Visibility",
+        "kind": "教材自編｜考題預測",
+        "page": "128"
+      },
+      {
+        "id": "MET-PRED-3-B-038",
+        "number": 38,
+        "type": "fill",
+        "prompt": "An increase in altitude while still within the haze layer will ___ oblique visibility.",
+        "translation": "飛機仍在霾層內時增加高度，依講義斜向能見度如何變化？",
+        "answers": [
+          "reduce",
+          "decrease",
+          "lower"
+        ],
+        "note": "視線需穿過較長霾層路徑。",
+        "source": "PPT 3.pdf · PDF p.129",
+        "original": "An increase of height inside the layer will reduce oblique visibility.",
+        "kind": "教材自編｜考題預測",
+        "page": "129"
+      },
+      {
+        "id": "MET-PRED-3-B-039",
+        "number": 39,
+        "type": "fill",
+        "prompt": "Once above the haze layer, an increase in altitude tends to ___ visibility in the lecture's illustration.",
+        "translation": "依講義圖示，飛機已在霾層上方再升高時，能見度傾向怎麼變？",
+        "answers": [
+          "increase",
+          "improve"
+        ],
+        "note": "此為教材示意的幾何關係。",
+        "source": "PPT 3.pdf · PDF p.130",
+        "original": "An increase of height when the aircraft is already above the layer will increase the visibility.",
+        "kind": "教材自編｜考題預測",
+        "page": "130"
+      },
+      {
+        "id": "MET-PRED-3-B-040",
+        "number": 40,
+        "type": "fill",
+        "prompt": "When looking along final approach through shallow fog, the optical path through fog is ___ than when looking vertically down.",
+        "translation": "在最後進場角度斜看淺霧，穿過霧的光路與垂直往下看相比如何？",
+        "answers": [
+          "longer",
+          "greater"
+        ],
+        "note": "相同霧層厚度下，斜向觀察穿過更多霧滴。",
+        "source": "PPT 3.pdf · PDF p.131",
+        "original": "looking through it at an angle, thus increasing the amount of fog he has to see through",
+        "kind": "教材自編｜考題預測",
+        "page": "131"
+      },
+      {
+        "id": "MET-PRED-3-B-041",
+        "number": 41,
+        "type": "fill",
+        "prompt": "Prevailing visibility is the greatest distance visible throughout at least ___ of the horizon.",
+        "translation": "盛行能見度為至少多少比例地平線所能見的最大距離？",
+        "answers": [
+          "half",
+          "one half",
+          "1/2",
+          "50%",
+          "180 degrees"
+        ],
+        "note": "不必連續的半圈地平線。",
+        "source": "PPT 3.pdf · PDF p.132",
+        "original": "throughout at least half of the horizon, not necessarily continuously.",
+        "kind": "教材自編｜考題預測",
+        "page": "132"
+      },
+      {
+        "id": "MET-PRED-3-B-042",
+        "number": 42,
+        "type": "fill",
+        "prompt": "RVR stands for ___.",
+        "translation": "RVR的英文全稱？",
+        "answers": [
+          "runway visual range"
+        ],
+        "note": "跑道視程表示沿跑道可辨識標誌或跑道燈的距離。",
+        "source": "PPT 3.pdf · PDF p.133",
+        "original": "Runway visual range",
+        "kind": "教材自編｜考題預測",
+        "page": "133"
+      },
+      {
+        "id": "MET-PRED-3-B-043",
+        "number": 43,
+        "type": "fill",
+        "prompt": "In the lecture, RVR is normally reported in metres under ICAO and in ___ in the US.",
+        "translation": "依講義RVR在ICAO通常用公尺，美國用哪種單位？",
+        "answers": [
+          "feet",
+          "foot",
+          "ft"
+        ],
+        "note": "同一量測概念，但報告單位不同。",
+        "source": "PPT 3.pdf · PDF p.133",
+        "original": "RVR is normally expressed in feet in US or metres in ICAO.",
+        "kind": "教材自編｜考題預測",
+        "page": "133"
+      },
+      {
+        "id": "MET-PRED-3-B-044",
+        "number": 44,
+        "type": "fill",
+        "prompt": "IRVR stands for ___.",
+        "translation": "IRVR的英文全稱？",
+        "answers": [
+          "instrumented runway visual range"
+        ],
+        "note": "利用儀器量測跑道視程。",
+        "source": "PPT 3.pdf · PDF p.134",
+        "original": "Instrumented Runway Visual Range or IRVR",
+        "kind": "教材自編｜考題預測",
+        "page": "134"
+      },
+      {
+        "id": "MET-PRED-3-B-045",
+        "number": 45,
+        "type": "short",
+        "prompt": "According to the lecture, how many IRVR measurement positions are normally provided on a runway?",
+        "translation": "依講義通常有幾個IRVR量測位置？",
+        "answers": [
+          "3",
+          "three"
+        ],
+        "note": "兩端及中點。",
+        "source": "PPT 3.pdf · PDF p.134",
+        "original": "Normally three are provided, one at each end of the runway and one at the mid-point.",
+        "kind": "教材自編｜考題預測",
+        "page": "134"
+      }
+    ]
+  },
+  {
+    "name": "PPT 3｜天氣報文與衛星圖",
+    "range": "p.135–164",
+    "status": "ready",
+    "coverage": "逐頁核對；p.143為目錄，p.164為Q&A結尾；日期相鄰的天氣圖合併比較；p.162標題及圖內時間不一致，僅考圖例高度。",
+    "questions": [
+      {
+        "id": "MET-PRED-3-C-001",
+        "number": 1,
+        "type": "fill",
+        "prompt": "In the 2017-11-29 Taiwan fog case, Matsu visibility was reported below ___ m.",
+        "translation": "講義2017年11月29日臺灣濃霧案例，馬祖能見度低於多少m？",
+        "answers": [
+          "200",
+          "200 m"
+        ],
+        "note": "教材實例，p.136、138為照片；能見度不足200m的通報是歷史案例非即時資料。",
+        "source": "PPT 3.pdf · PDF p.135–138",
+        "original": "目前馬祖（07時30分）有濃霧發生，能見度不足200公尺。",
+        "kind": "教材自編｜考題預測",
+        "page": "135–138"
+      },
+      {
+        "id": "MET-PRED-3-C-002",
+        "number": 2,
+        "type": "fill",
+        "prompt": "In the historical report RCTP 290030Z ... 0200 R05L/0650N R05R/0600U FG VV001, R05R/0600U indicates an RVR of 600 metres with a(n) ___ trend.",
+        "translation": "歷史報文中 R05R/0600U 代表跑道05R的視程600m，趨勢如何？",
+        "answers": [
+          "upward",
+          "increasing",
+          "improving",
+          "up"
+        ],
+        "note": "U表示上升（upward），N表示無明顯變化，D表示下降。",
+        "source": "PPT 3.pdf · PDF p.139",
+        "original": "RCTP 290030Z 29003KT 0200 R05L/0650N R05R/0600U FG VV001 22/22 Q1017",
+        "kind": "教材自編｜考題預測",
+        "page": "139"
+      },
+      {
+        "id": "MET-PRED-3-C-003",
+        "number": 3,
+        "type": "fill",
+        "prompt": "In the historical fog reports, the temperature/dewpoint pair 22/22 gives a spread of ___ °C.",
+        "translation": "歷史霧報文氣溫露點22/22，溫露差是多少°C？",
+        "answers": [
+          "0",
+          "0°C"
+        ],
+        "note": "22−22=0°C，空氣接近飽和。",
+        "source": "PPT 3.pdf · PDF p.139",
+        "original": "22/22 Q1017",
+        "kind": "教材自編｜考題預測",
+        "page": "139"
+      },
+      {
+        "id": "MET-PRED-3-C-004",
+        "number": 4,
+        "type": "fill",
+        "prompt": "In TAF AMD RCTP 290018Z 2900/3006 ... TEMPO 2900/2902 1200 BR, the temporary conditions include a visibility of ___ metres.",
+        "translation": "歷史TAF範例TEMPO 2900/2902 1200 BR的暫時能見度為多少m？",
+        "answers": [
+          "1200",
+          "1,200",
+          "1200 m"
+        ],
+        "note": "1200為地面能見度；BR為mist；29日00至02 UTC為適用時段。",
+        "source": "PPT 3.pdf · PDF p.140",
+        "original": "TEMPO 2900/2902 1200 BR SCT001 BKN005",
+        "kind": "教材自編｜考題預測",
+        "page": "140"
+      },
+      {
+        "id": "MET-PRED-3-C-005",
+        "number": 5,
+        "type": "fill",
+        "prompt": "In the same TAF, BECMG 2902/2904 30005KT 6000 describes a permanent change to ___ metres visibility during that period.",
+        "translation": "同一份TAF中BECMG 2902/2904 30005KT 6000表示該時段逐漸轉變至多少公尺能見度？",
+        "answers": [
+          "6000",
+          "6,000",
+          "6000 m"
+        ],
+        "note": "BECMG表示在指定時段逐步轉為新天氣條件；6000是能見度。",
+        "source": "PPT 3.pdf · PDF p.140",
+        "original": "BECMG 2902/2904 30005KT 6000 FEW010 BKN032",
+        "kind": "教材自編｜考題預測",
+        "page": "140"
+      },
+      {
+        "id": "MET-PRED-3-C-006",
+        "number": 6,
+        "type": "fill",
+        "prompt": "The two satellite images in the 2017-11-29 case are labeled VIS and ___.",
+        "translation": "2017年11月29日案例的兩張衛星圖分別標VIS與哪個縮寫？",
+        "answers": [
+          "IR"
+        ],
+        "note": "VIS為visible，IR為infrared；p.141是案例氣象資訊畫面。",
+        "source": "PPT 3.pdf · PDF p.141–142",
+        "original": "VIS 2017-11-29-08-40; IR 2017-11-29-08-40",
+        "kind": "教材自編｜考題預測",
+        "page": "141–142"
+      },
+      {
+        "id": "MET-PRED-3-C-007",
+        "number": 7,
+        "type": "fill",
+        "prompt": "The two principal types of weather satellites are geostationary and ___ satellites.",
+        "translation": "兩種主要的氣象衛星分別是地球同步及哪類衛星？",
+        "answers": [
+          "polar-orbiting",
+          "polar orbiting",
+          "polar"
+        ],
+        "note": "地球同步衛星相對地表固定；極軌衛星高度較低。",
+        "source": "PPT 3.pdf · PDF p.144",
+        "original": "There are two kinds of weather satellite: geostationary and polar-orbiting.",
+        "kind": "教材自編｜考題預測",
+        "page": "144"
+      },
+      {
+        "id": "MET-PRED-3-C-008",
+        "number": 8,
+        "type": "fill",
+        "prompt": "According to the lecture, geostationary satellites are roughly ___ miles above the equator.",
+        "translation": "依講義，地球同步衛星位於赤道上方約多少英里？",
+        "answers": [
+          "22000",
+          "22,000",
+          "22000 mi"
+        ],
+        "note": "衛星繞行週期與地球自轉一致，從地面看似固定。",
+        "source": "PPT 3.pdf · PDF p.144",
+        "original": "located about 22,000 mi above the equator",
+        "kind": "教材自編｜考題預測",
+        "page": "144"
+      },
+      {
+        "id": "MET-PRED-3-C-009",
+        "number": 9,
+        "type": "short",
+        "prompt": "Which satellite imagery is only useful during daylight: visible or infrared?",
+        "translation": "可見光與紅外線衛星影像，何者只能在白天使用？",
+        "answers": [
+          "visible",
+          "VIS"
+        ],
+        "note": "可見光依賴反射太陽光；IR不需日照。",
+        "source": "PPT 3.pdf · PDF p.145",
+        "original": "Visible imagery is only useful during daylight hours.",
+        "kind": "教材自編｜考題預測",
+        "page": "145"
+      },
+      {
+        "id": "MET-PRED-3-C-010",
+        "number": 10,
+        "type": "fill",
+        "prompt": "IR and ___ imagery are useful both day and night.",
+        "translation": "除紅外線之外，哪種衛星影像可日夜使用？",
+        "answers": [
+          "water vapor",
+          "water vapour"
+        ],
+        "note": "兩者使用非可見光波段。",
+        "source": "PPT 3.pdf · PDF p.145",
+        "original": "IR and water vapor imagery are useful day or night.",
+        "kind": "教材自編｜考題預測",
+        "page": "145"
+      },
+      {
+        "id": "MET-PRED-3-C-011",
+        "number": 11,
+        "type": "fill",
+        "prompt": "Visible imagery displays reflected ___ from the Earth and clouds.",
+        "translation": "可見光衛星影像顯示地球和雲反射的什麼？",
+        "answers": [
+          "sunlight",
+          "solar radiation",
+          "solar light"
+        ],
+        "note": "白天可利用地表和雲的反射亮度辨識。",
+        "source": "PPT 3.pdf · PDF p.146",
+        "original": "Visible imagery displays reflected sunlight from the Earth’s surface, clouds, and particulate matter in the atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "146"
+      },
+      {
+        "id": "MET-PRED-3-C-012",
+        "number": 12,
+        "type": "fill",
+        "prompt": "When clouds are present, their temperature displayed on infrared images corresponds to the cloud ___.",
+        "translation": "紅外線圖有雲時，顯示的是雲哪個部位的溫度？",
+        "answers": [
+          "top",
+          "tops",
+          "cloud tops",
+          "cloud top"
+        ],
+        "note": "衛星接收雲頂發射的紅外線，而不是直接量測雲底。",
+        "source": "PPT 3.pdf · PDF p.147",
+        "original": "the temperature displayed on the IR images is that of the tops of clouds.",
+        "kind": "教材自編｜考題預測",
+        "page": "147"
+      },
+      {
+        "id": "MET-PRED-3-C-013",
+        "number": 13,
+        "type": "fill",
+        "prompt": "With a normal lapse rate, a colder infrared cloud-top temperature generally indicates a ___ cloud top.",
+        "translation": "正常氣溫遞減率下，IR雲頂溫度較冷通常代表雲頂較高或較低？",
+        "answers": [
+          "higher",
+          "high"
+        ],
+        "note": "正常對流層氣溫隨高度下降；逆溫等情況不能直接套用。",
+        "source": "PPT 3.pdf · PDF p.147",
+        "original": "cloud-top temperature can be used to roughly determine which clouds are high-level and which are low-level.",
+        "kind": "教材自編｜考題預測",
+        "page": "147"
+      },
+      {
+        "id": "MET-PRED-3-C-014",
+        "number": 14,
+        "type": "fill",
+        "prompt": "In the visible satellite example, clouds usually appear ___ whereas land and water are in shades of gray or black.",
+        "translation": "在可見光衛星範例，雲通常呈何種顏色，而地面和水呈灰黑色？",
+        "answers": [
+          "white"
+        ],
+        "note": "可見光圖與GeoColor的色彩呈現不同；本題關於可見光圖。",
+        "source": "PPT 3.pdf · PDF p.148–150",
+        "original": "Clouds usually appear white, while land and water surfaces appear in shades of gray or black. (p.146)",
+        "kind": "教材自編｜考題預測",
+        "page": "148–150"
+      },
+      {
+        "id": "MET-PRED-3-C-015",
+        "number": 15,
+        "type": "fill",
+        "prompt": "In the infrared satellite image legends, colors or shades of gray represent temperature in degrees ___.",
+        "translation": "紅外線衛星圖例中的色彩或灰階代表哪種溫標？",
+        "answers": [
+          "Celsius",
+          "°C",
+          "C",
+          "centigrade"
+        ],
+        "note": "依圖24-26/27色階數值為攝氏溫度。",
+        "source": "PPT 3.pdf · PDF p.151–153",
+        "original": "The colors (values) represent temperature in degrees Celsius.",
+        "kind": "教材自編｜考題預測",
+        "page": "151–153"
+      },
+      {
+        "id": "MET-PRED-3-C-016",
+        "number": 16,
+        "type": "fill",
+        "prompt": "The low-level SIGWX example labeled SFC–10000FT covers the surface up to ___ ft.",
+        "translation": "講義低空SIGWX範例SFC–10000FT涵蓋地表到多少英尺？",
+        "answers": [
+          "10000",
+          "10,000",
+          "10000 ft"
+        ],
+        "note": "此為該張圖的指定高度範圍，不能推廣為所有產品。",
+        "source": "PPT 3.pdf · PDF p.154",
+        "original": "SIGWX SFC -- 10000FT",
+        "kind": "教材自編｜考題預測",
+        "page": "154"
+      },
+      {
+        "id": "MET-PRED-3-C-017",
+        "number": 17,
+        "type": "fill",
+        "prompt": "In the low-level chart, BKN SC 030 016 indicates a cloud top of 3000 ft and cloud base of ___ ft MSL, according to the chart units.",
+        "translation": "低空圖上的BKN SC 030 016依圖例表示雲頂3000 ft，雲底為多少ft MSL？",
+        "answers": [
+          "1600",
+          "1,600",
+          "1600 ft"
+        ],
+        "note": "030與016是百英尺；SC為層積雲，BKN為broken。",
+        "source": "PPT 3.pdf · PDF p.154",
+        "original": "Chart: BKN SC 030 016; altitude in hectofeet above MSL.",
+        "kind": "教材自編｜考題預測",
+        "page": "154"
+      },
+      {
+        "id": "MET-PRED-3-C-018",
+        "number": 18,
+        "type": "fill",
+        "prompt": "The LOW SIGWX examples labeled 281800, 290000 and 290600 have successive valid times separated by ___ hours.",
+        "translation": "低空SIGWX範例標記的281800、290000、290600相鄰有效時間間隔多少小時？",
+        "answers": [
+          "6",
+          "6 hours",
+          "6 h"
+        ],
+        "note": "從28日18UTC至29日00UTC，再至06UTC均相差6小時。",
+        "source": "PPT 3.pdf · PDF p.155–157",
+        "original": "SIG WX LOW 2 281800; LOW 3 290000; LOW 4 290600",
+        "kind": "教材自編｜考題預測",
+        "page": "155–157"
+      },
+      {
+        "id": "MET-PRED-3-C-019",
+        "number": 19,
+        "type": "fill",
+        "prompt": "The thick curved arrows with wind barbs on the high-level SIGWX example denote ___ streams.",
+        "translation": "高空SIGWX範例中的粗曲線、有風標及箭頭代表哪種氣流？",
+        "answers": [
+          "jet",
+          "jet streams"
+        ],
+        "note": "粗箭頭表示噴射氣流軸及流向；並非地面等壓線。",
+        "source": "PPT 3.pdf · PDF p.158",
+        "original": "SIG WX HIGH 2 290600 (chart)",
+        "kind": "教材自編｜考題預測",
+        "page": "158"
+      },
+      {
+        "id": "MET-PRED-3-C-020",
+        "number": 20,
+        "type": "fill",
+        "prompt": "In the low-mid SIGWX examples, FL390 denotes a flight level of ___ hundreds of feet on the standard pressure reference.",
+        "translation": "低中空SIGWX圖例FL390表示標準氣壓基準下多少個百英尺的飛航空層？",
+        "answers": [
+          "390"
+        ],
+        "note": "FL390=390×100=39,000 ft pressure altitude，並非直接當作True altitude。",
+        "source": "PPT 3.pdf · PDF p.159–161",
+        "original": "SIGWX SFC - FL450; FL390 (p.159)",
+        "kind": "教材自編｜考題預測",
+        "page": "159–161"
+      },
+      {
+        "id": "MET-PRED-3-C-021",
+        "number": 21,
+        "type": "fill",
+        "prompt": "In the mid-level SIGWX chart legend, FL100–250 denotes the chart's ___ range.",
+        "translation": "中空SIGWX圖例FL100–250表示這張圖哪項範圍？",
+        "answers": [
+          "flight level",
+          "altitude",
+          "vertical",
+          "vertical extent"
+        ],
+        "note": "圖面標題及頁首時間不一致，因此此題只採圖例高度，避免誤用時間。",
+        "source": "PPT 3.pdf · PDF p.162",
+        "original": "SIGWX FL 100 - 250 (chart legend)",
+        "kind": "教材自編｜考題預測",
+        "page": "162"
+      },
+      {
+        "id": "MET-PRED-3-C-022",
+        "number": 22,
+        "type": "fill",
+        "prompt": "In the SIGMET example, the marked regions communicate potentially significant en-route ___ hazards.",
+        "translation": "SIGMET範例標記區域用來傳達可能影響航路安全的哪類危害？",
+        "answers": [
+          "weather",
+          "meteorological"
+        ],
+        "note": "圖上展示不同氣象現象區域；與SIGWX圖為不同產品。",
+        "source": "PPT 3.pdf · PDF p.163",
+        "original": "SIGMET (weather area graphic); see also p.30.",
+        "kind": "教材自編｜考題預測",
+        "page": "163"
+      }
+    ]
+  },
+  {
+    "name": "PPT 4",
+    "range": "p.1–144",
+    "status": "pending",
+    "coverage": "尚未完成逐頁核對及出題。",
+    "questions": []
+  },
+  {
+    "name": "PPT 5",
+    "range": "p.1–107",
+    "status": "pending",
+    "coverage": "尚未完成逐頁核對及出題。",
+    "questions": []
+  },
+  {
+    "name": "PPT 6",
+    "range": "p.1–50",
+    "status": "pending",
+    "coverage": "尚未完成逐頁核對及出題。",
+    "questions": []
+  },
+  {
+    "name": "PPT 7",
+    "range": "p.1–106",
+    "status": "pending",
+    "coverage": "尚未完成逐頁核對及出題。",
+    "questions": []
+  },
+  {
+    "name": "PPT 8",
+    "range": "p.1–121",
+    "status": "pending",
+    "coverage": "尚未完成逐頁核對及出題。",
+    "questions": []
+  }
+]
