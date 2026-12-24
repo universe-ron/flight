@@ -4,14 +4,15 @@ export async function renderPof(app,isCurrent) {
   app.innerHTML = '<section class="panel met-practice"><p role="status">正在讀取 POF 題庫…</p></section>';
   const panel = app.firstElementChild;
   try {
-    const [response, quizResponse] = await Promise.all([
+    const [response, quizResponse,formulaData] = await Promise.all([
       fetch('./assets/pof.json?v='+Date.now(),{cache:'no-store'}),
-      fetch('./assets/pof-quizzes.json?v='+Date.now(),{cache:'no-store'})
+      fetch('./assets/pof-quizzes.json?v='+Date.now(),{cache:'no-store'}),
+      fetch('./assets/pof-formulas.json?v=1',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
     ]);
     if (!response.ok || !quizResponse.ok) throw Error();
     const [bank,quizDecks] = await Promise.all([response.json(),quizResponse.json()]);
     if (!Array.isArray(bank) || !bank.length || !Array.isArray(quizDecks)) throw Error();
-    if (isCurrent()) showPof(panel,bank,quizDecks);
+    if (isCurrent()) showPof(panel,bank,quizDecks,formulaData);
   } catch (error) {
     if (!isCurrent()) return;
     panel.replaceChildren();
@@ -21,7 +22,7 @@ export async function renderPof(app,isCurrent) {
   }
 }
 
-function showPof(panel,allBank,quizDecks) {
+function showPof(panel,allBank,quizDecks,formulaData) {
   let bank=allBank, deckIndex=-1;
   
   const key = q => q.id || q.prompt;
@@ -120,7 +121,17 @@ function showPof(panel,allBank,quizDecks) {
       if(q.translation)row.append(el('p',q.translation)); if(q.completion)row.append(el('p','補全說明：'+q.completion,'muted')); if(q.source)row.append(el('p','出處｜上課講義：'+q.source,'muted'));
       const feedback=el('p'); feedback.setAttribute('role','status'); if(results.has(k)){feedback.className=results.get(k)?'met-ok':'met-error';feedback.textContent=results.get(k)?'上次作答：正確':'上次作答：需複習';}
       const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
-      answer.append(el('strong','Answer｜英文答案'),el('p',q.answers?.[0]||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
+      answer.append(el('strong','Answer｜英文答案'),el('p',q.answers?.[0]||''));
+      const formulaIds=formulaData?.byQuestion?.[q.id];
+      if(Array.isArray(formulaIds)&&formulaIds.length){
+        const group=el('section');group.style.margin='14px 0';group.append(el('strong','Formula｜上課講義公式／圖表'));
+        for(const id of formulaIds){
+          const image=formulaData?.images?.[id];if(!image?.src?.startsWith('data:image/png;base64,'))continue;
+          const figure=el('figure');figure.style.margin='12px 0';figure.style.padding='10px';figure.style.border='1px solid #dfe7e2';figure.style.borderRadius='8px';figure.style.background='#fff';
+          const img=el('img');img.src=image.src;img.alt=image.label;img.loading='lazy';img.decoding='async';img.style.display='block';img.style.width=Math.min(620,Math.max(190,Math.round(image.width/1.5)))+'px';img.style.maxWidth='100%';img.style.height='auto';
+          figure.append(img,el('figcaption',image.label+' · '+image.source,'muted'));group.append(figure);
+        }answer.append(group);
+      }answer.append(el('strong','Explanation｜中文解析'),el('p',q.note||''));
       if(q.diagram?.src?.startsWith('data:image/svg+xml;charset=utf-8,')){const figure=el('figure');figure.style.margin='12px 0';const img=el('img');img.src=q.diagram.src;img.alt=q.diagram.label;img.style.width='100%';img.style.maxWidth='620px';img.style.height='auto';img.style.display='block';figure.append(img,el('figcaption',q.diagram.label,'muted'));answer.append(figure);}
       if(q.original)answer.append(el('strong','Original Text｜教材原文、公式或圖表標題'),el('p',q.original));
       if(q.source)answer.append(el('p','Source｜'+q.source,'muted'));
