@@ -426,9 +426,19 @@
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.55",
         "kind": "測驗檔原題",
-        "note": "原檔答案：sky cover missing symbol。",
+        "note": "原檔答案：sky cover missing symbol。\n符號補充：AWC Clouds 表的 Missing 符號與 PPT 4 p.55 一致；題目區提供符號本身，答案仍隱藏。",
         "quiz_source": "👍(1).pdf · PDF p.1 · Q27",
-        "source_status": "direct"
+        "source_status": "direct",
+        "symbols": [
+          {
+            "code": "M",
+            "label": "Sky cover missing",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2216%22%20fill%3D%22white%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M%2010%2C30%20L%2010%2C10%20L%2020%2C20%20L%2030%2C10%20L%2030%2C30%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ],
+        "symbol_question": true
       },
       {
         "id": "MET-THUMB-28",
@@ -472,9 +482,18 @@
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.67, 83（觀念參考，非完全相同原題）",
         "kind": "測驗檔原題（參考解答）",
-        "note": "輕雪。\n教材核對：PPT 3 p.83 有相同 UUEE 時間及 -SN，但跑道附加資訊略不同。",
+        "note": "輕雪。\n教材核對：PPT 3 p.83 有相同 UUEE 時間及 -SN，但跑道附加資訊略不同。\n符號補充：AWC 的 -SN：Light snow。",
         "quiz_source": "👍(1).pdf · PDF p.1 · Q30",
-        "source_status": "related"
+        "source_status": "related",
+        "symbols": [
+          {
+            "code": "-SN",
+            "label": "Light snow",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%205%2C12%20L%2011%2C12%20M%206.5%2C9.4%20L%209.5%2C14.6%20M%209.5%2C9.4%20L%206.5%2C14.6%20M%2013%2C12%20L%2019%2C12%20M%2014.5%2C9.4%20L%2017.5%2C14.6%20M%2017.5%2C9.4%20L%2014.5%2C14.6%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ]
       },
       {
         "id": "MET-THUMB-31",
@@ -482,15 +501,41 @@
         "prompt": "Symbol of SN:",
         "translation": "雪的天氣符號？",
         "answers": [
-          "*",
-          "asterisk"
+          "SN (AWC): three snow stars; -SN: two; +SN: four."
         ],
         "type": "short",
         "source": "PPT 4.pdf · PDF p.52",
         "kind": "測驗檔原題（參考解答）",
-        "note": "雪通常以星形符號表示。",
+        "note": "雪通常以星形符號表示。\n符號補充：AWC GFA 分別以兩個、三個、四個雪星表示 -SN、SN、+SN。原本星形說明是基本筆畫，不代表所有強度。",
         "quiz_source": "👍(1).pdf · PDF p.1 · Q31",
-        "source_status": "direct"
+        "source_status": "direct",
+        "symbols": [
+          {
+            "code": "-SN",
+            "label": "Light snow",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%205%2C12%20L%2011%2C12%20M%206.5%2C9.4%20L%209.5%2C14.6%20M%209.5%2C9.4%20L%206.5%2C14.6%20M%2013%2C12%20L%2019%2C12%20M%2014.5%2C9.4%20L%2017.5%2C14.6%20M%2017.5%2C9.4%20L%2014.5%2C14.6%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          },
+          {
+            "code": "SN",
+            "label": "Snow",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%209%2C8%20L%2015%2C8%20M%2010.5%2C5.4%20L%2013.5%2C10.6%20M%2013.5%2C5.4%20L%2010.5%2C10.6%20M%205%2C15%20L%2011%2C15%20M%206.5%2C12.4%20L%209.5%2C17.6%20M%209.5%2C12.4%20L%206.5%2C17.6%20M%2013%2C15%20L%2019%2C15%20M%2014.5%2C12.4%20L%2017.5%2C17.6%20M%2017.5%2C12.4%20L%2014.5%2C17.6%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          },
+          {
+            "code": "+SN",
+            "label": "Heavy snow",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%209%2C5%20L%2015%2C5%20M%2010.5%2C2.4%20L%2013.5%2C7.6%20M%2013.5%2C2.4%20L%2010.5%2C7.6%20M%204%2C12%20L%2010%2C12%20M%205.5%2C9.4%20L%208.5%2C14.6%20M%208.5%2C9.4%20L%205.5%2C14.5%20M%2014%2C12%20L%2020%2C12%20M%2015.5%2C9.4%20L%2018.5%2C14.6%20M%2018.5%2C9.4%20L%2015.5%2C14.5%20M%209%2C19%20L%2015%2C19%20M%2010.5%2C16.4%20L%2013.5%2C21.6%20M%2013.5%2C16.4%20L%2010.5%2C21.6%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ],
+        "previous_answers": [
+          "*",
+          "asterisk"
+        ]
       },
       {
         "id": "MET-THUMB-32",
@@ -503,9 +548,25 @@
         "type": "short",
         "source": "PPT 4.pdf · PDF p.52",
         "kind": "測驗檔原題（參考解答）",
-        "note": "常用地面天氣符號為三條水平線。",
+        "note": "常用地面天氣符號為三條水平線。\n符號補充：FG 為三條水平線；MIFG 是淺霧，其上方線條中間中斷。",
         "quiz_source": "👍(1).pdf · PDF p.1 · Q32",
-        "source_status": "direct"
+        "source_status": "direct",
+        "symbols": [
+          {
+            "code": "FG",
+            "label": "Fog — sky indiscernible",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%204%2C8%20L%2020%2C8%20M%204%2C12%20L%2020%2C12%20M%204%2C16%20L%2020%2C16%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          },
+          {
+            "code": "MIFG",
+            "label": "Shallow fog",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%204%2C9%20L%209%2C9%20M%2015%2C9%20L%2020%2C9%20M%204%2C14%20L%2020%2C14%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ]
       },
       {
         "id": "MET-THUMB-33",
@@ -518,10 +579,26 @@
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.67, 92–93（依教材推導）",
         "kind": "測驗檔原題（參考解答）",
-        "note": "一般霧 FG；若在 2 m 不妨礙視線則是淺霧 MIFG。",
+        "note": "一般霧 FG；若在 2 m 不妨礙視線則是淺霧 MIFG。\n符號補充：對照 FG 與 MIFG 的符號差異。",
         "multi": true,
         "quiz_source": "👍(1).pdf · PDF pp.1–2 · Q33",
-        "source_status": "derived"
+        "source_status": "derived",
+        "symbols": [
+          {
+            "code": "FG",
+            "label": "Fog — sky indiscernible",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%204%2C8%20L%2020%2C8%20M%204%2C12%20L%2020%2C12%20M%204%2C16%20L%2020%2C16%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          },
+          {
+            "code": "MIFG",
+            "label": "Shallow fog",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%204%2C9%20L%209%2C9%20M%2015%2C9%20L%2020%2C9%20M%204%2C14%20L%2020%2C14%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ]
       },
       {
         "id": "MET-THUMB-34",
@@ -1747,9 +1824,23 @@
         "type": "short",
         "source": "PPT 3.pdf · PDF p.30, 33",
         "kind": "測驗檔原題",
-        "note": "PPT 3.pdf p.33 的兩種 Cumulonimbus 圖示：圓拱頂內有分線，或圓拱上方帶倒梯形的砧狀頂；原測驗未指明哪個圖示。",
+        "note": "PPT 3.pdf p.33 的兩種 Cumulonimbus 圖示：圓拱頂內有分線，或圓拱上方帶倒梯形的砧狀頂；原測驗未指明哪個圖示。\n符號補充：AWC 指定頁的 Clouds 表只列雲量符號，沒有 Cb 雲屬圖示；依 PPT 3 p.30、33 原圖描繪。",
         "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q5",
-        "source_status": "direct"
+        "source_status": "direct",
+        "symbols": [
+          {
+            "code": "Cb",
+            "label": "Cumulonimbus — clear top / anvil",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2036%22%3E%3Cpath%20d%3D%22M5%2030%20Q5%2016%2020%2016%20Q35%2016%2035%2030%20Z%20M13%2017%20L8%207%20L32%207%20L27%2017%22%20stroke%3D%22black%22%20stroke-width%3D%221.9%22%20fill%3D%22none%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "PPT 3.pdf · PDF p.30, 33（依圖示描繪）"
+          },
+          {
+            "code": "Cb",
+            "label": "Cumulonimbus — clear-cut tops lacking",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2036%22%3E%3Cpath%20d%3D%22M5%2030%20Q5%2016%2020%2016%20Q35%2016%2035%2030%20Z%20M12%2018%20Q13%209%2020%209%20Q27%209%2028%2018%20M20%209%20L20%2022%22%20stroke%3D%22black%22%20stroke-width%3D%221.9%22%20fill%3D%22none%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "PPT 3.pdf · PDF p.33（依圖示描繪）"
+          }
+        ]
       },
       {
         "id": "MET-4-06",
@@ -1762,9 +1853,17 @@
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.30",
         "kind": "測驗檔原題",
-        "note": "原檔答案 SIGMET。",
+        "note": "原檔答案 SIGMET。\n符號補充：依 PPT 3 p.30 SIGMET 的 Cb 示意圖。",
         "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q6",
-        "source_status": "direct"
+        "source_status": "direct",
+        "symbols": [
+          {
+            "code": "Cb",
+            "label": "Cumulonimbus — clear top / anvil",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2036%22%3E%3Cpath%20d%3D%22M5%2030%20Q5%2016%2020%2016%20Q35%2016%2035%2030%20Z%20M13%2017%20L8%207%20L32%207%20L27%2017%22%20stroke%3D%22black%22%20stroke-width%3D%221.9%22%20fill%3D%22none%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "PPT 3.pdf · PDF p.30, 33（依圖示描繪）"
+          }
+        ]
       },
       {
         "id": "MET-4-07",
@@ -1885,9 +1984,18 @@
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.53",
         "kind": "測驗檔原題",
-        "note": "垂直能見度。",
+        "note": "垂直能見度。\n符號補充：VV/OVX 的官方圖示。",
         "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q14",
-        "source_status": "direct"
+        "source_status": "direct",
+        "symbols": [
+          {
+            "code": "VV/OVX",
+            "label": "Vertical visibility / sky obscured",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2216%22%20fill%3D%22white%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%228%22%20y1%3D%228%22%20x2%3D%2232%22%20y2%3D%2232%22%20stroke%3D%22black%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%228%22%20x2%3D%228%22%20y2%3D%2232%22%20stroke%3D%22black%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ]
       },
       {
         "id": "MET-4-15",
@@ -1911,14 +2019,26 @@
         "prompt": "VV symbol",
         "translation": "畫出 VV 符號。",
         "answers": [
-          "原檔未附符號圖，待確認"
+          "A circle containing an X (VV/OVX)."
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.48, 53；PPT 4.pdf · PDF p.55（觀念參考，非完全相同原題）",
         "kind": "測驗檔原題",
-        "note": "PPT 3.pdf p.53 僅列 VV 編碼（例如 VV///）；原檔未附所要求的圖示。\n教材核對：PPT 3 p.48、PPT 4 p.55 圖示：天空被遮蔽（sky obscured）為圓圈內 X；PPT 3 p.53 則解釋 METAR VV。原題未明定符號系統。",
+        "note": "PPT 3.pdf p.53 僅列 VV 編碼（例如 VV///）；原檔未附所要求的圖示。\n教材核對：PPT 3 p.48、PPT 4 p.55 圖示：天空被遮蔽（sky obscured）為圓圈內 X；PPT 3 p.53 則解釋 METAR VV。原題未明定符號系統。\n符號補充：AWC Clouds 表可確認 VV/OVX 圓圈內 X，表示天空被遮蔽時的垂直能見度。",
         "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q16",
-        "source_status": "related"
+        "source_status": "related",
+        "symbols": [
+          {
+            "code": "VV/OVX",
+            "label": "Vertical visibility / sky obscured",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2216%22%20fill%3D%22white%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%228%22%20y1%3D%228%22%20x2%3D%2232%22%20y2%3D%2232%22%20stroke%3D%22black%22%2F%3E%3Cline%20x1%3D%2232%22%20y1%3D%228%22%20x2%3D%228%22%20y2%3D%2232%22%20stroke%3D%22black%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ],
+        "previous_answers": [
+          "原檔未附符號圖，待確認"
+        ]
       },
       {
         "id": "MET-4-17",
@@ -1958,14 +2078,26 @@
         "prompt": "TS symbol",
         "translation": "畫出 TS 符號。",
         "answers": [
-          "原檔未附符號圖，待確認"
+          "TS — thunderstorm symbol (see official diagram below)."
         ],
         "type": "short",
         "source": "PPT 4.pdf · PDF p.52",
         "kind": "測驗檔原題",
-        "note": "原檔未附圖；依教材圖示自我核對。\n教材核對：PPT 4 p.52 的 NWS 天氣符號圖中列有 Thunder（伴雨、雪或無降水）三種符號，依圖核對。",
+        "note": "原檔未附圖；依教材圖示自我核對。\n教材核對：PPT 4 p.52 的 NWS 天氣符號圖中列有 Thunder（伴雨、雪或無降水）三種符號，依圖核對。\n符號補充：AWC Weather Symbols 的 TS 圖示；PPT 4 p.52 的 Thunder 圖示依伴隨降水狀態有所不同。",
         "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q19",
-        "source_status": "direct"
+        "source_status": "direct",
+        "symbols": [
+          {
+            "code": "TS",
+            "label": "Thunderstorm",
+            "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Cpath%20d%3D%22M%207%2C22%20L%207%2C7%20L%2016%2C7%20L%2010%2C15%20L%2016%2C22%20L%2012%2C22%20L%2016%2C22%20L%2016%2C18%22%20stroke%3D%22black%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+            "reference": "AWC GFA Help · Symbols",
+            "url": "https://aviationweather.gov/gfa/help/#symbols"
+          }
+        ],
+        "previous_answers": [
+          "原檔未附符號圖，待確認"
+        ]
       },
       {
         "id": "MET-4-20",
