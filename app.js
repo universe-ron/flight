@@ -616,9 +616,28 @@ function showMet(panel,allBank,quizDecks) {
       const k=key(q), t=type(q);
       row.append(el('p',('第 '+(q.number||i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
       if(q.translation)row.append(el('p',q.translation));
+      function appendSymbolFigures(container,questionOnly=false) {
+        if(!Array.isArray(q.symbols)||!q.symbols.length)return;
+        const group=el('div'); group.style.display='flex'; group.style.flexWrap='wrap'; group.style.gap='12px';group.style.margin='12px 0';
+        for(const symbol of q.symbols){
+          if(typeof symbol.src!=='string'||!symbol.src.startsWith('data:image/svg+xml;charset=utf-8,'))continue;
+          const fig=el('figure'); fig.style.margin='0';fig.style.padding='12px';fig.style.border='1px solid #c6d4d0';fig.style.borderRadius='10px';fig.style.textAlign='center';fig.style.minWidth='100px';
+          const img=el('img'); img.src=symbol.src; img.alt=questionOnly?'Weather symbol to identify':symbol.label;img.width=100;img.height=100;img.style.background='white';img.style.borderRadius='6px';img.style.objectFit='contain';fig.append(img);
+          if(!questionOnly){
+            fig.append(el('figcaption',symbol.code+' — '+symbol.label));
+            if(symbol.url==='https://aviationweather.gov/gfa/help/#symbols'){
+              const link=el('a','AWC 官方符號表','inline-source');link.href=symbol.url;link.target='_blank';link.rel='noopener noreferrer';fig.append(link);
+            }else if(symbol.reference)fig.append(el('p',symbol.reference,'muted'));
+          }
+          group.append(fig);
+        }
+        container.append(group);
+      }
+      if(q.symbol_question)appendSymbolFigures(row,true);
       const feedback=el('p'); feedback.setAttribute('role','status');
       const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
       answer.append(el('strong','Answer｜英文答案'),el('p',(q.answers||[]).join(' ／ ')||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
+      if(Array.isArray(q.symbols)&&q.symbols.length){answer.append(el('strong','Symbol｜圖示答案'));appendSymbolFigures(answer);}
       if(q.original)answer.append(el('strong','Original Text｜教材原文'),el('p',q.original));
       if(q.source)answer.append(el('p','出處：'+q.source,'muted'));
       const marks=el('div',null,'quiz-actions');
