@@ -1851,9 +1851,9 @@
           "SIGMET"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.30",
+        "source": "PPT 3.pdf · PDF p.27, 30, 33, 163",
         "kind": "測驗檔原題",
-        "note": "原檔答案 SIGMET。\n符號補充：依 PPT 3 p.30 SIGMET 的 Cb 示意圖。",
+        "note": "SIGMET = Significant Meteorological Information（重要氣象情報）。用於通報已發生或預期發生、可能影響航空器飛行安全的重要航路天氣現象。\nPPT 3 p.30（SIGMET）左側直接展示 Cb 符號，右側為 International SIGMETs 圖；p.163 另展示 SIGMET 天氣區域圖。p.27 說明 Cb（Cumulonimbus，積雨雲）可能伴隨強降雨、雷聲、閃電、冰雹及龍捲風，因此符合發布條件的雷暴會透過 SIGMET 通報。p.33 為雲屬氣象符號表。\n補充：SIGMET 也可通報 severe turbulence、severe icing、volcanic ash 等危險天氣（依地區及產品規則）；並非每朵 Cb 都會發布 SIGMET，Cb 符號也不限於 SIGMET 圖。美國本土雷暴使用 Convective SIGMET，與一般 Non-Convective SIGMET 區分。\n英文背誦：A SIGMET warns pilots of significant en route weather that may affect flight safety.\n教材原文（PPT 3 p.27）：‘With heavy rainfall, thunder, lightning, hail, and tornadoes.’\n定義補充來源：Aviation Weather Handbook.pdf，PDF p.382（§26.2）；Cb cloud tops 與 SIGMET 的關係：PDF p.64。",
         "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q6",
         "source_status": "direct",
         "symbols": [
