@@ -21,6 +21,172 @@
         "page": "56"
       },
       {
+        "id": "MET-PRED-3-A-038",
+        "number": 38,
+        "type": "fill",
+        "prompt": "Precipitation can be in either ___ or ___ form.",
+        "translation": "降水可以是什麼兩種物態？",
+        "answers": [
+          "liquid; solid",
+          "solid; liquid"
+        ],
+        "note": "液態及固態的水粒子都可能構成降水。",
+        "source": "PPT 3.pdf · PDF p.56",
+        "original": "whether liquid or solid",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-039",
+        "number": 39,
+        "type": "fill",
+        "prompt": "The METAR code for drizzle is ___.",
+        "translation": "Drizzle 的 METAR 縮寫？",
+        "answers": [
+          "DZ"
+        ],
+        "note": "DZ = Drizzle。",
+        "source": "PPT 3.pdf · PDF p.56, 86",
+        "original": "drizzle；p.86: DZ",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-040",
+        "number": 40,
+        "type": "fill",
+        "prompt": "The METAR code for rain is ___.",
+        "translation": "Rain 的 METAR 縮寫？",
+        "answers": [
+          "RA"
+        ],
+        "note": "RA = Rain。",
+        "source": "PPT 3.pdf · PDF p.56, 86",
+        "original": "rain；p.86: RA",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-041",
+        "number": 41,
+        "type": "fill",
+        "prompt": "The METAR code for freezing rain is ___.",
+        "translation": "Freezing rain 的 METAR 縮寫？",
+        "answers": [
+          "FZRA"
+        ],
+        "note": "FZ 表示 freezing，RA 表示 rain。",
+        "source": "PPT 3.pdf · PDF p.56, 86",
+        "original": "freezing rain；p.86: FZRA",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-042",
+        "number": 42,
+        "type": "fill",
+        "prompt": "The METAR code for freezing drizzle is ___.",
+        "translation": "Freezing drizzle 的 METAR 縮寫？",
+        "answers": [
+          "FZDZ"
+        ],
+        "note": "FZ + DZ。",
+        "source": "PPT 3.pdf · PDF p.56, 86",
+        "original": "freezing drizzle；p.86: FZDZ",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-043",
+        "number": 43,
+        "type": "fill",
+        "prompt": "The METAR code for snow is ___.",
+        "translation": "Snow 的 METAR 縮寫？",
+        "answers": [
+          "SN"
+        ],
+        "note": "SN = Snow。",
+        "source": "PPT 3.pdf · PDF p.56, 86",
+        "original": "snow；p.86: SN",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-044",
+        "number": 44,
+        "type": "fill",
+        "prompt": "The METAR code for snow grains is ___.",
+        "translation": "Snow grains 的 METAR 縮寫？",
+        "answers": [
+          "SG"
+        ],
+        "note": "SG = Snow grains，與 GS 不同。",
+        "source": "PPT 3.pdf · PDF p.56, 86",
+        "original": "snow grains；p.86: SG",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-045",
+        "number": 45,
+        "type": "fill",
+        "prompt": "The METAR code for ice crystals is ___.",
+        "translation": "Ice crystals 的 METAR 縮寫？",
+        "answers": [
+          "IC"
+        ],
+        "note": "IC = Ice crystals。",
+        "source": "PPT 3.pdf · PDF p.56, 86",
+        "original": "ice crystals；p.86: IC",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-046",
+        "number": 46,
+        "type": "fill",
+        "prompt": "The METAR code for ice pellets is ___.",
+        "translation": "Ice pellets 的 METAR 縮寫？",
+        "answers": [
+          "PL"
+        ],
+        "note": "PL = Ice pellets。",
+        "source": "PPT 3.pdf · PDF p.56, 70, 86",
+        "original": "ice pellets；p.70: PL",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-047",
+        "number": 47,
+        "type": "fill",
+        "prompt": "The METAR code for hail is ___.",
+        "translation": "Hail 的 METAR 縮寫？",
+        "answers": [
+          "GR"
+        ],
+        "note": "依 p.77，直徑達 5 mm 的冰雹用 GR。",
+        "source": "PPT 3.pdf · PDF p.56, 77, 86",
+        "original": "hail；p.77: GR",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-3-A-048",
+        "number": 48,
+        "type": "fill",
+        "prompt": "Small hail and/or snow pellets are coded ___.",
+        "translation": "小冰雹及／或霰的 METAR 縮寫？",
+        "answers": [
+          "GS"
+        ],
+        "note": "GS 與 GR 的冰雹粒徑分界為 5 mm。",
+        "source": "PPT 3.pdf · PDF p.56, 77, 86",
+        "original": "small hail and/or snow pellets；p.77: GS",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
         "id": "MET-PRED-3-A-002",
         "number": 2,
         "type": "fill",
@@ -55,6 +221,70 @@
         "page": "58"
       },
       {
+        "id": "MET-PRED-3-A-049",
+        "number": 49,
+        "type": "fill",
+        "prompt": "The moisture ingredient necessary for precipitation formation is ___.",
+        "translation": "形成降水所需的水分成分是？",
+        "answers": [
+          "water vapor",
+          "water vapour"
+        ],
+        "note": "水蒸氣提供形成雲滴及冰晶的水分。",
+        "source": "PPT 3.pdf · PDF p.58",
+        "original": "1. water vapor",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-3-A-050",
+        "number": 50,
+        "type": "fill",
+        "prompt": "Sufficient lift causes water vapor to ___ into clouds.",
+        "translation": "足夠的抬升使水蒸氣如何形成雲？",
+        "answers": [
+          "condense",
+          "condensation"
+        ],
+        "note": "空氣上升冷卻，使水蒸氣凝結。",
+        "source": "PPT 3.pdf · PDF p.58",
+        "original": "sufficient lift to condense the water vapor into clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-3-A-051",
+        "number": 51,
+        "type": "fill",
+        "prompt": "The third necessary ingredient is a ___ process that makes cloud droplets large and heavy enough to fall.",
+        "translation": "使雲滴大到足以落下的第三項條件是？",
+        "answers": [
+          "growth",
+          "droplet growth"
+        ],
+        "note": "僅有雲滴仍不足以形成降水，必須成長。",
+        "source": "PPT 3.pdf · PDF p.58",
+        "original": "a growth process",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-3-A-052",
+        "number": 52,
+        "type": "fill",
+        "prompt": "The heavier the precipitation, the ___ the clouds are likely to be.",
+        "translation": "降水愈強，雲厚度通常如何變化？",
+        "answers": [
+          "thicker",
+          "greater"
+        ],
+        "note": "講義指出較厚的雲通常有利於形成更強的降水。",
+        "source": "PPT 3.pdf · PDF p.58",
+        "original": "The heavier the precipitation, the thicker the clouds are likely to be.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
         "id": "MET-PRED-3-A-004",
         "number": 4,
         "type": "fill",
@@ -72,6 +302,53 @@
         "page": "59"
       },
       {
+        "id": "MET-PRED-3-A-053",
+        "number": 53,
+        "type": "fill",
+        "prompt": "Why do ordinary cloud droplets and ice crystals need to grow before reaching the ground? They are too ___ and ___.",
+        "translation": "一般雲滴與冰晶為何必須先長大？",
+        "answers": [
+          "small; light",
+          "light; small"
+        ],
+        "note": "粒子太小、太輕，難以在蒸發或昇華前到達地面。",
+        "source": "PPT 3.pdf · PDF p.59",
+        "original": "too small and light",
+        "kind": "教材自編｜考題預測",
+        "page": "59"
+      },
+      {
+        "id": "MET-PRED-3-A-054",
+        "number": 54,
+        "type": "fill",
+        "prompt": "Liquid droplets must reach the ground before they ___; ice crystals before they ___.",
+        "translation": "液態水滴與冰晶分別要避免哪個相變，才能抵達地面？",
+        "answers": [
+          "evaporate; sublimate",
+          "evaporation; sublimation"
+        ],
+        "note": "液態水變成水蒸氣為蒸發，固態冰變成水蒸氣為昇華。",
+        "source": "PPT 3.pdf · PDF p.59",
+        "original": "evaporate (or sublimate)",
+        "kind": "教材自編｜考題預測",
+        "page": "59"
+      },
+      {
+        "id": "MET-PRED-3-A-055",
+        "number": 55,
+        "type": "fill",
+        "prompt": "Collision-coalescence is also called the ___ rain process.",
+        "translation": "Collision-coalescence 又稱什麼降雨過程？",
+        "answers": [
+          "warm"
+        ],
+        "note": "Warm rain process 指液滴碰撞、合併而成長。",
+        "source": "PPT 3.pdf · PDF p.59",
+        "original": "collision-coalescence, or warm rain process",
+        "kind": "教材自編｜考題預測",
+        "page": "59"
+      },
+      {
         "id": "MET-PRED-3-A-005",
         "number": 5,
         "type": "fill",
@@ -85,6 +362,55 @@
         "note": "大水滴落速通常較快，撞到小水滴而合併增大。",
         "source": "PPT 3.pdf · PDF p.60",
         "original": "Figure 14-1. The Collision-Coalescence or Warm Rain Process",
+        "kind": "教材自編｜考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-3-A-056",
+        "number": 56,
+        "type": "fill",
+        "prompt": "In Figure 14-1, the initial large cloud droplet collects ___ cloud droplets.",
+        "translation": "圖中較大雲滴收集什麼樣的雲滴？",
+        "answers": [
+          "small",
+          "smaller"
+        ],
+        "note": "大雲滴與較小雲滴產生相對運動，碰撞後合併。",
+        "source": "PPT 3.pdf · PDF p.60",
+        "original": "圖 14-1：Large cloud droplet；Small cloud droplets",
+        "kind": "教材自編｜考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-3-A-057",
+        "number": 57,
+        "type": "fill",
+        "prompt": "In the final stage of Figure 14-1, a sufficiently large drop can ___ apart.",
+        "translation": "圖中較大的雨滴最後可能發生什麼？",
+        "answers": [
+          "break",
+          "split",
+          "break up"
+        ],
+        "note": "滴體過大可破裂成較小雨滴，繼續碰撞成長。",
+        "source": "PPT 3.pdf · PDF p.60",
+        "original": "圖 14-1：Large drop breaking apart",
+        "kind": "教材自編｜考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-3-A-058",
+        "number": 58,
+        "type": "fill",
+        "prompt": "The larger merged liquid drop shown in Figure 14-1 is labeled a ___.",
+        "translation": "圖中合併成長的液滴最後稱為？",
+        "answers": [
+          "raindrop",
+          "rain drop"
+        ],
+        "note": "原本浮在雲中的小液滴成長為較大的雨滴。",
+        "source": "PPT 3.pdf · PDF p.60",
+        "original": "圖 14-1：Raindrop",
         "kind": "教材自編｜考題預測",
         "page": "60"
       },
@@ -122,6 +448,55 @@
         "page": "62"
       },
       {
+        "id": "MET-PRED-3-A-059",
+        "number": 59,
+        "type": "fill",
+        "prompt": "Supercooled liquid water can crystallize in the presence of ___.",
+        "translation": "過冷液態水在何種粒子存在時可能結晶？",
+        "answers": [
+          "freezing nuclei",
+          "ice nuclei",
+          "freezing nucleus"
+        ],
+        "note": "凍結核提供冰晶形成的起點。",
+        "source": "PPT 3.pdf · PDF p.62",
+        "original": "in the presence of Freezing Nuclei",
+        "kind": "教材自編｜考題預測",
+        "page": "62"
+      },
+      {
+        "id": "MET-PRED-3-A-060",
+        "number": 60,
+        "type": "fill",
+        "prompt": "The normal freezing point of water is 0°C or ___ °F.",
+        "translation": "正常水的凝固點為 0°C 或多少華氏度？",
+        "answers": [
+          "32",
+          "32°F"
+        ],
+        "note": "0°C × 9/5 + 32 = 32°F。",
+        "source": "PPT 3.pdf · PDF p.62",
+        "original": "0 °C or 32 °F",
+        "kind": "教材自編｜考題預測",
+        "page": "62"
+      },
+      {
+        "id": "MET-PRED-3-A-061",
+        "number": 61,
+        "type": "fill",
+        "prompt": "According to the lecture, icing is described as rare below ___ °C.",
+        "translation": "依本講義，低於多少攝氏度時 icing 較少見？",
+        "answers": [
+          "-20",
+          "-20°C"
+        ],
+        "note": "此為講義敘述，不代表低於此溫度就沒有結冰風險。",
+        "source": "PPT 3.pdf · PDF p.62",
+        "original": "Below -20°C, icing is rare.",
+        "kind": "教材自編｜考題預測",
+        "page": "62"
+      },
+      {
         "id": "MET-PRED-3-A-008",
         "number": 8,
         "type": "fill",
@@ -151,6 +526,86 @@
         "note": "相同水氣量相對於較低的冰面飽和水氣壓，比例較高。",
         "source": "PPT 3.pdf · PDF p.63",
         "original": "Table: -10°C; Water 100%; Ice 110%.",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-3-A-062",
+        "number": 62,
+        "type": "fill",
+        "prompt": "At 0°C and saturation over water, the relative humidity with respect to ice is ___%.",
+        "translation": "依圖表，0°C 水面 RH 為 100% 時，冰面 RH 是多少？",
+        "answers": [
+          "100",
+          "100%"
+        ],
+        "note": "此表在 0°C 時兩者均為飽和。",
+        "source": "PPT 3.pdf · PDF p.63",
+        "original": "table: 0°C, 100%, 100%",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-3-A-063",
+        "number": 63,
+        "type": "fill",
+        "prompt": "At -5°C and 100% RH over water, RH over ice is ___%.",
+        "translation": "依圖表，-5°C 水面 RH 為 100% 時，冰面 RH？",
+        "answers": [
+          "105",
+          "105%"
+        ],
+        "note": "同樣實際水汽壓除以較低的冰面飽和水汽壓，所以相對濕度超過 100%。",
+        "source": "PPT 3.pdf · PDF p.63",
+        "original": "table: -5°C, 100%, 105%",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-3-A-064",
+        "number": 64,
+        "type": "fill",
+        "prompt": "At -15°C and saturation over water, RH over ice is ___%.",
+        "translation": "依圖表，-15°C 時的冰面相對濕度？",
+        "answers": [
+          "115",
+          "115%"
+        ],
+        "note": "圖中水面 RH 為 100%，冰面 RH 為 115%。",
+        "source": "PPT 3.pdf · PDF p.63",
+        "original": "table: -15°C, 100%, 115%",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-3-A-065",
+        "number": 65,
+        "type": "fill",
+        "prompt": "At -20°C and saturation over water, RH over ice is ___%.",
+        "translation": "依圖表，-20°C 時的冰面相對濕度？",
+        "answers": [
+          "121",
+          "121%"
+        ],
+        "note": "圖中水面 RH 為 100%，冰面 RH 為 121%。",
+        "source": "PPT 3.pdf · PDF p.63",
+        "original": "table: -20°C, 100%, 121%",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-3-A-066",
+        "number": 66,
+        "type": "fill",
+        "prompt": "At -15°C, air saturated with respect to water is ___ with respect to ice.",
+        "translation": "-15°C 時，對水面飽和的空氣對冰面處於何種狀態？",
+        "answers": [
+          "supersaturated",
+          "super-saturated"
+        ],
+        "note": "冰面 RH 為 115%，高於 100%，因此有利於水汽凝華到冰晶。",
+        "source": "PPT 3.pdf · PDF p.63",
+        "original": "table: -15°C, water 100%, ice 115%",
         "kind": "教材自編｜考題預測",
         "page": "63"
       },
@@ -187,6 +642,69 @@
         "page": "64"
       },
       {
+        "id": "MET-PRED-3-A-067",
+        "number": 67,
+        "type": "fill",
+        "prompt": "The ice crystal process is also named the ___ process.",
+        "translation": "Ice crystal process 的另一個名稱？",
+        "answers": [
+          "Bergeron"
+        ],
+        "note": "此過程利用冰晶與液滴的飽和水汽壓差異。",
+        "source": "PPT 3.pdf · PDF p.64",
+        "original": "Ice Crystal Process - Bergeron Process",
+        "kind": "教材自編｜考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-3-A-068",
+        "number": 68,
+        "type": "fill",
+        "prompt": "Bergeron growth occurs in colder clouds containing both ___ and ___.",
+        "translation": "此過程發生時，冷雲內須共存什麼？",
+        "answers": [
+          "ice crystals; water droplets",
+          "water droplets; ice crystals",
+          "ice crystal; water droplet"
+        ],
+        "note": "低溫混合相雲中，冰晶與液態過冷水滴共存。",
+        "source": "PPT 3.pdf · PDF p.64",
+        "original": "both ice crystals and water droplets",
+        "kind": "教材自編｜考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-3-A-069",
+        "number": 69,
+        "type": "fill",
+        "prompt": "Water vapor changes directly into ice on an ice crystal by ___.",
+        "translation": "水蒸氣直接變成冰晶的相變叫什麼？",
+        "answers": [
+          "deposition",
+          "desublimation"
+        ],
+        "note": "凝華使冰晶長大，不需要先凝結成液體。",
+        "source": "PPT 3.pdf · PDF p.64",
+        "original": "water vapor to deposit directly onto the ice crystals",
+        "kind": "教材自編｜考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-3-A-070",
+        "number": 70,
+        "type": "fill",
+        "prompt": "The snowflakes may melt into ___ if temperatures near the ground are sufficiently warm.",
+        "translation": "雪花靠近溫暖地面時可能融化形成什麼？",
+        "answers": [
+          "rain"
+        ],
+        "note": "相態取決於下落過程的溫度環境。",
+        "source": "PPT 3.pdf · PDF p.64",
+        "original": "snowflakes may melt to rain",
+        "kind": "教材自編｜考題預測",
+        "page": "64"
+      },
+      {
         "id": "MET-PRED-3-A-012",
         "number": 12,
         "type": "fill",
@@ -202,6 +720,55 @@
         "original": "What is “freezing level”?（講義問題，答案為定義補充）",
         "kind": "教材自編｜考題預測",
         "page": "65"
+      },
+      {
+        "id": "MET-PRED-3-A-071",
+        "number": 71,
+        "type": "fill",
+        "prompt": "In a cloud-temperature calculation, a measured surface temperature is insufficient without an altitude difference and a temperature ___ rate.",
+        "translation": "計算雲溫時，除了高度差與地面溫度，還缺少什麼變化率？",
+        "answers": [
+          "lapse",
+          "lapse rate",
+          "temperature lapse rate"
+        ],
+        "note": "補充推導：溫度變化量 = 適用的 lapse rate × 高度差；不可一律假設 ISA，應依題目條件。",
+        "source": "PPT 3.pdf · PDF p.65",
+        "original": "p.65: How to calculate the cloud temperature?（概念補充）",
+        "kind": "教材自編｜考題預測",
+        "page": "65"
+      },
+      {
+        "id": "MET-PRED-3-A-072",
+        "number": 72,
+        "type": "fill",
+        "prompt": "A cloud described as below freezing has a temperature below ___ °C in the portion under discussion.",
+        "translation": "所謂低於冰點的雲層，其所討論部分的溫度低於多少？",
+        "answers": [
+          "0",
+          "0°C"
+        ],
+        "note": "0°C 為普通水的冰點，但仍可能含過冷液滴。",
+        "source": "PPT 3.pdf · PDF p.62, 65",
+        "original": "p.65: What is “clouds below freezing”?；p.62: liquid state below 0°C",
+        "kind": "教材自編｜考題預測",
+        "page": "65"
+      },
+      {
+        "id": "MET-PRED-3-A-073",
+        "number": 73,
+        "type": "fill",
+        "prompt": "The METAR reference section mentioned for additional precipitation types is the ___ Weather Group.",
+        "translation": "講義指向哪個天氣報文群組，以查閱更多降水類型？",
+        "answers": [
+          "Present",
+          "present weather"
+        ],
+        "note": "Present Weather Group 包含當下天氣現象、強度與描述詞。",
+        "source": "PPT 3.pdf · PDF p.66",
+        "original": "24.4.3.8 Present Weather Group",
+        "kind": "教材自編｜考題預測",
+        "page": "66"
       },
       {
         "id": "MET-PRED-3-A-013",
@@ -235,6 +802,316 @@
         "page": "67"
       },
       {
+        "id": "MET-PRED-3-A-074",
+        "number": 74,
+        "type": "fill",
+        "prompt": "A minus sign (-) in the present weather group indicates ___ intensity.",
+        "translation": "Present Weather Group 中減號表示何強度？",
+        "answers": [
+          "light"
+        ],
+        "note": "標記 - = light。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：- Light",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-075",
+        "number": 75,
+        "type": "fill",
+        "prompt": "A plus sign (+) in the present weather group indicates ___ intensity.",
+        "translation": "Present Weather Group 中加號表示何強度？",
+        "answers": [
+          "heavy"
+        ],
+        "note": "標記 + = heavy。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：+ Heavy",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-076",
+        "number": 76,
+        "type": "fill",
+        "prompt": "If no intensity sign is present, the indicated precipitation intensity is generally ___.",
+        "translation": "當適用強度標記的降水未加正負號，通常是何強度？",
+        "answers": [
+          "moderate"
+        ],
+        "note": "無符號表示中度，而非無降水。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：Moderate",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-077",
+        "number": 77,
+        "type": "fill",
+        "prompt": "VC is the METAR qualifier for ___.",
+        "translation": "VC 代表什麼？",
+        "answers": [
+          "in the vicinity",
+          "vicinity"
+        ],
+        "note": "表示場站附近的現象。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：VC In the Vicinity",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-078",
+        "number": 78,
+        "type": "fill",
+        "prompt": "MI means ___.",
+        "translation": "MI 的英文含義？",
+        "answers": [
+          "shallow"
+        ],
+        "note": "描述淺層現象，例如 MIFG。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：MI Shallow",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-079",
+        "number": 79,
+        "type": "fill",
+        "prompt": "PR means ___.",
+        "translation": "PR 的英文含義？",
+        "answers": [
+          "partial"
+        ],
+        "note": "描述部分覆蓋現象。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：PR Partial",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-080",
+        "number": 80,
+        "type": "fill",
+        "prompt": "BC means ___.",
+        "translation": "BC 的英文含義？",
+        "answers": [
+          "patches",
+          "patch"
+        ],
+        "note": "表示成片分布。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：BC Patches",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-081",
+        "number": 81,
+        "type": "fill",
+        "prompt": "DR means ___.",
+        "translation": "DR 的英文含義？",
+        "answers": [
+          "low drifting",
+          "low drift"
+        ],
+        "note": "表示近地面低吹現象。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：DR Low Drifting",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-082",
+        "number": 82,
+        "type": "fill",
+        "prompt": "BL means ___.",
+        "translation": "BL 的英文含義？",
+        "answers": [
+          "blowing"
+        ],
+        "note": "描述被風吹起的粒子。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：BL Blowing",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-083",
+        "number": 83,
+        "type": "fill",
+        "prompt": "TS is the descriptor for ___.",
+        "translation": "TS 代表什麼？",
+        "answers": [
+          "thunderstorm",
+          "thunderstorms"
+        ],
+        "note": "TS 表示雷暴。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：TS Thunderstorms",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-084",
+        "number": 84,
+        "type": "fill",
+        "prompt": "UP stands for ___.",
+        "translation": "UP 代表什麼降水？",
+        "answers": [
+          "unknown precipitation"
+        ],
+        "note": "未知種類降水。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：UP Unknown Precipitation",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-085",
+        "number": 85,
+        "type": "fill",
+        "prompt": "BR means ___, whereas FG means ___.",
+        "translation": "BR 和 FG 各代表什麼？",
+        "answers": [
+          "mist; fog"
+        ],
+        "note": "BR 是 mist（輕霧），FG 是 fog（霧）。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：BR Mist；FG Fog",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-086",
+        "number": 86,
+        "type": "fill",
+        "prompt": "FU is the obscuration code for ___.",
+        "translation": "FU 代表什麼能見度障礙？",
+        "answers": [
+          "smoke"
+        ],
+        "note": "煙。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：FU Smoke",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-087",
+        "number": 87,
+        "type": "fill",
+        "prompt": "VA is the obscuration code for ___.",
+        "translation": "VA 代表什麼能見度障礙？",
+        "answers": [
+          "volcanic ash"
+        ],
+        "note": "火山灰。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：VA Volcanic Ash",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-088",
+        "number": 88,
+        "type": "fill",
+        "prompt": "DU means ___, whereas SA means ___.",
+        "translation": "DU 與 SA 各代表什麼？",
+        "answers": [
+          "widespread dust; sand"
+        ],
+        "note": "DU 為廣泛塵土，SA 為砂。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：DU Widespread Dust；SA Sand",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-089",
+        "number": 89,
+        "type": "fill",
+        "prompt": "HZ and PY stand for ___ and ___ respectively.",
+        "translation": "HZ 及 PY 分別代表什麼？",
+        "answers": [
+          "haze; spray"
+        ],
+        "note": "HZ 為霾，PY 為水霧飛沫。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：HZ Haze；PY Spray",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-090",
+        "number": 90,
+        "type": "fill",
+        "prompt": "PO is the code for ___.",
+        "translation": "PO 代表什麼？",
+        "answers": [
+          "dust/sand whirls",
+          "dust and sand whirls",
+          "dust or sand whirls"
+        ],
+        "note": "塵捲或砂捲。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：PO Dust/Sand Whirls",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-091",
+        "number": 91,
+        "type": "fill",
+        "prompt": "SQ stands for ___.",
+        "translation": "SQ 代表什麼？",
+        "answers": [
+          "squall",
+          "squalls"
+        ],
+        "note": "颮。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：SQ Squalls",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-092",
+        "number": 92,
+        "type": "fill",
+        "prompt": "FC is the code for funnel cloud, tornado or ___.",
+        "translation": "FC 除 funnel cloud、tornado 外，也代表什麼？",
+        "answers": [
+          "waterspout",
+          "water spout"
+        ],
+        "note": "依表中 FC 列出的三種現象。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：FC Funnel Cloud, Tornado, or Waterspout",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-3-A-093",
+        "number": 93,
+        "type": "fill",
+        "prompt": "SS and DS refer to ___ and ___ respectively.",
+        "translation": "SS 與 DS 各是什麼？",
+        "answers": [
+          "sandstorm; dust storm",
+          "sandstorm; duststorm",
+          "sand storm; dust storm"
+        ],
+        "note": "SS 是砂暴，DS 是塵暴。",
+        "source": "PPT 3.pdf · PDF p.67",
+        "original": "表：SS Sandstorm；DS Dust Storm",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
         "id": "MET-PRED-3-A-015",
         "number": 15,
         "type": "fill",
@@ -251,6 +1128,21 @@
         "page": "68"
       },
       {
+        "id": "MET-PRED-3-A-094",
+        "number": 94,
+        "type": "fill",
+        "prompt": "The ___ distribution of temperature often determines the surface precipitation type.",
+        "translation": "何種方向的溫度分布通常決定地面降水型態？",
+        "answers": [
+          "vertical"
+        ],
+        "note": "從高空到地面的溫度剖面影響雪是否融化、再凍結或維持固態。",
+        "source": "PPT 3.pdf · PDF p.68",
+        "original": "The vertical distribution of temperature",
+        "kind": "教材自編｜考題預測",
+        "page": "68"
+      },
+      {
         "id": "MET-PRED-3-A-016",
         "number": 16,
         "type": "fill",
@@ -263,6 +1155,56 @@
         "note": "圖14-2中溫度曲線均在0°C以下。",
         "source": "PPT 3.pdf · PDF p.69",
         "original": "Figure 14-2. Snow Temperature Environment",
+        "kind": "教材自編｜考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-3-A-095",
+        "number": 95,
+        "type": "fill",
+        "prompt": "In Figure 14-2, the green dashed line represents the ___ of the atmosphere.",
+        "translation": "圖 14-2 中綠色虛線代表大氣的什麼？",
+        "answers": [
+          "temperature",
+          "air temperature"
+        ],
+        "note": "此為大氣溫度隨高度的剖面。",
+        "source": "PPT 3.pdf · PDF p.69",
+        "original": "圖 14-2：Temperature of the atmosphere",
+        "kind": "教材自編｜考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-3-A-096",
+        "number": 96,
+        "type": "fill",
+        "prompt": "The blue vertical reference line in Figure 14-2 marks ___ °C.",
+        "translation": "圖 14-2 中藍色垂直基準線表示幾度？",
+        "answers": [
+          "0",
+          "0°C"
+        ],
+        "note": "用 0°C 等溫基準分辨暖層與冷層。",
+        "source": "PPT 3.pdf · PDF p.69",
+        "original": "圖 14-2：0°C",
+        "kind": "教材自編｜考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-3-A-097",
+        "number": 97,
+        "type": "fill",
+        "prompt": "The temperature profile in Figure 14-2 remains entirely on the ___ side of the 0°C line.",
+        "translation": "圖中溫度曲線始終位於 0°C 線哪一側？",
+        "answers": [
+          "cold",
+          "left",
+          "below-freezing",
+          "subfreezing"
+        ],
+        "note": "無高於 0°C 的融化層，雪可維持固態。",
+        "source": "PPT 3.pdf · PDF p.69",
+        "original": "圖 14-2：Deep Cold Layer",
         "kind": "教材自編｜考題預測",
         "page": "69"
       },
@@ -284,6 +1226,37 @@
         "page": "70"
       },
       {
+        "id": "MET-PRED-3-A-098",
+        "number": 98,
+        "type": "fill",
+        "prompt": "Another English name for ice pellets in the lecture is ___.",
+        "translation": "講義中 Ice pellets 的另一個英文名稱？",
+        "answers": [
+          "sleet"
+        ],
+        "note": "此處依教材用語，sleet 代表 ice pellets。",
+        "source": "PPT 3.pdf · PDF p.70",
+        "original": "Ice Pellets - Sleet - PL",
+        "kind": "教材自編｜考題預測",
+        "page": "70"
+      },
+      {
+        "id": "MET-PRED-3-A-099",
+        "number": 99,
+        "type": "fill",
+        "prompt": "Falling snowflakes ___ melt in the shallow warm layer before becoming ice pellets.",
+        "translation": "雪花落入淺暖層後是完全還是部分融化？",
+        "answers": [
+          "partially",
+          "partly"
+        ],
+        "note": "淺暖層使雪部分融化，之後在較深冷層重新結凍。",
+        "source": "PPT 3.pdf · PDF p.70",
+        "original": "the snowflakes partially melt",
+        "kind": "教材自編｜考題預測",
+        "page": "70"
+      },
+      {
         "id": "MET-PRED-3-A-018",
         "number": 18,
         "type": "fill",
@@ -297,6 +1270,39 @@
         "note": "圖14-3的深冷層提供充分時間使水滴重新結冰。",
         "source": "PPT 3.pdf · PDF p.71",
         "original": "Figure 14-3. Ice Pellets Temperature Environment",
+        "kind": "教材自編｜考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-3-A-100",
+        "number": 100,
+        "type": "fill",
+        "prompt": "In Figure 14-3, the warm layer is ___, whereas the bottom cold layer is ___.",
+        "translation": "圖 14-3 的暖層及底部冷層深度各為何？",
+        "answers": [
+          "shallow; deep",
+          "thin; thick"
+        ],
+        "note": "按照圖示由上至下，先冷、再淺暖、最後深冷。",
+        "source": "PPT 3.pdf · PDF p.71",
+        "original": "圖 14-3：Shallow Warm Layer；deep Cold Layer",
+        "kind": "教材自編｜考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-3-A-101",
+        "number": 101,
+        "type": "fill",
+        "prompt": "Reading Figure 14-3 from cloud downward, the falling particles change from snowflakes to partially melted particles, and finally to ___.",
+        "translation": "由圖中雲層向下讀，粒子最後變成什麼？",
+        "answers": [
+          "ice pellets",
+          "sleet",
+          "PL"
+        ],
+        "note": "深冷層讓部分融化的雪重新凍結。",
+        "source": "PPT 3.pdf · PDF p.71",
+        "original": "圖 14-3：Ice Pellets Temperature Environment",
         "kind": "教材自編｜考題預測",
         "page": "71"
       },
@@ -317,6 +1323,53 @@
         "page": "72"
       },
       {
+        "id": "MET-PRED-3-A-102",
+        "number": 102,
+        "type": "fill",
+        "prompt": "Freezing rain may occur along a ___ front when warm air overruns cold air.",
+        "translation": "哪類鋒面暖空氣爬升到冷空氣上方，可能形成凍雨？",
+        "answers": [
+          "warm"
+        ],
+        "note": "暖鋒提供上暖下冷的溫度結構。",
+        "source": "PPT 3.pdf · PDF p.72",
+        "original": "along a warm front",
+        "kind": "教材自編｜考題預測",
+        "page": "72"
+      },
+      {
+        "id": "MET-PRED-3-A-103",
+        "number": 103,
+        "type": "fill",
+        "prompt": "Why do the liquid drops not refreeze into ice pellets before reaching the surface? The low-level cold layer is too ___.",
+        "translation": "為何液滴未在抵達地面前重新凍成冰粒？",
+        "answers": [
+          "shallow",
+          "thin"
+        ],
+        "note": "近地冷層太淺，水滴沒有足夠時間完成凍結。",
+        "source": "PPT 3.pdf · PDF p.72",
+        "original": "since the depth is shallow, the rain does not have time to freeze into ice pellets",
+        "kind": "教材自編｜考題預測",
+        "page": "72"
+      },
+      {
+        "id": "MET-PRED-3-A-104",
+        "number": 104,
+        "type": "fill",
+        "prompt": "Freezing rain striking aircraft or cold ground can ___ on contact.",
+        "translation": "凍雨接觸飛機或寒冷地面會怎樣？",
+        "answers": [
+          "freeze",
+          "form ice"
+        ],
+        "note": "過冷液滴接觸物體後凍結，造成積冰。",
+        "source": "PPT 3.pdf · PDF p.72",
+        "original": "The drops freeze on contact with the ground or exposed objects",
+        "kind": "教材自編｜考題預測",
+        "page": "72"
+      },
+      {
         "id": "MET-PRED-3-A-020",
         "number": 20,
         "type": "fill",
@@ -329,6 +1382,42 @@
         "note": "圖14-4顯示近地面冷層較淺；接觸表面後結冰。",
         "source": "PPT 3.pdf · PDF p.73",
         "original": "Figure 14-4. Freezing Rain Temperature Environment",
+        "kind": "教材自編｜考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-3-A-105",
+        "number": 105,
+        "type": "fill",
+        "prompt": "In Figure 14-4, the deep intermediate layer lies on the ___ side of 0°C.",
+        "translation": "圖 14-4 中深厚的中間層位於 0°C 哪一側？",
+        "answers": [
+          "warm",
+          "right",
+          "above-freezing",
+          "positive"
+        ],
+        "note": "此暖層使雪融成雨。",
+        "source": "PPT 3.pdf · PDF p.73",
+        "original": "圖 14-4：Deep Warm Layer",
+        "kind": "教材自編｜考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-3-A-106",
+        "number": 106,
+        "type": "fill",
+        "prompt": "At the base of Figure 14-4, the temperature is below freezing but the falling particles are still mainly ___.",
+        "translation": "圖 14-4 接近地面時溫度低於冰點，但降水粒子主要仍為什麼物態？",
+        "answers": [
+          "liquid",
+          "liquid water",
+          "water droplets",
+          "supercooled liquid"
+        ],
+        "note": "淺冷層使雨滴過冷但尚未完全凍成冰粒。",
+        "source": "PPT 3.pdf · PDF p.72, 73",
+        "original": "圖 14-4：Cold Layer；p.72: rain does not have time to freeze",
         "kind": "教材自編｜考題預測",
         "page": "73"
       },
@@ -381,6 +1470,100 @@
         "page": "75"
       },
       {
+        "id": "MET-PRED-3-A-107",
+        "number": 107,
+        "type": "fill",
+        "prompt": "A rain rate of 0.10 inch per hour is classified as ___ according to the lecture table.",
+        "translation": "依表，0.10 in/h 的雨為何種強度？",
+        "answers": [
+          "light"
+        ],
+        "note": "Light 上限為 0.10 in/h。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "Up to 0.10 inch per hour",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-3-A-108",
+        "number": 108,
+        "type": "fill",
+        "prompt": "The upper limit of moderate rain intensity is ___ inch per hour.",
+        "translation": "中雨強度的每小時雨量上限？",
+        "answers": [
+          "0.30",
+          "0.3",
+          "0.30 in/h"
+        ],
+        "note": "中雨為 0.11–0.30 in/h，超過 0.30 就落入 heavy。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "0.11 inch to 0.30 inch per hour",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-3-A-109",
+        "number": 109,
+        "type": "fill",
+        "prompt": "A measured rainfall of 0.01 inch in six minutes falls in which intensity class? ___.",
+        "translation": "6 分鐘累積 0.01 英寸雨量，依表屬哪一級？",
+        "answers": [
+          "light"
+        ],
+        "note": "Light 的 6 分鐘上限為 0.01 inch。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "maximum 0.01 inch in 6 minutes",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-3-A-110",
+        "number": 110,
+        "type": "fill",
+        "prompt": "A measured rainfall of 0.02 inch in six minutes is ___.",
+        "translation": "6 分鐘累積 0.02 英寸雨量為何種強度？",
+        "answers": [
+          "moderate"
+        ],
+        "note": "大於 0.01 且不超過 0.03 inch。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "more than 0.01 ... to 0.03 inch in 6 minutes",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-3-A-111",
+        "number": 111,
+        "type": "fill",
+        "prompt": "A measured rainfall of 0.04 inch in six minutes is ___.",
+        "translation": "6 分鐘 0.04 英寸雨量為何種強度？",
+        "answers": [
+          "heavy"
+        ],
+        "note": "超過 0.03 inch/6 min。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "more than 0.03 inch in 6 minutes",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-3-A-112",
+        "number": 112,
+        "type": "fill",
+        "prompt": "The rate-of-fall table on p.75 applies to rain and ___.",
+        "translation": "第 75 頁雨量強度表除 Rain 外也適用什麼？",
+        "answers": [
+          "ice pellets",
+          "ice pellet",
+          "PL"
+        ],
+        "note": "依表標題，rain 和 ice pellets 採 rate-of-fall。",
+        "source": "PPT 3.pdf · PDF p.75",
+        "original": "Intensity of Rain or Ice Pellets based on Rate-of-Fall",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
         "id": "MET-PRED-3-A-024",
         "number": 24,
         "type": "fill",
@@ -408,6 +1591,70 @@
         "note": "≤1/4 mile 為heavy，邊界值也計入。",
         "source": "PPT 3.pdf · PDF p.76",
         "original": "Heavy: Visibility ≤ 1/4 mile.",
+        "kind": "教材自編｜考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-3-A-113",
+        "number": 113,
+        "type": "fill",
+        "prompt": "Snow with visibility of 3/4 mile is classified as ___.",
+        "translation": "雪天能見度 3/4 mile，依表強度？",
+        "answers": [
+          "light"
+        ],
+        "note": "能見度大於 1/2 mile。",
+        "source": "PPT 3.pdf · PDF p.76",
+        "original": "Light Visibility >1/2 mile",
+        "kind": "教材自編｜考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-3-A-114",
+        "number": 114,
+        "type": "fill",
+        "prompt": "Drizzle with visibility of exactly 1/2 mile is classified as ___.",
+        "translation": "毛毛雨能見度剛好 1/2 mile，依表強度？",
+        "answers": [
+          "moderate"
+        ],
+        "note": "等於 1/2 mile 仍屬 moderate。",
+        "source": "PPT 3.pdf · PDF p.76",
+        "original": "Visibility >1/4 mile but < or = 1/2",
+        "kind": "教材自編｜考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-3-A-115",
+        "number": 115,
+        "type": "fill",
+        "prompt": "Snow with visibility of 3/8 mile is classified as ___.",
+        "translation": "雪天能見度 3/8 mile，依表強度？",
+        "answers": [
+          "moderate"
+        ],
+        "note": "介於 1/4 和 1/2 mile 之間。",
+        "source": "PPT 3.pdf · PDF p.76",
+        "original": "Visibility >1/4 mile but < or = 1/2",
+        "kind": "教材自編｜考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-3-A-116",
+        "number": 116,
+        "type": "fill",
+        "prompt": "The maximum visibility for heavy drizzle in the lecture table is ___ mile.",
+        "translation": "重度毛毛雨的能見度上限為多少 mile？",
+        "answers": [
+          "1/4",
+          "0.25",
+          "¼",
+          "1/4 mile",
+          "0.25 mile"
+        ],
+        "note": "Heavy 為 ≤ 1/4 mile。",
+        "source": "PPT 3.pdf · PDF p.76",
+        "original": "Heavy Visibility < or = 1/4 mile",
         "kind": "教材自編｜考題預測",
         "page": "76"
       },
@@ -444,6 +1691,69 @@
         "page": "77"
       },
       {
+        "id": "MET-PRED-3-A-117",
+        "number": 117,
+        "type": "fill",
+        "prompt": "SLWC stands for ___.",
+        "translation": "SLWC 的英文全稱？",
+        "answers": [
+          "Supercooled Liquid Water Content"
+        ],
+        "note": "指過冷液態水含量，是講義列出的冰雹成長條件。",
+        "source": "PPT 3.pdf · PDF p.77",
+        "original": "Supercooled Liquid Water Content (SLWC)",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-3-A-118",
+        "number": 118,
+        "type": "fill",
+        "prompt": "Besides updrafts and SLWC, large cloud-drop sizes and great vertical ___ favor hail formation.",
+        "translation": "除強上升氣流與 SLWC，較大的雲滴及較大的哪項尺度有利於冰雹形成？",
+        "answers": [
+          "height",
+          "extent",
+          "depth"
+        ],
+        "note": "高聳的雷暴雲有利於冰雹成長。",
+        "source": "PPT 3.pdf · PDF p.77",
+        "original": "large cloud-drop sizes, and great vertical height",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-3-A-119",
+        "number": 119,
+        "type": "fill",
+        "prompt": "Hailstones grow when additional liquid droplets latch onto a frozen droplet and ___.",
+        "translation": "其他液滴附著已凍結的粒子後發生什麼，使冰雹長大？",
+        "answers": [
+          "freeze",
+          "freeze onto it"
+        ],
+        "note": "液滴在其表面凍結而累積冰層。",
+        "source": "PPT 3.pdf · PDF p.77",
+        "original": "other droplets latch on and freeze to it",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-3-A-120",
+        "number": 120,
+        "type": "fill",
+        "prompt": "According to the lecture, a 4 mm hailstone is coded ___.",
+        "translation": "依講義，4 mm 冰雹用哪個縮寫？",
+        "answers": [
+          "GS"
+        ],
+        "note": "小於 5 mm 的冰雹用 GS。",
+        "source": "PPT 3.pdf · PDF p.77",
+        "original": "smaller hailstones and graupel are coded GS",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
         "id": "MET-PRED-3-A-028",
         "number": 28,
         "type": "fill",
@@ -460,6 +1770,154 @@
         "page": "78–81"
       },
       {
+        "id": "MET-PRED-3-A-121",
+        "number": 121,
+        "type": "fill",
+        "prompt": "An individual unit of hail is called a ___.",
+        "translation": "單一顆冰雹的英文名稱？",
+        "answers": [
+          "hailstone",
+          "hail stone"
+        ],
+        "note": "一顆 hailstone。",
+        "source": "PPT 3.pdf · PDF p.78",
+        "original": "An individual unit of hail is called a hailstone.",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-3-A-122",
+        "number": 122,
+        "type": "fill",
+        "prompt": "In the lecture examples, hailstones range from a pea (___ inch in diameter) to larger than a softball.",
+        "translation": "講義中豌豆大小的冰雹直徑是多少英寸？",
+        "answers": [
+          "0.25",
+          "1/4",
+          "¼",
+          "0.25 in"
+        ],
+        "note": "依講義，0.25 inch 為豌豆作為大小對照的數值。",
+        "source": "PPT 3.pdf · PDF p.78",
+        "original": "pea (0.25-in diameter)",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-3-A-123",
+        "number": 123,
+        "type": "fill",
+        "prompt": "In the lecture, a softball is approximately ___ inches in diameter.",
+        "translation": "講義中 softball 大小直徑是多少英寸？",
+        "answers": [
+          "4.5",
+          "4.5 in"
+        ],
+        "note": "這只是講義的大小對照，不是冰雹最大直徑。",
+        "source": "PPT 3.pdf · PDF p.78",
+        "original": "softball (4.5-in diameter)",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-3-A-124",
+        "number": 124,
+        "type": "fill",
+        "prompt": "Hail is especially a concern beneath the ___ of a large cumulonimbus.",
+        "translation": "講義中特別提到大型 CB 的哪個部位下方有冰雹威脅？",
+        "answers": [
+          "anvil"
+        ],
+        "note": "Anvil 指砧狀雲頂延伸部分。",
+        "source": "PPT 3.pdf · PDF p.78",
+        "original": "especially beneath the anvil of a large cumulonimbus",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-3-A-125",
+        "number": 125,
+        "type": "fill",
+        "prompt": "In the US, the lecture identifies the Great Plains ___ of the Rocky Mountains as a region of frequent hail.",
+        "translation": "講義提到 Rocky Mountains 的哪個方位有常見冰雹的 Great Plains？",
+        "answers": [
+          "east",
+          "to the east"
+        ],
+        "note": "講義指出洛磯山脈以東的大平原區。",
+        "source": "PPT 3.pdf · PDF p.78",
+        "original": "Great Plains region east of the Rocky Mountains",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-3-A-126",
+        "number": 126,
+        "type": "fill",
+        "prompt": "Hail is more common aloft and at ___ elevations in the lecture.",
+        "translation": "相較而言，冰雹較常見於空中和何種海拔？",
+        "answers": [
+          "higher",
+          "high"
+        ],
+        "note": "依本頁所述。",
+        "source": "PPT 3.pdf · PDF p.78",
+        "original": "Hail is more common aloft and at higher elevations.",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-3-A-127",
+        "number": 127,
+        "type": "fill",
+        "prompt": "The photograph in Figure 14-6 shows an unusually large ___.",
+        "translation": "圖 14-6 的照片展示何種大型降水粒子？",
+        "answers": [
+          "hailstone",
+          "hail stone",
+          "hail"
+        ],
+        "note": "照片以量尺對照大型冰雹，不需猜測確切尺寸。",
+        "source": "PPT 3.pdf · PDF p.79",
+        "original": "Figure 14-6. Vivian, South Dakota, Record Hailstone",
+        "kind": "教材自編｜考題預測",
+        "page": "79"
+      },
+      {
+        "id": "MET-PRED-3-A-128",
+        "number": 128,
+        "type": "fill",
+        "prompt": "The photographs on p.80 illustrate which precipitation hazard to aircraft? ___.",
+        "translation": "第 80 頁飛機照片用來說明哪種降水危害？",
+        "answers": [
+          "hail",
+          "hail damage",
+          "hailstone impact"
+        ],
+        "note": "圖中可見機鼻與翼面等表面的撞擊損傷；此為冰雹章節圖例。",
+        "source": "PPT 3.pdf · PDF p.77, 80",
+        "original": "p.80：飛機表面損傷照片；p.77–78 Hail",
+        "kind": "教材自編｜考題預測",
+        "page": "80"
+      },
+      {
+        "id": "MET-PRED-3-A-129",
+        "number": 129,
+        "type": "fill",
+        "prompt": "The nose/radome and wing ___ edges are visible examples of surfaces vulnerable to hail impact in p.80.",
+        "translation": "圖中機鼻及翼面哪側的邊緣是冰雹可能撞擊的表面？",
+        "answers": [
+          "leading",
+          "leading edge",
+          "leading edges"
+        ],
+        "note": "機鼻、機翼前緣屬迎風面；照片顯示相關外部損傷。",
+        "source": "PPT 3.pdf · PDF p.80",
+        "original": "p.80：機鼻、翼面前緣等照片",
+        "kind": "教材自編｜考題預測",
+        "page": "80"
+      },
+      {
         "id": "MET-PRED-3-A-029",
         "number": 29,
         "type": "fill",
@@ -472,6 +1930,24 @@
         "note": "冰雹在深厚對流雲內成長，較大冰粒可在落下時尚未完全融化。",
         "source": "PPT 3.pdf · PDF p.82",
         "original": "Hail can occur during much warmer temperature regimes due to the process of its formation.",
+        "kind": "教材自編｜考題預測",
+        "page": "82"
+      },
+      {
+        "id": "MET-PRED-3-A-130",
+        "number": 130,
+        "type": "fill",
+        "prompt": "Snow and ice pellets typically require temperatures near or below ___.",
+        "translation": "雪與冰粒一般需要接近或低於何溫度？",
+        "answers": [
+          "freezing",
+          "0°C",
+          "0 °C",
+          "zero degrees celsius"
+        ],
+        "note": "保持固態通常需要接近冰點的溫度條件。",
+        "source": "PPT 3.pdf · PDF p.82",
+        "original": "snow and ice pellets require temperatures to be near or below freezing",
         "kind": "教材自編｜考題預測",
         "page": "82"
       },
@@ -509,6 +1985,152 @@
         "page": "83"
       },
       {
+        "id": "MET-PRED-3-A-131",
+        "number": 131,
+        "type": "fill",
+        "prompt": "In METAR EKCH, -RA indicates ___.",
+        "translation": "EKCH 範例中的 -RA 表示什麼？",
+        "answers": [
+          "light rain"
+        ],
+        "note": "- = light，RA = rain。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "METAR EKCH ... -RA",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-132",
+        "number": 132,
+        "type": "fill",
+        "prompt": "In SPECI KDCA, -DZ means ___.",
+        "translation": "KDCA 範例的 -DZ 表示什麼？",
+        "answers": [
+          "light drizzle"
+        ],
+        "note": "- = light，DZ = drizzle。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "SPECI KDCA ... -DZ BR",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-133",
+        "number": 133,
+        "type": "fill",
+        "prompt": "In the KDCA example, BR indicates ___.",
+        "translation": "KDCA 報文 BR 代表什麼？",
+        "answers": [
+          "mist"
+        ],
+        "note": "BR 表示 mist。",
+        "source": "PPT 3.pdf · PDF p.67, 83",
+        "original": "SPECI KDCA ... BR；p.67: BR Mist",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-134",
+        "number": 134,
+        "type": "fill",
+        "prompt": "In the UUEE report, 24004MPS indicates wind from ___ degrees at ___ m/s.",
+        "translation": "UUEE 的 24004MPS 代表風向與風速為何？",
+        "answers": [
+          "240; 4",
+          "240 degrees; 4 m/s",
+          "240°; 4"
+        ],
+        "note": "風向 240°，風速 4 m/s。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "24004MPS",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-135",
+        "number": 135,
+        "type": "fill",
+        "prompt": "The EKCH cloud group OVC005 gives an overcast base at ___ ft AGL.",
+        "translation": "EKCH 的 OVC005 代表陰天雲底高度多少 ft AGL？",
+        "answers": [
+          "500",
+          "500 ft"
+        ],
+        "note": "雲高代碼 005 乘 100 ft = 500 ft。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "OVC005",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-136",
+        "number": 136,
+        "type": "fill",
+        "prompt": "In the SAEZ example, FEW050CB indicates few ___ clouds with a base at ___ ft AGL.",
+        "translation": "SAEZ 的 FEW050CB 表示何種雲及多少 ft AGL 雲底？",
+        "answers": [
+          "cumulonimbus; 5000",
+          "CB; 5000",
+          "cumulonimbus; 5,000",
+          "CB; 5,000"
+        ],
+        "note": "FEW 為少量，050 表示 5000 ft，CB 為 Cumulonimbus。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "FEW050CB",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-137",
+        "number": 137,
+        "type": "fill",
+        "prompt": "In the EKCH example 05/04, temperature and dew point are ___ °C and ___ °C.",
+        "translation": "EKCH 報文 05/04 的氣溫和露點各為幾度？",
+        "answers": [
+          "5; 4",
+          "05; 04",
+          "5°C; 4°C"
+        ],
+        "note": "前值氣溫，後值露點。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "05/04",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-138",
+        "number": 138,
+        "type": "fill",
+        "prompt": "In the UUEE example M03/M04, the surface temperature is ___ °C and dew point is ___ °C.",
+        "translation": "UUEE 的 M03/M04 代表氣溫、露點各是多少？",
+        "answers": [
+          "-3; -4",
+          "-03; -04",
+          "-3°C; -4°C"
+        ],
+        "note": "M 表示 minus。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "M03/M04",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-3-A-139",
+        "number": 139,
+        "type": "fill",
+        "prompt": "In METAR EKCH, Q1002 indicates a QNH of ___ hPa.",
+        "translation": "EKCH 的 Q1002 代表 QNH 多少 hPa？",
+        "answers": [
+          "1002",
+          "1002 hPa"
+        ],
+        "note": "Q 加四位數為以 hPa 表示的高度計設定值。",
+        "source": "PPT 3.pdf · PDF p.83",
+        "original": "Q1002",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
         "id": "MET-PRED-3-A-032",
         "number": 32,
         "type": "fill",
@@ -527,6 +2149,39 @@
         "page": "84"
       },
       {
+        "id": "MET-PRED-3-A-140",
+        "number": 140,
+        "type": "fill",
+        "prompt": "The lecture gives a temperature range of ___ to ___ °C for clear ice formation with relatively large supercooled drops.",
+        "translation": "依講義，較大過冷水滴形成 clear ice 的溫度範圍？",
+        "answers": [
+          "0; -3",
+          "-3; 0",
+          "0°C; -3°C"
+        ],
+        "note": "依此頁示例，0 至 -3°C；非所有情形的嚴格界線。",
+        "source": "PPT 3.pdf · PDF p.84",
+        "original": "between 0 °C and -3 °C",
+        "kind": "教材自編｜考題預測",
+        "page": "84"
+      },
+      {
+        "id": "MET-PRED-3-A-141",
+        "number": 141,
+        "type": "fill",
+        "prompt": "The other name for clear ice in the lecture is ___ ice.",
+        "translation": "Clear ice 另一名稱？",
+        "answers": [
+          "glaze",
+          "glaze ice"
+        ],
+        "note": "Glaze ice 為講義所列同義名稱。",
+        "source": "PPT 3.pdf · PDF p.84",
+        "original": "Clear ice ~ Glaze ice",
+        "kind": "教材自編｜考題預測",
+        "page": "84"
+      },
+      {
         "id": "MET-PRED-3-A-033",
         "number": 33,
         "type": "fill",
@@ -539,6 +2194,37 @@
         "note": "小水滴快速凍結，空隙使其較粗糙不透明。",
         "source": "PPT 3.pdf · PDF p.85",
         "original": "Rime ice: forms when the water droplets in fog freeze to the outer surfaces to the windward side of tree branches.",
+        "kind": "教材自編｜考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-3-A-142",
+        "number": 142,
+        "type": "fill",
+        "prompt": "Rime ice in the pictured example accumulates on the ___ side of tree branches.",
+        "translation": "圖示霧淞累積在樹枝哪一側？",
+        "answers": [
+          "windward",
+          "windward side"
+        ],
+        "note": "風吹送過冷霧滴撞上迎風表面並凍結。",
+        "source": "PPT 3.pdf · PDF p.85",
+        "original": "to the windward side of tree branches",
+        "kind": "教材自編｜考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-3-A-143",
+        "number": 143,
+        "type": "fill",
+        "prompt": "The liquid water droplets that freeze in the rime ice example originate from ___.",
+        "translation": "圖中形成 rime ice 的液滴來自什麼？",
+        "answers": [
+          "fog"
+        ],
+        "note": "霧中的水滴接觸較冷物體而凍結。",
+        "source": "PPT 3.pdf · PDF p.85",
+        "original": "water droplets in fog",
         "kind": "教材自編｜考題預測",
         "page": "85"
       },
@@ -590,6 +2276,148 @@
         "page": "86"
       },
       {
+        "id": "MET-PRED-3-A-144",
+        "number": 144,
+        "type": "fill",
+        "prompt": "RADZ means ___.",
+        "translation": "RADZ 的英文含義？",
+        "answers": [
+          "rain and drizzle",
+          "rain with drizzle",
+          "rain and Drizzle"
+        ],
+        "note": "兩種降水同時出現；代碼由 RA 和 DZ 構成。",
+        "source": "PPT 3.pdf · PDF p.74, 86",
+        "original": "Abbreviation: RADZ；p.74 RA Drizzle DZ",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-145",
+        "number": 145,
+        "type": "fill",
+        "prompt": "GS stands for ___ in the precipitation abbreviation list.",
+        "translation": "GS 的英文含義？",
+        "answers": [
+          "snow pellets",
+          "small hail and/or snow pellets",
+          "small hail and snow pellets",
+          "small hail or snow pellets"
+        ],
+        "note": "講義 p.56/77/86 對應小冰雹及／或霰。",
+        "source": "PPT 3.pdf · PDF p.77, 86",
+        "original": "Abbreviation: GS；p.77 smaller hailstones and graupel",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-146",
+        "number": 146,
+        "type": "fill",
+        "prompt": "PL stands for ___.",
+        "translation": "PL 的英文含義？",
+        "answers": [
+          "ice pellets",
+          "ice pellet",
+          "sleet"
+        ],
+        "note": "講義 p.70 明列 Ice Pellets - Sleet - PL。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: PL",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-147",
+        "number": 147,
+        "type": "fill",
+        "prompt": "FZRA stands for ___.",
+        "translation": "FZRA 的英文含義？",
+        "answers": [
+          "freezing rain"
+        ],
+        "note": "FZ = freezing；RA = rain。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: FZRA",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-148",
+        "number": 148,
+        "type": "fill",
+        "prompt": "DZ stands for ___.",
+        "translation": "DZ 的英文含義？",
+        "answers": [
+          "drizzle"
+        ],
+        "note": "DZ 為毛毛雨。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: DZ",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-149",
+        "number": 149,
+        "type": "fill",
+        "prompt": "RA stands for ___.",
+        "translation": "RA 的英文含義？",
+        "answers": [
+          "rain"
+        ],
+        "note": "RA 為雨。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: RA",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-150",
+        "number": 150,
+        "type": "fill",
+        "prompt": "GR stands for ___.",
+        "translation": "GR 的英文含義？",
+        "answers": [
+          "hail"
+        ],
+        "note": "GR 代表冰雹。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: GR",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-151",
+        "number": 151,
+        "type": "fill",
+        "prompt": "SN stands for ___.",
+        "translation": "SN 的英文含義？",
+        "answers": [
+          "snow"
+        ],
+        "note": "SN 為雪。",
+        "source": "PPT 3.pdf · PDF p.86",
+        "original": "Abbreviation: SN",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-3-A-152",
+        "number": 152,
+        "type": "fill",
+        "prompt": "The METAR obscuration code for the spray phenomenon named on this slide is ___.",
+        "translation": "本頁提及 Spray，其 METAR 縮寫為何？",
+        "answers": [
+          "PY"
+        ],
+        "note": "p.67 Present Weather Group 表列 PY = Spray；本頁為 spray 影片連結。",
+        "source": "PPT 3.pdf · PDF p.67, 87",
+        "original": "p.87: Spray；p.67: PY Spray",
+        "kind": "教材自編｜考題預測",
+        "page": "87"
+      },
+      {
         "id": "MET-PRED-3-A-037",
         "number": 37,
         "type": "fill",
@@ -605,6 +2433,73 @@
         "kind": "教材自編｜考題預測",
         "page": "88",
         "multi": true
+      },
+      {
+        "id": "MET-PRED-3-A-153",
+        "number": 153,
+        "type": "fill",
+        "prompt": "Rain and drizzle are distinguished mainly by the ___ of their liquid droplets.",
+        "translation": "Rain 與 Drizzle 主要依液滴的何種特性區分？",
+        "answers": [
+          "size",
+          "diameter",
+          "droplet size",
+          "drop size"
+        ],
+        "note": "概念補充：drizzle 的液滴較細小，rain 的液滴通常較大；p.88 要求比較兩者。",
+        "source": "PPT 3.pdf · PDF p.88",
+        "original": "p.88: What is the difference between Rain and Drizzle?",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-3-A-154",
+        "number": 154,
+        "type": "fill",
+        "prompt": "Light and heavy rain are distinguished in the lecture by the precipitation ___ of fall.",
+        "translation": "講義依降雨的何種測量值區分 light rain 與 heavy rain？",
+        "answers": [
+          "rate",
+          "rate of fall",
+          "rainfall rate"
+        ],
+        "note": "p.75 的 Rain / Ice Pellets 強度表以 rate-of-fall 區分。",
+        "source": "PPT 3.pdf · PDF p.75, 88",
+        "original": "p.88: What is the difference between Light Rain and Heavy Rain?；p.75 rate-of-fall",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-3-A-155",
+        "number": 155,
+        "type": "fill",
+        "prompt": "Light and heavy drizzle are distinguished in the lecture by surface ___.",
+        "translation": "依講義，light drizzle 與 heavy drizzle 依地面何項測量分類？",
+        "answers": [
+          "visibility"
+        ],
+        "note": "p.76 依地面能見度分類；light >1/2 mile，heavy ≤1/4 mile。",
+        "source": "PPT 3.pdf · PDF p.76, 88",
+        "original": "p.88: What is the difference between Light Drizzle and Heavy Drizzle?；p.76",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-3-A-156",
+        "number": 156,
+        "type": "fill",
+        "prompt": "By the lecture table, light snow requires visibility greater than ___ mile, while heavy snow requires visibility at most ___ mile.",
+        "translation": "依講義，輕雪與大雪的能見度界線各是多少 mile？",
+        "answers": [
+          "1/2; 1/4",
+          "0.5; 0.25",
+          "½; ¼"
+        ],
+        "note": "p.76 指出 light >1/2 mile；heavy ≤1/4 mile。",
+        "source": "PPT 3.pdf · PDF p.76, 88",
+        "original": "p.88: Light snow and Heavy snow；p.76 Intensity of Snow or Drizzle",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
       }
     ],
     "pageNotes": {
