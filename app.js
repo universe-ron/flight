@@ -583,7 +583,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     const cumulative=el('section',null,'panel');cumulative.style.marginTop='24px';
     cumulative.append(el('h2','第二部分｜累積練習題庫'),el('p','保留原有題目與熟練度，後續新練習仍加到此處。','muted'),btn('全部累積題目 · '+allBank.length+' 題 →',()=>openDeck(-1),'button'));
     const prediction=el('section',null,'panel');prediction.style.marginTop='24px';
-    prediction.append(el('h2','第三部分｜逐頁講義與考題預測'),el('p','Quiz 4 後續課程：先閱讀原始 PDF 當頁，再練習該頁題目，然後前往下一張。每張講義均可查看；題目為自編，尚待補題的頁面會明確標示。','muted'));
+    prediction.append(el('h2','第三部分｜逐頁講義與考題預測'),el('p','先閱讀原始 PDF 當頁，文字較多的頁面提供繁中翻譯與原理解析，再練習本頁考題；各 PPT 依頁碼逐步擴展。未補題的頁面仍可查看講義。','muted'));
     if(!predictionDecks)prediction.append(el('p','預測題庫暫時無法讀取，請稍後重試。','muted'));
     for(const [i,deck] of predictions.entries()){
       const line=el('div',null,'quiz-actions');line.style.margin='12px 0';
@@ -610,15 +610,25 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       if(pageNote){
         const box=el('section',null,'panel met-slide-card');
         box.append(el('h3',pageNote.title));
-        const table=el('table');table.style.width='100%';table.style.borderCollapse='collapse';table.style.tableLayout='auto';
-        const head=el('thead'), header=el('tr');
-        for(const value of ['Code','English','中文']){const cell=el('th',value);cell.scope='col';cell.style.textAlign='left';cell.style.padding='8px 6px';header.append(cell);}
-        head.append(header);table.append(head);
-        const body=el('tbody');
-        for(const values of pageNote.rows||[]){
-          const row=el('tr');for(const [i,value] of values.entries()){const cell=el(i===0?'th':'td',value);if(i===0)cell.scope='row';cell.style.textAlign='left';cell.style.verticalAlign='top';cell.style.padding='8px 6px';cell.style.borderTop='1px solid var(--line)';cell.style.overflowWrap='anywhere';row.append(cell);}body.append(row);
+        if(pageNote.translation){
+          box.append(el('h4','Translation｜繁體中文翻譯'));
+          const text=el('p',pageNote.translation);text.style.whiteSpace='pre-line';box.append(text);
         }
-        table.append(body);box.append(table);
+        if(pageNote.explanation){
+          box.append(el('h4','Explanation｜原理與考點'));
+          const text=el('p',pageNote.explanation);text.style.whiteSpace='pre-line';box.append(text);
+        }
+        if(Array.isArray(pageNote.rows)&&pageNote.rows.length){
+          const table=el('table');table.style.width='100%';table.style.borderCollapse='collapse';table.style.tableLayout='auto';
+          const head=el('thead'), header=el('tr');
+          for(const value of ['Code','English','中文']){const cell=el('th',value);cell.scope='col';cell.style.textAlign='left';cell.style.padding='8px 6px';header.append(cell);}
+          head.append(header);table.append(head);
+          const body=el('tbody');
+          for(const values of pageNote.rows||[]){
+            const row=el('tr');for(const [i,value] of values.entries()){const cell=el(i===0?'th':'td',value);if(i===0)cell.scope='row';cell.style.textAlign='left';cell.style.verticalAlign='top';cell.style.padding='8px 6px';cell.style.borderTop='1px solid var(--line)';cell.style.overflowWrap='anywhere';row.append(cell);}body.append(row);
+          }
+          table.append(body);box.append(table);
+        }
         if(pageNote.summary)box.append(el('p',pageNote.summary));
         if(pageNote.source)box.append(el('p','出處：'+pageNote.source,'muted'));
         panel.append(box);
