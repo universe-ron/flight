@@ -3,8 +3,643 @@
     "name": "PPT 2｜大氣穩定度與雲底",
     "range": "p.1–119",
     "status": "ready",
-    "coverage": "第一批完成 p.100–117；p.118–119 為結尾與Q&A。p.1–99 題目待逐頁核對；原始講義仍可翻閱。",
+    "coverage": "已核對 PDF p.79–117；p.80為目錄、p.84僅標題、p.118–119為結尾。前段 p.1–78 尚待出題。",
     "questions": [
+      {
+        "id": "MET-PRED-2-Y-001",
+        "number": 48,
+        "type": "fill",
+        "prompt": "Atmospheric ___ is the property of ambient air that enhances or suppresses vertical parcel motion.",
+        "translation": "大氣何種性質會促進或抑制氣塊垂直運動？",
+        "answers": [
+          "stability",
+          "atmospheric stability"
+        ],
+        "note": "影響雲與降水種類。",
+        "source": "PPT 2.pdf · PDF p.79",
+        "original": "Atmospheric stability is the property of the ambient air ...",
+        "kind": "教材自編｜考題預測",
+        "page": "79"
+      },
+      {
+        "id": "MET-PRED-2-Y-002",
+        "number": 49,
+        "type": "fill",
+        "prompt": "Convective and ___ clouds produce distinctly different flying environments.",
+        "translation": "對流雲與哪種雲造成不同飛行環境？",
+        "answers": [
+          "stratiform",
+          "layer"
+        ],
+        "note": "穩定度決定垂直發展。",
+        "source": "PPT 2.pdf · PDF p.79",
+        "original": "Convective clouds ... than stratiform clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "79"
+      },
+      {
+        "id": "MET-PRED-2-Y-003",
+        "number": 50,
+        "type": "fill",
+        "prompt": "The parcel model evaluates stability by comparing temperatures ___ and outside the parcel.",
+        "translation": "氣塊模型藉比較氣塊外部及何處溫度評估穩定性？",
+        "answers": [
+          "inside",
+          "inner",
+          "internal"
+        ],
+        "note": "比較同高度之氣塊與環境。",
+        "source": "PPT 2.pdf · PDF p.81",
+        "original": "comparing the temperature from inner and outer",
+        "kind": "教材自編｜考題預測",
+        "page": "81"
+      },
+      {
+        "id": "MET-PRED-2-Y-004",
+        "number": 51,
+        "type": "fill",
+        "prompt": "An object tending to return to its original position is described as ___.",
+        "translation": "受擾動後傾向返回原位置為何種狀態？",
+        "answers": [
+          "stable",
+          "stability"
+        ],
+        "note": "恢復力使其返回平衡。",
+        "source": "PPT 2.pdf · PDF p.82",
+        "original": "When something tends to return to where it started",
+        "kind": "教材自編｜考題預測",
+        "page": "82"
+      },
+      {
+        "id": "MET-PRED-2-Y-005",
+        "number": 52,
+        "type": "fill",
+        "prompt": "An object tending to continue in the direction of initial displacement is ___.",
+        "translation": "受擾動後傾向繼續朝擾動方向移動為何種狀態？",
+        "answers": [
+          "unstable",
+          "instability"
+        ],
+        "note": "初始擾動被加強。",
+        "source": "PPT 2.pdf · PDF p.83",
+        "original": "tends to continue in the direction it is initially moved",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-2-Y-006",
+        "number": 53,
+        "type": "fill",
+        "prompt": "The parcel and surrounding environmental air ___ are compared at the test altitude.",
+        "translation": "在測試高度比較氣塊及周邊空氣的哪個數值？",
+        "answers": [
+          "temperatures",
+          "temperature"
+        ],
+        "note": "同高度比較相對密度及浮力。",
+        "source": "PPT 2.pdf · PDF p.85",
+        "original": "parcel and the surrounding environmental air temperatures are then compared",
+        "kind": "教材自編｜考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-2-Y-007",
+        "number": 54,
+        "type": "fill",
+        "prompt": "A freely rising parcel continues upward until it reaches the same ___ as the environment in the simple model.",
+        "translation": "簡化模型下自由上升氣塊至與環境何者相同時失去正浮力？",
+        "answers": [
+          "temperature"
+        ],
+        "note": "同壓下相同溫度趨於中性（忽略虛溫及慣性）。",
+        "source": "PPT 2.pdf · PDF p.85",
+        "original": "until it reaches the same temperature as its environment",
+        "kind": "教材自編｜考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-2-Y-008",
+        "number": 55,
+        "type": "fill",
+        "prompt": "Greater temperature differences correspond to greater rates of ___ motion.",
+        "translation": "溫差越大，哪方向的運動速率可能越大？",
+        "answers": [
+          "vertical"
+        ],
+        "note": "溫差供應浮力。",
+        "source": "PPT 2.pdf · PDF p.85",
+        "original": "greater rates of vertical motion",
+        "kind": "教材自編｜考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-2-Y-009",
+        "number": 56,
+        "type": "fill",
+        "prompt": "In the ELR = 1°C/1,000 ft example, environmental temperature at 3,000 ft is ___ °C.",
+        "translation": "圖中 ELR 1°C/1000 ft，3,000 ft 環境氣溫多少°C？",
+        "answers": [
+          "22",
+          "22°C"
+        ],
+        "note": "25−3×1=22。",
+        "source": "PPT 2.pdf · PDF p.86",
+        "original": "Outer T: 22 at 3,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-2-Y-010",
+        "number": 57,
+        "type": "fill",
+        "prompt": "At 3,000 ft, the blue parcel temperature is 17.2°C, below ambient 22°C; the parcel is ___ relative to the environment.",
+        "translation": "圖中3,000 ft 氣塊17.2°C、環境22°C，穩定狀態如何？",
+        "answers": [
+          "stable",
+          "negatively buoyant",
+          "negative buoyancy"
+        ],
+        "note": "氣塊較冷、密度較大，傾向下沉。",
+        "source": "PPT 2.pdf · PDF p.86",
+        "original": "ELR 1/1000′; T 22; parcel T 17.2",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-2-Y-011",
+        "number": 58,
+        "type": "fill",
+        "prompt": "At ___ ft the blue parcel reaches T=Td=19°C.",
+        "translation": "藍色氣塊在哪個高度達到T=Td=19°C？",
+        "answers": [
+          "2000",
+          "2,000",
+          "2000 ft"
+        ],
+        "note": "圖示在2,000 ft 飽和。",
+        "source": "PPT 2.pdf · PDF p.86",
+        "original": "2,000′ T=19 Td=19",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-2-Y-012",
+        "number": 59,
+        "type": "fill",
+        "prompt": "With ELR = 5°C/1,000 ft and surface temperature 25°C, ambient temperature at 3,000 ft is ___ °C.",
+        "translation": "地面25°C、ELR 5°C/1000 ft，3,000 ft 環境溫度？",
+        "answers": [
+          "10",
+          "10°C"
+        ],
+        "note": "25−5×3=10。",
+        "source": "PPT 2.pdf · PDF p.87",
+        "original": "ELR 5/1000′; T:10 at 3,000′",
+        "kind": "教材自編｜考題預測",
+        "page": "87"
+      },
+      {
+        "id": "MET-PRED-2-Y-013",
+        "number": 60,
+        "type": "fill",
+        "prompt": "At 3,000 ft the parcel is 17.2°C and ambient air 10°C; the parcel is ___ than the environment.",
+        "translation": "3,000 ft 氣塊17.2°C、環境10°C，氣塊較？",
+        "answers": [
+          "warmer",
+          "less dense"
+        ],
+        "note": "此圖中有正浮力。",
+        "source": "PPT 2.pdf · PDF p.87",
+        "original": "Parcel T=17.2; outer T=10",
+        "kind": "教材自編｜考題預測",
+        "page": "87"
+      },
+      {
+        "id": "MET-PRED-2-Y-014",
+        "number": 61,
+        "type": "fill",
+        "prompt": "In the ELR 2°C/1,000 ft example, ambient air at 2,000 ft is ___ °C.",
+        "translation": "ELR 2°C/1000 ft 的圖，2,000 ft 環境氣溫為？",
+        "answers": [
+          "21",
+          "21°C"
+        ],
+        "note": "25−2×2=21。",
+        "source": "PPT 2.pdf · PDF p.88",
+        "original": "T:21 at 2,000′",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-2-Y-015",
+        "number": 62,
+        "type": "fill",
+        "prompt": "At 3,000 ft, the blue parcel at 17.2°C is ___ than the ambient air at 19°C.",
+        "translation": "3,000 ft 藍色氣塊17.2°C，環境19°C，相較環境如何？",
+        "answers": [
+          "colder",
+          "cooler"
+        ],
+        "note": "此高度仍負浮力。",
+        "source": "PPT 2.pdf · PDF p.88",
+        "original": "parcel 17.2, environment 19",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-2-Y-016",
+        "number": 63,
+        "type": "fill",
+        "prompt": "At 3,000 ft in the diagram, the purple parcel temperature is ___ °C.",
+        "translation": "此圖紫色氣塊在3,000 ft 溫度為多少°C？",
+        "answers": [
+          "19.6",
+          "19.6°C"
+        ],
+        "note": "從右側氣塊讀值。",
+        "source": "PPT 2.pdf · PDF p.89",
+        "original": "Purple parcel T=19.6",
+        "kind": "教材自編｜考題預測",
+        "page": "89"
+      },
+      {
+        "id": "MET-PRED-2-Y-017",
+        "number": 64,
+        "type": "fill",
+        "prompt": "At 3,000 ft, the purple parcel is warmer than the ambient air by ___ °C.",
+        "translation": "3,000 ft 紫色氣塊比環境暖多少°C？",
+        "answers": [
+          "0.6",
+          "0.6°C",
+          "+0.6"
+        ],
+        "note": "19.6−19=0.6。",
+        "source": "PPT 2.pdf · PDF p.89",
+        "original": "Purple T=19.6; outer T=19",
+        "kind": "教材自編｜考題預測",
+        "page": "89"
+      },
+      {
+        "id": "MET-PRED-2-Y-018",
+        "number": 65,
+        "type": "fill",
+        "prompt": "There are ___ unique types of atmospheric stability in this chapter.",
+        "translation": "本章有幾種大氣穩定性分類？",
+        "answers": [
+          "four",
+          "4"
+        ],
+        "note": "absolute stable、neutral、absolute unstable、conditional unstable。",
+        "source": "PPT 2.pdf · PDF p.90",
+        "original": "Four unique types of atmospheric stability",
+        "kind": "教材自編｜考題預測",
+        "page": "90"
+      },
+      {
+        "id": "MET-PRED-2-Y-019",
+        "number": 66,
+        "type": "fill",
+        "prompt": "Absolute stability occurs when ELR is ___ than the moist adiabatic lapse rate.",
+        "translation": "絕對穩定時 ELR 與濕絕熱遞減率的大小關係？",
+        "answers": [
+          "less",
+          "lower",
+          "smaller"
+        ],
+        "note": "ELR < MALR。",
+        "source": "PPT 2.pdf · PDF p.91",
+        "original": "lapse rate ... less than the moist adiabatic lapse rate",
+        "kind": "教材自編｜考題預測",
+        "page": "91"
+      },
+      {
+        "id": "MET-PRED-2-Y-020",
+        "number": 67,
+        "type": "fill",
+        "prompt": "A parcel lifted in absolutely stable air is ___ than its surroundings.",
+        "translation": "絕對穩定空氣的抬升氣塊與環境溫度比較如何？",
+        "answers": [
+          "colder",
+          "cooler"
+        ],
+        "note": "更冷密度更大而傾向回到原高度。",
+        "source": "PPT 2.pdf · PDF p.91",
+        "original": "colder (denser) than the surrounding environmental air",
+        "kind": "教材自編｜考題預測",
+        "page": "91"
+      },
+      {
+        "id": "MET-PRED-2-Y-021",
+        "number": 68,
+        "type": "fill",
+        "prompt": "Isothermal and ___ profiles are included in absolute stability.",
+        "translation": "等溫與何種溫度剖面屬絕對穩定？",
+        "answers": [
+          "inversion",
+          "temperature inversion"
+        ],
+        "note": "ELR=0 或負值，均低於 MALR。",
+        "source": "PPT 2.pdf · PDF p.91",
+        "original": "both isothermal and inversion temperature profiles",
+        "kind": "教材自編｜考題預測",
+        "page": "91"
+      },
+      {
+        "id": "MET-PRED-2-Y-022",
+        "number": 69,
+        "type": "fill",
+        "prompt": "The figure shows LCL at ___ ft.",
+        "translation": "圖13-1 的 LCL 高度為多少ft？",
+        "answers": [
+          "3000",
+          "3,000",
+          "3000 ft"
+        ],
+        "note": "圖中3,000 ft 氣塊溫度及露點均為11°C。",
+        "source": "PPT 2.pdf · PDF p.92",
+        "original": "Figure 13-1: Lifting Condensation Level at 3,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "92"
+      },
+      {
+        "id": "MET-PRED-2-Y-023",
+        "number": 70,
+        "type": "fill",
+        "prompt": "At 3,000 ft the parcel is 11°C and the environment 20°C. Environmental temperature minus parcel temperature equals ___ °C.",
+        "translation": "3,000 ft 氣塊11°C、環境20°C，環境減氣塊溫差？",
+        "answers": [
+          "9",
+          "+9",
+          "9°C"
+        ],
+        "note": "20−11=9，仍為 stable。",
+        "source": "PPT 2.pdf · PDF p.92",
+        "original": "Figure 13-1: +9°C",
+        "kind": "教材自編｜考題預測",
+        "page": "92"
+      },
+      {
+        "id": "MET-PRED-2-Y-024",
+        "number": 71,
+        "type": "fill",
+        "prompt": "For an unsaturated column, neutral stability exists when ELR equals ___.",
+        "translation": "未飽和氣柱中性穩定時 ELR 等於何種遞減率？",
+        "answers": [
+          "DALR",
+          "dry adiabatic lapse rate"
+        ],
+        "note": "氣塊乾絕熱變溫與環境相同。",
+        "source": "PPT 2.pdf · PDF p.93",
+        "original": "equals the dry adiabatic lapse rate",
+        "kind": "教材自編｜考題預測",
+        "page": "93"
+      },
+      {
+        "id": "MET-PRED-2-Y-025",
+        "number": 72,
+        "type": "fill",
+        "prompt": "For a saturated column, neutral stability exists when ELR equals ___.",
+        "translation": "飽和氣柱中性穩定時 ELR 等於何種遞減率？",
+        "answers": [
+          "MALR",
+          "WALR",
+          "SALR",
+          "moist adiabatic lapse rate",
+          "wet adiabatic lapse rate",
+          "saturated adiabatic lapse rate"
+        ],
+        "note": "應比較濕絕熱遞減率。",
+        "source": "PPT 2.pdf · PDF p.93",
+        "original": "equals the moist adiabatic lapse rate",
+        "kind": "教材自編｜考題預測",
+        "page": "93"
+      },
+      {
+        "id": "MET-PRED-2-Y-026",
+        "number": 73,
+        "type": "fill",
+        "prompt": "In the neutral stability figure, the environmental-minus-parcel temperature difference at 5,000 ft is ___ °C.",
+        "translation": "圖13-2 中5,000 ft 環境減氣塊溫差是多少？",
+        "answers": [
+          "0",
+          "0°C"
+        ],
+        "note": "兩者同為7°C，故 neutral。",
+        "source": "PPT 2.pdf · PDF p.94",
+        "original": "Figure 13-2: 0°C, Neutral",
+        "kind": "教材自編｜考題預測",
+        "page": "94"
+      },
+      {
+        "id": "MET-PRED-2-Y-027",
+        "number": 74,
+        "type": "fill",
+        "prompt": "Absolute instability occurs if ELR is greater than ___.",
+        "translation": "絕對不穩定是 ELR 大於何者？",
+        "answers": [
+          "DALR",
+          "dry adiabatic lapse rate"
+        ],
+        "note": "Superadiabatic。",
+        "source": "PPT 2.pdf · PDF p.95",
+        "original": "greater than the dry adiabatic lapse rate",
+        "kind": "教材自編｜考題預測",
+        "page": "95"
+      },
+      {
+        "id": "MET-PRED-2-Y-028",
+        "number": 75,
+        "type": "fill",
+        "prompt": "In absolute instability, a displaced parcel accelerates in the ___ direction as its displacement.",
+        "translation": "絕對不穩定時，氣塊加速方向與原擾動方向關係？",
+        "answers": [
+          "same"
+        ],
+        "note": "擾動被強化。",
+        "source": "PPT 2.pdf · PDF p.95",
+        "original": "accelerated in the direction of the displacement",
+        "kind": "教材自編｜考題預測",
+        "page": "95"
+      },
+      {
+        "id": "MET-PRED-2-Y-029",
+        "number": 76,
+        "type": "fill",
+        "prompt": "At 5,000 ft in Figure 13-3, parcel temperature is 7°C and environmental temperature is 0°C. The parcel is ___ °C warmer.",
+        "translation": "5,000 ft 氣塊7°C、環境0°C，氣塊較暖多少？",
+        "answers": [
+          "7",
+          "7°C"
+        ],
+        "note": "7−0=7，正浮力。",
+        "source": "PPT 2.pdf · PDF p.96",
+        "original": "Figure 13-3: environmental 0°C; parcel 7°C",
+        "kind": "教材自編｜考題預測",
+        "page": "96"
+      },
+      {
+        "id": "MET-PRED-2-Y-030",
+        "number": 77,
+        "type": "fill",
+        "prompt": "In conditional instability, ELR lies between MALR and ___.",
+        "translation": "條件性不穩定時 ELR 介於 MALR 及何者？",
+        "answers": [
+          "DALR",
+          "dry adiabatic lapse rate"
+        ],
+        "note": "MALR < ELR < DALR。",
+        "source": "PPT 2.pdf · PDF p.97",
+        "original": "less than the dry ... greater than the moist adiabatic lapse rate",
+        "kind": "教材自編｜考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-2-Y-031",
+        "number": 78,
+        "type": "fill",
+        "prompt": "LCL stands for ___.",
+        "translation": "LCL 的全稱？",
+        "answers": [
+          "lifting condensation level",
+          "lifted condensation level"
+        ],
+        "note": "氣塊抬升至飽和凝結的高度。",
+        "source": "PPT 2.pdf · PDF p.97",
+        "original": "LCL (p.97); Lifting Condensation Level (p.98)",
+        "kind": "教材自編｜考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-2-Y-032",
+        "number": 79,
+        "type": "fill",
+        "prompt": "LFC stands for ___.",
+        "translation": "LFC 的全稱？",
+        "answers": [
+          "level of free convection"
+        ],
+        "note": "到達該高度後氣塊得以自由對流。",
+        "source": "PPT 2.pdf · PDF p.97",
+        "original": "LFC (p.97); Level of Free Convection (p.98)",
+        "kind": "教材自編｜考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-2-Y-033",
+        "number": 80,
+        "type": "fill",
+        "prompt": "A conditionally unstable unsaturated parcel is initially ___ when lifted.",
+        "translation": "條件性不穩定的未飽和氣塊初始抬升時為何狀態？",
+        "answers": [
+          "stable"
+        ],
+        "note": "需先抬升至相應高度才能出現正浮力。",
+        "source": "PPT 2.pdf · PDF p.97",
+        "original": "An air parcel lifted initially stable",
+        "kind": "教材自編｜考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-2-Y-034",
+        "number": 81,
+        "type": "fill",
+        "prompt": "In the conditional instability figure, LCL is at ___ ft.",
+        "translation": "圖13-4 的 LCL 高度為多少ft？",
+        "answers": [
+          "3000",
+          "3,000",
+          "3000 ft"
+        ],
+        "note": "圖中3,000 ft 達飽和。",
+        "source": "PPT 2.pdf · PDF p.98",
+        "original": "Figure 13-4 LCL 3,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-2-Y-035",
+        "number": 82,
+        "type": "fill",
+        "prompt": "The LFC in Figure 13-4 is at ___ ft.",
+        "translation": "圖13-4 的 LFC 高度為多少ft？",
+        "answers": [
+          "4000",
+          "4,000",
+          "4000 ft"
+        ],
+        "note": "4,000 ft 相等溫度，之上如5,000 ft出現正浮力。",
+        "source": "PPT 2.pdf · PDF p.98",
+        "original": "Figure 13-4 LFC 4,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-2-Y-036",
+        "number": 83,
+        "type": "fill",
+        "prompt": "At 5,000 ft, the environment is 6°C and parcel 7°C. The stability is ___.",
+        "translation": "5,000 ft 環境6°C、氣塊7°C，穩定性如何？",
+        "answers": [
+          "unstable"
+        ],
+        "note": "氣塊較暖，正浮力。",
+        "source": "PPT 2.pdf · PDF p.98",
+        "original": "Figure 13-4: Unstable",
+        "kind": "教材自編｜考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-2-Y-037",
+        "number": 84,
+        "type": "fill",
+        "prompt": "Complete the condition for absolute stability: ELR < ___.",
+        "translation": "完成絕對穩定條件：ELR 小於何者？",
+        "answers": [
+          "MALR",
+          "WALR",
+          "SALR",
+          "moist adiabatic lapse rate"
+        ],
+        "note": "依 p.91 補齊本頁空白。",
+        "source": "PPT 2.pdf · PDF p.99",
+        "original": "p.99 ELR < ; p.91 less than moist adiabatic lapse rate",
+        "kind": "教材自編｜考題預測",
+        "page": "99"
+      },
+      {
+        "id": "MET-PRED-2-Y-038",
+        "number": 85,
+        "type": "fill",
+        "prompt": "Complete the condition for absolute instability: ELR > ___.",
+        "translation": "完成絕對不穩定條件：ELR 大於何者？",
+        "answers": [
+          "DALR",
+          "dry adiabatic lapse rate"
+        ],
+        "note": "依 p.95 補齊。",
+        "source": "PPT 2.pdf · PDF p.99",
+        "original": "p.99 ELR > ; p.95 greater than dry adiabatic lapse rate",
+        "kind": "教材自編｜考題預測",
+        "page": "99"
+      },
+      {
+        "id": "MET-PRED-2-Y-039",
+        "number": 86,
+        "type": "fill",
+        "prompt": "Complete the conditional instability relation: DALR > ELR > ___.",
+        "translation": "完成條件性不穩定關係：DALR > ELR > 何者？",
+        "answers": [
+          "MALR",
+          "WALR",
+          "SALR",
+          "moist adiabatic lapse rate"
+        ],
+        "note": "依p.97。",
+        "source": "PPT 2.pdf · PDF p.99",
+        "original": "p.99 > ELR > ; p.97",
+        "kind": "教材自編｜考題預測",
+        "page": "99"
+      },
       {
         "id": "MET-PRED-2-Z-001",
         "number": 1,
@@ -738,7 +1373,153 @@
         "kind": "教材自編｜考題預測",
         "page": "117"
       }
-    ]
+    ],
+    "pageNotes": {
+      "79": {
+        "title": "Atmospheric Stability｜大氣穩定度",
+        "translation": "對流雲與對流降水造成的飛行環境明顯不同於層狀雲及其降水。這些差異來自大氣抵抗或加強氣塊垂直運動。大氣穩定度會促進或抑制氣塊的垂直運動，決定可能遇到的雲和降水類型。",
+        "explanation": "核心是比較同高度的氣塊與環境溫度（更精確是密度／浮力）；氣塊相對暖則正浮力，冷則負浮力。",
+        "source": "PPT 2.pdf · PDF p.79"
+      },
+      "81": {
+        "title": "Parcel Theory｜氣塊理論",
+        "translation": "將空氣想像成氣泡，透過比較內部與外部溫度判斷穩定性。",
+        "explanation": "同高度、同壓力近似下，暖氣塊密度低，冷氣塊密度高，因此可用溫度差判定浮力。",
+        "source": "PPT 2.pdf · PDF p.81"
+      },
+      "85": {
+        "title": "使用氣塊評估穩定度",
+        "translation": "從指定高度（通常地面）選取氣塊，假設抬升至測試高度並比較氣塊與環境氣溫。氣塊若有正浮力可自行上升，直到溫度相等。溫差較大可使垂直運動率更大。",
+        "explanation": "比較時必須在同高度；實際氣塊也可能有慣性，因此相同溫度是中性浮力位置，不保證瞬間停止。",
+        "source": "PPT 2.pdf · PDF p.85"
+      },
+      "86": {
+        "title": "ELR 1°C/1,000 ft｜穩定例",
+        "translation": "環境從地面25°C，至1,000 ft 24°C、2,000 ft 23°C、3,000 ft 22°C。藍色氣塊至2,000 ft 為19°C 且露點19°C，3,000 ft 為17.2°C。",
+        "explanation": "ELR（Environmental Lapse Rate）低於氣塊遞減率，抬升氣塊較冷；即使飽和後仍不如環境暖，故穩定。",
+        "source": "PPT 2.pdf · PDF p.86"
+      },
+      "87": {
+        "title": "ELR 5°C/1,000 ft｜不穩定例",
+        "translation": "地面25°C、1,000 ft 20°C、2,000 ft 15°C、3,000 ft 10°C；藍色氣塊在3,000 ft 17.2°C。",
+        "explanation": "氣塊比周遭暖7.2°C，具有正浮力；環境遞減率大於 DALR（Dry Adiabatic Lapse Rate）約3°C/1,000 ft，為絕對不穩定的例示。",
+        "source": "PPT 2.pdf · PDF p.87"
+      },
+      "88": {
+        "title": "ELR 2°C/1,000 ft｜比較",
+        "translation": "環境從25°C至3,000 ft 19°C；藍色氣塊2,000 ft 19°C且飽和、3,000 ft 17.2°C。",
+        "explanation": "氣塊在3,000 ft 仍比環境低1.8°C；即使到達 LCL 不等於立即自由上升，還需達 LFC。",
+        "source": "PPT 2.pdf · PDF p.88"
+      },
+      "89": {
+        "title": "不同初始濕度的氣塊",
+        "translation": "同樣環境 ELR 2°C/1,000 ft，圖中藍色氣塊3,000 ft 為17.2°C，紫色氣塊為19.6°C，環境19°C。",
+        "explanation": "起始濕度影響飽和時機與後續遞減率；紫色氣塊較環境暖0.6°C，而藍色較冷。",
+        "source": "PPT 2.pdf · PDF p.89"
+      },
+      "91": {
+        "title": "Absolute Stability｜絕對穩定",
+        "translation": "環境溫度遞減率小於濕絕熱遞減率，包括等溫及逆溫剖面。抬升氣塊較周遭冷、密度較大，會傾向下沉回到原始位置。",
+        "explanation": "ELR < MALR（Moist Adiabatic Lapse Rate）或 WALR（Wet Adiabatic Lapse Rate）。",
+        "source": "PPT 2.pdf · PDF p.91"
+      },
+      "93": {
+        "title": "Neutral Stability｜中性穩定",
+        "translation": "上升或下沉的氣塊始終與周遭氣溫（密度）相同。未飽和氣柱 ELR 等於 DALR；飽和氣柱 ELR 等於 MALR。",
+        "explanation": "中性表示沒有由相對溫差產生的恢復或加強位移趨勢，需區分乾、濕兩種狀態。",
+        "source": "PPT 2.pdf · PDF p.93"
+      },
+      "95": {
+        "title": "Absolute Instability｜絕對不穩定",
+        "translation": "環境具 superadiabatic lapse rate，即 ELR 大於 DALR。若氣塊有垂直位移，便朝原位移方向加速，離原位越遠動能增加。",
+        "explanation": "上升氣塊較環境暖；下降氣塊較環境冷，因此原擾動被強化。",
+        "source": "PPT 2.pdf · PDF p.95"
+      },
+      "97": {
+        "title": "Conditional Instability｜條件性不穩定",
+        "translation": "未飽和環境的 ELR 小於 DALR、大於 MALR。氣塊初始抬升穩定，在 LCL 上方某高度可轉為不穩定；條件性表示須抬升至某高度後，才能依自身浮力上升，LFC 是其定義特徵之一。",
+        "explanation": "LCL＝Lifting Condensation Level（抬升凝結高度）；LFC＝Level of Free Convection（自由對流高度）。LCL 是飽和點，不必然等於 LFC。",
+        "source": "PPT 2.pdf · PDF p.97"
+      },
+      "98": {
+        "title": "條件性不穩定圖",
+        "translation": "環境每1,000 ft 降3°C以下（圖例是2至3°C/1,000 ft 的剖面）；3,000 ft LCL 時氣塊11°C、環境12°C，4,000 ft LFC 兩者9°C，5,000 ft 氣塊7°C、環境6°C。",
+        "explanation": "氣塊先負浮力，飽和後以較小遞減率降溫，抵達LFC後變得比環境暖。",
+        "source": "PPT 2.pdf · PDF p.98"
+      },
+      "99": {
+        "title": "穩定度比較總表",
+        "translation": "本頁為老師留空的關係式，依p.91、93、95、97補齊：ELR > DALR 絕對不穩定；ELR < MALR 絕對穩定；DALR > ELR > MALR 條件性不穩定；ELR = DALR（未飽和）或 MALR（飽和）為中性。",
+        "explanation": "比較相同高度氣溫與遞減率：ELR 越大，抬升氣塊相對環境更容易保持較暖。",
+        "source": "PPT 2.pdf · PDF p.99"
+      },
+      "101": {
+        "title": "穩定度的日常天氣",
+        "translation": "穩定空氣受迫升起時通常形成範圍廣、垂直厚度小的雲，降水較輕至中等。不穩定空氣常伴塔狀雲與強降水；夏日午後地表日照強時易不穩定。",
+        "explanation": "穩定空氣抑制垂直運動；不穩定空氣使強對流不易停止。",
+        "source": "PPT 2.pdf · PDF p.101"
+      },
+      "103": {
+        "title": "哪些情境改變穩定度",
+        "translation": "穩定：層狀雲、持續雨／毛毛雨、夜間地面冷卻、暖空氣移過冷地面、對流層底部冷卻或高層增暖、高壓下沉。不穩定：積狀雲、陣雨／雷暴、日間地面加熱、雲頂輻射冷卻、冷空氣移過暖地、對流層底部增暖或高層冷卻、低壓上升。",
+        "explanation": "上冷下暖增大垂直溫差，容易不穩定；上暖下冷有利穩定。",
+        "source": "PPT 2.pdf · PDF p.103"
+      },
+      "104": {
+        "title": "Flight Characteristics｜飛行特性",
+        "translation": "穩定空氣：低層能見度較差、可能有霧、層狀雲、持續降水、風較穩但隨高度可大幅改變，通常較平順。不穩定空氣：除降水外能見度較好、堆狀雲、陣性降水、陣風，亂流可能中至嚴重。",
+        "explanation": "混合作用使低層污染擴散，但對流本身伴垂直氣流與降水。平順並非一定安全，霧與低雲是另一種危害。",
+        "source": "PPT 2.pdf · PDF p.104"
+      },
+      "105": {
+        "title": "Lapse Rate 與穩定度",
+        "translation": "大氣穩定度與溫度（密度）隨高度的變化成反向關係。當遞減率增加時，穩定度降低；反之遞減率減小，穩定度增加。空氣運動及日夜變溫皆能影響。",
+        "explanation": "ELR 大代表周遭氣溫隨高度降得快，抬升氣塊較容易相對暖。",
+        "source": "PPT 2.pdf · PDF p.105"
+      },
+      "107": {
+        "title": "Wind Effects on Stability",
+        "translation": "風可藉平流改變氣柱溫度遞減率：底部冷平流、頂部暖平流提高穩定度；底部暖平流、頂部冷平流降低穩定度。",
+        "explanation": "想像上、下兩層溫度差：上冷下暖使 ELR 增大，反之減小。",
+        "source": "PPT 2.pdf · PDF p.107"
+      },
+      "109": {
+        "title": "Vertical Motion Effects｜垂直運動",
+        "translation": "下沉氣柱受到上方空氣重量壓縮而垂直收縮，減少溫度遞減率、增加穩定。上升時氣柱底部先飽和，以較小的濕絕熱遞減率降溫，使氣柱遞減率增加、變得不穩定；稱 Convective Instability，與雷暴發展相關。",
+        "explanation": "對一整柱空氣比較上下部，而非單說某個氣塊溫度。一端先飽和會造成差異式冷卻。",
+        "source": "PPT 2.pdf · PDF p.109"
+      },
+      "110": {
+        "title": "Diurnal Temperature Variation",
+        "translation": "日變化顯著影響大氣穩定度；白天地表加熱增大遞減率、降低穩定；夜間地表冷卻減小遞減率、增加穩定。空氣不善傳導熱，故日變化在對流層低部最明顯。",
+        "explanation": "地面熱源先影響近地層，白天像加熱水壺底部，夜間則底部冷卻。",
+        "source": "PPT 2.pdf · PDF p.110"
+      },
+      "113": {
+        "title": "何者加強穩定／不穩定",
+        "translation": "穩定度增加：氣團經冷表面、空氣下沉、夜間地表輻射冷卻。不穩定性增加：氣團經暖表面、氣柱上升、日間地表受熱、夜間雲頂輻射冷卻。",
+        "explanation": "地表冷卻與雲頂冷卻的效應相反：一個從底部冷，一個從頂部冷。",
+        "source": "PPT 2.pdf · PDF p.113"
+      },
+      "114": {
+        "title": "Adiabatic vs Non-adiabatic",
+        "translation": "依講義，絕熱：減壓成霧、CB/CU、迎風坡雲、焚風增暖、抬升與下沉變溫。非絕熱：輻射霧、夜間層雲、輻射升／降溫、輻射消霧、平流變溫。",
+        "explanation": "絕熱變溫由氣塊膨脹或壓縮造成，與外界無淨熱交換。輻射則直接交換能量。平流在本表按某地點空氣被不同溫度氣團替代分類。",
+        "source": "PPT 2.pdf · PDF p.114"
+      },
+      "115": {
+        "title": "Stability State｜穩定度計算",
+        "translation": "表格給2,000 ft及5,000 ft溫度與 RH，再判定穩定性。ELR=(低處T−高處T)/3（°C/1,000 ft）；未飽和以 DALR 約3、飽和以講義採用 MALR 約2 比較。例：7°C至1°C、RH60%，ELR=2，穩定。",
+        "explanation": "注意 MALR 實際隨溫度壓力而變；本表按課堂近似值判讀。溫度隨高度上升代表逆溫。",
+        "source": "PPT 2.pdf · PDF p.115"
+      },
+      "117": {
+        "title": "Critical Temperature｜臨界溫度",
+        "translation": "圖中以 ELR、DALR、WALR、Td 及不同時刻地表升溫路徑，說明當地表升溫至臨界值便形成對流雲。",
+        "explanation": "DALR 代表未飽和氣塊變溫，達飽和後沿 WALR。沿環境溫度曲線比較氣塊軌跡能判斷雲底與可能自由上升的高度。",
+        "source": "PPT 2.pdf · PDF p.117"
+      }
+    }
   },
   {
     "name": "PPT 3｜雲種、山岳波與雲況報文",
@@ -2725,7 +3506,111 @@
         "kind": "教材自編｜考題預測",
         "page": "52"
       }
-    ]
+    ],
+    "pageNotes": {
+      "5": {
+        "title": "四種基本雲形",
+        "translation": "Cirri-form（卷狀）：通常為高空細薄冰晶雲；Nimbo-form（雨狀）：雲厚且常帶來持續降水；Cumuli-form（積狀）：棉絮、堆狀的垂直發展雲，雲底多平坦；Strati-form（層狀）：像毯子般覆蓋天空的低層雲。",
+        "explanation": "積狀雲平坦底部表示抬升至飽和之處，濕度越高通常雲底越低。層狀雲接觸山地可成霧；雲形是空氣穩定度的重要線索。",
+        "source": "PPT 3.pdf · PDF p.5"
+      },
+      "7": {
+        "title": "各緯度的雲底高度",
+        "translation": "表中高度以地表以上為基準。極地高雲 10,000–25,000 ft、中雲 6,500–13,000 ft；溫帶高雲 16,500–40,000 ft、中雲 6,500–23,000 ft；熱帶高雲 20,000–60,000 ft、中雲 6,500–25,000 ft。三區低雲均為地面至 6,500 ft。",
+        "explanation": "雲分類與緯度有關，不能把 20,000 ft 當成所有區域高雲的最低高度。表列雲底並非雲頂。",
+        "source": "PPT 3.pdf · PDF p.7"
+      },
+      "20": {
+        "title": "Cumulus｜積雲",
+        "translation": "積雲是位於中、低層的堆狀雲，有平坦的雲底，雲體濃厚且翻湧，可單獨或緊密分布。晴天積雲一般不帶明顯降水，但可能出現 virga（未達地面的降水）。",
+        "explanation": "空氣對流上升膨脹、冷卻，達到露點後凝結；相鄰氣塊在類似高度飽和，因此底部較平。投影片第一項措辭不完整，依其雲種與 virga 語境解讀。",
+        "source": "PPT 3.pdf · PDF p.20"
+      },
+      "27": {
+        "title": "Cb｜積雨雲",
+        "translation": "積雨雲是從中層或低層開始發展，常延伸至高層的雷暴雲。塔狀雲可能形成砧狀雲頂（anvil head），伴隨強降雨、雷聲、閃電、冰雹及龍捲風。",
+        "explanation": "強上升氣流帶水滴與冰晶向上；接近穩定的對流層頂後向側面展開形成砧狀頂。沒有砧狀頂不代表不是 Cb。",
+        "source": "PPT 3.pdf · PDF p.27"
+      },
+      "33": {
+        "title": "雲種的天氣圖符號",
+        "translation": "左圖將穩定空氣與 layer cloud（層狀雲）相連；不穩定空氣與 heap cloud（堆狀雲）相連。右圖為各特定雲種的天氣圖符號。",
+        "explanation": "辨認基本外形：圓拱是積雲，圓拱頂有分線或砧狀頂是 Cb；實線代表 St/Fractostratus，虛線是破碎低雲 scud。直接參照 PPT 右側符號，不把這些與圓形雲量符號混淆。",
+        "source": "PPT 3.pdf · PDF p.33"
+      },
+      "35": {
+        "title": "Mountain Weather｜山岳天氣",
+        "translation": "空氣遇山脈時可有不同反應：弱風或異常稠密氣團可能被山脈阻擋；強風更常越過或繞過山脈。若環境不穩定，抬升可形成深厚對流雲；若風足夠強且空氣穩定，便可能形成波動。",
+        "explanation": "兩種反應的關鍵是大氣穩定度：不穩定氣塊受抬升後傾向繼續上升；穩定氣塊則有回復力而形成振盪。",
+        "source": "PPT 3.pdf · PDF p.35"
+      },
+      "36": {
+        "title": "Gravity Waves｜重力波",
+        "translation": "形成重力波需要大氣至少具有某種程度的靜力穩定性。穩定空氣受地形垂直偏移時，抬升後相對周圍更重，因此重力作用使它返回平衡高度。",
+        "explanation": "類似把浮球向下按或把彈簧拉開：有回復力才會反覆振盪。山岳波的回復力來自浮力／重力造成的穩定分層。",
+        "source": "PPT 3.pdf · PDF p.36"
+      },
+      "37": {
+        "title": "背風山岳波的雲和亂流",
+        "translation": "Standing Lenticular Cloud＝固定透鏡狀雲；Cap Cloud＝山帽雲；Rotors＝旋轉氣流；CAT＝Clear Air Turbulence（晴空亂流）。",
+        "explanation": "波峰空氣抬升冷卻後可能凝結，氣流仍持續穿過形狀近似固定的雲。rotor 多在背風側較低層，無可見雲亦可能有山岳波亂流。",
+        "source": "PPT 3.pdf · PDF p.37"
+      },
+      "40": {
+        "title": "最強背風波",
+        "translation": "當溫度遞減率顯示山脈障礙上方有穩定氣層時，往往形成最強背風波。講義提出 Why?",
+        "explanation": "穩定氣層使抬升後的氣塊產生回復力，有利於波動形成；實際強度也受風速、風向及垂直風切等因素影響。",
+        "source": "PPT 3.pdf · PDF p.40"
+      },
+      "41": {
+        "title": "Roll cloud｜滾軸雲",
+        "translation": "滾軸雲看起來像一整列積雲，形成於山脊背風側且與山脊平行。成串平行波常含高積雲、層積雲、波狀雲或 rotor cloud，衛星影像中十分顯著。",
+        "explanation": "看到平行於山脊的雲帶，應聯想到山岳波及其相關亂流；雲帶不是沿風方向平行排列的必要特徵。",
+        "source": "PPT 3.pdf · PDF p.41"
+      },
+      "43": {
+        "title": "Mountain Wave｜山岳波",
+        "translation": "Foehn、Chinook 或 Bora 風型可伴隨數十公里的水平波長。波狀雲有 ACSL（Altocumulus Standing Lenticular）及 CCSL（Cirrocumulus Standing Lenticular）；可造成 severe 甚至 extreme CAT。波狀及 rotor 雲可形成與山脊平行的帶狀排列。",
+        "explanation": "透鏡雲與 rotor 雲提示機械抬升與波動；沒有雲仍不能排除 CAT。",
+        "source": "PPT 3.pdf · PDF p.43"
+      },
+      "49": {
+        "title": "累積雲量判讀",
+        "translation": "圖中第一層 1,200 ft 遮蔽 2/8；第二層 3,000 ft 額外遮蔽 1/8；第三層 5,000 ft 再增加 2/8。報文為 FEW012 SCT030 BKN050。",
+        "explanation": "雲量報文採累積遮蔽量：2、3、5 oktas，並非各層個別的 2、1、2。三位高度碼以 100 ft AGL 為單位。",
+        "source": "PPT 3.pdf · PDF p.49"
+      },
+      "50": {
+        "title": "雲況代碼",
+        "translation": "SKC/CLR＝Clear，人工站 SKC、自動站 CLR 表示 12,000 ft 以下無雲；FEW＝1–2 oktas，SCT＝3–4，BKN＝5–7，OVC＝8；VV＝Vertical Visibility（不定雲幕）；CB＝Cumulonimbus、TCU＝Towering Cumulus，有時須附註。",
+        "explanation": "雲量最容易考反向填空，例如 5/8→BKN；Ceiling 取最低 BKN/OVC（或不定雲幕 VV）。SKC 與 CLR 的觀測涵義不同。",
+        "source": "PPT 3.pdf · PDF p.50"
+      },
+      "51": {
+        "title": "Ceiling｜雲幕",
+        "translation": "Ceiling 為機場高度以上、雲量超過 4 oktas 的最低雲層高度。RCTP 範例 SCT004 BKN006 BKN012：600 ft；RJAA FEW030 BKN035：3,500 ft；ZYTL FEW040：該組沒有 ceiling。",
+        "explanation": "SCT 不足 5 oktas，即使比 BKN 更低也不是 ceiling；高度是 AGL，非 MSL。",
+        "source": "PPT 3.pdf · PDF p.51"
+      },
+      "52": {
+        "title": "CAVOK、NSC、NCD",
+        "translation": "三份報文依序示範 CAVOK（Ceiling and Visibility OK）、NSC（No Significant Cloud）、NCD（No Cloud Detected）。ZWSH 使用 CAVOK；ZYHB 在 4,000 m HZ 情況仍報 NSC；NZAA 自動觀測報 NCD。",
+        "explanation": "CAVOK 同時涵蓋能見度、重要雲及重要天氣條件；NSC 只描述無重要雲，不能推論能見度良好；NCD 表示自動觀測未偵測到雲，不等於任何高度都沒有雲。全稱與概念為術語補充。",
+        "source": "PPT 3.pdf · PDF p.52"
+      },
+      "53": {
+        "title": "VV｜垂直能見度",
+        "translation": "當地面起始的遮蔽使天空無法辨識雲層時，以 Vertical Visibility（VV）及其數值表示 indefinite ceiling。VIDP 範例 FG VV/// 即霧且垂直能見度高度缺測。",
+        "explanation": "VV001 代表 100 ft 垂直能見度，而非某一個普通雲層的雲底；/// 不代表零，而是沒有有效資料。",
+        "source": "PPT 3.pdf · PDF p.53"
+      },
+      "54": {
+        "title": "日本 METAR 雲種附註",
+        "translation": "1ST004＝1 okta Stratus，雲底400 ft；3CU014＝3 oktas Cumulus，1,400 ft；7AC060＝7 oktas Altocumulus，6,000 ft；SCT/// 表高度缺測。",
+        "explanation": "RMK 後可附雲種資訊；數字第一組為 oktas，中段是雲種縮寫，最後三碼是百呎 AGL。",
+        "source": "PPT 3.pdf · PDF p.54"
+      }
+    }
   },
   {
     "name": "PPT 3｜降水",
@@ -5291,7 +6176,117 @@
           ]
         ],
         "summary": "FZ = Freezing；GR 與 GS 注意 5 mm 分界；RADZ 是 RA + DZ。",
-        "source": "PPT 3.pdf · PDF p.56（降水類型）、p.70、74、77、86（縮寫）"
+        "source": "PPT 3.pdf · PDF p.56（降水類型）、p.70、74、77、86（縮寫）",
+        "translation": "各種液態或固態水粒子從大氣落下，且到達地面，便屬降水。本章介紹形成條件、成長過程和各種降水，例如雨、毛毛雨、凍雨、雪、冰粒、冰雹等。",
+        "explanation": "關鍵是到達地面；降水在下落時蒸發或昇華、未到地面稱 virga。以下原有縮寫表保留。"
+      },
+      "58": {
+        "title": "降水形成的必要條件",
+        "translation": "降水形成需要：水氣；足夠抬升讓水氣凝結成雲；雲滴成長至足夠大且重而能落下的過程。顯著降水通常需要至少 4,000 ft 厚的雲，且降水愈強，雲層愈可能厚。",
+        "explanation": "雲滴形成不等於就能降水，微小水滴的終端速度很低且可能蒸發。4,000 ft 是講義的概略經驗而非每種降水的絕對門檻。",
+        "source": "PPT 3.pdf · PDF p.58"
+      },
+      "59": {
+        "title": "Growth Process｜雲滴成長",
+        "translation": "雲中水滴或冰晶原本太小太輕，無法落至地面。成長過程讓它們在蒸發或昇華之前達到足夠的大小。一種為 Collision-Coalescence（碰撞合併／暖雨過程），另一種為 Ice Crystal Process（冰晶過程）。",
+        "explanation": "暖雨依液滴大小不同、下落速度不同而碰撞合併；冷雲則可利用水和冰的飽和水氣壓差，使冰晶成長。",
+        "source": "PPT 3.pdf · PDF p.59"
+      },
+      "62": {
+        "title": "Supercooled Water｜過冷水",
+        "translation": "低於 0°C 仍為液態的水稱過冷水；低於正常凝固點的液體可在 Freezing Nuclei（冰核）存在時結晶。水可在 0°C 或32°F結冰，也可能過冷至接近 −42°C；講義說 −20°C 以下結冰較少見。",
+        "explanation": "過冷水撞上表面可能迅速凍結，不是零度以下就必然全成冰。講義的 −20°C 為一般情況，不表示可排除結冰風險。",
+        "source": "PPT 3.pdf · PDF p.62"
+      },
+      "63": {
+        "title": "水面與冰面的飽和水氣壓",
+        "translation": "同溫下水面的平衡水氣壓高於冰面的飽和水氣壓。當相對於水面 RH 為100%時，對冰面的 RH 在 −5、−10、−15、−20°C 分別為105、110、115、121%。",
+        "explanation": "即使水滴剛好飽和，對冰晶而言已經過飽和，因而水氣易沉積到冰晶，冰晶在水滴犧牲下增長。",
+        "source": "PPT 3.pdf · PDF p.63"
+      },
+      "64": {
+        "title": "Bergeron Process｜冰晶過程",
+        "translation": "較冷的雲內同時存在冰晶與水滴時，水氣較容易直接沉積到冰晶，使冰晶成長而水滴減少。冰晶足夠重便落下；近地面冷可降雪，較暖時可能融成雨。本過程被認為是中高緯度主要降水成長過程。",
+        "explanation": "以冰、水兩種飽和水氣壓之差理解（p.63）；冰晶不是單純把液滴碰撞黏住，而是水氣直接沉積。",
+        "source": "PPT 3.pdf · PDF p.64"
+      },
+      "68": {
+        "title": "Snow｜雪",
+        "translation": "大氣垂直溫度分布通常決定地表降水種類。講義的降雪剖面是從雲中到地表整段均低於冰點。METAR：SN（Snow）。",
+        "explanation": "雪花沒有經過足以融化的暖層，得以固態落到地面；實際降水相態還受濕球溫度與粒子大小等影響。",
+        "source": "PPT 3.pdf · PDF p.68"
+      },
+      "70": {
+        "title": "Ice Pellets｜冰粒",
+        "translation": "空中淺暖層高於冰點，地面上方有深厚低於冰點的冷層。雪花落入暖層部分融化，再進入冷層有時間重新凍成冰粒。PL 為 Ice Pellets（Sleet）。",
+        "explanation": "判讀溫度剖面：上空暖層、下方深冷層，重點是有足夠時間再凍結，與 Freezing Rain 比較。",
+        "source": "PPT 3.pdf · PDF p.70"
+      },
+      "72": {
+        "title": "Freezing Rain｜凍雨",
+        "translation": "上空有深厚高於冰點的暖層，近地表有淺薄低於冰點的冷層，常與暖鋒暖空氣覆越冷空氣相連。雨滴重入冷層時，因冷層太淺來不及凍成冰粒，碰到地面或飛機等物體後凍結。",
+        "explanation": "冰粒是在下落過程中先凍結；凍雨是液態過冷雨滴碰到物體後才凍結。",
+        "source": "PPT 3.pdf · PDF p.72"
+      },
+      "74": {
+        "title": "Rain｜雨與 Drizzle｜毛毛雨",
+        "translation": "當地表上方存在足夠厚的高於冰點空氣層，就可能使上空的固態降水融成雨。RA＝Rain；DZ＝Drizzle。",
+        "explanation": "注意降雨與毛毛雨的主要區別涉及滴徑，不是雨量大小；暖雨也可直接由液滴碰撞合併形成，而非一定先有雪。",
+        "source": "PPT 3.pdf · PDF p.74"
+      },
+      "75": {
+        "title": "Rain / Ice Pellets 降水強度",
+        "translation": "Light：每小時至0.10 inch、6分鐘最多0.01 inch；Moderate：0.11–0.30 inch/hr，6分鐘超過0.01到0.03 inch；Heavy：超過0.30 inch/hr，6分鐘超過0.03 inch。",
+        "explanation": "依講義表 Rain 與 Ice Pellets 以降水速率分類；6分鐘為0.1小時，若速率均勻可乘10換算每小時。",
+        "source": "PPT 3.pdf · PDF p.75"
+      },
+      "76": {
+        "title": "Snow / Drizzle 降水強度",
+        "translation": "Light：地面能見度大於1/2 mile；Moderate：大於1/4且不大於1/2 mile；Heavy：不大於1/4 mile。",
+        "explanation": "此頁以地面能見度判定雪與毛毛雨的強度，與上一頁 Rain/Ice Pellets 的降水速率不同；注意等號邊界。",
+        "source": "PPT 3.pdf · PDF p.76"
+      },
+      "77": {
+        "title": "Hail｜冰雹",
+        "translation": "冰雹為雷暴產生的球形或不規則冰塊。強上升氣流、大過冷液態含水量（SLWC）、大雲滴及巨大垂直高度都有利形成。冰凍水滴附著其他液滴並凍結，逐漸長大。直徑至少5 mm編 GR；較小冰雹與霰編 GS。",
+        "explanation": "上升氣流支持粒子在含過冷水區域成長；冰雹可能在氣溫高於0°C的地面落下。",
+        "source": "PPT 3.pdf · PDF p.77"
+      },
+      "78": {
+        "title": "Large Hail｜大型冰雹",
+        "translation": "伴強上升氣流的高聳嚴重雷暴可產大型冰雹。冰雹終將墜落，甚至可在距雷暴數英里的晴空遇到。冰雹粒可從豌豆般0.25 inch至超過4.5 inch。講義指出美國落磯山東側 Great Plains 較常見，且高空及高地更常見。",
+        "explanation": "考試重點：有雷暴即有冰雹可能，尤其大型 Cb 砧狀頂下方；看見晴空也不表示沒有冰雹。",
+        "source": "PPT 3.pdf · PDF p.78"
+      },
+      "82": {
+        "title": "不同降水與氣溫",
+        "translation": "雪和冰粒需要接近或低於冰點的溫度條件；冰雹則因其特殊形成過程，可以出現在較暖的溫度環境。",
+        "explanation": "冰雹是在高空雷暴的冷區長成，落下途中可有一定程度融化，所以地面溫暖不排除冰雹。",
+        "source": "PPT 3.pdf · PDF p.82"
+      },
+      "83": {
+        "title": "降水報文範例",
+        "translation": "UUEE 的 −SN 為小雪；EKCH −RA 為小雨；LHBP CAVOK；KDCA SPECI 有 −DZ BR（小毛毛雨與輕霧）；SAEZ −TSRA 表雷暴伴小雨且有 FEW050CB。",
+        "explanation": "先解碼強度 −、天氣描述 TS、降水縮寫，再看雲況與能見度。這些為歷史教材範例，不是即時航行情況。",
+        "source": "PPT 3.pdf · PDF p.83"
+      },
+      "84": {
+        "title": "Clear ice / Glaze ice｜透明冰",
+        "translation": "講義將 clear ice 與 glaze ice 相連，常在0到−3°C且有較大的過冷水滴時形成。",
+        "explanation": "大型液滴撞擊後可能在流動一段距離後才凍實，形成較透明且致密的冰。溫度範圍為講義例示，不是結冰絕對界限。",
+        "source": "PPT 3.pdf · PDF p.84"
+      },
+      "85": {
+        "title": "Rime ice｜霧淞冰",
+        "translation": "霧中水滴在迎風側樹枝等外表面結冰而形成霧淞。",
+        "explanation": "通常小過冷水滴撞擊後迅速凍結，夾帶空氣而呈粗糙、白色及不透明；與 clear ice 的透明致密外觀比較。",
+        "source": "PPT 3.pdf · PDF p.85"
+      },
+      "88": {
+        "title": "降水重點比較",
+        "translation": "Rain 與 Drizzle：主要比較滴徑；Light/Heavy Rain：依降水速率；Light/Heavy Drizzle 與 Snow：依本講義地面能見度；Ice Pellets 與 Freezing Rain：比較近地冷層厚度及是否在空中再凍結。",
+        "explanation": "將 p.70、72、75、76 的形成機制與數值配對，而非死背名稱。",
+        "source": "PPT 3.pdf · PDF p.88"
       }
     }
   },
@@ -7373,7 +8368,177 @@
         "kind": "教材自編｜考題預測",
         "page": "134"
       }
-    ]
+    ],
+    "pageNotes": {
+      "90": {
+        "title": "視程障礙種類",
+        "translation": "講義列出 fog、mist、haze、smoke、precipitation、blowing snow、dust storm、sandstorm、volcanic ash。",
+        "explanation": "可依粒子來源分類：水滴、冰雪、乾燥懸浮粒子、燃燒粒子及火山岩灰；各類對航空能見度的影響不同。",
+        "source": "PPT 3.pdf · PDF p.90"
+      },
+      "92": {
+        "title": "Fog｜霧",
+        "translation": "霧是地表附近由微小水滴集聚形成、使水平能見度低於5/8 statute mile（約1 km）的現象，不像毛毛雨會落到地面。霧與雲主要差別是霧的底部接觸地面。水滴低溫仍可能保持液態；冰點以下液滴霧稱 freezing fog，由冰晶組成稱 ice fog。",
+        "explanation": "FG、BR 與 DZ 的差別是形成及粒子行為；過冷水霧可使外表面結冰。",
+        "source": "PPT 3.pdf · PDF p.92"
+      },
+      "93": {
+        "title": "霧的形成途徑",
+        "translation": "溫度與露點差超過2°C（4°F）時霧較少形成；若霧淺到地面以上6 ft（2 m）不妨礙視線，稱 shallow/ground fog。霧可由空氣降至露點形成（radiation、advection、upslope），或增加水氣、提高露點形成（frontal、steam）。",
+        "explanation": "T−Td 越小越接近飽和；降低 T 或提高 Td 都可使兩者接近。",
+        "source": "PPT 3.pdf · PDF p.93"
+      },
+      "95": {
+        "title": "Radiation Fog｜輻射霧",
+        "translation": "地面因輻射冷卻，使空氣降到露點或更低，形成輻射霧；通常夜間發生、較淺，可遮蔽全部或部分天空。Ground fog 是局限於近地面的輻射霧形式。",
+        "explanation": "晴夜地面長波輻射散熱，接觸的空氣冷卻而飽和。",
+        "source": "PPT 3.pdf · PDF p.95"
+      },
+      "97": {
+        "title": "輻射霧形成條件",
+        "translation": "較濕淺薄地表空氣上方有乾層、晴朗天空、輕微地面風。地球輻射使地表冷卻；此類霧局限於陸地。更強風可能吹散霧或混合成較厚的層雲；通常日出後很快消散，秋春較常見。",
+        "explanation": "無雲讓長波散熱較有效，微風使薄層空氣接觸冷地面但不至過度混合。",
+        "source": "PPT 3.pdf · PDF p.97"
+      },
+      "100": {
+        "title": "Mountain/Valley Fog｜山谷霧",
+        "translation": "夜間地面冷卻，山頂較冷且密度大的空氣下沉並匯集至谷地。整夜從谷底開始積聚冷空氣，此類霧常見於秋春，日出附近地表最冷時最濃。",
+        "explanation": "冷空氣像水一樣流向低處，谷地累積至飽和；可形成局部霧，即使附近高地晴朗。",
+        "source": "PPT 3.pdf · PDF p.100"
+      },
+      "102": {
+        "title": "Advection Fog｜平流霧",
+        "translation": "潮濕空氣通過較冷的表面時形成。海岸最常見，但可深入內陸；海上稱 sea fog。風速增加至約15 kt 時霧可能加深，遠超15 kt 則可能將霧抬升為低層 St 或 Sc。",
+        "explanation": "與輻射霧不同，需要空氣水平移動經過冷表面，並不限夜間；風過強會加強混合。",
+        "source": "PPT 3.pdf · PDF p.102"
+      },
+      "106": {
+        "title": "平流霧 vs 輻射霧",
+        "translation": "平流霧通常範圍比輻射霧大而且持續更久，可在日間或夜間迅速移入。",
+        "explanation": "兩者降溫方式不同：平流霧主要經過冷表面，輻射霧主要靠夜間地表散熱。",
+        "source": "PPT 3.pdf · PDF p.106"
+      },
+      "107": {
+        "title": "Upslope Fog｜上坡霧",
+        "translation": "潮濕穩定空氣沿斜坡上升，在絕熱冷卻中降至露點或以下，形成上坡霧。5–15 kt 最有利；風較強時可能形成低層層雲。上坡霧可相當濃且延伸到高處。",
+        "explanation": "本質是地形迫使空氣抬升、膨脹冷卻，不需要地面先輻射降溫。",
+        "source": "PPT 3.pdf · PDF p.107"
+      },
+      "109": {
+        "title": "Frontal Fog｜鋒面霧",
+        "translation": "暖濕空氣沿鋒面抬升而成雲降水。若下方冷空氣已接近露點，降水蒸發或昇華補充水氣，使冷空氣飽和並形成霧。霧可濃、持久、覆蓋廣大區域，最常與暖鋒相伴但不限暖鋒。",
+        "explanation": "增加下方冷空氣的水氣，提升 Td 而接近 T；不必完全依靠降溫才達飽和。",
+        "source": "PPT 3.pdf · PDF p.109"
+      },
+      "111": {
+        "title": "Steam Fog｜蒸汽霧",
+        "translation": "極冷空氣通過相對溫暖的水面，水面蒸發補充水氣以達飽和。常見於秋季寒冷早晨的湖泊河流及冬季海洋。通常很淺，因為霧氣上升到未飽和空氣後重新蒸發。與淺薄不穩定氣層相關，可有對流亂流。",
+        "explanation": "像冷天的熱水冒出白霧：暖水面蒸發、濕暖空氣與冷空氣混合凝結。",
+        "source": "PPT 3.pdf · PDF p.111"
+      },
+      "113": {
+        "title": "Freezing Fog｜凍霧",
+        "translation": "溫度降到32°F（0°C）或以下，可有過冷液態微小霧滴；遇到表面溫度在冰點以下的物體時迅速凍結。可能在飛行或滑行時使飛機覆冰。",
+        "explanation": "FZFG＝Freezing Fog；與 ice fog（冰晶霧）不同。重點是過冷液滴可使飛機在地面也結冰。",
+        "source": "PPT 3.pdf · PDF p.113"
+      },
+      "115": {
+        "title": "Mist｜輕霧",
+        "translation": "講義 FAA 定義：由微小水滴或冰晶懸浮，使能見度低於7 sm（約11 km），但大於等於5/8 sm（約1 km）；ICAO Annex 3 報 BR 的範圍為1,000–5,000 m（含邊界）。Mist 像薄灰色面紗，比霧較不妨礙能見度。",
+        "explanation": "兩套數值不能混用；考題寫 ICAO 時採1000–5000 m，講義 FAA 說明則採該頁 statute mile 範圍。",
+        "source": "PPT 3.pdf · PDF p.115"
+      },
+      "116": {
+        "title": "Haze｜霾",
+        "translation": "極細微、不易肉眼辨識的懸浮粒子數量足以使空氣呈乳白色。霾層有上界，上方空對空能見度較好，但層內及以下斜視地面能見度較差；朝向太陽與背向太陽的能見度也不同。",
+        "explanation": "霾通常為細乾粒子，與霧的液滴不同；視線越長，散射／消光越明顯。",
+        "source": "PPT 3.pdf · PDF p.116"
+      },
+      "117": {
+        "title": "Smoke｜煙",
+        "translation": "燃燒（火災、工業等）產生的小粒子懸浮在空中。可令視程降至零，且含有毒或刺激性成分，如 CO（一氧化碳）。晴天下日間加熱引起對流混合，可將煙霾分散到更高處，降低地表濃度；改善比霧消散緩慢。",
+        "explanation": "霧可透過升溫蒸發而迅速消失；煙霾粒子不會只因升溫便消失，主要依混合、擴散及移除。",
+        "source": "PPT 3.pdf · PDF p.117"
+      },
+      "119": {
+        "title": "Precipitation｜降水對視程",
+        "translation": "雪、雨、毛毛雨都屬降水。強雪可使能見度降至零；雨通常不使地面能見度低於1 mile，短暫強陣雨除外；毛毛雨常比雨更限制能見度。",
+        "explanation": "許多細滴可強烈散射光線，即使降水速率比大雨小，能見度仍可能很差。",
+        "source": "PPT 3.pdf · PDF p.119"
+      },
+      "120": {
+        "title": "Blowing Snow｜吹雪",
+        "translation": "風吹地面積雪至約6 ft（2 m）高度或以上為 BLSN，強風吹雪懸浮至約50 ft（15 m）、遮蔽天空且地面視程近乎零，稱 whiteout。風減弱後能見度可迅速改善。",
+        "explanation": "吹雪來自已落在地面的雪而非必須正在降雪；近地吹雪對視覺判斷的影響顯著。",
+        "source": "PPT 3.pdf · PDF p.120"
+      },
+      "121": {
+        "title": "Dust Storm｜沙塵暴",
+        "translation": "強風與充滿塵粒的空氣遍及廣大區域。覆有緊密岩片的 desert pavement 地表可能需35 kt 才揚起；一般高度3,000–6,000 ft，常可擴展至15,000 ft。航空操作可能受危害，能見度在幾秒內降至零。",
+        "explanation": "特別區分平均高度與最高可能延伸高度；35 kt 是特定地表例示，不是所有沙塵暴成立門檻。",
+        "source": "PPT 3.pdf · PDF p.121"
+      },
+      "122": {
+        "title": "Sandstorm / Haboob",
+        "translation": "雷暴冷下沉氣流猛烈地把塵與沙捲入空中形成 haboob（沙塵牆），往往短暫但強烈。可水平延伸超過60 mi（100 km），垂直達雷暴雲底。",
+        "explanation": "冷下沉氣流撞地後向外擴散，吹起地表沙塵。",
+        "source": "PPT 3.pdf · PDF p.122"
+      },
+      "124": {
+        "title": "Volcanic Ash｜火山灰",
+        "translation": "細微火山岩粉可長時間懸浮；劇烈爆發可將灰送至高空，教材舉衛星估計190,000 ft 的歷史案例。夜間或 IMC（Instrument Meteorological Conditions）中不一定看得見；其含 silica（矽質玻璃），飛入灰雲危險。",
+        "explanation": "灰雲與普通水雲不同，可能造成磨損並影響發動機；肉眼無法辨識不是安全證明。",
+        "source": "PPT 3.pdf · PDF p.124"
+      },
+      "125": {
+        "title": "Low Ceiling & Mountain Obscuration",
+        "translation": "Stratus 是最常伴低雲幕的雲種，雲中飛行能見度可能近零。Mountain Obscuration 指山脈因雲、降水、煙或其他遮蔽物而無法看清。",
+        "explanation": "地面氣象報文的雲幕高度並不等同某處山峰一定可看見，需考慮地形及雲層位置。",
+        "source": "PPT 3.pdf · PDF p.125"
+      },
+      "128": {
+        "title": "Oblique Visibility｜斜視能見度",
+        "translation": "定義為從飛機正下方的地面點到飛行員可看見最遠物體的地面距離。",
+        "explanation": "這個定義描述地面投影距離，而非飛機至該物體的斜線長度。",
+        "source": "PPT 3.pdf · PDF p.128"
+      },
+      "129": {
+        "title": "飛機在霾層內",
+        "translation": "在霾層內增加飛行高度，斜視能見度會下降。",
+        "explanation": "在圖示假設的均勻霾層中，想看地面時視線須穿過更長霾區。",
+        "source": "PPT 3.pdf · PDF p.129"
+      },
+      "130": {
+        "title": "飛機位於霾層上方",
+        "translation": "若飛機已在霾層上方，再增加高度則圖中斜視能見度會改善。",
+        "explanation": "在圖示模型中，高度越高、視線進入同樣厚度霾層的角度越陡，能看見的地面水平距離可以增加。",
+        "source": "PPT 3.pdf · PDF p.130"
+      },
+      "131": {
+        "title": "淺霧層的進場視程",
+        "translation": "從上方向下看跑道時，視線只穿過約100或200 m的霧；霧夠薄時可能看清跑道。但轉上 final approach 後斜著看，穿過更長的霧層，可能完全看不見跑道。這使飛行員高估實際可用能見度。",
+        "explanation": "直線視程路徑隨仰俯角改變。在同樣厚度霧層內，接近水平的視線穿越霧的距離更長，能見度更差。",
+        "source": "PPT 3.pdf · PDF p.131"
+      },
+      "132": {
+        "title": "Prevailing Visibility｜盛行能見度",
+        "translation": "航空氣象的盛行能見度為至少一半地平線範圍可見的最大距離，且不必連續。",
+        "explanation": "至少180°的合計扇區即符合角度條件，不必所有方向都相同。",
+        "source": "PPT 3.pdf · PDF p.132"
+      },
+      "133": {
+        "title": "RVR｜跑道視程",
+        "translation": "Runway Visual Range 指講義定義中跑道接地區上方15 ft 的飛行員可看見跑道標誌板或燈光的最大距離。美國通常以 ft，ICAO 以 m 表示；本頁稱正常能見度1500 m或以下、或報告／預報淺霧時報 RVR。",
+        "explanation": "RVR 是沿跑道方向的特定能見度，非全機場 prevailing visibility。報送要求依實際適用規範，本題依講義。",
+        "source": "PPT 3.pdf · PDF p.133"
+      },
+      "134": {
+        "title": "IRVR｜儀器化跑道視程",
+        "translation": "Instrumented Runway Visual Range 使用儀器取得跑道視程。通常跑道兩端及中點共三組。",
+        "explanation": "三組量測能描述不同跑道區段，因為霧等視程障礙不一定均勻。",
+        "source": "PPT 3.pdf · PDF p.134"
+      }
+    }
   },
   {
     "name": "PPT 3｜天氣報文與衛星圖",
@@ -8363,13 +9528,39 @@
         "kind": "教材自編｜考題預測",
         "page": "163"
       }
-    ]
+    ],
+    "pageNotes": {
+      "144": {
+        "title": "Weather Satellites｜氣象衛星",
+        "translation": "衛星是全球氣象資料的重要來源，尤其海洋及缺乏有組織觀測的區域。衛星分 geostationary（地球同步靜止）與 polar-orbiting（極軌）；GOES 約位在赤道上方22,000 mi，因同步繞行而看起來固定；極軌衛星高度低得多。",
+        "explanation": "GOES＝Geostationary Operational Environmental Satellites。地球同步靜止衛星可持續觀測同區域；極軌衛星則以近極地軌道掃描地表。",
+        "source": "PPT 3.pdf · PDF p.144"
+      },
+      "145": {
+        "title": "衛星影像類型",
+        "translation": "常見 GeoColor、Visible、Infrared（IR）及 Water Vapor 四種。Visible 只在有日照時有用；IR 和水氣影像晝夜皆可使用。",
+        "explanation": "Visible 需要反射太陽光；IR 依熱輻射判讀，Water Vapor 使用特定波段提供水氣分布資訊。",
+        "source": "PPT 3.pdf · PDF p.145"
+      },
+      "146": {
+        "title": "Visible Imagery｜可見光影像",
+        "translation": "顯示地表、雲和大氣懸浮粒子反射的太陽光。影像看起來像黑白照片，雲通常白色，地表與水面多為灰黑色。",
+        "explanation": "可見光亮度反映反射率而不是直接反映雲頂溫度，故不能單憑亮度判斷雲頂高度。",
+        "source": "PPT 3.pdf · PDF p.146"
+      },
+      "147": {
+        "title": "IR Imagery｜紅外線影像",
+        "translation": "IR 顯示地表、雲及大氣粒子的溫度資訊，資料經校正並依溫度上色。在通常氣溫隨高度下降的條件下，雲頂溫度可粗略估計雲的高度。有雲時，圖中溫度代表雲頂。",
+        "explanation": "冷雲頂通常較高，暖雲頂通常較低；若有逆溫等情況，不能只依溫度直接推算高度。",
+        "source": "PPT 3.pdf · PDF p.147"
+      }
+    }
   },
   {
     "name": "PPT 4",
     "range": "p.1–144",
     "status": "ready",
-    "coverage": "第一批完成 PDF p.1–31；p.1–3、5–6、12–13為封面、章節目錄或重複提要，p.11為結尾。p.32–144 尚待逐頁核對出題；原始講義仍可翻閱。",
+    "coverage": "已核對 PDF p.1–55；p.32為課堂比喻，p.47為影片連結；p.56–144 尚待出題。",
     "questions": [
       {
         "id": "MET-PRED-4-A-001",
@@ -9387,8 +10578,1226 @@
         "original": "Two short lines across a front indicate a change in front type",
         "kind": "教材自編｜考題預測",
         "page": "31"
+      },
+      {
+        "id": "MET-PRED-4-B-001",
+        "number": 64,
+        "type": "fill",
+        "prompt": "A closed set of isobars whose center is marked H indicates a ___.",
+        "translation": "圖上標 H 的閉合等壓線區代表？",
+        "answers": [
+          "high",
+          "high pressure system",
+          "anticyclone"
+        ],
+        "note": "H 是高壓中心。",
+        "source": "PPT 4.pdf · PDF p.33",
+        "original": "p.33 historical surface chart: H",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-4-B-002",
+        "number": 65,
+        "type": "fill",
+        "prompt": "The closely packed isobars around the typhoon indicate a strong horizontal pressure ___.",
+        "translation": "圖上颱風附近密集等壓線代表較強的水平氣壓什麼？",
+        "answers": [
+          "gradient",
+          "pressure gradient"
+        ],
+        "note": "同距離壓差較大。",
+        "source": "PPT 4.pdf · PDF p.33",
+        "original": "p.33 surface analysis chart, tightly spaced isobars",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-4-B-003",
+        "number": 66,
+        "type": "fill",
+        "prompt": "On the North American surface chart, the red letter L indicates a ___-pressure center.",
+        "translation": "北美地面天氣圖紅色 L 表示何種氣壓中心？",
+        "answers": [
+          "low"
+        ],
+        "note": "L 表低壓，H 表高壓。",
+        "source": "PPT 4.pdf · PDF p.34",
+        "original": "p.34 chart: H and L",
+        "kind": "教材自編｜考題預測",
+        "page": "34"
+      },
+      {
+        "id": "MET-PRED-4-B-004",
+        "number": 67,
+        "type": "fill",
+        "prompt": "The blue letter H indicates a ___-pressure center.",
+        "translation": "藍色 H 表示何種氣壓中心？",
+        "answers": [
+          "high"
+        ],
+        "note": "H 代表 local pressure maximum。",
+        "source": "PPT 4.pdf · PDF p.34",
+        "original": "p.34 chart: H",
+        "kind": "教材自編｜考題預測",
+        "page": "34"
+      },
+      {
+        "id": "MET-PRED-4-B-005",
+        "number": 68,
+        "type": "fill",
+        "prompt": "The historical highest sea-level pressure example given in the slide is ___ mb.",
+        "translation": "本頁舉出的歷史最高海平面氣壓數值？",
+        "answers": [
+          "1087",
+          "1087.0",
+          "1087 mb"
+        ],
+        "note": "依教材案例，不宣稱為目前紀錄。",
+        "source": "PPT 4.pdf · PDF p.35",
+        "original": "Highest sea-level pressure in Siberia, 1087.0 mb.",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-4-B-006",
+        "number": 69,
+        "type": "fill",
+        "prompt": "Hurricane Wilma's historical minimum pressure in the slide is ___ hPa.",
+        "translation": "講義舉出的 Wilma 颶風中心低壓數值？",
+        "answers": [
+          "882",
+          "882 hPa"
+        ],
+        "note": "教材2005年案例。",
+        "source": "PPT 4.pdf · PDF p.35",
+        "original": "Hurricane Wilma 2005 – 882 hPa in eye",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-4-B-007",
+        "number": 70,
+        "type": "fill",
+        "prompt": "Compared with vertical pressure variation, horizontal variations in pressure are relatively ___.",
+        "translation": "與垂直氣壓變化比較，水平氣壓變化相對如何？",
+        "answers": [
+          "small",
+          "smaller"
+        ],
+        "note": "水平差相對小仍會產生壓力梯度與風。",
+        "source": "PPT 4.pdf · PDF p.35",
+        "original": "Horizontal variations in pressure is small.",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-4-B-008",
+        "number": 71,
+        "type": "fill",
+        "prompt": "On a constant-pressure chart a low is a minimum of ___.",
+        "translation": "等壓面圖上的 L 表示何種數值局部最小？",
+        "answers": [
+          "height",
+          "geopotential height"
+        ],
+        "note": "等壓面已固定壓力，變數是高度。",
+        "source": "PPT 4.pdf · PDF p.36",
+        "original": "or a minimum of height ... on a constant-pressure chart",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-4-B-009",
+        "number": 72,
+        "type": "fill",
+        "prompt": "A high on a surface chart is a local maximum of atmospheric ___.",
+        "translation": "地面圖高壓中心為大氣哪個變數局部最大？",
+        "answers": [
+          "pressure"
+        ],
+        "note": "對應閉合等壓線。",
+        "source": "PPT 4.pdf · PDF p.36",
+        "original": "A maximum of atmospheric pressure",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-4-B-010",
+        "number": 73,
+        "type": "fill",
+        "prompt": "An elongated area of relatively low pressure or height is a ___.",
+        "translation": "狹長的相對低氣壓或低高度區叫什麼？",
+        "answers": [
+          "trough"
+        ],
+        "note": "依等值線及低值伸展軸判讀。",
+        "source": "PPT 4.pdf · PDF p.36",
+        "original": "An elongated area of relatively low atmospheric pressure or height",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-4-B-011",
+        "number": 74,
+        "type": "fill",
+        "prompt": "An elongated area of relatively high pressure or height is a ___.",
+        "translation": "狹長的相對高氣壓或高高度區叫什麼？",
+        "answers": [
+          "ridge"
+        ],
+        "note": "高值向外伸展形成脊。",
+        "source": "PPT 4.pdf · PDF p.36",
+        "original": "An elongated area of relatively high atmospheric pressure or height",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-4-B-012",
+        "number": 75,
+        "type": "fill",
+        "prompt": "A cyclone is another name for a ___ in Table 25-2.",
+        "translation": "表25-2 cyclone 也是何種系統的名稱？",
+        "answers": [
+          "low",
+          "low pressure system"
+        ],
+        "note": "對應 L。",
+        "source": "PPT 4.pdf · PDF p.36",
+        "original": "Low ... Also known as a cyclone.",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-4-B-013",
+        "number": 76,
+        "type": "fill",
+        "prompt": "An anticyclone is another name for a ___ in Table 25-2.",
+        "translation": "表25-2 anticyclone 也是何種系統的名稱？",
+        "answers": [
+          "high",
+          "high pressure system"
+        ],
+        "note": "對應 H。",
+        "source": "PPT 4.pdf · PDF p.36",
+        "original": "High ... Also known as an anticyclone.",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-4-B-014",
+        "number": 77,
+        "type": "fill",
+        "prompt": "North American surface analysis charts are valid ___ times daily.",
+        "translation": "北美地面分析圖每天有效時次數？",
+        "answers": [
+          "8",
+          "eight"
+        ],
+        "note": "每3小時一次。",
+        "source": "PPT 4.pdf · PDF p.37",
+        "original": "eight times daily",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-4-B-015",
+        "number": 78,
+        "type": "fill",
+        "prompt": "The interval between the plotted valid times is ___ hours.",
+        "translation": "圖上有效時間相隔幾小時？",
+        "answers": [
+          "3",
+          "three",
+          "3 hours"
+        ],
+        "note": "00、03、06...21 UTC。",
+        "source": "PPT 4.pdf · PDF p.37",
+        "original": "00, 03, 06, 09, 12, 15, 18, and 21 UTC",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-4-B-016",
+        "number": 79,
+        "type": "fill",
+        "prompt": "In the analysis diagram, the blue zigzag extending from H represents a ___.",
+        "translation": "圖中從 H 伸出的藍色曲折線表示？",
+        "answers": [
+          "ridge"
+        ],
+        "note": "狹長高壓，對照p.36圖例。",
+        "source": "PPT 4.pdf · PDF p.37",
+        "original": "Figure 25-4: blue ridge line",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-4-B-017",
+        "number": 80,
+        "type": "fill",
+        "prompt": "The brown dashed line extending from L in the figure represents a ___.",
+        "translation": "圖中從 L 伸出的棕色虛線表示？",
+        "answers": [
+          "trough"
+        ],
+        "note": "狹長低壓。",
+        "source": "PPT 4.pdf · PDF p.37",
+        "original": "Figure 25-4: brown dashed trough line",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-4-B-018",
+        "number": 81,
+        "type": "fill",
+        "prompt": "The blue zigzag axes in the pressure pattern diagram identify ___.",
+        "translation": "此圖中藍色曲折軸代表？",
+        "answers": [
+          "ridges",
+          "ridge"
+        ],
+        "note": "指相對高壓伸展。",
+        "source": "PPT 4.pdf · PDF p.38",
+        "original": "Figure 25-5: H and blue ridge axes",
+        "kind": "教材自編｜考題預測",
+        "page": "38"
+      },
+      {
+        "id": "MET-PRED-4-B-019",
+        "number": 82,
+        "type": "fill",
+        "prompt": "The brown dashed axes in the schematic identify ___.",
+        "translation": "此示意圖棕色虛線軸代表？",
+        "answers": [
+          "troughs",
+          "trough"
+        ],
+        "note": "指相對低壓伸展。",
+        "source": "PPT 4.pdf · PDF p.38",
+        "original": "Figure 25-5: L and brown dashed trough axes",
+        "kind": "教材自編｜考題預測",
+        "page": "38"
+      },
+      {
+        "id": "MET-PRED-4-B-020",
+        "number": 83,
+        "type": "fill",
+        "prompt": "A blue line with triangles on one side denotes a ___ front.",
+        "translation": "藍線一側三角形表示何種鋒？",
+        "answers": [
+          "cold",
+          "cold front"
+        ],
+        "note": "對照圖例第一行。",
+        "source": "PPT 4.pdf · PDF p.39",
+        "original": "COLD FRONT",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-4-B-021",
+        "number": 84,
+        "type": "fill",
+        "prompt": "A red line with semicircles on one side denotes a ___ front.",
+        "translation": "紅線一側半圓表示何種鋒？",
+        "answers": [
+          "warm",
+          "warm front"
+        ],
+        "note": "對照圖例第二行。",
+        "source": "PPT 4.pdf · PDF p.39",
+        "original": "WARM FRONT",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-4-B-022",
+        "number": 85,
+        "type": "fill",
+        "prompt": "Alternating blue triangles and red semicircles on opposite sides indicate a ___ front.",
+        "translation": "藍三角紅半圓交錯在兩側表示？",
+        "answers": [
+          "stationary",
+          "stationary front"
+        ],
+        "note": "前進方向相對，表示鋒面滯留。",
+        "source": "PPT 4.pdf · PDF p.39",
+        "original": "STATIONARY FRONT",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-4-B-023",
+        "number": 86,
+        "type": "fill",
+        "prompt": "A purple line with alternating triangles and semicircles on the same side denotes an ___ front.",
+        "translation": "紫線同側交替三角及半圓表示何種鋒？",
+        "answers": [
+          "occluded",
+          "occluded front"
+        ],
+        "note": "囚錮鋒符號。",
+        "source": "PPT 4.pdf · PDF p.39",
+        "original": "OCCLUDED FRONT",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-4-B-024",
+        "number": 87,
+        "type": "fill",
+        "prompt": "The symbol consisting of red dots and dashes is labeled ___ in the chart.",
+        "translation": "圖例紅色點與短線相間的符號名稱？",
+        "answers": [
+          "squall line"
+        ],
+        "note": "依本頁 NWS 符號對照。",
+        "source": "PPT 4.pdf · PDF p.39",
+        "original": "SQUALL LINE",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-4-B-025",
+        "number": 88,
+        "type": "fill",
+        "prompt": "The brown line with semicircular arcs is labeled ___.",
+        "translation": "棕色線帶半圓弧的符號名稱？",
+        "answers": [
+          "dryline",
+          "dry line"
+        ],
+        "note": "依圖例為水氣差異的界線。",
+        "source": "PPT 4.pdf · PDF p.39",
+        "original": "DRYLINE",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-4-B-026",
+        "number": 89,
+        "type": "fill",
+        "prompt": "NWS stands for ___.",
+        "translation": "NWS 全稱？",
+        "answers": [
+          "national weather service"
+        ],
+        "note": "美國國家氣象局；全稱補充。",
+        "source": "PPT 4.pdf · PDF p.40",
+        "original": "NWS Surface Analysis Chart (p.39–40)",
+        "kind": "教材自編｜考題預測",
+        "page": "40"
+      },
+      {
+        "id": "MET-PRED-4-B-027",
+        "number": 90,
+        "type": "fill",
+        "prompt": "The final routine North American analysis valid time in the day is ___ UTC.",
+        "translation": "一天最後例行地面分析圖有效時間為何？",
+        "answers": [
+          "2100",
+          "21",
+          "21:00"
+        ],
+        "note": "講義列出00至21 UTC 每3小時。",
+        "source": "PPT 4.pdf · PDF p.40",
+        "original": "... 18, and 21 UTC.",
+        "kind": "教材自編｜考題預測",
+        "page": "40"
+      },
+      {
+        "id": "MET-PRED-4-B-028",
+        "number": 91,
+        "type": "fill",
+        "prompt": "The cyclone example in the slide has concentric isobars around a pressure ___.",
+        "translation": "此氣旋示例等壓線圍繞氣壓何種極值？",
+        "answers": [
+          "minimum",
+          "low",
+          "low center"
+        ],
+        "note": "氣旋對應低壓中心。",
+        "source": "PPT 4.pdf · PDF p.41",
+        "original": "Cyclone",
+        "kind": "教材自編｜考題預測",
+        "page": "41"
+      },
+      {
+        "id": "MET-PRED-4-B-029",
+        "number": 92,
+        "type": "fill",
+        "prompt": "The terraced hill analogy represents a pressure ___.",
+        "translation": "反氣旋頁用梯田山丘比喻哪種氣壓系統？",
+        "answers": [
+          "high",
+          "high pressure",
+          "maximum",
+          "anticyclone"
+        ],
+        "note": "越靠中心相對高。",
+        "source": "PPT 4.pdf · PDF p.42",
+        "original": "Anticyclone",
+        "kind": "教材自編｜考題預測",
+        "page": "42"
+      },
+      {
+        "id": "MET-PRED-4-B-030",
+        "number": 93,
+        "type": "fill",
+        "prompt": "Red-boxed region in the historical chart contains a high-pressure center marked ___.",
+        "translation": "歷史圖紅框內高壓中心以何字母表示？",
+        "answers": [
+          "H"
+        ],
+        "note": "依地面圖符號辨識。",
+        "source": "PPT 4.pdf · PDF p.43",
+        "original": "p.43 chart: H",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-4-B-031",
+        "number": 94,
+        "type": "fill",
+        "prompt": "The extended pressure patterns to identify are troughs and ___.",
+        "translation": "本頁要求辨識槽及哪另一種伸展壓力型態？",
+        "answers": [
+          "ridges",
+          "ridge"
+        ],
+        "note": "觀察等壓線的彎曲和相對值。",
+        "source": "PPT 4.pdf · PDF p.44",
+        "original": "Where is Trough and Ridge",
+        "kind": "教材自編｜考題預測",
+        "page": "44"
+      },
+      {
+        "id": "MET-PRED-4-B-032",
+        "number": 95,
+        "type": "fill",
+        "prompt": "A trough is associated with ___ flow.",
+        "translation": "槽對應何類流場？",
+        "answers": [
+          "cyclonic",
+          "cyclonic flow"
+        ],
+        "note": "低壓型氣流。",
+        "source": "PPT 4.pdf · PDF p.45",
+        "original": "flow is cyclonic flow",
+        "kind": "教材自編｜考題預測",
+        "page": "45"
+      },
+      {
+        "id": "MET-PRED-4-B-033",
+        "number": 96,
+        "type": "fill",
+        "prompt": "A ridge is associated with ___ flow.",
+        "translation": "脊對應何類流場？",
+        "answers": [
+          "anticyclonic",
+          "anticyclonic flow"
+        ],
+        "note": "高壓型氣流。",
+        "source": "PPT 4.pdf · PDF p.45",
+        "original": "flow is anticyclonic flow",
+        "kind": "教材自編｜考題預測",
+        "page": "45"
+      },
+      {
+        "id": "MET-PRED-4-B-034",
+        "number": 97,
+        "type": "fill",
+        "prompt": "A col is also known as a weather ___.",
+        "translation": "Col 又稱何種形態？",
+        "answers": [
+          "saddle"
+        ],
+        "note": "鞍部。",
+        "source": "PPT 4.pdf · PDF p.46",
+        "original": "Weather col or saddle",
+        "kind": "教材自編｜考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-4-B-035",
+        "number": 98,
+        "type": "fill",
+        "prompt": "A col is a relatively ___ zone between pressure systems.",
+        "translation": "Col 是壓力系統之間的相對何種區域？",
+        "answers": [
+          "neutral",
+          "neutral zone"
+        ],
+        "note": "講義 Neutral Zone。",
+        "source": "PPT 4.pdf · PDF p.46",
+        "original": "Two separate H or L -> Neutral Zone",
+        "kind": "教材自編｜考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-4-B-036",
+        "number": 99,
+        "type": "fill",
+        "prompt": "Forecasting weather near a col is described in the slide as very ___.",
+        "translation": "本頁形容 col 附近氣象預報如何？",
+        "answers": [
+          "difficult"
+        ],
+        "note": "系統相互影響且局部風向容易改變。",
+        "source": "PPT 4.pdf · PDF p.46",
+        "original": "Forecasting weather is very difficult",
+        "kind": "教材自編｜考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-4-B-037",
+        "number": 100,
+        "type": "fill",
+        "prompt": "On a constant-pressure chart, contours represent the distribution of ___ of the pressure surface.",
+        "translation": "等壓面圖 contour 表示該氣壓面什麼數值的分布？",
+        "answers": [
+          "height"
+        ],
+        "note": "同一氣壓面不同位置高度可變。",
+        "source": "PPT 4.pdf · PDF p.48",
+        "original": "the distribution of height of the surface (contours)",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-4-B-038",
+        "number": 101,
+        "type": "fill",
+        "prompt": "Wind speed lines on a constant-pressure chart are ___.",
+        "translation": "等壓面圖中表示等風速的線？",
+        "answers": [
+          "isotachs",
+          "isotach"
+        ],
+        "note": "p.19 同義。",
+        "source": "PPT 4.pdf · PDF p.48",
+        "original": "wind (isotachs)",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-4-B-039",
+        "number": 102,
+        "type": "fill",
+        "prompt": "The ___ mb chart is described as closely corresponding to the surface chart.",
+        "translation": "何種氣壓面圖與地面圖較接近？",
+        "answers": [
+          "1000",
+          "1,000",
+          "1000 mb",
+          "1000 hPa"
+        ],
+        "note": "講義列1000、850、700、500 mb。",
+        "source": "PPT 4.pdf · PDF p.48",
+        "original": "1,000 mb chart (which closely corresponds to the surface chart)",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-4-B-040",
+        "number": 103,
+        "type": "fill",
+        "prompt": "Contour analysis of upper-air charts can reveal highs, ridges, lows and ___.",
+        "translation": "高空等高線分析可辨認高、脊、低及何者？",
+        "answers": [
+          "troughs",
+          "trough"
+        ],
+        "note": "高度分布像地形起伏。",
+        "source": "PPT 4.pdf · PDF p.48",
+        "original": "highs, ridges, lows, and troughs aloft",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-4-B-041",
+        "number": 104,
+        "type": "fill",
+        "prompt": "The example shown is a constant-pressure chart at ___ mb.",
+        "translation": "原圖是哪個等壓面？",
+        "answers": [
+          "500",
+          "500 mb",
+          "500 hPa"
+        ],
+        "note": "看圖上壓力面標題。",
+        "source": "PPT 4.pdf · PDF p.49",
+        "original": "Example of a 500mb Constant Pressure Chart",
+        "kind": "教材自編｜考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-4-B-042",
+        "number": 105,
+        "type": "fill",
+        "prompt": "In this standard station plot, the number 57 at upper left is the ___.",
+        "translation": "此一般測站模式左上 57 表示哪個氣象變數？",
+        "answers": [
+          "temperature",
+          "air temperature"
+        ],
+        "note": "以°F表示。",
+        "source": "PPT 4.pdf · PDF p.50",
+        "original": "Temperature 57",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-4-B-043",
+        "number": 106,
+        "type": "fill",
+        "prompt": "The number 56 at lower left represents the ___.",
+        "translation": "左下56表示？",
+        "answers": [
+          "dew point",
+          "dewpoint",
+          "dew point temperature"
+        ],
+        "note": "與左上溫度區分。",
+        "source": "PPT 4.pdf · PDF p.50",
+        "original": "Dew Point (F)",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-4-B-044",
+        "number": 107,
+        "type": "fill",
+        "prompt": "The number 107 in the upper-right corner is the coded ___ pressure.",
+        "translation": "右上107是哪種氣壓簡碼？",
+        "answers": [
+          "sea-level",
+          "sea level",
+          "mean sea level",
+          "MSL"
+        ],
+        "note": "此圖箭頭指向 Sea-level pressure。",
+        "source": "PPT 4.pdf · PDF p.50",
+        "original": "Sea-level pressure",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-4-B-045",
+        "number": 108,
+        "type": "fill",
+        "prompt": "The center circle indicates ___.",
+        "translation": "測站中央圓圈代表？",
+        "answers": [
+          "sky cover",
+          "cloud cover",
+          "cloud amount"
+        ],
+        "note": "填色反映雲量。",
+        "source": "PPT 4.pdf · PDF p.50",
+        "original": "Sky cover",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-4-B-046",
+        "number": 109,
+        "type": "fill",
+        "prompt": "The -6 field to the right of the station circle represents a pressure ___.",
+        "translation": "中央圓右側−6的欄位代表？",
+        "answers": [
+          "trend",
+          "pressure trend",
+          "pressure tendency"
+        ],
+        "note": "注意與右上氣壓簡碼不同。",
+        "source": "PPT 4.pdf · PDF p.50",
+        "original": "Pressure trend (mb)",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-4-B-047",
+        "number": 110,
+        "type": "fill",
+        "prompt": "The coded aviation ceiling of 40 corresponds to ___ ft.",
+        "translation": "航空測站模式右上 ceiling 40為多少ft？",
+        "answers": [
+          "4000",
+          "4,000",
+          "4000 ft"
+        ],
+        "note": "40 × 100=4,000 ft。",
+        "source": "PPT 4.pdf · PDF p.51",
+        "original": "Ceiling (hundreds of feet) 40",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-4-B-048",
+        "number": 111,
+        "type": "fill",
+        "prompt": "The visibility value 5 is measured in ___.",
+        "translation": "本圖下方能見度5的單位？",
+        "answers": [
+          "miles",
+          "statute miles",
+          "sm"
+        ],
+        "note": "圖例 Visibility (miles)。",
+        "source": "PPT 4.pdf · PDF p.51",
+        "original": "Visibility (miles)",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-4-B-049",
+        "number": 112,
+        "type": "fill",
+        "prompt": "The wind field in the aviation station plot uses ___.",
+        "translation": "本圖風速欄使用何單位？",
+        "answers": [
+          "knots",
+          "kt",
+          "kts"
+        ],
+        "note": "Wind (kts)。",
+        "source": "PPT 4.pdf · PDF p.51",
+        "original": "Wind (kts)",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-4-B-050",
+        "number": 113,
+        "type": "fill",
+        "prompt": "The infinity-like symbol in this chart represents ___.",
+        "translation": "符號表中類似∞代表？",
+        "answers": [
+          "haze",
+          "HZ"
+        ],
+        "note": "對照圖最下列。",
+        "source": "PPT 4.pdf · PDF p.52",
+        "original": "Haze",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-4-B-051",
+        "number": 114,
+        "type": "fill",
+        "prompt": "Rain symbols use dots, while snow symbols use ___ shapes.",
+        "translation": "雨以點表示，雪則以什麼外形表示？",
+        "answers": [
+          "asterisk",
+          "asterisks",
+          "star",
+          "stars",
+          "star-like"
+        ],
+        "note": "對照圖前兩列。",
+        "source": "PPT 4.pdf · PDF p.52",
+        "original": "Rain; Snow",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-4-B-052",
+        "number": 115,
+        "type": "fill",
+        "prompt": "A weather symbol based on a downward-pointing triangle is associated with ___.",
+        "translation": "倒三角符號組與何種天氣相關？",
+        "answers": [
+          "showers",
+          "shower"
+        ],
+        "note": "依表降雨或降雪陣性降水。",
+        "source": "PPT 4.pdf · PDF p.52",
+        "original": "Shower (rain, snow)",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-4-B-053",
+        "number": 116,
+        "type": "fill",
+        "prompt": "Comma-like precipitation marks identify ___.",
+        "translation": "類逗號降水符號代表？",
+        "answers": [
+          "drizzle",
+          "DZ"
+        ],
+        "note": "對照 drizzle 列。",
+        "source": "PPT 4.pdf · PDF p.52",
+        "original": "Drizzle",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-4-B-054",
+        "number": 117,
+        "type": "fill",
+        "prompt": "A pennant on the wind shaft represents ___ kt.",
+        "translation": "風羽上的三角旗代表多少kt？",
+        "answers": [
+          "50",
+          "50 kt"
+        ],
+        "note": "同頁圖75 kt示例。",
+        "source": "PPT 4.pdf · PDF p.53",
+        "original": "50 + 10 + 10 + 5",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-4-B-055",
+        "number": 118,
+        "type": "fill",
+        "prompt": "A full wind barb represents ___ kt.",
+        "translation": "完整長羽代表多少kt？",
+        "answers": [
+          "10",
+          "10 kt"
+        ],
+        "note": "短羽5 kt。",
+        "source": "PPT 4.pdf · PDF p.53",
+        "original": "50 + 10 + 10 + 5",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-4-B-056",
+        "number": 119,
+        "type": "fill",
+        "prompt": "A half wind barb represents ___ kt.",
+        "translation": "半長／短羽代表多少kt？",
+        "answers": [
+          "5",
+          "5 kt"
+        ],
+        "note": "一個短羽為5 kt。",
+        "source": "PPT 4.pdf · PDF p.53",
+        "original": "Wind blowing from the south at 5 knots",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-4-B-057",
+        "number": 120,
+        "type": "fill",
+        "prompt": "One pennant, two full barbs and one half barb indicate ___ kt.",
+        "translation": "一三角旗、兩長羽、一短羽代表多少kt？",
+        "answers": [
+          "75",
+          "75 kt"
+        ],
+        "note": "50+10+10+5=75 kt。",
+        "source": "PPT 4.pdf · PDF p.53",
+        "original": "Wind blowing from the west at 75 knots",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-4-B-058",
+        "number": 121,
+        "type": "fill",
+        "prompt": "The upper wind-barb example shows wind coming from the ___.",
+        "translation": "最上方75 kt風羽為哪個來向？",
+        "answers": [
+          "west",
+          "W",
+          "270",
+          "270 degrees"
+        ],
+        "note": "風桿延伸至西方，表示西風。",
+        "source": "PPT 4.pdf · PDF p.53",
+        "original": "Wind blowing from the west at 75 knots",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-4-B-059",
+        "number": 122,
+        "type": "fill",
+        "prompt": "A steadily descending slash in the pressure trend legend means continuously ___.",
+        "translation": "氣壓趨勢圖中向右下斜線表示持續如何？",
+        "answers": [
+          "falling",
+          "decreasing"
+        ],
+        "note": "由左至右讀時間變化。",
+        "source": "PPT 4.pdf · PDF p.54",
+        "original": "Continuously falling",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-4-B-060",
+        "number": 123,
+        "type": "fill",
+        "prompt": "A steadily rising slash indicates continuously ___.",
+        "translation": "向右上斜線表示持續如何？",
+        "answers": [
+          "rising",
+          "increasing"
+        ],
+        "note": "由左至右看氣壓變動。",
+        "source": "PPT 4.pdf · PDF p.54",
+        "original": "Continuously rising",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-4-B-061",
+        "number": 124,
+        "type": "fill",
+        "prompt": "A horizontal trend line indicates ___ pressure.",
+        "translation": "水平氣壓趨勢符號表示氣壓如何？",
+        "answers": [
+          "steady",
+          "constant",
+          "unchanged"
+        ],
+        "note": "圖例底部 steady。",
+        "source": "PPT 4.pdf · PDF p.54",
+        "original": "Steady",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-4-B-062",
+        "number": 125,
+        "type": "fill",
+        "prompt": "A fully filled sky-cover circle denotes ___.",
+        "translation": "完全填滿的雲量圓代表？",
+        "answers": [
+          "overcast",
+          "OVC"
+        ],
+        "note": "天空全覆蓋。",
+        "source": "PPT 4.pdf · PDF p.55",
+        "original": "Overcast",
+        "kind": "教材自編｜考題預測",
+        "page": "55"
+      },
+      {
+        "id": "MET-PRED-4-B-063",
+        "number": 126,
+        "type": "fill",
+        "prompt": "The circle with an X denotes a sky that is ___.",
+        "translation": "圓內X符號表示天空處於什麼狀態？",
+        "answers": [
+          "obscured",
+          "sky obscured",
+          "obstructed"
+        ],
+        "note": "不可見不等於無雲。",
+        "source": "PPT 4.pdf · PDF p.55",
+        "original": "Sky Obscured",
+        "kind": "教材自編｜考題預測",
+        "page": "55"
+      },
+      {
+        "id": "MET-PRED-4-B-064",
+        "number": 127,
+        "type": "fill",
+        "prompt": "In the aviation sky-cover chart, the M-shaped mark denotes sky cover ___.",
+        "translation": "航空雲量圖例中的M形符號代表雲量資料何種狀態？",
+        "answers": [
+          "missing",
+          "unavailable"
+        ],
+        "note": "表示缺測，不是晴空。",
+        "source": "PPT 4.pdf · PDF p.55",
+        "original": "Sky Cover Missing",
+        "kind": "教材自編｜考題預測",
+        "page": "55"
       }
-    ]
+    ],
+    "pageNotes": {
+      "4": {
+        "title": "氣象觀測分類",
+        "translation": "觀測包括地面、衛星及高空（如探空氣球）三類。",
+        "explanation": "不同資料來源提供不同空間尺度及高度的資訊，綜合後可建立較完整的天氣分析。",
+        "source": "PPT 4.pdf · PDF p.4"
+      },
+      "7": {
+        "title": "ASOS｜自動地面觀測系統",
+        "translation": "ASOS（Automated Surface Observing System）偵測重要變化，發布每小時及特殊觀測報告，並透過地空無線電提供附近飛機電腦語音天氣。風包括來向、速度與特性。美國全國網路風向採 true degrees；本地廣播／電話採 magnetic degrees。",
+        "explanation": "考試常問 METAR 風向以真北、當地語音風向以磁北為基準（本頁 FAA 系統）；不要把風從哪裡吹來與吹往哪裡混淆。",
+        "source": "PPT 4.pdf · PDF p.7"
+      },
+      "8": {
+        "title": "AWOS｜自動氣象觀測系統",
+        "translation": "AWOS（Automated Weather Observing System）類似 ASOS，但通常未提供 ASOS 所有要素，且備援感測器及維修反應層級可能不同。",
+        "explanation": "兩者均屬自動觀測；能力依系統及站點配置。",
+        "source": "PPT 4.pdf · PDF p.8"
+      },
+      "9": {
+        "title": "Upper Air Observations｜高空探空",
+        "translation": "全球指定地點每天約1100及2300 UTC施放 radiosonde 氣球；升至100,000 ft 約需90分鐘。觀測資料歸入1200及0000 UTC。",
+        "explanation": "施放時間與名義觀測時間不同，注意跨日2300→0000。",
+        "source": "PPT 4.pdf · PDF p.9"
+      },
+      "14": {
+        "title": "Surface / Upper-air Chart",
+        "translation": "地面天氣圖描述固定高度面（通常海平面）天氣；高空氣象圖描述固定氣壓面天氣。",
+        "explanation": "地面圖找等壓線；高空圖可在同一壓力面上比較不同位置的高度。",
+        "source": "PPT 4.pdf · PDF p.14"
+      },
+      "15": {
+        "title": "Weather Observation Sources",
+        "translation": "資料來源包括陸地、海面、探空、飛機（AIREP、PIREP、AMDAR、ACARS）及衛星，例如 GOES 可提供溫度、濕度和由雲移估計的風。人工觀測亦可補充自動報告。",
+        "explanation": "PIREP＝Pilot Report；AMDAR＝Aircraft Meteorological Data Relay；ACARS＝Aircraft Communications Addressing and Reporting System；GOES＝Geostationary Operational Environmental Satellites。全稱補充。",
+        "source": "PPT 4.pdf · PDF p.15"
+      },
+      "17": {
+        "title": "Weather Analysis｜氣象分析",
+        "translation": "分析指繪製並判讀天氣圖上各氣象要素的分布，是預報過程必要的一部分。電腦可進行分析，必要時也由氣象人員主觀分析。",
+        "explanation": "分析是描述現況、識別結構；預報是推估未來變化。",
+        "source": "PPT 4.pdf · PDF p.17"
+      },
+      "18": {
+        "title": "Analysis Procedure",
+        "translation": "等值線（Isopleths）連接不同觀測點中相同數值。由已標繪觀測資料的地圖開始，畫出等值線後會顯現分布型態及重要天氣特徵。",
+        "explanation": "先找資料範圍與間距，再插值繪線、辨識高低中心及槽脊。",
+        "source": "PPT 4.pdf · PDF p.18"
+      },
+      "19": {
+        "title": "Common Isopleths｜等值線",
+        "translation": "Isobar：等壓；Isoheight／Contour line：等高度；Isotherm：等溫；Isotach：等風速；Isohume：等濕；Isodrosotherm：等露點。",
+        "explanation": "高空等壓面上的等高線不是等壓線，整張圖的壓力已固定。",
+        "source": "PPT 4.pdf · PDF p.19"
+      },
+      "20": {
+        "title": "HDD / CDD｜度日數",
+        "translation": "Heating Degree Day（HDD）以65°F（約18°C）作基準。日均溫55°F，HDD＝10。度日值可跨日累加。",
+        "explanation": "HDD＝max(65−日均溫,0)；CDD＝max(日均溫−65,0)，取°F的度日數；公式為依講義例題推導。",
+        "source": "PPT 4.pdf · PDF p.20"
+      },
+      "23": {
+        "title": "GDD｜生長度日數",
+        "translation": "Growing Degree Days 用於預測開花或作物成熟時間，前提是不受異常乾旱、病害等極端因素干擾。",
+        "explanation": "用累積有效溫度估計生長進度，不只是日曆天數。",
+        "source": "PPT 4.pdf · PDF p.23"
+      },
+      "24": {
+        "title": "Heat Index｜體感熱指數",
+        "translation": "Heat index（HI）結合氣溫及相對濕度來描述人體感受。蒸發可帶走身體熱量，相對濕度越高，蒸發率越低。",
+        "explanation": "在高溫下汗液較難蒸發散熱，所以同樣氣溫、濕度較高時體感較熱。",
+        "source": "PPT 4.pdf · PDF p.24"
+      },
+      "25": {
+        "title": "Heat Index Chart｜查表",
+        "translation": "橫軸氣溫°F；縱軸相對濕度%。90°F、50% RH 的 HI 是96°F；90°F、90% RH 是119°F。註記直射陽光可使 HI 更高。",
+        "explanation": "固定氣溫，比較 RH 不同如何影響體感；讀表須確認單位。",
+        "source": "PPT 4.pdf · PDF p.25"
+      },
+      "26": {
+        "title": "Wind Chill｜風寒",
+        "translation": "風寒是暴露皮膚因風所感受到的表觀溫度。在講義所述冷天條件下，風越快，表面冷卻越快；北美冬季常報風寒。",
+        "explanation": "風加速熱量與周圍空氣交換；風寒描述人感受的冷度，而非環境實際氣溫。講義的 always lower 應理解為適用風寒計算的冷天及有風條件。",
+        "source": "PPT 4.pdf · PDF p.26"
+      },
+      "28": {
+        "title": "Surface Analysis Chart｜地面分析",
+        "translation": "辨識最大與最小觀測值、選擇等值線間隔及數值；適當間距須能呈現顯著天氣特徵。例題由992 mb 起每4 mb 繪等壓線，為 NWS 地面分析圖標準間距。",
+        "explanation": "等壓線是插值後的連線；密集代表較強水平氣壓梯度，不是某一條線本身風速大。",
+        "source": "PPT 4.pdf · PDF p.28"
+      },
+      "31": {
+        "title": "辨識重要氣象特徵",
+        "translation": "極大、極小值以 H/L 表示，適用氣壓與高度；熱帶風暴、颶風及颱風都是低壓，標示名稱及中心氣壓。辨識槽、脊、鋒面位置與類型，跨鋒面的兩短線表示鋒面類型變化。",
+        "explanation": "天氣分析從數值判讀轉為辨識氣象系統；圖例與第39頁對照。",
+        "source": "PPT 4.pdf · PDF p.31"
+      },
+      "35": {
+        "title": "水平氣壓變化",
+        "translation": "講義指出水平氣壓變化相對小，例示高於標準約30 mb、低於標準約60 mb；並舉西伯利亞1087.0 mb及2005年 Hurricane Wilma 中心882 hPa的歷史數值。",
+        "explanation": "這些是教材例示，不是氣壓物理極限或最新紀錄；水平氣壓差雖相對小，仍能驅動顯著風。",
+        "source": "PPT 4.pdf · PDF p.35"
+      },
+      "36": {
+        "title": "Weather Chart Symbols｜高低壓與槽脊",
+        "translation": "Low＝地面氣壓局部最小或等壓面的高度局部最小，也稱 cyclone。High＝相應局部最大，亦稱 anticyclone。Trough＝狹長較低壓力／高度；Ridge＝狹長較高壓力／高度，亦可描述溫度、露點等。",
+        "explanation": "地面圖找 pressure；高空等壓面圖找 height。符號以本頁表格相應線型為準。",
+        "source": "PPT 4.pdf · PDF p.36"
+      },
+      "37": {
+        "title": "分析步驟三｜辨識特徵",
+        "translation": "圖中畫出 H、L、ridge、trough。北美地面分析圖一天8次，有效時間00、03、06、09、12、15、18、21 UTC。",
+        "explanation": "每三小時一次。比較高低中心與等壓線形狀辨識槽脊。",
+        "source": "PPT 4.pdf · PDF p.37"
+      },
+      "39": {
+        "title": "NWS 鋒面與天氣圖符號",
+        "translation": "冷鋒藍三角、暖鋒紅半圓、滯留鋒紅半圓與藍三角分居線的兩側、囚錮鋒紫色半圓及三角同側。另有槽、dryline、脊、squall line、風暴符號，依圖例辨認。",
+        "explanation": "三角或半圓指示鋒面前進側（stationary front 例外，表示交界）。注意本頁是特定 NWS 圖例，其他圖產品顏色線型可能有差異。",
+        "source": "PPT 4.pdf · PDF p.39"
+      },
+      "44": {
+        "title": "Trough / Ridge｜槽與脊",
+        "translation": "等壓線可能為直線或廣泛曲線，也可能圍成高壓、低壓圓形區域。彎曲氣流會影響風速。",
+        "explanation": "觀察較低／較高氣壓區伸展的軸，不要只以單條線的弧度判斷。",
+        "source": "PPT 4.pdf · PDF p.44"
+      },
+      "45": {
+        "title": "Cyclonic & Anticyclonic Flow",
+        "translation": "Trough 是等壓線向狹長低壓區彎曲，氣流呈 cyclonic flow；Ridge 是等壓線形成狹長高壓區，氣流呈 anticyclonic flow。",
+        "explanation": "北半球低壓氣旋逆時針、高壓反氣旋順時針，南半球相反；地面受摩擦影響，風不必完全平行等壓線。",
+        "source": "PPT 4.pdf · PDF p.45"
+      },
+      "46": {
+        "title": "COL｜鞍形氣壓區",
+        "translation": "Col 又稱 saddle，是相隔高低壓系統之間的中性區域；天氣預報困難。",
+        "explanation": "像兩山與兩谷間的鞍部，附近水平氣壓梯度常弱，風向及天氣變化容易受鄰近系統影響。",
+        "source": "PPT 4.pdf · PDF p.46"
+      },
+      "48": {
+        "title": "Constant Pressure Chart｜等壓面圖",
+        "translation": "高空等壓面圖通常標示並分析高度分布（contours）、風（isotachs）、溫度（isotherms）等。常用1000、850、700、500 mb；1000 mb圖相近地面圖。等壓面的等高線可以揭示高、脊、低、槽，如同地面天氣圖。",
+        "explanation": "把固定氣壓面想像成有起伏的地形：高脊、低谷；不同位置的同壓面高度不相同。",
+        "source": "PPT 4.pdf · PDF p.48"
+      },
+      "50": {
+        "title": "地面測站模式",
+        "translation": "圖例：左上57°F是氣溫，左下56°F是露點；右上107為海平面氣壓簡碼，右下−6為氣壓變化；中間圓圈判斷雲量，風羽判斷風，左側符號判現在天氣。",
+        "explanation": "海平面氣壓三碼為末三位（十分之一mb），107可還原1010.7 mb；氣壓趨勢−6表示−0.6 mb，依標準 station plot 簡碼補充。",
+        "source": "PPT 4.pdf · PDF p.50"
+      },
+      "51": {
+        "title": "航空測站模式",
+        "translation": "左上74°F 為氣溫；右上40為 ceiling，單位為百呎；下方5為能見度（miles）；中圓判雲況、風羽以 kt 表風、左側為天氣符號。",
+        "explanation": "右上40應乘100，表示4,000 ft ceiling；與一般測站模式右上海平面氣壓不同。",
+        "source": "PPT 4.pdf · PDF p.51"
+      },
+      "52": {
+        "title": "Common Weather Symbols｜天氣符號",
+        "translation": "圖列雨（點）、雪（星狀）、雷、陣雨（倒三角搭配降水符號）、毛毛雨（逗號）、凍雨／凍毛毛雨、冰粒、淺霧／濃霧、霾（∞）等。",
+        "explanation": "符號的數量及排列可分降水強度；以這張 NWS 表逐一對照，不和 METAR 字母代碼混淆。",
+        "source": "PPT 4.pdf · PDF p.52"
+      },
+      "53": {
+        "title": "Wind Symbols｜風羽",
+        "translation": "圖例風從西來75 kt＝50+10+10+5；由東北來25 kt＝10+10+5；南風5 kt；靜風為雙圓。",
+        "explanation": "風桿伸出的方向代表風的來向，三角旗50 kt、長羽10 kt、短羽5 kt，加總得風速。",
+        "source": "PPT 4.pdf · PDF p.53"
+      },
+      "54": {
+        "title": "Pressure Trends｜氣壓趨勢",
+        "translation": "圖列持續下降／上升、下降後穩定／上升後穩定、先下降再小幅或大幅回升、先上升再大幅或小幅下降，以及維持穩定。",
+        "explanation": "先看線由左至右的走勢，再看最初與最後高低；變動過程可以不同於淨變化方向。",
+        "source": "PPT 4.pdf · PDF p.54"
+      },
+      "55": {
+        "title": "Sky Cover Symbols｜雲量符號",
+        "translation": "本頁航空測站圖例：空心圓 Clear、約1/4 Scattered、半填 Partly cloudy、約3/4 Mostly cloudy、全填 Overcast、X形 Sky obscured、M形 Sky cover missing。",
+        "explanation": "本圖約百分比符號與 PPT3 p.48 的八分雲量符號表略有不同；不要把 obscured 和 missing 都當0 oktas。",
+        "source": "PPT 4.pdf · PDF p.55"
+      }
+    }
   },
   {
     "name": "PPT 5",
