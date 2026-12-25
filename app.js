@@ -610,9 +610,31 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       if(pageNote){
         const box=el('section',null,'panel met-slide-card');
         box.append(el('h3',pageNote.title));
-        if(pageNote.translation){
+        if(pageNote.translation || pageNote.translationParagraphs?.length){
           box.append(el('h4','Translation｜繁體中文翻譯'));
-          const text=el('p',pageNote.translation);text.style.whiteSpace='pre-line';box.append(text);
+          // Explicit source paragraphs take priority. Older notes retain all original wording,
+          // separated at existing line or sentence/bullet boundaries rather than rewritten.
+          const sections=Array.isArray(pageNote.translationParagraphs)&&pageNote.translationParagraphs.length
+            ? pageNote.translationParagraphs.map(String).map(t=>t.trim()).filter(Boolean)
+            : String(pageNote.translation||'').split(/\n+/).flatMap(line=>line.match(/[^。！？；]+[。！？；]*|[。！？；]+/g)||[]).map(t=>t.trim()).filter(Boolean);
+          if(sections.length){
+            let paragraph=0;
+            const text=el('p');text.style.whiteSpace='pre-line';text.setAttribute('aria-live','polite');box.append(text);
+            if(sections.length>1){
+              const controls=el('div',null,'quiz-actions');
+              controls.setAttribute('role','group');controls.setAttribute('aria-label','翻譯段落導覽');
+              controls.style.display='flex';controls.style.alignItems='center';controls.style.flexWrap='wrap';controls.style.gap='8px';
+              const position=el('span','','muted');position.setAttribute('aria-live','polite');
+              const previous=btn('← 上一段',()=>{if(paragraph>0){paragraph--;renderParagraph();}},'button secondary');
+              const next=btn('下一段 →',()=>{if(paragraph<sections.length-1){paragraph++;renderParagraph();}},'button secondary');
+              function renderParagraph(){
+                text.textContent=sections[paragraph];
+                position.textContent='第 '+(paragraph+1)+' / '+sections.length+' 段';
+                previous.disabled=paragraph===0;next.disabled=paragraph===sections.length-1;
+              }
+              controls.append(previous,position,next);box.append(controls);renderParagraph();
+            }else{text.textContent=sections[0];}
+          }
         }
         if(pageNote.explanation){
           box.append(el('h4','Explanation｜原理與考點'));
