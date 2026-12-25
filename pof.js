@@ -59,7 +59,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
     cumulative.append(el('h2','第二部分｜累積練習題庫'),el('p','保留原有題目與熟練度，後續新練習仍加到此處。','muted'),btn('全部累積題目 · '+allBank.length+' 題 →',()=>openDeck(-1),'button'));
     const pageStudy=el('section',null,'panel');pageStudy.style.marginTop='24px';
     const studyButton=btn('開啟逐頁學習 · Ch.1–8 →',async()=>{
-      try{const m=await import('./pof-pages.js?v=1');if(panel.isConnected)m.renderPofPages(panel,menu);}
+      try{const m=await import('./pof-pages.js?v=2');if(panel.isConnected)m.renderPofPages(panel,menu);}
       catch{if(panel.isConnected)pageStudy.append(el('p','無法載入逐頁學習，請稍後重試。','muted'));}
     },'button');
     pageStudy.append(el('h2','第三部分｜逐頁知識學習與確認'),el('p','依 9 份上課講義的實際 PDF 頁碼逐頁學習，確認重點並追蹤熟練度。','muted'),studyButton);

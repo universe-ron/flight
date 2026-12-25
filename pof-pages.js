@@ -1,3 +1,4 @@
+import {createPofPdfViewer} from './pof-pdf-viewer.js?v=1';
 // POF chapter page study: independent from existing quiz bank and progress.
 const STORAGE='flight-pof-page-study-v1';
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
@@ -8,21 +9,21 @@ function source(c,p){return c.source+' · PDF 第 '+p.page+' 頁'+(p.slide?'（�
 export async function renderPofPages(panel,back){
  panel.replaceChildren(node('p','正在讀取逐頁學習資料…','muted'));
  let catalog;
- try{const r=await fetch('./assets/pof-pages.json?v=1',{cache:'no-store'});if(!r.ok)throw Error('fetch');catalog=await r.json();if(!Array.isArray(catalog.chapters)||!catalog.chapters.length)throw Error('schema');}
+ try{const r=await fetch('./assets/pof-pages.json?v=2',{cache:'no-store'});if(!r.ok)throw Error('fetch');catalog=await r.json();if(!Array.isArray(catalog.chapters)||!catalog.chapters.length)throw Error('schema');}
  catch{if(panel.isConnected)panel.replaceChildren(node('p','逐頁學習資料無法讀取。'),button('重試',()=>renderPofPages(panel,back)),button('返回 POF',back));return;}
  if(!panel.isConnected)return;
  let state={marks:{},last:{}},storageWarning=false;
  try{const saved=JSON.parse(localStorage.getItem(STORAGE)||'{}');state={marks:saved?.marks||{},last:saved?.last||{}};}catch{storageWarning=true;}
  const save=()=>{try{localStorage.setItem(STORAGE,JSON.stringify(state));}catch{storageWarning=true;}};
- const imgs=new Map(),localPdfs=new Map();let chapter=null,page=1,filter='all',study=true,renderId=0;
+ const imgs=new Map(),pdfViewer=createPofPdfViewer();let chapter=null,page=1,filter='all',study=true,renderId=0;
  function counts(c){const qs=c.pages.flatMap(p=>p.questions);return {total:qs.length,mastered:qs.filter(q=>state.marks[q.id]==='mastered').length,review:qs.filter(q=>state.marks[q.id]==='review').length};}
  function progress(c){const a=counts(c);return a.mastered+' / '+a.total+' 題已熟練 · '+a.review+' 題需複習';}
  function header(title){
-  panel.replaceChildren(node('div','POF · PAGE STUDY','eyebrow'),button('← 返回 POF 分類',()=>{renderId++;for(const url of localPdfs.values())URL.revokeObjectURL(url);back();}),node('h1',title));
+  panel.replaceChildren(node('div','POF · PAGE STUDY','eyebrow'),button('← 返回 POF 分類',()=>{renderId++;pdfViewer.close();back();}),node('h1',title));
   if(storageWarning)panel.append(node('p','裝置儲存不可用，本次紀錄可能無法保存。','muted'));
  }
  function overview(){
-  renderId++;header('第三部分｜逐頁知識學習與確認');
+  renderId++;pdfViewer.disposeView();header('第三部分｜逐頁知識學習與確認');
   panel.append(node('p','依上課講義的實際 PDF 頁碼，先學習中文重點與圖表，再用英文題目確認知識。答案揭曉不會自動標記為熟練。','muted'));
   const all=catalog.chapters.map(counts);
   const total=all.reduce((s,a)=>s+a.total,0),mastered=all.reduce((s,a)=>s+a.mastered,0),review=all.reduce((s,a)=>s+a.review,0);
@@ -57,8 +58,11 @@ export async function renderPofPages(panel,back){
    msg.textContent='Original Text｜講義圖表／公式摘錄 · PDF 第 '+p.page+' 頁';container.prepend(im);
   });
  }
+ function forceFigures(target,p){
+  for(const d of p.forceDiagrams||[]){const fig=node('figure');fig.style.margin='14px 0';const im=node('img');im.src=d.file;im.alt=d.caption;im.loading='lazy';im.style.cssText='display:block;width:100%;max-width:640px;height:auto;margin:0 auto;background:white;border-radius:8px;';fig.append(im,node('figcaption',d.caption,'muted'));target.append(fig);}
+ }
  function show(){
-  const guard=++renderId;const c=chapter;let pages=selectedPages();
+  pdfViewer.disposeView();const guard=++renderId;const c=chapter;let pages=selectedPages();
   if(!pages.some(p=>p.page===page)&&pages.length)page=pages[0].page;
   header('Ch. '+c.id+' · '+c.title);
   panel.append(button('← 所有講義',overview),node('p',c.source,'muted'));
@@ -71,27 +75,21 @@ export async function renderPofPages(panel,back){
   const p=c.pages[page-1];state.last[c.id]=page;save();
   const index=pages.findIndex(x=>x.page===page);
   const navigate=n=>{if(n<0||n>=pages.length)return;page=pages[n].page;show();panel.scrollIntoView({block:'start'});};
+  function jumpTo(n){if(!Number.isInteger(n)||n<1||n>c.pageCount)return;filter='all';page=n;show();panel.scrollIntoView({block:'start'});}
   function nav(){
    const bar=node('div',null,'quiz-actions');bar.style.cssText='display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;';
    const prev=button('← 上一頁',()=>navigate(index-1));prev.disabled=index<=0;
    const next=button('下一頁 →',()=>navigate(index+1),'button');next.disabled=index>=pages.length-1;
    const jump=node('select');jump.setAttribute('aria-label','跳至實際 PDF 頁碼');for(const x of pages)jump.append(option(x.page,'PDF '+x.page+' / '+c.pageCount+' · '+x.topic));jump.value=String(page);jump.style.cssText='min-width:0;max-width:100%;flex:1 1 150px';jump.onchange=()=>{page=Number(jump.value);show();};
-   bar.append(prev,jump,next);return bar;
+   const num=node('input');num.type='number';num.min='1';num.max=String(c.pageCount);num.step='1';num.inputMode='numeric';num.value=String(page);num.setAttribute('aria-label','輸入 PDF 頁碼');num.style.cssText='width:82px;max-width:100%;font:inherit;padding:8px;box-sizing:border-box;';const go=()=>{if(!num.reportValidity()||!num.value)return;jumpTo(Number(num.value));};num.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go();}});bar.append(prev,jump,next,num,button('跳至頁碼',go));return bar;
   }
   panel.append(nav(),node('h2','PDF 第 '+page+' / '+c.pageCount+' 頁｜'+p.topic),node('p',source(c,p),'muted'));
-  // The PDF stays on the user's device. Native PDF handling varies by browser.
-  const local=node('details');local.style.margin='12px 0';local.append(node('summary','選用本機原始講義（不會上傳）'));
-  const localHelp=node('p','選取這份 PDF 後，可用裝置的 PDF 檢視器打開目前頁碼；部分手機瀏覽器需手動跳頁。','muted');
-  const upload=node('input');upload.type='file';upload.accept='application/pdf,.pdf';upload.setAttribute('aria-label','選擇本機講義 PDF');
-  const opened=node('a','開啟本機 PDF 第 '+page+' 頁','button secondary');opened.target='_blank';opened.rel='noopener';opened.hidden=!localPdfs.has(c.id);opened.style.marginTop='8px';
-  function refreshLink(){const url=localPdfs.get(c.id);if(url){opened.href=url+'#page='+page;opened.hidden=false;}}
-  refreshLink();upload.onchange=()=>{const file=upload.files?.[0];if(!file)return;if(localPdfs.has(c.id))URL.revokeObjectURL(localPdfs.get(c.id));localPdfs.set(c.id,URL.createObjectURL(file));refreshLink();};
-  local.append(localHelp,upload,opened);panel.append(local);
+  const local=node('section',null,'panel');panel.append(local);pdfViewer.mount(local,c,page,jumpTo,study);
   const learning=node('section',null,'panel');learning.style.margin='14px 0';
-  const learnBtn=button(study?'隱藏重點，開始自我確認':'顯示知識重點',()=>{study=!study;knowledge.hidden=!study;learnBtn.textContent=study?'隱藏重點，開始自我確認':'顯示知識重點';});
+  const learnBtn=button(study?'隱藏重點，開始自我確認':'顯示知識重點',()=>{study=!study;knowledge.hidden=!study;pdfViewer.setStudy(study);learnBtn.textContent=study?'隱藏重點，開始自我確認':'顯示知識重點';});
   learning.append(node('h3','知識學習'),learnBtn);
   const knowledge=node('div');knowledge.hidden=!study;knowledge.append(node('p',p.knowledge));
-  if(p.formula)knowledge.append(label('公式',p.formula));figure(knowledge,p,c,guard);
+  if(p.formula)knowledge.append(label('公式',p.formula));figure(knowledge,p,c,guard);forceFigures(knowledge,p);
   learning.append(knowledge);panel.append(learning);
   panel.append(node('h3','知識確認 · '+p.questions.length+' 題'));
   if(!p.questions.length)panel.append(node('p','此頁無獨立考點，可直接進入下一頁。','muted'));
@@ -102,7 +100,7 @@ export async function renderPofPages(panel,back){
    card.append(input);
    const answer=node('div');answer.hidden=true;answer.append(label('Answer',q.answer),label('Explanation',q.explanation));
    if(p.formula)answer.append(label('Original Text（公式）',p.formula));
-   if(p.image)figure(answer,p,c,guard);
+   if(p.image)figure(answer,p,c,guard);forceFigures(answer,p);
    if(!p.formula&&!p.image)answer.append(node('p','Original Text｜本頁文字以重點轉述呈現，完整原文請查看上課講義。','muted'));
    answer.append(label('Source',source(c,p)));
    const reveal=button('顯示答案與解析',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案與解析':'隱藏答案與解析';},'button');
