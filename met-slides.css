@@ -1,0 +1,16 @@
+/* MET third section: original slide, then its questions. */
+.met-slide-mode.met-practice{max-width:1100px}
+.met-slide-toolbar{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.met-slide-toolbar .button{min-height:42px;justify-content:center}
+.met-slide-toolbar form{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.met-slide-toolbar input[type=number]{width:5em}
+.met-slide-card{padding:clamp(10px,2vw,20px);margin-top:14px}
+.met-slide-file{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.met-slide-file label{font-size:13px;font-weight:650}
+.met-slide-file input[type=file]{display:block;width:100%;max-width:100%;text-align:left;margin-top:8px;border:1px solid var(--line);padding:8px}
+.met-slide-file p{margin:0;overflow-wrap:anywhere}
+.met-slide-frame{width:100%;min-height:130px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:7px;background:var(--bg);padding:8px;overflow:auto}
+.met-slide-frame canvas{display:block;width:100%;height:auto;background:#fff;object-fit:contain}
+.met-slide-frame p{text-align:center;padding:12px;line-height:1.8;color:var(--muted)}
+.met-slide-question-heading{margin-top:24px}
+@media(max-width:600px){.met-slide-toolbar{gap:8px}.met-slide-toolbar .button{padding:9px 12px}.met-slide-toolbar form{order:3;width:100%}.met-slide-card{padding:10px}.met-slide-frame{padding:3px}}
