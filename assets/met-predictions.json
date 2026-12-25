@@ -606,7 +606,71 @@
         "page": "88",
         "multi": true
       }
-    ]
+    ],
+    "pageNotes": {
+      "56": {
+        "title": "Precipitation｜降水類型與 METAR 縮寫",
+        "rows": [
+          [
+            "DZ",
+            "Drizzle",
+            "毛毛雨"
+          ],
+          [
+            "RA",
+            "Rain",
+            "雨"
+          ],
+          [
+            "FZRA",
+            "Freezing rain",
+            "凍雨"
+          ],
+          [
+            "FZDZ",
+            "Freezing drizzle",
+            "凍毛毛雨"
+          ],
+          [
+            "SN",
+            "Snow",
+            "雪"
+          ],
+          [
+            "SG",
+            "Snow grains",
+            "雪粒"
+          ],
+          [
+            "IC",
+            "Ice crystals",
+            "冰晶"
+          ],
+          [
+            "PL",
+            "Ice pellets",
+            "冰粒"
+          ],
+          [
+            "GR",
+            "Hail",
+            "冰雹（直徑 ≥ 5 mm）"
+          ],
+          [
+            "GS",
+            "Small hail and/or snow pellets",
+            "小冰雹（直徑 < 5 mm）及／或霰"
+          ],
+          [
+            "RADZ",
+            "Rain and drizzle",
+            "雨與毛毛雨混合（p.86 補充）"
+          ]
+        ],
+        "summary": "FZ = Freezing；GR 與 GS 注意 5 mm 分界；RADZ 是 RA + DZ。",
+        "source": "PPT 3.pdf · PDF p.56（降水類型）、p.70、74、77、86（縮寫）"
+      }
+    }
   },
   {
     "name": "PPT 3｜霧與能見度",
