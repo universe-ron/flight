@@ -2,13 +2,13 @@
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sectional Chart | Flightdeck</title>
 <style>
 :root{color-scheme:light;--ink:#18332d;--muted:#536861;--line:#dae3de;--bg:#edf2ef;--panel:#fff;--accent:#126e58}*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit;background:white;border:1px solid var(--line);border-radius:8px;padding:8px 12px;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #39a17f;outline-offset:2px}a{color:var(--accent)}header{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#17332e;color:white;padding:12px 20px}header a{color:#e6f4ec;text-decoration:none;font-weight:750}header h1{font-size:16px;margin:0;font-weight:650}main{max-width:1700px;margin:auto;padding:12px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:12px;align-items:start}.mapbox,.inspector{border:1px solid var(--line);border-radius:13px;background:white;overflow:hidden}.mapbar{padding:9px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:12px}.map{height:calc(100dvh - 145px);min-height:360px;position:relative;overflow:hidden;background:#dce4d9;touch-action:none;overscroll-behavior:contain;cursor:crosshair;isolation:isolate;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.tiles,.overlays{position:absolute;inset:0;overflow:hidden;pointer-events:none}.tile{position:absolute;left:0;top:0;max-width:none;user-select:none;pointer-events:none}.cross{position:absolute;width:28px;height:28px;border:2px solid #d64135;border-radius:50%;box-shadow:0 0 0 2px white;transform:translate(-50%,-50%);pointer-events:none}.cross:before,.cross:after{content:"";position:absolute;background:#d64135;top:50%;left:50%;transform:translate(-50%,-50%)}.cross:before{height:2px;width:8px}.cross:after{height:8px;width:2px}.attribution{position:absolute;right:0;bottom:0;background:#ffffffe8;color:#273731;font-size:10px;padding:2px 6px;pointer-events:none}.map-error{position:absolute;left:10px;top:10px;max-width:80%;background:#fff;padding:6px 10px;border-radius:6px;color:#9b3029;font-size:12px}.inspector{max-height:calc(100dvh - 80px);overflow:auto}.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}.sheet-head strong{font-size:17px}.sheet-head button{font-size:20px;line-height:1;padding:6px 10px}.content{padding:14px 16px}.intro{color:var(--muted);margin:0 0 10px}.crop{position:relative;margin:0 0 12px;border:1px solid var(--line);border-radius:9px;background:#e5ebdf;overflow:hidden;min-height:75px;aspect-ratio:2/1;display:grid;place-items:center}.crop canvas{width:100%;height:100%;object-fit:contain;display:block}.crop .reticle{position:absolute;top:50%;left:50%;width:24px;height:24px;border:2px solid #d5382d;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 1px white;pointer-events:none}.tag{display:inline-block;border-radius:5px;background:#eaf4ed;color:#235f47;font-size:12px;font-weight:700;padding:3px 7px;margin-bottom:6px}.tag.uncertain{background:#fff1d2;color:#795b19}.detail h2{font-size:23px;line-height:1.25;margin:3px 0}.detail h3{font-size:16px;margin:0 0 8px;color:var(--muted)}.detail p{margin:9px 0}.example{border-left:3px solid var(--accent);background:#f0f6f1;padding:10px 12px;border-radius:0 7px 7px 0}.source{font-size:12px;color:var(--muted);margin:10px 0}.source a{font-weight:600}.search{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fbfdfb;margin:8px 0}.list{display:flex;flex-direction:column;gap:7px}.item{width:100%;text-align:left;display:flex;align-items:center;gap:10px;padding:10px 9px}.item:hover,.item.selected{background:#eaf5ed;border-color:#8dbca7}.swatch{flex:none;min-width:43px;max-width:65px;min-height:31px;display:grid;place-items:center;line-height:1.1;font-weight:800;font-size:14px;text-align:center;border:1px solid #dce2dc;border-radius:6px;background:#fafbf8;color:#235b89;white-space:pre-line}.swatch.magenta{color:#a03878}.swatch.black{color:#303b39}.swatch.dash{border:2px dashed currentColor}.swatch.solid{border:2px solid currentColor}.swatch.vignette{background:linear-gradient(90deg,#9f3776b0,#fdfcf8 85%)}.item strong{display:block;font-size:13px}.item small{display:block;font-size:12px;color:var(--muted)}.group{font-size:11px;letter-spacing:.06em;color:var(--muted);font-weight:700;margin:12px 0 2px}.foot{font-size:11px;color:var(--muted);padding:9px 12px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}.foot a{white-space:nowrap}.sheet-head .close{display:none}.mobileLegend{display:none}.status{font-size:12px;color:var(--muted);margin:9px 0}.smalllink{font-size:12px}.retry{font-size:12px;margin-top:5px}.guide-heading{display:flex;justify-content:space-between;align-items:center;margin-top:14px}.guide-heading strong{font-size:15px}.tap-help{font-size:12px;color:var(--muted)}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:760px){header{padding:10px 12px;gap:6px}header h1{font-size:14px}main{padding:5px}.workspace{display:block}.mapbox{border-radius:9px}.mapbar{padding:7px 9px}.map{height:calc(100dvh - 128px);min-height:310px}.mobileLegend{display:inline-block;padding:5px 9px;font-size:12px}.inspector{display:none;max-height:min(65dvh,620px);position:fixed;bottom:0;left:0;right:0;z-index:5;border-radius:17px 17px 0 0;box-shadow:0 -4px 28px #172d3b45;padding-bottom:env(safe-area-inset-bottom);overscroll-behavior:contain}.inspector.open{display:block}.sheet-head{padding:10px 14px}.sheet-head .close{display:block}.content{padding:12px 14px}.crop{aspect-ratio:3/1;max-height:115px}.detail h2{font-size:20px}.foot{gap:5px;font-size:10px}.sheet-head strong{font-size:16px}.mapbar .gesture{font-size:11px}}
-</style></head><body>
+.region-outline{position:absolute;border:2px solid #0c9c72;border-radius:4px;background:rgba(12,156,114,.09);pointer-events:none;box-shadow:0 0 0 1px #fff8}</style></head><body>
 <header><a href="./index.html#home">‹ Flightdeck</a><h1>San Francisco Sectional</h1><a class="smalllink" href="https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/" target="_blank" rel="noopener">FAA Legend ↗</a></header>
 <main><div class="workspace"><section class="mapbox"><div class="mapbar"><span class="gesture">雙指開合縮放 · 單指拖曳 · 輕點標示查看解釋</span><button class="mobileLegend" id="legendBtn">查閱圖例</button></div><div id="map" class="map" tabindex="0" aria-label="FAA Sectional 航圖，雙指縮放、單指移動、點選標示；電腦可使用滾輪或加減鍵"><div class="tiles" id="tiles"></div><div class="overlays" id="overlays"></div><div class="attribution">FAA Aeronautical Information Services · Esri</div><div id="map-error" class="map-error" hidden>圖磚載入失敗，請稍後重試或查閱官方 PDF。</div></div><div class="foot"><span>僅供地面學習 · 航圖版本以 FAA 為準</span><a href="https://aeronav.faa.gov/visual/12-24-2026/PDFs/San_Francisco.pdf" target="_blank" rel="noopener">完整 FAA Sectional PDF ↗</a></div></section><aside id="inspector" class="inspector" aria-label="航圖標示解釋"><div class="sheet-head"><strong>標示解釋</strong><button class="close" id="close" aria-label="關閉解釋">×</button></div><div class="content" id="content"></div></aside></div></main>
 <script>
 'use strict';
 const GUIDE='https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/';
-const GUIDE_PDF='https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf';
+const GUIDE_PDF='https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf';
 const WX_SOURCE='https://www.faa.gov/air_traffic/flight_info/aeronav/acf/media/RDs/24-01-387_Weather_Camera_Locations_on_VFR_Charts.pdf';
 const CHART='https://aeronav.faa.gov/visual/12-24-2026/PDFs/San_Francisco.pdf';
 const BASE='https://tiles.arcgis.com/tiles/ssFJjBXIUyZDrSYZ/arcgis/rest/services/VFR_Sectional/MapServer/tile/';
@@ -88,13 +88,15 @@ const raw=[
 ['glider','Glider Activity','滑翔機活動','G','滑翔機活動標示提示可能有 glider 出沒；應依 FAA 圖例核對實際圖案。','圖示只表示活動，不表示即時交通。','其他標示',33,'AB 4C p6','magenta'],
 ['ultralight','Ultralight Activity','超輕型航空活動','F','圓圈內 F 可標示 Ultralight Flight Park。活動、機場類型需依圖例核對。','並不是燃油代號。','其他標示',23,'AB 4C p3–4','magenta'],
 ['variation','Isogonic Line','等磁差線','14°E','等磁差線連接相同 variation 的位置。True direction 換算 Magnetic direction 時東磁差通常減、西磁差加。','TC 090°，variation 14°E，MC = 076°。','其他標示',10,'Kevin AB 01b p9–14','black'],
-['latlon','Latitude / Longitude','經緯度格線','38°','經線、緯線與刻度提供地理座標。緯度一分約 1 NM；經度一分距離依緯度而變。','黑色刻度不是航空空域邊界。','其他標示',10,'Kevin AB 01a p12–21, p34–36','black']
+['latlon','Latitude / Longitude','經緯度格線','38°','經線、緯線與刻度提供地理座標。緯度一分約 1 NM；經度一分距離依緯度而變。','黑色刻度不是航空空域邊界。','其他標示',10,'Kevin AB 01a p12–21, p34–36','black'],
+['morse','Morse Code Identifier','摩斯電碼識別','· –','導航台資訊框內的點與線是該地台的 Morse code 識別。它與旁邊三字母代號對應。','MCC 或 SAC 的識別電碼。','無線電導航',29,'7 Radio Nav'],
+['compass','VOR Compass Rose','VOR 方位羅盤','◯','環繞 VOR 的羅盤刻度用於辨讀以磁北為基準的方位，通常以十度為刻度。','27 表示 270° 方位刻度。','無線電導航',29,'7 Radio Nav']
+
 ];
 const entries=Object.fromEntries(raw.map(r=>[r[0],{id:r[0],en:r[1],zh:r[2],glyph:r[3],desc:r[4],example:r[5],group:r[6],page:r[7],lecture:r[8],cls:r[9]||''}]));
-// Hand-verified hitboxes on FAA z12 tiles 666–670/1570–1573, effective 24 Dec 2026.
+// Visually annotated hitboxes on FAA z12 tiles 664–671/1568–1575, effective 24 Dec 2026.
 // Rect coordinates refer to the actual unscaled raster pixels, not screen locations.
 const regions=[
-[990,1011,1114,1129,"mef","2² = 2,200 ft MSL"],
 [470,-169,892,-115,"vordme","McClellan VOR/DME"],
 [540,-125,832,-77,"vordme","MC CLELLAN"],
 [472,-79,890,-31,"channel","109.2 MHz · Ch 29 · MCC"],
@@ -117,17 +119,9 @@ const regions=[
 [1438,607,1484,655,"ctaf"],
 [1258,647,1358,685,"rp","RP 4"],
 [1190,699,1308,767,"obstacle","536 ft MSL / 219 ft AGL"],
-[1184,1151,1320,1221,"obstacle","624 ft MSL / 445 ft AGL"],
-[806,969,902,1041,"obstacle","360 ft MSL / 245 ft AGL"],
-[322,979,648,1037,"private","(Pvt) SKYWAY ESTATES"],
-[470,1201,772,1243,"private","MUSTANG (Pvt)"],
-[804,1063,970,1175,"private","(Pvt) ALTA MESA AIRPARK"],
 [-252,-45,-6,-15,"airportID","RIO LINDA (L36)"],
 [-186,15,-76,61,"rp","RP 17"],
 [996,279,1522,391,"approach","CTC NORCAL APP WITHIN 20 NM ON 127.4 / 317.5"],
-[1302,909,1350,987,"nonTower"],
-[630,971,716,1051,"nonTower"],
-[752,995,806,1067,"groupob"],
 [986,529,1019,564,'ctstar'],[1023,525,1066,568,'ctaf'],[1069,525,1111,568,'wx'],
 [781,613,836,651,'elev','98 ft MSL'],[841,614,890,652,'lighting','*L'],[892,614,951,651,'length','113 × 100 = 約 11,300 ft'],[957,613,1098,652,'unicom','122.95 MHz'],
 [766,527,981,566,'ct','120.65 MHz'],[824,567,1067,606,'atis','118.325 MHz'],[840,652,1039,688,'rp','RP 4R,22R'],
@@ -140,26 +134,166 @@ const regions=[
 [364,758,465,835,'obstacle','407 ft MSL / 328 ft AGL'],
 [90,477,151,530,'obstacle'],[45,549,148,620,'obstacle','343 ft MSL / 300 ft AGL'],
 [1148,651,1215,719,'obstacle'],
-[801,804,901,864,'spot','167 ft MSL'],
 [731,891,779,948,'parachute'],
-[997,667,1117,786,'nonTower'],
-[1019,282,1279,396,'approach'],
 [757,188,923,226,'landmark','factories'],
 [285,555,428,590,'landmark','drag strip'],
 [256,52,778,89,'airportID','MC CLELLAN AIRFIELD (MCC)'],
 [352,94,687,132,'awos','AWOS-3 125.975 MHz'],[304,137,356,174,'elev','77 ft MSL'],[374,137,413,173,'lighting','*L'],[422,137,478,174,'length','106 × 100 = 約 10,600 ft'],[490,136,658,176,'unicom','122.975 MHz'],[662,129,708,175,'ctaf'],[453,177,556,212,'rp','RP 16'],
 [202,34,243,71,'beacon'],[151,0,221,136,'nonTower'],
-[407,964,488,1003,'private'],
-[250,656,330,720,'classd'],[316,711,363,760,'classd'],[460,745,566,770,'classd'],[687,649,733,690,'classd'],[745,518,777,565,'classd'],
-[203,232,276,340,'radial','021°'],[265,423,365,524,'radial','036°'],
-[0,692,287,731,'airportID','SACRAMENTO EXEC (SAC)'],
-[0,766,297,811,'atis','ATIS 118.075 MHz'],
 [313,246,581,294,'urban','CARMICHAEL'],[0,330,335,380,'urban','SACRAMENTO'],
 [867,13,1056,50,'urban','FOLSOM'],[824,933,1017,971,'landmark','fish hatchery'],
-[1020,70,1177,160,'groupob'],[1068,175,1177,252,'obstacle','1110 ft MSL / 328 ft AGL']
+[1020,70,1177,160,'groupob'],[1068,175,1177,252,'obstacle','1110 ft MSL / 328 ft AGL'],
+[-220, -512, -141, -402, "classc", "41/16 = 4,100 / 1,600 ft MSL"],
+[13, -482, 74, -417, "obstacle", "318 ft MSL / 253 ft AGL"],
+[-6, -414, 93, -335, "obstacle", "318 ft MSL / 253 ft AGL"],
+[-451, -359, -321, -325, "urban", "Verona"],
+[-323, -300, -250, -227, "private", "RIEGO FLIGHT STRIP (Pvt)"],
+[-145, -366, -62, -333, "private", "(Pvt)"],
+[-223, -328, 22, -254, "airportID", "RIEGO FLIGHT STRIP"],
+[-173, -252, -116, -219, "elev", "21 ft MSL"],
+[-87, -253, -42, -221, "length", "24 × 100 = 約 2,400 ft"],
+[239, -366, 474, -329, "urban", "ROSEVILLE"],
+[273, -300, 337, -230, "obstacle", "425 ft MSL / 302 ft AGL"],
+[338, -309, 438, -235, "obstacle", "425 ft MSL / 302 ft AGL"],
+[-94, -145, -12, -79, "groupob", "540 ft MSL / 504 ft AGL"],
+[-5, -197, 97, -114, "groupob", "540 ft MSL / 504 ft AGL"],
+[-420, -86, -301, 28, "towered", "Sacramento International：平行跑道"],
+[-382, -69, -340, -27, "beacon"],
+[-266, -64, 12, -29, "airportID", "RIO LINDA (L36)"],
+[-283, -21, -233, 13, "elev", "46 ft MSL"],
+[-201, -21, -152, 15, "length", "26 × 100 = 約 2,600 ft"],
+[-139, -23, -28, 13, "unicom", "123.0 MHz"],
+[-21, -23, 20, 19, "ctaf"],
+[-176, 23, -76, 58, "rp", "RP 17"],
+[12, -15, 111, 82, "nonTower", "RIO LINDA (L36)"],
+[153, -18, 213, 130, "nonTower", "MC CLELLAN AIRFIELD (MCC)"],
+[199, 36, 243, 72, "beacon"],
+[258, -42, 361, 34, "obstacle", "448 ft MSL / 347 ft AGL"],
+[363, -14, 422, 51, "obstacle", "448 ft MSL / 347 ft AGL"],
+[-399, 75, -296, 148, "groupob", "532 ft MSL / 512 ft AGL"],
+[-292, 118, -221, 191, "groupob", "532 ft MSL / 512 ft AGL"],
+[-77, 83, 5, 155, "groupob", "569 ft MSL"],
+[14, 98, 110, 133, "groupob", "569 ft MSL"],
+[-275, 222, -210, 293, "obstacle", "222 ft MSL"],
+[-229, 207, -136, 243, "obstacle", "222 ft MSL"],
+[-329, 284, -245, 365, "private", "圓圈 R：私人 / 限制使用機場"],
+[-248, 339, -155, 405, "groupob", "255 ft MSL / 233 ft AGL"],
+[-175, 399, -78, 473, "groupob", "575 ft MSL / 550 ft AGL"],
+[-144, 312, -66, 397, "groupob", "575 ft MSL / 550 ft AGL"],
+[-304, 399, -230, 464, "groupob"],
+[-476, 392, -396, 511, "classc", "41/16 = 4,100 / 1,600 ft MSL"],
+[-40, 332, 344, 383, "urban", "SACRAMENTO"],
+[218, 226, 315, 343, "radial", "021°"],
+[300, 429, 383, 511, "radial", "036°"],
+[811, -497, 968, -459, "urban", "Loomis"],
+[822, -416, 981, -338, "urban", "Hidden Valley"],
+[686, -452, 811, -321, "airway", "V392-494"],
+[752, -326, 841, -259, "groupob", "708 ft MSL / 435 ft AGL"],
+[687, -261, 764, -199, "groupob", "708 ft MSL / 435 ft AGL"],
+[1075, -436, 1182, -337, "water", "Folsom Lake，圖示水面標高 466 ft MSL"],
+[879, -245, 1047, -127, "water", "Folsom Lake"],
+[1198, -512, 1276, -480, "spot", "1869 ft MSL"],
+[1357, -187, 1467, -158, "spot", "2059 ft MSL"],
+[1370, -149, 1396, -122, "spot", "2059 ft MSL"],
+[1444, -365, 1509, -295, "compass", "27：VOR compass rose 的 270° 方位刻度"],
+[604, -168, 789, -134, "vordme", "VOR-DME"],
+[575, -126, 834, -91, "vordme", "MC CLELLAN"],
+[567, -87, 657, -53, "channel", "Ch 29"],
+[666, -87, 751, -53, "channel", "MCC"],
+[758, -88, 888, -48, "morse", "MCC 的 Morse code"],
+[885, 13, 1052, 53, "urban", "FOLSOM"],
+[1043, -29, 1153, 44, "groupob", "1,130 ft MSL / 300 ft AGL"],
+[1031, 72, 1094, 132, "groupob", "1,130 ft MSL / 300 ft AGL"],
+[1083, 98, 1156, 166, "groupob", "1,110 ft MSL / 328 ft AGL"],
+[1171, -7, 1335, 71, "urban", "Cameron Park"],
+[1349, -53, 1448, 44, "nonTower", "Cameron Park Airport"],
+[1207, 141, 1296, 185, "spot", "1328 ft MSL"],
+[764, 190, 897, 221, "landmark", "factories"],
+[994, 274, 1535, 398, "approach", "CTC NORCAL APP WITHIN 20 NM ON 127.4 / 317.5 MHz"],
+[-482, 538, -383, 620, "groupob", "312 ft MSL / 299 ft AGL"],
+[-381, 602, -307, 667, "groupob", "312 ft MSL / 299 ft AGL"],
+[-281, 551, -179, 654, "dceil", "[25] = 2,500 ft MSL"],
+[-141, 589, -28, 701, "towered", "SACRAMENTO EXEC (SAC)"],
+[-187, 719, 276, 761, "airportID", "SACRAMENTO EXEC (SAC)"],
+[-224, 771, -15, 808, "ct", "119.5 MHz"],
+[-13, 771, 18, 808, "ctstar"],
+[22, 770, 62, 809, "ctaf"],
+[75, 770, 300, 807, "atis", "118.075 MHz"],
+[-105, 823, -50, 856, "elev", "23 ft MSL"],
+[-44, 823, -6, 857, "lighting", "*L"],
+[11, 823, 61, 857, "length", "55 × 100 = 約 5,500 ft"],
+[73, 823, 193, 857, "unicom", "122.95 MHz"],
+[-165, 857, -88, 936, "private", "CLARKSBURG (Pvt)"],
+[-512, 812, -202, 844, "private", "CLARKSBURG (Pvt)"],
+[-463, 853, -417, 884, "length", "22 × 100 = 約 2,200 ft"],
+[-188, 976, 280, 1097, "vortac", "SACRAMENTO VORTAC (SAC)"],
+[-174, 1035, -65, 1073, "channel", "115.2 MHz"],
+[-53, 1040, 35, 1073, "channel", "Ch 99"],
+[40, 1040, 116, 1073, "channel", "SAC"],
+[130, 1028, 246, 1084, "morse", "SAC 的 Morse code"],
+[-95, 1155, 4, 1191, "urban", "Hood"],
+[238, 921, 341, 986, "urban", "Elk Grove"],
+[225, 1110, 281, 1170, "obstacle", "330 ft MSL"],
+[283, 1157, 361, 1196, "obstacle", "330 ft MSL"],
+[137, 1187, 234, 1256, "radial", "113°"],
+[134, 1245, 206, 1301, "airway", "V23"],
+[-164, 1203, -91, 1233, "private", "(Pvt)"],
+[-275, 1234, 25, 1269, "airportID", "FLYING B RANCH"],
+[-200, 1279, -154, 1309, "elev", "19 ft MSL"],
+[-112, 1279, -67, 1309, "length", "14 × 100 = 約 1,400 ft"],
+[41, 1242, 120, 1321, "private", "FLYING B RANCH (Pvt)"],
+[60, 1382, 143, 1459, "nonTower", "FRANKLIN FLD"],
+[185, 1395, 511, 1431, "airportID", "FRANKLIN FLD"],
+[127, 1441, 180, 1471, "elev", "23 ft MSL"],
+[217, 1439, 267, 1471, "length", "31 × 100 = 約 3,100 ft"],
+[271, 1440, 381, 1474, "unicom", "122.9 MHz"],
+[387, 1434, 427, 1478, "ctaf"],
+[-280, 1385, -174, 1461, "obstacle", "2,030 ft MSL / 2,030 ft AGL"],
+[-163, 1357, -72, 1426, "obstacle", "2,030 ft MSL / 2,030 ft AGL"],
+[202, 1320, 259, 1378, "compass", "VOR compass rose"],
+[-451, 1042, -340, 1196, "radial", "195°"],
+[-333, 1047, -272, 1194, "radial", "177°"],
+[1102, 572, 1527, 603, "airportID", "RANCHO MURIETA (RIU)"],
+[1149, 620, 1215, 649, "elev", "144 ft MSL"],
+[1262, 620, 1313, 646, "length", "38 × 100 = 約 3,800 ft"],
+[1323, 619, 1438, 647, "unicom", "122.8 MHz"],
+[1447, 611, 1490, 651, "ctaf"],
+[1274, 660, 1354, 685, "rp", "RP 4"],
+[1001, 667, 1117, 783, "nonTower", "RANCHO MURIETA (RIU)"],
+[1158, 658, 1216, 717, "obstacle", "536 ft MSL / 219 ft AGL"],
+[1219, 703, 1309, 769, "obstacle", "536 ft MSL / 219 ft AGL"],
+[799, 806, 820, 823, "spot", "167 ft MSL"],
+[845, 832, 904, 864, "spot", "167 ft MSL"],
+[732, 890, 781, 953, "parachute"],
+[819, 936, 1011, 963, "landmark", "fish hatchery"],
+[636, 987, 708, 1056, "private", "SKYWAY ESTATES (Pvt)"],
+[737, 1020, 811, 1078, "groupob", "360 ft MSL / 245 ft AGL"],
+[814, 974, 912, 1047, "groupob", "360 ft MSL / 245 ft AGL"],
+[676, 1105, 744, 1173, "private", "ALTA MESA AIRPARK (Pvt)"],
+[834, 1072, 912, 1107, "private", "(Pvt)"],
+[767, 1116, 978, 1186, "airportID", "ALTA MESA AIRPARK"],
+[797, 1187, 859, 1216, "elev", "125 ft MSL"],
+[911, 1186, 957, 1216, "length", "26 × 100 = 約 2,600 ft"],
+[512, 1204, 783, 1236, "private", "MUSTANG (Pvt)"],
+[569, 1243, 616, 1271, "elev", "45 ft MSL"],
+[667, 1243, 713, 1272, "length", "40 × 100 = 約 4,000 ft"],
+[989, 1017, 1111, 1129, "mef", "2² = 2,200 ft MSL"],
+[959, 1209, 1037, 1271, "groupob", "624 ft MSL / 445 ft AGL"],
+[1148, 1143, 1241, 1210, "groupob", "624 ft MSL / 445 ft AGL"],
+[1140, 1218, 1258, 1282, "landmark", "cooling twrs（冷卻塔）"],
+[586, 1382, 666, 1459, "private", "BOTTOMORE RANCH (Pvt)"],
+[806, 1351, 883, 1383, "private", "(Pvt)"],
+[678, 1388, 1034, 1421, "airportID", "BOTTOMORE RANCH"],
+[755, 1423, 806, 1450, "elev", "70 ft MSL"],
+[841, 1422, 891, 1449, "length", "29 × 100 = 約 2,900 ft"],
+[1257, 916, 1348, 1003, "private", "EAGLE / DAVID WA…（私人機場；名稱超出本區）"],
+[1400, 1108, 1434, 1135, "landmark", "礦場符號"],
+[1361, 1044, 1395, 1078, "landmark", "礦場符號"],
+[1488, 1300, 1522, 1331, "landmark", "礦場符號"],
+[1401, 1395, 1484, 1487, "airway", "T331"],
 ];
 const WORLD=256*2**12,origin=[666*256,1570*256],MIN=8,MAX=15;
-let center=[origin[0]+665,origin[1]+520],zoom=11,selectedPoint=null,selectionId=0,frame=0,activePointers=new Map(),gesture=null,tileNodes=new Map(),imgCache=new Map(),workerPromise=null,ocrQueue=Promise.resolve();
+let center=[origin[0]+665,origin[1]+520],zoom=11,selectedPoint=null,selectionId=0,frame=0,activePointers=new Map(),gesture=null,tileNodes=new Map(),imgCache=new Map(),selectedRegion=null;
 function scale(){return 2**(zoom-12)}
 function clamp(n,a,b){return Math.min(b,Math.max(a,n))}
 function local(x,y){const r=map.getBoundingClientRect();return [x-r.left,y-r.top]}
@@ -167,9 +301,9 @@ function toWorld(p){return [center[0]+(p[0]-map.clientWidth/2)/scale(),center[1]
 function toScreen(p){return [(p[0]-center[0])*scale()+map.clientWidth/2,(p[1]-center[1])*scale()+map.clientHeight/2]}
 function boundCenter(){center=center.map(x=>clamp(x,0,WORLD))}
 function requestDraw(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
-function draw(){const z=clamp(Math.floor(zoom+.25),8,12),factor=2**(12-z),s=256*factor*scale(),cx=center[0]/factor,cy=center[1]/factor,w=map.clientWidth,h=map.clientHeight;
+function draw(){const z=zoom>=10.75?12:clamp(Math.floor(zoom+.25),8,12),factor=2**(12-z),s=256*factor*scale(),cx=center[0]/factor,cy=center[1]/factor,w=map.clientWidth,h=map.clientHeight;
 const tx0=Math.floor((cx-w/(2*scale()*factor))/256),tx1=Math.floor((cx+w/(2*scale()*factor))/256),ty0=Math.floor((cy-h/(2*scale()*factor))/256),ty1=Math.floor((cy+h/(2*scale()*factor))/256),keys=new Set();
-for(let y=ty0;y<=ty1;y++)for(let x=tx0;x<=tx1;x++){if(x<0||y<0||x>=2**z||y>=2**z)continue;const key=z+'/'+y+'/'+x;keys.add(key);let img=tileNodes.get(key);if(!img){img=make('img',undefined,'tile');img.alt='';img.draggable=false;img.src=BASE+key;img.onerror=()=>{el('map-error').hidden=false};tileNodes.set(key,img);tiles.append(img)}img.style.width=(s+.5)+'px';img.style.height=(s+.5)+'px';img.style.transform='translate('+((x*256-cx)*scale()*factor+w/2)+'px,'+((y*256-cy)*scale()*factor+h/2)+'px)'}for(const [key,img] of tileNodes)if(!keys.has(key)){img.remove();tileNodes.delete(key)}overlay.replaceChildren();if(selectedPoint){const [x,y]=toScreen(selectedPoint);const mark=make('div',undefined,'cross');mark.style.left=x+'px';mark.style.top=y+'px';overlay.append(mark)}}
+for(let y=ty0;y<=ty1;y++)for(let x=tx0;x<=tx1;x++){if(x<0||y<0||x>=2**z||y>=2**z)continue;const key=z+'/'+y+'/'+x;keys.add(key);let img=tileNodes.get(key);if(!img){img=make('img',undefined,'tile');img.alt='';img.draggable=false;img.src=BASE+key;img.onerror=()=>{el('map-error').hidden=false};tileNodes.set(key,img);tiles.append(img)}img.style.width=(s+.5)+'px';img.style.height=(s+.5)+'px';img.style.transform='translate('+((x*256-cx)*scale()*factor+w/2)+'px,'+((y*256-cy)*scale()*factor+h/2)+'px)'}for(const [key,img] of tileNodes)if(!keys.has(key)){img.remove();tileNodes.delete(key)}overlay.replaceChildren();if(selectedRegion&&!selectedRegion[6]){const r=selectedRegion,a=toScreen([origin[0]+r[0],origin[1]+r[1]]),b=toScreen([origin[0]+r[2],origin[1]+r[3]]);const box=make('div',undefined,'region-outline');Object.assign(box.style,{left:a[0]+'px',top:a[1]+'px',width:(b[0]-a[0])+'px',height:(b[1]-a[1])+'px'});overlay.append(box)}if(selectedPoint){const [x,y]=toScreen(selectedPoint);const mark=make('div',undefined,'cross');mark.style.left=x+'px';mark.style.top=y+'px';overlay.append(mark)}}
 function zoomAt(next,p,anchor=toWorld(p)){zoom=clamp(next,MIN,MAX);center=[anchor[0]-(p[0]-map.clientWidth/2)/scale(),anchor[1]-(p[1]-map.clientHeight/2)/scale()];boundCenter();requestDraw()}
 function startGesture(){const ps=[...activePointers.values()];if(ps.length>=2){const [a,b]=ps,m=[(a[0]+b[0])/2,(a[1]+b[1])/2];gesture={type:'pinch',dist:Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1])),z:zoom,anchor:toWorld(m),moved:true}}else if(ps.length===1){gesture={type:'drag',at:ps[0],center:center.slice(),moved:true}}else gesture=null}
 map.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;const p=local(e.clientX,e.clientY);activePointers.set(e.pointerId,p);map.setPointerCapture(e.pointerId);if(activePointers.size===1)gesture={type:'drag',at:p,center:center.slice(),moved:false};else startGesture()});
@@ -179,44 +313,46 @@ map.addEventListener('pointerup',e=>endPointer(e));map.addEventListener('pointer
 map.addEventListener('wheel',e=>{e.preventDefault();zoomAt(zoom-clamp(e.deltaY,-120,120)/240,local(e.clientX,e.clientY))},{passive:false});map.addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});map.addEventListener('gesturechange',e=>e.preventDefault(),{passive:false});
 map.addEventListener('keydown',e=>{if(['+','=','-'].includes(e.key)){e.preventDefault();zoomAt(zoom+(e.key==='-'?-0.5:0.5),[map.clientWidth/2,map.clientHeight/2])}else if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();const d=80/scale();if(e.key==='ArrowUp')center[1]-=d;if(e.key==='ArrowDown')center[1]+=d;if(e.key==='ArrowLeft')center[0]-=d;if(e.key==='ArrowRight')center[0]+=d;boundCenter();requestDraw()}});
 new ResizeObserver(requestDraw).observe(map);
-function findRegion(p){if(Date.now()>=Date.parse('2027-02-18T09:01:00Z'))return null;const [x,y]=[p[0]-origin[0],p[1]-origin[1]];return regions.filter(r=>x>=r[0]&&x<=r[2]&&y>=r[1]&&y<=r[3]).sort((a,b)=>(a[2]-a[0])*(a[3]-a[1])-(b[2]-b[0])*(b[3]-b[1]))[0]||null}
+
+// 128-native-pixel spatial grid. A region is registered in every cell it intersects.
+// Rectangles are precise labels; polylines use a distance test, so the empty space inside a curve does not count.
+const CELL=128, grid=new Map(), PATHS=[["classd", "藍色虛線邊界", [[207, 386], [219, 345], [244, 308], [282, 272], [330, 246], [375, 229], [426, 216], [476, 213], [522, 221], [573, 239], [627, 240]], 12], ["classd", "藍色虛線邊界", [[775, 232], [797, 265], [816, 303], [838, 341], [858, 377], [857, 397]], 10], ["classd", "藍色虛線邊界", [[767, 521], [759, 554], [751, 577], [732, 606], [715, 632], [689, 659], [665, 683], [633, 705]], 12], ["classd", "藍色虛線邊界", [[307, 702], [348, 724], [379, 737], [422, 753], [475, 761], [530, 759], [572, 749], [615, 728]], 11], ["classd", "藍色虛線邊界", [[211, 388], [209, 428], [210, 466], [222, 505], [242, 553], [265, 604], [289, 660], [307, 702]], 10], ["latlon", "緯線與刻度", [[0, 690], [303, 690], [619, 690], [950, 690], [1280, 690]], 4], ["latlon", "經線與刻度", [[934, 695], [943, 821], [948, 955], [959, 1100], [963, 1280]], 4]];
+function area(r){return (r[2]-r[0])*(r[3]-r[1])}
+function gridKey(x,y){return Math.floor(x/CELL)+','+Math.floor(y/CELL)}
+function addIndex(r){for(let x=Math.floor(r[0]/CELL);x<=Math.floor(r[2]/CELL);x++)for(let y=Math.floor(r[1]/CELL);y<=Math.floor(r[3]/CELL);y++){const k=x+','+y;if(!grid.has(k))grid.set(k,[]);grid.get(k).push(r)}}
+for(const r of regions)addIndex(r);
+for(const [id,value,points,t] of PATHS){const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);addIndex([Math.min(...xs)-t,Math.min(...ys)-t,Math.max(...xs)+t,Math.max(...ys)+t,id,value,points,t]);}
+function segmentDistance(x,y,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],q=clamp(((x-a[0])*dx+(y-a[1])*dy)/(dx*dx+dy*dy||1),0,1);return Math.hypot(x-a[0]-q*dx,y-a[1]-q*dy)}
+function distance(r,x,y){if(r[6]){let d=Infinity;for(let i=1;i<r[6].length;i++)d=Math.min(d,segmentDistance(x,y,r[6][i-1],r[6][i]));return Math.max(0,d-r[7]);}return Math.hypot(Math.max(r[0]-x,0,x-r[2]),Math.max(r[1]-y,0,y-r[3]));}
+function findRegions(p){if(Date.now()>=Date.parse('2027-02-18T09:01:00Z'))return {exact:[],nearby:[],expired:true};const x=p[0]-origin[0],y=p[1]-origin[1],cellX=Math.floor(x/CELL),cellY=Math.floor(y/CELL),list=new Set();for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)for(const r of grid.get((cellX+i)+','+(cellY+j))||[])list.add(r);
+const exact=[...list].filter(r=>distance(r,x,y)===0).sort((a,b)=>Number(!!a[6])-Number(!!b[6])||area(a)-area(b));
+const nearby=[...list].filter(r=>!exact.includes(r)&&distance(r,x,y)<=CELL*.7).sort((a,b)=>distance(a,x,y)-distance(b,x,y)||area(a)-area(b));
+return {exact,nearby:nearby.slice(0,7),expired:false};}
+function findRegion(p){return findRegions(p).exact[0]||null}
 function openSheet(){panel.classList.add('open');panel.scrollTop=0}
-function closeSheet(){panel.classList.remove('open');selectionId++;selectedPoint=null;requestDraw();intro()}
-el('close').onclick=closeSheet;el('legendBtn').onclick=()=>{selectionId++;selectedPoint=null;requestDraw();intro();openSheet()};
-function source(e){let d=make('div',undefined,'source');d.append('官方依據：',link('FAA Chart Users’ Guide'+(e.page?' p'+e.page:''),e.id==='wx'?WX_SOURCE:e.page?GUIDE_PDF+'#page='+e.page:GUIDE));if(e.lecture)d.append(make('div','教材參考：'+e.lecture+'（PDF 頁碼）'));return d}
-function renderDetail(target,e,kind,value){target.replaceChildren();append(target,make('div',kind==='verified'?'已核對航圖標示':kind==='ocr'?'文字辨識・請核對':kind==='possible'?'可能的標示・請核對':'圖例解釋','tag'+(kind==='ocr'||kind==='possible'?' uncertain':'')),make('h2',e.en),make('h3',e.zh));if(value)target.append(make('p',value,'example'));append(target,make('p',e.desc),make('p','例：'+e.example,'example'),source(e));if(kind==='verified')target.append(make('p','適用於已核對的 2026/12/24–2027/02/18 Mather 圖版；若圖磚更新或顯示不同，以實際圖版為準。','status'))}
+function closeSheet(){panel.classList.remove('open');selectionId++;selectedPoint=null;selectedRegion=null;requestDraw();intro()}
+el('close').onclick=closeSheet;el('legendBtn').onclick=()=>{selectionId++;selectedPoint=null;selectedRegion=null;requestDraw();intro();openSheet()};
+function source(e){let d=make('div',undefined,'source');d.append('官方依據：',link('FAA Chart Users’ Guide',e.id==='wx'?WX_SOURCE:GUIDE));if(e.lecture)d.append(make('div','教材參考：'+e.lecture+'（PDF 頁碼）'));return d}
+function renderDetail(target,e,kind,value){target.replaceChildren();append(target,make('div',kind==='verified'?'已核對航圖標示':kind==='nearby'?'附近標示（非點選位置）':'圖例解釋','tag'+(kind==='nearby'?' uncertain':'')),make('h2',e.en),make('h3',e.zh));if(value)target.append(make('p',value,'example'));append(target,make('p',e.desc),make('p','例：'+e.example,'example'),source(e));if(kind==='verified')target.append(make('p','依 2026/12/24–2027/02/18 航圖建立；僅供地面學習，實際飛行須使用現行 FAA 圖資。','status'))}
 function swatch(e){const s=make('span',e.glyph,'swatch '+e.cls);s.setAttribute('aria-hidden','true');return s}
-function catalog(target,detail,ids=[],title='對照航圖標示'){const bar=make('div',undefined,'guide-heading');bar.append(make('strong',title),link('完整 FAA Legend ↗',GUIDE));const input=make('input',undefined,'search');input.placeholder='搜尋文字、代號或顏色，例如 CT、[26]、藍色';input.setAttribute('aria-label','搜尋航圖圖例');const list=make('div',undefined,'list');const order=[...new Set([...ids,...raw.map(r=>r[0])])];function render(){list.replaceChildren();let group='';const q=input.value.toLowerCase().trim();for(const id of order){const e=entries[id];if(q&&!Object.values(e).join(' ').toLowerCase().includes(q))continue;if(e.group!==group){list.append(make('div',e.group,'group'));group=e.group}const b=button('',()=>{renderDetail(detail,e,'legend');detail.scrollIntoView({block:'nearest',behavior:'instant'});for(const it of list.querySelectorAll('button'))it.classList.toggle('selected',it.dataset.id===id)},'item');b.dataset.id=id;append(b,swatch(e),append(make('span'),make('strong',e.en),make('small',e.zh)));list.append(b)}if(!list.childElementCount)list.append(make('p','找不到，請試英文縮寫或參考 FAA 完整圖例。','status'))}input.oninput=render;append(target,bar,input,list);render()}
-function intro(){content.replaceChildren();append(content,make('p','輕點航圖上的數字、文字或符號，查看它的意思。Mather 區域已核對的標示會直接解釋；其他位置使用本機文字辨識及圖例輔助。','intro'));const d=make('div',undefined,'detail');content.append(d);catalog(content,d)}
+function catalog(target,detail,ids=[],title='對照航圖標示'){const bar=make('div',undefined,'guide-heading');bar.append(make('strong',title),link('完整 FAA Legend ↗',GUIDE));const input=make('input',undefined,'search');input.placeholder='搜尋文字、代號或顏色，例如 CT、[26]、藍色';input.setAttribute('aria-label','搜尋航圖圖例');const list=make('div',undefined,'list');const order=[...new Set([...ids,...raw.map(r=>r[0])])];function render(){list.replaceChildren();let group='';const q=input.value.toLowerCase().trim();for(const id of order){const e=entries[id];if(q&&!Object.values(e).join(' ').toLowerCase().includes(q))continue;if(e.group!==group){list.append(make('div',e.group,'group'));group=e.group}const b=button('',()=>{selectedRegion=null;requestDraw();renderDetail(detail,e,'legend');detail.scrollIntoView({block:'nearest',behavior:'instant'});for(const it of list.querySelectorAll('button'))it.classList.toggle('selected',it.dataset.id===id)},'item');b.dataset.id=id;append(b,swatch(e),append(make('span'),make('strong',e.en),make('small',e.zh)));list.append(b)}if(!list.childElementCount)list.append(make('p','找不到，請試英文縮寫或參考 FAA 完整圖例。','status'))}input.oninput=render;append(target,bar,input,list);render()}
+function intro(){content.replaceChildren();append(content,make('p','輕點航圖上的數字、文字或符號，查看它的意思。Sacramento 周邊已建置 216 個標示區域及 7 條線段索引。輕點標示直接查看解釋；未建置的位置不會自動猜測。','intro'));const d=make('div',undefined,'detail');content.append(d);catalog(content,d)}
 function loadImage(key){if(imgCache.has(key))return imgCache.get(key);const promise=new Promise((resolve,reject)=>{const im=new Image();im.crossOrigin='anonymous';im.onload=()=>resolve(im);im.onerror=()=>reject(Error('chart image unavailable'));im.src=BASE+key});imgCache.set(key,promise);promise.catch(()=>imgCache.delete(key));if(imgCache.size>60)imgCache.delete(imgCache.keys().next().value);return promise}
 async function cropAt(p,w=192,h=120){const x0=Math.floor(p[0]-w/2),y0=Math.floor(p[1]-h/2),c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d',{willReadFrequently:true});const jobs=[];for(let y=Math.floor(y0/256);y<=Math.floor((y0+h)/256);y++)for(let x=Math.floor(x0/256);x<=Math.floor((x0+w)/256);x++)jobs.push(loadImage('12/'+y+'/'+x).then(img=>ctx.drawImage(img,x*256-x0,y*256-y0)));await Promise.all(jobs);return c}
-function getWorker(){if(workerPromise)return workerPromise;workerPromise=(async()=>{if(!window.Tesseract){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js';s.onload=resolve;s.onerror=reject;document.head.append(s)})}const worker=await window.Tesseract.createWorker('eng',1,{workerPath:'https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/worker.min.js',corePath:'https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0',langPath:'https://tessdata.projectnaptha.com/4.0.0_fast'});await worker.setParameters({tessedit_pageseg_mode:'11'});return worker})().catch(e=>{workerPromise=null;throw e});return workerPromise}
-function textMatches(s){s=s.toUpperCase().replace(/\s+/g,' ');const checks=[
-[/\bWX(?:\s*CAM)?\b/,'wx'],[/\bATIS\b/,'atis'],[/\bAWOS(?:-\d)?\b/,'awos'],[/\bASOS\b/,'asos'],[/\bCT\s*[-:]?\s*\d{3}(?:\.\d+)?/,'ct'],[/\bCTAF\b/,'ctaf'],[/\bUNICOM\b/,'unicom'],[/\bCTC\b|\bAPP\b/,'approach'],[/\bFSS\b/,'fss'],[/\bRP\s*\d/,'rp'],[/\*\s*L\b/,'lighting'],[/\bNO\s+SVFR\b/,'svfr'],[/\bAOE\b/,'aoe'],[/\bPVT\b/,'private'],[/\bBLDG\b/,'bldg'],[/\bNOTAMS?\b|\bSUPPLEMENT\b/,'hours'],[/\bVORTAC\b/,'vortac'],[/\bVOR\s*[/ -]\s*DME\b/,'vordme'],[/\bVOR\b/,'vor'],[/\bDME\b/,'dme'],[/\bNDB\b/,'ndb'],[/\bCH\s*\d{1,3}\b/,'channel'],[/\bMOA\b/,'moa'],[/\bR[- ]\d{3,}/,'restricted'],[/\bP[- ]\d{2,}/,'prohibited'],[/\bW[- ]\d{2,}/,'warning'],[/\bA[- ]\d{2,}/,'alert'],[/\b(?:VR|IR)\s*\d{3,4}\b/,'mtr'],[/\bV\s*\d{1,3}\b/,'airway'],[/\bTFR\b/,'tfr'],[/\bSFC\b/,'sfc'],[/\bCLASS\s*D\b/,'classd'],[/\bCLASS\s*C\b/,'classc'],[/\bCLASS\s*B\b/,'classb'],[/\bUC\b/,'uc'],[/\b\d{2,5}\s*\(\s*\d{2,4}\s*\)/,'obstacle'],[/\[\s*-?\d{1,3}\s*\]/,'dceil'],[/\b\d{1,2}\s*°\s*[EW]\b/,'variation'],[/\b\d{2,3}\s*°/,'radial'],[/\bVP[A-Z]{2,4}\b/,'waypoint']];return checks.filter(([re])=>re.test(s)).map(x=>x[1])}
-function nearestLines(data,w,h){const lines=(data.blocks||[]).flatMap(b=>(b.paragraphs||[]).flatMap(p=>p.lines||[]));return lines.map(l=>({text:l.text.trim(),height:l.bbox.y1-l.bbox.y0,dist:Math.hypot(Math.max(l.bbox.x0-w/2,0,w/2-l.bbox.x1),Math.max(l.bbox.y0-h/2,0,h/2-l.bbox.y1))})).filter(l=>l.text).sort((a,b)=>a.dist-b.dist)}
-const symbolTemplates= [{"id":"obstacle","color":"blue","pos":[-24,-26,-21,-26,-18,-26,-15,-26,-6,-26,-3,-26,0,-26,21,-26,24,-26,-6,-23,-3,-23,0,-23,18,-23,21,-23,-9,-20,-6,-20,-3,-20,0,-20,3,-20,15,-20,18,-20,-9,-17,-6,-17,-3,-17,0,-17,3,-17,15,-17,18,-17,-9,-14,-6,-14,-3,-14,0,-14,3,-14,6,-14,15,-14,-12,-11,-9,-11,-6,-11,0,-11,3,-11,6,-11,15,-11,-12,-8,-9,-8,-6,-8,0,-8,3,-8,6,-8,-15,-5,-12,-5,-9,-5,0,-5,3,-5,6,-5,9,-5,-15,-2,-12,-2,-9,-2,3,-2,6,-2,9,-2,-18,1,-15,1,-12,1,3,1,6,1,9,1,12,1,-18,4,-15,4,-12,4,6,4,9,4,12,4,-21,7,-18,7,-15,7,6,7,9,7,12,7,15,7,-21,10,-18,10,-15,10,9,10,12,10,15,10,-24,13,-21,13,-18,13,-15,13,9,13,12,13,15,13,18,13,-24,16,-21,16,-18,16,12,16,15,16,18,16,-27,19,-24,19,-21,19,-18,19,-6,19,-3,19,0,19,12,19,15,19,18,19,-27,22,-24,22,-21,22,-18,22,-6,22,-3,22,0,22,15,22,18,22,21,22,-6,25,-3,25,0,25],"neg":[-27,-26,-12,-26,-9,-26,3,-26,6,-26,9,-26,15,-26,-27,-23,-24,-23,-21,-23,-18,-23,-15,-23,-12,-23,-9,-23,3,-23,6,-23,9,-23,24,-23,-27,-20,-24,-20,-21,-20,-18,-20,-15,-20,-12,-20,6,-20,9,-20,24,-20,-27,-17,-24,-17,-21,-17,-18,-17,-15,-17,-12,-17,6,-17,9,-17,21,-17,24,-17,-27,-14,-24,-14,-21,-14,-18,-14,-15,-14,-12,-14,9,-14,21,-14,24,-14,-27,-11,-24,-11,-21,-11,-18,-11,-15,-11,9,-11,12,-11,18,-11,21,-11,24,-11,-18,-8,-15,-8,-3,-8,12,-8,-21,-5,-18,-5,-6,-5,-3,-5,12,-5,15,-5,18,-5,21,-5,24,-5,-27,-2,-24,-2,-21,-2,-18,-2,-6,-2,-3,-2,0,-2,15,-2,18,-2,21,-2,24,-2,-24,1,-21,1,-9,1,-6,1,-3,1,0,1,15,1,18,1,21,1,24,1,-24,4,-21,4,-9,4,-6,4,0,4,3,4,15,4,18,4,-27,7,-24,7,-9,7,-6,7,-3,7,0,7,3,7,18,7,21,7,24,7,-27,10,-24,10,-12,10,-9,10,-6,10,-3,10,0,10,3,10,6,10,18,10,21,10,24,10,-27,13,-12,13,-9,13,-6,13,-3,13,0,13,3,13,6,13,21,13,24,13,-27,16,-12,16,-9,16,-6,16,-3,16,0,16,3,16,6,16,9,16,21,16,24,16,-15,19,-12,19,-9,19,3,19,6,19,9,19,24,19,-15,22,-12,22,-9,22,3,22,6,22,9,22,12,22,24,22,-27,25,-24,25,-21,25,-18,25,-15,25,-12,25,-9,25,3,25,6,25,9,25,12,25,15,25,18,25,21,25,24,25]},{"id":"groupob","color":"blue","pos":[18,-30,21,-30,24,-30,12,-27,21,-27,-12,-24,-9,-24,12,-24,-30,-21,-27,-21,-15,-21,-12,-21,-9,-21,9,-21,12,-21,15,-21,-33,-18,-15,-18,-12,-18,-9,-18,-6,-18,9,-18,12,-18,15,-18,-36,-15,-18,-15,-15,-15,-12,-15,-9,-15,-6,-15,6,-15,9,-15,12,-15,15,-15,18,-15,-18,-12,-15,-12,-12,-12,-9,-12,-6,-12,-3,-12,6,-12,9,-12,12,-12,15,-12,18,-12,-27,-9,-21,-9,-18,-9,-15,-9,-12,-9,-9,-9,-6,-9,-3,-9,3,-9,6,-9,9,-9,12,-9,15,-9,18,-9,21,-9,-27,-6,-21,-6,-18,-6,-15,-6,-12,-6,-9,-6,-6,-6,-3,-6,3,-6,6,-6,9,-6,12,-6,15,-6,18,-6,21,-6,-21,-3,-18,-3,-15,-3,-9,-3,-6,-3,-3,-3,0,-3,3,-3,6,-3,9,-3,15,-3,18,-3,21,-3,24,-3,-24,0,-21,0,-18,0,-15,0,-6,0,-3,0,0,0,3,0,6,0,15,0,18,0,21,0,24,0,-36,3,-24,3,-21,3,-18,3,-6,3,-3,3,0,3,3,3,6,3,18,3,21,3,24,3,-27,6,-24,6,-21,6,-18,6,-3,6,0,6,3,6,18,6,21,6,24,6,-27,9,-24,9,-21,9,-3,9,0,9,3,9,21,9,24,9,27,9,-30,12,-27,12,-24,12,-21,12,0,12,21,12,24,12,27,12,-30,15,-27,15,-24,15,0,15,24,15,27,15,30,15,-33,18,-30,18,-27,18,-24,18,24,18,27,18,30,18,-33,21,-30,21,-27,21,-12,21,24,21,27,21,30,21,33,21,-36,24,-33,24,-30,24,-27,24,-15,24,-12,24,-9,24,9,24,12,24,15,24,27,24,30,24,33,24,-36,27,-33,27,-30,27,-27,27,-15,27,-12,27,-9,27,9,27,12,27,15,27,27,27,30,27,33,27,36,27,-12,30,9,30,12,30],"neg":[-36,-30,-33,-30,-30,-30,-15,-30,-12,-30,-9,-30,-6,-30,-3,-30,0,-30,3,-30,6,-30,9,-30,12,-30,15,-30,30,-30,33,-30,36,-30,-36,-27,-33,-27,-30,-27,-24,-27,-15,-27,-9,-27,-6,-27,-3,-27,0,-27,3,-27,6,-27,9,-27,15,-27,18,-27,24,-27,27,-27,30,-27,33,-27,36,-27,-36,-24,-33,-24,-27,-24,-24,-24,-18,-24,-15,-24,-6,-24,-3,-24,0,-24,3,-24,6,-24,9,-24,15,-24,18,-24,21,-24,24,-24,27,-24,30,-24,33,-24,36,-24,-24,-21,-18,-21,-6,-21,-3,-21,3,-21,6,-21,18,-21,21,-21,24,-21,27,-21,30,-21,33,-21,36,-21,-27,-18,-24,-18,-21,-18,-18,-18,-3,-18,0,-18,3,-18,6,-18,18,-18,21,-18,24,-18,27,-18,30,-18,33,-18,36,-18,-33,-15,-30,-15,-27,-15,-24,-15,-21,-15,-3,-15,0,-15,3,-15,21,-15,24,-15,27,-15,30,-15,33,-15,36,-15,-36,-12,-33,-12,-30,-12,-27,-12,-24,-12,-21,-12,0,-12,3,-12,21,-12,24,-12,27,-12,30,-12,33,-12,36,-12,-36,-9,-33,-9,-30,-9,-24,-9,0,-9,24,-9,27,-9,30,-9,33,-9,36,-9,-36,-6,-33,-6,-30,-6,-24,-6,0,-6,24,-6,27,-6,30,-6,33,-6,36,-6,-36,-3,-33,-3,-30,-3,-27,-3,-12,-3,12,-3,27,-3,30,-3,33,-3,36,-3,-36,0,-33,0,-30,0,-27,0,-12,0,-9,0,12,0,27,0,30,0,33,0,36,0,-33,3,-30,3,-27,3,-15,3,-12,3,-9,3,9,3,12,3,15,3,27,3,30,3,33,3,36,3,-36,6,-33,6,-30,6,-15,6,-12,6,-9,6,-6,6,6,6,9,6,12,6,15,6,30,6,33,6,36,6,-36,9,-33,9,-30,9,-18,9,-15,9,-12,9,-9,9,-6,9,6,9,9,9,12,9,15,9,18,9,30,9,33,9,36,9,-36,12,-33,12,-18,12,-15,12,-12,12,-9,12,-6,12,-3,12,3,12,6,12,9,12,12,12,15,12,18,12,33,12,36,12,-36,15,-33,15,-21,15,-18,15,-15,15,-12,15,-9,15,-6,15,-3,15,3,15,6,15,9,15,12,15,15,15,18,15,21,15,33,15,36,15,-36,18,-21,18,-18,18,-15,18,-12,18,-9,18,-6,18,-3,18,0,18,3,18,6,18,9,18,12,18,15,18,18,18,21,18,36,18,-36,21,-24,21,-21,21,-18,21,-15,21,-6,21,-3,21,0,21,3,21,6,21,9,21,15,21,18,21,21,21,36,21,-24,24,-21,24,-18,24,-6,24,-3,24,0,24,3,24,6,24,18,24,21,24,24,24,36,24,-24,27,-21,27,-18,27,-6,27,-3,27,0,27,3,27,6,27,18,27,21,27,24,27,-36,30,-33,30,-30,30,-27,30,-18,30,-15,30,-6,30,-3,30,0,30,3,30,6,30,15,30,18,30,21,30,24,30,27,30,30,30,33,30,36,30]},{"id":"dceil","color":"blue","pos":[-40,-40,-37,-40,-34,-40,-31,-40,-28,-40,-25,-40,-22,-40,-19,-40,-16,-40,-13,-40,-10,-40,14,-40,17,-40,20,-40,23,-40,26,-40,29,-40,32,-40,35,-40,38,-40,41,-40,-40,-37,-37,-37,-34,-37,-31,-37,-28,-37,-25,-37,-22,-37,-19,-37,-16,-37,-13,-37,-10,-37,14,-37,17,-37,20,-37,23,-37,26,-37,29,-37,32,-37,35,-37,38,-37,41,-37,-40,-34,-37,-34,-34,-34,-31,-34,-28,-34,-25,-34,-22,-34,-19,-34,-16,-34,-13,-34,-10,-34,14,-34,17,-34,20,-34,23,-34,26,-34,29,-34,32,-34,35,-34,38,-34,41,-34,-40,-31,-37,-31,-34,-31,35,-31,38,-31,41,-31,-40,-28,-37,-28,-34,-28,35,-28,38,-28,41,-28,-40,-25,-37,-25,-34,-25,35,-25,38,-25,41,-25,-40,-22,-37,-22,-34,-22,35,-22,38,-22,41,-22,-40,-19,-37,-19,-34,-19,35,-19,38,-19,41,-19,-40,-16,-37,-16,-34,-16,35,-16,38,-16,41,-16,-40,-13,-37,-13,-34,-13,35,-13,38,-13,41,-13,41,-4,41,-1,41,2,41,5,-40,11,-37,11,38,11,-40,14,-37,14,-34,14,35,14,38,14,41,14,-40,17,-37,17,-34,17,35,17,38,17,41,17,-40,20,-37,20,-34,20,35,20,38,20,41,20,-40,23,-37,23,-34,23,35,23,38,23,41,23,-40,26,-37,26,-34,26,35,26,38,26,41,26,-40,29,-37,29,-34,29,35,29,38,29,41,29,-40,32,-37,32,-34,32,35,32,38,32,41,32,-40,35,-37,35,-34,35,-31,35,-28,35,-25,35,-22,35,-19,35,-16,35,-13,35,-10,35,14,35,17,35,20,35,23,35,26,35,29,35,32,35,35,35,38,35,41,35,-40,38,-37,38,-34,38,-31,38,-28,38,-25,38,-22,38,-19,38,-16,38,-13,38,-10,38,14,38,17,38,20,38,23,38,26,38,29,38,32,38,35,38,38,38,41,38,-40,41,-37,41,-34,41,-31,41,-28,41,-25,41,-22,41,-19,41,-16,41,-13,41,-10,41,14,41,17,41,20,41,23,41,26,41,29,41,32,41,35,41,38,41,41,41],"neg":[-43,-43,-10,-43,-7,-43,-4,-43,-1,-43,2,-43,5,-43,8,-43,11,-43,-43,-40,-7,-40,-4,-40,-1,-40,2,-40,5,-40,8,-40,11,-40,-43,-37,-7,-37,-4,-37,-1,-37,2,-37,5,-37,8,-37,11,-37,-43,-34,-7,-34,-4,-34,-1,-34,2,-34,5,-34,8,-34,11,-34,-31,-31,-28,-31,-25,-31,-22,-31,-19,-31,-16,-31,-13,-31,-10,-31,-7,-31,-4,-31,-1,-31,2,-31,5,-31,8,-31,11,-31,14,-31,17,-31,20,-31,23,-31,26,-31,29,-31,32,-31,-31,-28,-28,-28,-25,-28,-22,-28,-19,-28,-16,-28,-13,-28,-10,-28,-7,-28,-4,-28,-1,-28,2,-28,5,-28,8,-28,11,-28,14,-28,17,-28,20,-28,23,-28,26,-28,29,-28,32,-28,-43,-25,-31,-25,-28,-25,29,-25,32,-25,-43,-22,-31,-22,-28,-22,29,-22,32,-22,-43,-19,-31,-19,-28,-19,29,-19,32,-19,-43,-16,-31,-16,-28,-16,29,-16,32,-16,-43,-13,-31,-13,-28,-13,29,-13,32,-13,-43,-10,-40,-10,-31,-10,-28,-10,29,-10,32,-10,35,-10,38,-10,41,-10,-43,-7,-40,-7,-37,-7,-34,-7,-31,-7,-28,-7,29,-7,32,-7,35,-7,38,-7,41,-7,-43,-4,-40,-4,-37,-4,-34,-4,-31,-4,-28,-4,29,-4,35,-4,38,-4,-43,-1,-40,-1,-37,-1,-34,-1,-31,-1,-28,-1,29,-1,32,-1,35,-1,38,-1,-43,2,-40,2,-37,2,-34,2,-31,2,-28,2,29,2,32,2,35,2,38,2,-43,5,-40,5,-37,5,-34,5,-31,5,-28,5,32,5,35,5,38,5,-43,8,-40,8,-37,8,-34,8,-31,8,-28,8,29,8,32,8,35,8,38,8,41,8,-43,11,-31,11,-28,11,29,11,32,11,-43,14,-31,14,-28,14,29,14,32,14,-43,17,-31,17,-28,17,29,17,32,17,-43,20,-31,20,-28,20,29,20,32,20,-43,23,-31,23,-28,23,29,23,32,23,-43,26,-31,26,-28,26,29,26,32,26,-43,29,-31,29,-28,29,-25,29,-22,29,-19,29,-16,29,-13,29,-10,29,-7,29,-4,29,-1,29,2,29,5,29,8,29,11,29,14,29,17,29,20,29,23,29,26,29,29,29,32,29,-43,32,-31,32,-28,32,-25,32,-22,32,-19,32,-16,32,-13,32,-10,32,-7,32,-4,32,-1,32,2,32,5,32,8,32,11,32,14,32,17,32,20,32,23,32,26,32,29,32,32,32,-43,35,-7,35,-4,35,-1,35,2,35,5,35,8,35,11,35,-43,38,-7,38,-4,38,-1,38,2,38,5,38,8,38,11,38,-43,41,-7,41,-4,41,-1,41,2,41,5,41,8,41,11,41]},{"id":"parachute","color":"mag","pos":[-10,-25,-7,-25,-4,-25,-1,-25,2,-25,5,-25,-16,-22,-13,-22,-10,-22,-7,-22,-4,-22,-1,-22,2,-22,5,-22,8,-22,11,-22,14,-22,-19,-19,-16,-19,-13,-19,-10,-19,-7,-19,-4,-19,-1,-19,2,-19,5,-19,8,-19,11,-19,14,-19,17,-19,-19,-16,-16,-16,-13,-16,-10,-16,-7,-16,-4,-16,-1,-16,2,-16,5,-16,8,-16,11,-16,14,-16,17,-16,20,-16,-13,-13,-10,-13,-1,-13,11,-13,14,-13,-7,11,-4,11,-1,11,2,11,-7,14,-4,14,-1,14,2,14,5,14,-4,17,-1,17,2,17,5,17,-4,20,-1,20,2,20,5,20,-4,23,-1,23,2,23,5,23],"neg":[-22,-25,-19,-25,-16,-25,17,-25,20,-25,-22,-22,-19,-22,20,-22,-22,-19,-7,-13,5,-13,-19,-10,-16,-10,-13,-10,-7,-10,-4,-10,-1,-10,2,-10,5,-10,8,-10,14,-10,17,-10,-22,-7,-16,-7,-13,-7,-7,-7,-4,-7,-1,-7,2,-7,5,-7,14,-7,17,-7,-22,-4,-19,-4,-13,-4,-7,-4,-4,-4,2,-4,5,-4,11,-4,14,-4,20,-4,-22,-1,-19,-1,-13,-1,-10,-1,-4,-1,2,-1,5,-1,11,-1,17,-1,20,-1,-22,2,-19,2,-16,2,-10,2,-4,2,2,2,8,2,11,2,17,2,20,2,-22,5,-19,5,-16,5,-4,5,2,5,8,5,14,5,17,5,20,5,-22,8,-19,8,-16,8,-13,8,2,8,11,8,14,8,17,8,20,8,-22,11,-19,11,-16,11,-13,11,-10,11,11,11,14,11,17,11,20,11,-22,14,-19,14,-16,14,-13,14,-10,14,8,14,11,14,14,14,17,14,-22,17,-19,17,-16,17,-13,17,-10,17,8,17,11,17,14,17,17,17,-22,20,-19,20,-16,20,-13,20,-10,20,8,20,11,20,14,20,-22,23,-19,23,-16,23,-13,23,-10,23,8,23,11,23,14,23]},{"id":"ctaf","color":"blue","pos":[-4,-19,-1,-19,2,-19,-10,-16,-7,-16,-4,-16,-1,-16,2,-16,5,-16,8,-16,-13,-13,-10,-13,-7,-13,-4,-13,5,-13,8,-13,11,-13,14,-13,-16,-10,-13,-10,-10,-10,8,-10,11,-10,14,-10,-16,-7,-13,-7,-10,-7,-1,-7,2,-7,11,-7,14,-7,17,-7,-19,-4,-16,-4,-13,-4,-10,-4,-1,-4,2,-4,11,-4,14,-4,17,-4,-19,-1,-16,-1,-13,-1,-10,-1,-1,-1,2,-1,5,-1,8,-1,11,-1,14,-1,17,-1,-19,2,-16,2,-13,2,-10,2,-1,2,2,2,5,2,8,2,11,2,14,2,17,2,-16,5,-13,5,-10,5,-1,5,2,5,5,5,8,5,11,5,14,5,17,5,-16,8,-13,8,-10,8,-1,8,2,8,11,8,14,8,-16,11,-13,11,-10,11,8,11,11,11,14,11,-13,14,-10,14,-7,14,-4,14,5,14,8,14,11,14,-7,17,-4,17,-1,17,2,17,5,17,8,17],"neg":[-19,-19,-16,-19,-13,-19,-10,-19,-7,-19,8,-19,11,-19,14,-19,17,-19,-19,-16,-16,-16,-13,-16,14,-16,17,-16,-19,-13,-16,-13,17,-13,-19,-10,-4,-10,-1,-10,2,-10,5,-10,-19,-7,-7,-7,-4,-7,5,-7,8,-7,-7,-4,-4,-4,5,-4,8,-4,-7,-1,-4,-1,-7,2,-4,2,-7,5,-4,5,-19,8,-7,8,-4,8,5,8,8,8,-19,11,-4,11,-1,11,2,11,5,11,17,11,-19,14,-16,14,17,14,-19,17,-16,17,-13,17,14,17,17,17]},{"id":"wx","color":"blue","pos":[-4,-19,-1,-19,-10,-16,-7,-16,-4,-16,-1,-16,2,-16,5,-16,-16,-13,-13,-13,-10,-13,-7,-13,-4,-13,-1,-13,2,-13,5,-13,8,-13,11,-13,-16,-10,-13,-10,-10,-10,-7,-10,-4,-10,-1,-10,2,-10,5,-10,8,-10,11,-10,-19,-7,-13,-7,-10,-7,-7,-7,-4,-7,2,-7,5,-7,8,-7,11,-7,14,-7,-19,-4,-13,-4,-4,-4,2,-4,5,-4,11,-4,14,-4,-19,-1,-16,-1,-13,-1,-4,-1,-1,-1,2,-1,11,-1,14,-1,-19,2,-16,2,-1,2,2,2,11,2,14,2,-19,5,-16,5,-10,5,-7,5,-1,5,2,5,5,5,11,5,14,5,-19,8,-16,8,-10,8,-7,8,-1,8,5,8,8,8,14,8,-16,11,-13,11,-10,11,-7,11,-4,11,-1,11,2,11,5,11,8,11,11,11,-16,14,-13,14,-10,14,-7,14,-4,14,-1,14,2,14,5,14,8,14,11,14,-10,17,-7,17,-4,17,-1,17,2,17,5,17,17,17],"neg":[-19,-19,-16,-19,-13,-19,-10,-19,5,-19,8,-19,11,-19,14,-19,17,-19,-19,-16,-16,-16,11,-16,14,-16,17,-16,-19,-13,14,-13,17,-13,17,-10,17,-7,-16,-4,-10,-4,-7,-4,-1,-4,8,-4,17,-4,-10,-1,-7,-1,5,-1,8,-1,-13,2,-10,2,-7,2,-4,2,5,2,8,2,-13,5,-4,5,8,5,17,5,-13,8,-4,8,17,8,17,11,-19,14,14,14,17,14,-19,17,-16,17,-13,17,11,17,14,17]}];
-function shapeMatches(canvas){
- const w=canvas.width,h=canvas.height,pixels=canvas.getContext('2d').getImageData(0,0,w,h).data;
- const blue=new Uint8Array(w*h),mag=new Uint8Array(w*h);
- for(let i=0,j=0;i<pixels.length;i+=4,j++){const r=pixels[i],g=pixels[i+1],b=pixels[i+2];blue[j]=r<120&&g>r+25&&b>r+18&&g<180?1:0;mag[j]=r>g+25&&b>g+10&&r<195&&g<145?1:0}
- const results=[];
- for(const t of symbolTemplates){const mask=t.color==='blue'?blue:mag;let best=0;
-  for(let dy=-18;dy<=18;dy+=3)for(let dx=-18;dx<=18;dx+=3){
-   const cx=Math.floor(w/2)+dx,cy=Math.floor(h/2)+dy;let hit=0,clear=0,valid=true;
-   for(let i=0;i<t.pos.length;i+=2){const x=cx+t.pos[i],y=cy+t.pos[i+1];if(x<0||x>=w||y<0||y>=h){valid=false;break}hit+=mask[y*w+x]}
-   if(!valid||hit/(t.pos.length/2)<.79)continue;
-   for(let i=0;i<t.neg.length;i+=2){const x=cx+t.neg[i],y=cy+t.neg[i+1];if(x<0||x>=w||y<0||y>=h){valid=false;break}clear+=1-mask[y*w+x]}
-   if(!valid)continue;const yes=hit/(t.pos.length/2),no=clear/(t.neg.length/2);if(no<.80)continue;
-   const score=(yes+no)/2-.001*Math.hypot(dx,dy);best=Math.max(best,score)
-  }
-  if(best>=.84)results.push({id:t.id,score:best})
- }
- return results.sort((a,b)=>b.score-a.score).map(x=>x.id);
+
+function inspect(p){
+ selectedPoint=p;selectedRegion=null;requestDraw();openSheet();const id=++selectionId;content.replaceChildren();
+ const crop=make('div',undefined,'crop');crop.append(make('span','讀取點選圖像…','status'),make('div',undefined,'reticle'));
+ const detail=make('div',undefined,'detail'),options=make('div'),cat=make('div');append(content,crop,detail,options,cat);
+ const {exact,nearby,expired}=zoom<10.75?{exact:[],nearby:[],expired:false}:findRegions(p);
+ function choose(r,kind='verified'){selectedRegion=r;requestDraw();renderDetail(detail,entries[r[4]],kind,r[5]);}
+ function choices(items,heading,kind){if(!items.length)return;options.append(make('div',heading,'guide-heading'));const list=make('div',undefined,'list'),seen=new Set();for(const r of items){const key=r[4]+'|'+(r[5]||'');if(seen.has(key))continue;seen.add(key);const e=entries[r[4]];const b=button('',()=>choose(r,kind),'item');append(b,swatch(e),append(make('span'),make('strong',e.zh),make('small',r[5]||e.en)));list.append(b)}options.append(list)}
+ if(exact.length){choose(exact[0]);choices(exact.slice(1),'重疊的其他已建置標示','verified');}
+ else {detail.append(make('div',expired?'圖版已過期':zoom<10.75?'請放大航圖':'尚未建置','tag uncertain'),make('h2',expired?'需要更新航圖資料庫':zoom<10.75?'請用雙指放大標示':'此處沒有已定義的標示'),make('p',expired?'舊圖版座標已停用。請使用官方現行航圖。':zoom<10.75?'放大後再點選，才能對應到原始航圖的精確標示。':'不會自動猜測。可以放大再點，或從附近已建置的項目中選擇。'));}
+ choices(nearby,'附近已建置標示（非點選位置）','nearby');
+ // Manual legend is a fallback, never an automatic result.
+ const show=button('查閱完整圖例',()=>{show.remove();catalog(cat,detail,[],'FAA 圖例索引')});cat.append(show);
+ cropAt(p).then(canvas=>{if(id===selectionId)crop.replaceChildren(canvas,make('div',undefined,'reticle'))}).catch(()=>{if(id===selectionId)crop.replaceChildren(make('span','無法擷取航圖影像','status'))});
 }
-function colorSuggestions(c){try{const {data}=c.getContext('2d').getImageData(c.width/2-12,c.height/2-12,24,24);let blue=0,mag=0,dark=0,yellow=0;for(let i=0;i<data.length;i+=4){const [r,g,b]=[data[i],data[i+1],data[i+2]];if(g>r*1.18&&b>r*1.08&&r<130)blue++;else if(r>g*1.25&&b>g*1.12&&g<170)mag++;else if(r<105&&g<105&&b<105)dark++;else if(r>180&&g>170&&b<100)yellow++}if(blue>mag&&blue>dark&&blue>12)return['classd','dceil','towered','obstacle','groupob','vor','water','classb'];if(mag>blue&&mag>dark&&mag>12)return['nonTower','classc','esfc','e700','moa','parachute'];if(dark>15)return['spot','landmark','road','latlon','mef'];if(yellow>260)return['urban','contour','landmark']}catch{}return[]}
-function inspect(p){selectedPoint=p;requestDraw();openSheet();const id=++selectionId;content.replaceChildren();const crop=make('div',undefined,'crop');crop.append(make('span','讀取點選圖像…','status'),make('div',undefined,'reticle'));const detail=make('div',undefined,'detail'),status=make('div',undefined,'status'),cat=make('div');append(content,crop,detail,status,cat);const hit=findRegion(p);if(hit){renderDetail(detail,entries[hit[4]],'verified',hit[5]);catalog(cat,detail,[hit[4]],'其他相近圖例')}else{detail.append(make('h2','正在查看標示'),make('p','正在擷取你點選的原始航圖，嘗試辨識文字。','intro'));status.textContent='第一次需下載文字辨識模型，可能需要數秒。';catalog(cat,detail,[])}
-cropAt(p).then(canvas=>{if(id!==selectionId)return;crop.replaceChildren(canvas,make('div',undefined,'reticle'));if(hit)return;const shapes=shapeMatches(canvas),suggestions=[...shapes,...colorSuggestions(canvas)];if(shapes.length){renderDetail(detail,entries[shapes[0]],'possible');status.textContent='已找到相似圖形，正在進一步辨識附近文字。'}cat.replaceChildren();catalog(cat,detail,suggestions,'對照可能的符號');const up=document.createElement('canvas');up.width=canvas.width*3;up.height=canvas.height*3;const ctx=up.getContext('2d');ctx.imageSmoothingEnabled=true;ctx.drawImage(canvas,0,0,up.width,up.height);
-ocrQueue=ocrQueue.catch(()=>{}).then(async()=>{if(id!==selectionId)return;try{const w=await getWorker();if(id!==selectionId)return;const res=await w.recognize(up,{}, {text:true,blocks:true});if(id!==selectionId)return;const lines=nearestLines(res.data,up.width,up.height),near=lines.slice(0,2).map(l=>l.text).join(' '),all=res.data.text||'',matched=[...new Set([...textMatches(near),...textMatches(all)])];const numeric=lines.find(l=>/^\d{2,3}$/.test(l.text)&&l.height>=108&&l.dist<30);if(numeric&&!matched.length)matched.push('mef');if(shapes.length){renderDetail(detail,entries[shapes[0]],'possible');status.textContent='相似圖形比對；附近文字：'+(near||all).trim().slice(0,150)+'。請核對選取的符號。'}else if(matched.length){renderDetail(detail,entries[matched[0]],'ocr');status.textContent='辨識附近文字：'+(near||all).trim().slice(0,150)+'。光柵圖上文字可能重疊，請核對選取處與圖例。'}else{detail.replaceChildren(make('div','無法確定','tag uncertain'),make('h2','請對照選取的圖例'),make('p','這個位置的標示無法可靠地自動辨識。下方依顏色提供候選圖例，可直接點選相符項目。'));status.textContent=all.trim()?'讀到的文字：'+all.trim().replace(/\s+/g,' ').slice(0,150):'未讀到可靠的文字；純圖形請對照圖例。'}cat.replaceChildren();catalog(cat,detail,[...matched,...suggestions],'候選圖例與完整索引')}catch{if(id!==selectionId)return;if(shapes.length){status.textContent='文字辨識暫時無法載入；上方為相似圖形候選，請核對。';return}detail.replaceChildren(make('div','未能自動辨識','tag uncertain'),make('p','文字辨識暫時無法載入。請從下方圖例選擇相符的符號。'));status.textContent='辨識模型在裝置端執行；未將航圖截圖上傳。'}})
-}).catch(()=>{if(id!==selectionId)return;crop.replaceChildren(make('span','無法擷取圖磚，仍可查閱圖例。','status'));if(!hit){detail.replaceChildren(make('h2','請對照圖例'),make('p','無法取得點選區域的圖像。'));status.textContent='請重試或使用 FAA 官方圖例。'}})}
 intro();requestDraw();
 </script></body></html>
