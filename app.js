@@ -601,11 +601,11 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     if(slideMode){
       const deck=quizDecks[deckIndex], current=slidePage;
       panel.append(el('p','逐頁講義・教材自編考題｜PDF p.'+deck.minPage+'–'+deck.maxPage,'muted'));
-      panel.append(slideNav());
       const card=el('section',null,'panel met-slide-card');
       card.append(el('h2',deck.name+' · PDF p.'+current));
       const host=el('div','載入講義閱讀器…');card.append(host);panel.append(card);
       import('./met-slides.js?v=1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current);}).catch(()=>{if(host.isConnected)host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';});
+      panel.append(slideNav());
       const pageNote=deck.pageNotes?.[current];
       if(pageNote){
         const box=el('section',null,'panel met-slide-card');
