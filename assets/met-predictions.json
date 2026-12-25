@@ -1,5 +1,1943 @@
 [
   {
+    "name": "PPT 3｜雲種、山岳波與雲況報文",
+    "range": "p.1–55",
+    "status": "ready",
+    "coverage": "逐頁核對；p.1–3為封面及目錄、p.6為影片連結、p.55為結尾，不強行出題。照片、雲種符號與雲量圖均有辨識或圖表判讀題。",
+    "questions": [
+      {
+        "id": "MET-PRED-3-F-001",
+        "number": 1,
+        "type": "fill",
+        "prompt": "There are ___ basic cloud forms.",
+        "translation": "基本雲形共有幾種？",
+        "answers": [
+          "four",
+          "4"
+        ],
+        "note": "四種外觀分類不是十種雲屬。",
+        "source": "PPT 3.pdf · PDF p.4",
+        "original": "There are four basic cloud forms.",
+        "kind": "教材自編｜考題預測",
+        "page": "4"
+      },
+      {
+        "id": "MET-PRED-3-F-002",
+        "number": 2,
+        "type": "fill",
+        "prompt": "The four basic cloud forms are cirriform, nimbiform, cumuliform and ___.",
+        "translation": "四種基本雲形中，最後一種為何？",
+        "answers": [
+          "stratiform",
+          "strati-form"
+        ],
+        "note": "stratus 意為 layer 或 blanket。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "Table 12-2: Cirri-form, Nimbo-form, Cumuli-form, Strati-form.",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-003",
+        "number": 3,
+        "type": "fill",
+        "prompt": "High-level cirriform clouds are usually composed of ___.",
+        "translation": "高層卷狀雲通常由什麼構成？",
+        "answers": [
+          "ice crystals"
+        ],
+        "note": "高空低溫使冰晶成為主要成分。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "usually composed of ice crystals",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-004",
+        "number": 4,
+        "type": "fill",
+        "prompt": "According to Table 12-2, cirriform clouds typically form above ___ ft.",
+        "translation": "依基本雲形表，卷狀雲典型形成高度為多少ft以上？",
+        "answers": [
+          "20000",
+          "20,000",
+          "20000 ft"
+        ],
+        "note": "本頁為典型值，區域雲高另見p.7。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "above 20,000 ft (6,000 m)",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-005",
+        "number": 5,
+        "type": "fill",
+        "prompt": "Nimbus means ___ in Latin.",
+        "translation": "Nimbus 的拉丁語原意是？",
+        "answers": [
+          "rain"
+        ],
+        "note": "Nimbo-form 與降水相關。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "Nimbus comes from the Latin word meaning “rain.”",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-006",
+        "number": 6,
+        "type": "fill",
+        "prompt": "The typical precipitation from nimbiform clouds in the table is ___.",
+        "translation": "依表格，此雲形典型降水型態為何？",
+        "answers": [
+          "steady precipitation",
+          "continuous precipitation"
+        ],
+        "note": "Nimbo-form 與持續性降水相關。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "bring steady precipitation",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-007",
+        "number": 7,
+        "type": "fill",
+        "prompt": "As nimbiform clouds thicken and precipitation starts, cloud bases tend to ___.",
+        "translation": "此雲增厚並開始降水時，雲底趨勢為何？",
+        "answers": [
+          "lower",
+          "descend",
+          "lower toward the ground"
+        ],
+        "note": "雲底朝地面降低。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "the bases of the clouds tend to lower toward the ground",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-008",
+        "number": 8,
+        "type": "fill",
+        "prompt": "Cumuliform clouds indicate vertical motion or ___ of air.",
+        "translation": "堆狀雲反映垂直運動或何種運動？",
+        "answers": [
+          "thermal uplift",
+          "thermal lifting"
+        ],
+        "note": "熱對流抬升形成堆狀外觀。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "vertical motion or thermal uplift",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-009",
+        "number": 9,
+        "type": "fill",
+        "prompt": "The flat base of a cumuliform cloud marks the level where ___ begins.",
+        "translation": "積狀雲平坦雲底標示何種過程開始？",
+        "answers": [
+          "condensation",
+          "condensation and cloud formation"
+        ],
+        "note": "氣塊升至飽和高度而凝結。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "the level at which condensation and cloud formation begins",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-010",
+        "number": 10,
+        "type": "fill",
+        "prompt": "The more humid the rising air, the ___ the cloud base.",
+        "translation": "上升空氣越潮濕，雲底越如何？",
+        "answers": [
+          "lower"
+        ],
+        "note": "越接近飽和，所需抬升距離越少。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "The more humid the air, the lower the cloud base.",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-011",
+        "number": 11,
+        "type": "fill",
+        "prompt": "Cumuliform tops can reach over ___ ft according to the table.",
+        "translation": "依表格，積狀雲頂可超過多少ft？",
+        "answers": [
+          "60000",
+          "60,000",
+          "60000 ft"
+        ],
+        "note": "強對流可發展到很高的高度。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "over 60,000 ft (18,000 m)",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-012",
+        "number": 12,
+        "type": "fill",
+        "prompt": "Stratus is Latin for layer or ___.",
+        "translation": "Stratus 的拉丁語含義除了 layer，還有什麼？",
+        "answers": [
+          "blanket"
+        ],
+        "note": "形容像毯子覆蓋天空。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "layer or blanket",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-013",
+        "number": 13,
+        "type": "fill",
+        "prompt": "When low stratus reaches ground level over hills, it may be called ___.",
+        "translation": "低層層雲在山丘處接觸地面時可能稱為？",
+        "answers": [
+          "fog"
+        ],
+        "note": "霧是地表附近的懸浮水滴等造成的現象。",
+        "source": "PPT 3.pdf · PDF p.5",
+        "original": "they may be called fog",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-3-F-014",
+        "number": 14,
+        "type": "fill",
+        "prompt": "In Table 12-3, cloud-base heights are measured above the ___.",
+        "translation": "此雲底高度表的基準面為何？",
+        "answers": [
+          "surface",
+          "ground"
+        ],
+        "note": "不是 MSL 高度。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Approximate Height of Cloud Bases Above the Surface",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-015",
+        "number": 15,
+        "type": "fill",
+        "prompt": "The upper boundary of the low-cloud range in all three regions is ___ ft.",
+        "translation": "三個區域的低雲高度範圍上限是多少ft？",
+        "answers": [
+          "6500",
+          "6,500",
+          "6500 ft"
+        ],
+        "note": "極地、溫帶、熱帶均為 surface–6,500 ft。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Table 12-3: Surface–6,500 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-016",
+        "number": 16,
+        "type": "fill",
+        "prompt": "The high-cloud range in polar regions is ___ ft.",
+        "translation": "極地高雲雲底高度範圍？",
+        "answers": [
+          "10000-25000",
+          "10,000–25,000",
+          "10000 to 25000"
+        ],
+        "note": "雲高依緯度而異。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Table 12-3: 10,000–25,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-017",
+        "number": 17,
+        "type": "fill",
+        "prompt": "The high-cloud range in temperate regions is ___ ft.",
+        "translation": "溫帶高雲雲底高度範圍？",
+        "answers": [
+          "16500-40000",
+          "16,500–40,000",
+          "16500 to 40000"
+        ],
+        "note": "以表格數值為準。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Table 12-3: 16,500–40,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-018",
+        "number": 18,
+        "type": "fill",
+        "prompt": "The high-cloud range in tropical regions is ___ ft.",
+        "translation": "熱帶高雲雲底高度範圍？",
+        "answers": [
+          "20000-60000",
+          "20,000–60,000",
+          "20000 to 60000"
+        ],
+        "note": "熱帶高雲高度可比極地高。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Table 12-3: 20,000–60,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-019",
+        "number": 19,
+        "type": "fill",
+        "prompt": "The middle-cloud range in polar regions is ___ ft.",
+        "translation": "極地中雲雲底高度範圍？",
+        "answers": [
+          "6500-13000",
+          "6,500–13,000",
+          "6500 to 13000"
+        ],
+        "note": "注意並非所有區域皆相同。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Table 12-3: 6,500–13,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-020",
+        "number": 20,
+        "type": "fill",
+        "prompt": "The middle-cloud range in temperate regions is ___ ft.",
+        "translation": "溫帶中雲雲底高度範圍？",
+        "answers": [
+          "6500-23000",
+          "6,500–23,000",
+          "6500 to 23000"
+        ],
+        "note": "以 p.7 雲底範圍為準。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Table 12-3: 6,500–23,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-021",
+        "number": 21,
+        "type": "fill",
+        "prompt": "The middle-cloud range in tropical regions is ___ ft.",
+        "translation": "熱帶中雲雲底高度範圍？",
+        "answers": [
+          "6500-25000",
+          "6,500–25,000",
+          "6500 to 25000"
+        ],
+        "note": "熱帶中雲範圍上限較高。",
+        "source": "PPT 3.pdf · PDF p.7",
+        "original": "Table 12-3: 6,500–25,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-3-F-022",
+        "number": 22,
+        "type": "fill",
+        "prompt": "Ci, Cc and Cs are classified as ___ clouds.",
+        "translation": "Ci、Cc、Cs 屬哪個高度分類？",
+        "answers": [
+          "high",
+          "high clouds"
+        ],
+        "note": "這三種是講義的高雲分類。",
+        "source": "PPT 3.pdf · PDF p.8",
+        "original": "A.1 High Clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-3-F-023",
+        "number": 23,
+        "type": "fill",
+        "prompt": "Identify the wispy cloud in Figure A-1.",
+        "translation": "辨認圖 A-1 的絲狀雲。",
+        "answers": [
+          "cirrus",
+          "Ci"
+        ],
+        "note": "卷雲外觀細絲狀。",
+        "source": "PPT 3.pdf · PDF p.9",
+        "original": "Figure A-1. Cirrus (Ci)",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-3-F-024",
+        "number": 24,
+        "type": "fill",
+        "prompt": "Identify the cloud in Figure A-2.",
+        "translation": "辨認圖 A-2 的雲種。",
+        "answers": [
+          "cirrocumulus; Cc",
+          "cirrocumulus (Cc)",
+          "Cc",
+          "cirrocumulus"
+        ],
+        "note": "卷積雲由小型雲塊構成。",
+        "source": "PPT 3.pdf · PDF p.10",
+        "original": "Figure A-2. Cirrocumulus (Cc)",
+        "kind": "教材自編｜考題預測",
+        "page": "10"
+      },
+      {
+        "id": "MET-PRED-3-F-025",
+        "number": 25,
+        "type": "fill",
+        "prompt": "Identify the high cloud in Figure A-3.",
+        "translation": "辨認圖 A-3 的高雲種類。",
+        "answers": [
+          "cirrostratus",
+          "Cs"
+        ],
+        "note": "卷層雲呈薄層狀。",
+        "source": "PPT 3.pdf · PDF p.11",
+        "original": "Figure A-3. Cirrostratus (Cs)",
+        "kind": "教材自編｜考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-3-F-026",
+        "number": 26,
+        "type": "fill",
+        "prompt": "Ac, As and Ns are listed under ___ clouds.",
+        "translation": "依本頁分類，Ac、As、Ns 屬哪類？",
+        "answers": [
+          "middle",
+          "middle clouds"
+        ],
+        "note": "依 Appendix A 本頁分類；p.33 圖另將 Ns 列入 low layer。",
+        "source": "PPT 3.pdf · PDF p.12",
+        "original": "A.2 Middle Clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "12"
+      },
+      {
+        "id": "MET-PRED-3-F-027",
+        "number": 27,
+        "type": "fill",
+        "prompt": "The full name of Ac is ___.",
+        "translation": "Ac 的全稱是？",
+        "answers": [
+          "altocumulus"
+        ],
+        "note": "高積雲。",
+        "source": "PPT 3.pdf · PDF p.13",
+        "original": "Figure A-4. Altocumulus (Ac)",
+        "kind": "教材自編｜考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-3-F-028",
+        "number": 28,
+        "type": "fill",
+        "prompt": "ACSL stands for ___.",
+        "translation": "ACSL 的全稱？",
+        "answers": [
+          "altocumulus standing lenticular"
+        ],
+        "note": "常見於山岳波的透鏡狀高積雲。",
+        "source": "PPT 3.pdf · PDF p.14",
+        "original": "Altocumulus Standing Lenticular (ACSL)",
+        "kind": "教材自編｜考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-3-F-029",
+        "number": 29,
+        "type": "fill",
+        "prompt": "Identify the thin middle-level layer cloud in Figure A-6.",
+        "translation": "辨認圖 A-6 的薄層中雲。",
+        "answers": [
+          "altostratus",
+          "As",
+          "thin altostratus"
+        ],
+        "note": "高層雲。",
+        "source": "PPT 3.pdf · PDF p.15",
+        "original": "Figure A-6. Thin Altostratus (As)",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-3-F-030",
+        "number": 30,
+        "type": "fill",
+        "prompt": "Figure A-7 shows thick altostratus or ___.",
+        "translation": "圖 A-7 的另一種可能雲種是？",
+        "answers": [
+          "nimbostratus",
+          "Ns"
+        ],
+        "note": "厚高層雲與雨層雲外觀有時相近。",
+        "source": "PPT 3.pdf · PDF p.16",
+        "original": "Figure A-7. Thick Altostratus (As) or Nimbostratus (Ns)",
+        "kind": "教材自編｜考題預測",
+        "page": "16"
+      },
+      {
+        "id": "MET-PRED-3-F-031",
+        "number": 31,
+        "type": "fill",
+        "prompt": "TCu means ___.",
+        "translation": "TCu 的全稱？",
+        "answers": [
+          "towering cumulus"
+        ],
+        "note": "塔狀積雲，具有顯著垂直發展。",
+        "source": "PPT 3.pdf · PDF p.17",
+        "original": "Cumulus (Cu) and Towering Cumulus (Tcu)",
+        "kind": "教材自編｜考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-3-F-032",
+        "number": 32,
+        "type": "fill",
+        "prompt": "Sc and St stand for ___ and ___, respectively.",
+        "translation": "Sc 和 St 分別代表哪兩種雲？",
+        "answers": [
+          "stratocumulus; stratus",
+          "stratocumulus and stratus",
+          "stratocumulus, stratus"
+        ],
+        "note": "注意兩者順序。",
+        "source": "PPT 3.pdf · PDF p.17",
+        "original": "A.3.2 Stratocumulus (Sc); A.3.3 Stratus (St)",
+        "kind": "教材自編｜考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-3-F-033",
+        "number": 33,
+        "type": "fill",
+        "prompt": "The cumulus in Figure A-8 has ___ vertical development.",
+        "translation": "圖 A-8 的積雲垂直發展程度如何？",
+        "answers": [
+          "little",
+          "limited",
+          "small"
+        ],
+        "note": "與下一頁 towering cumulus 比較。",
+        "source": "PPT 3.pdf · PDF p.18",
+        "original": "Cumulus (Cu) with Little Vertical Development",
+        "kind": "教材自編｜考題預測",
+        "page": "18"
+      },
+      {
+        "id": "MET-PRED-3-F-034",
+        "number": 34,
+        "type": "fill",
+        "prompt": "The cloud in Figure A-9 is ___.",
+        "translation": "辨識圖 A-9 中的雲。",
+        "answers": [
+          "towering cumulus",
+          "TCu"
+        ],
+        "note": "觀察高度與塔狀外觀。",
+        "source": "PPT 3.pdf · PDF p.19",
+        "original": "Figure A-9. Towering Cumulus (TCu)",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-3-F-035",
+        "number": 35,
+        "type": "fill",
+        "prompt": "Cumulus is a heap cloud with a ___ base.",
+        "translation": "積雲的雲底形狀是？",
+        "answers": [
+          "flat"
+        ],
+        "note": "上升空氣在相近高度達飽和。",
+        "source": "PPT 3.pdf · PDF p.20",
+        "original": "Heap cloud with flat basis",
+        "kind": "教材自編｜考題預測",
+        "page": "20"
+      },
+      {
+        "id": "MET-PRED-3-F-036",
+        "number": 36,
+        "type": "fill",
+        "prompt": "Cumulus clouds may be isolated or ___.",
+        "translation": "積雲可單獨分布，或呈何種分布？",
+        "answers": [
+          "closely packed"
+        ],
+        "note": "講義列出兩種分布。",
+        "source": "PPT 3.pdf · PDF p.20",
+        "original": "Isolated or closely packed.",
+        "kind": "教材自編｜考題預測",
+        "page": "20"
+      },
+      {
+        "id": "MET-PRED-3-F-037",
+        "number": 37,
+        "type": "fill",
+        "prompt": "The precipitation streaks beneath a cloud that evaporate before reaching the ground are called ___.",
+        "translation": "雲下的降水條紋若在到達地面前蒸發，稱為？",
+        "answers": [
+          "virga"
+        ],
+        "note": "圖示為雲下未到達地面的降水；定義亦見後續降水章。",
+        "source": "PPT 3.pdf · PDF p.21",
+        "original": "Slide title: Virga; cloud-base precipitation streaks.",
+        "kind": "教材自編｜考題預測",
+        "page": "21"
+      },
+      {
+        "id": "MET-PRED-3-F-038",
+        "number": 38,
+        "type": "fill",
+        "prompt": "Identify the cloud in Figure A-10.",
+        "translation": "辨認圖 A-10 雲種。",
+        "answers": [
+          "stratocumulus",
+          "Sc"
+        ],
+        "note": "層積雲外觀具有雲塊但有層狀分布。",
+        "source": "PPT 3.pdf · PDF p.22",
+        "original": "Figure A-10. Stratocumulus (Sc)",
+        "kind": "教材自編｜考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-3-F-039",
+        "number": 39,
+        "type": "fill",
+        "prompt": "Identify the cloud in Figure A-11.",
+        "translation": "辨認圖 A-11 雲種。",
+        "answers": [
+          "stratus",
+          "St"
+        ],
+        "note": "低層層狀雲。",
+        "source": "PPT 3.pdf · PDF p.23",
+        "original": "Figure A-11. Stratus (St)",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-3-F-040",
+        "number": 40,
+        "type": "fill",
+        "prompt": "StFra means ___.",
+        "translation": "StFra 的全稱？",
+        "answers": [
+          "stratus fractus"
+        ],
+        "note": "破碎層雲。",
+        "source": "PPT 3.pdf · PDF p.24",
+        "original": "Stratus Fractus (StFra)",
+        "kind": "教材自編｜考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-3-F-041",
+        "number": 41,
+        "type": "fill",
+        "prompt": "CuFra means ___.",
+        "translation": "CuFra 的全稱？",
+        "answers": [
+          "cumulus fractus"
+        ],
+        "note": "破碎積雲；此頁為 bad weather 的例子。",
+        "source": "PPT 3.pdf · PDF p.24",
+        "original": "Cumulus Fractus (CuFra) of Bad Weather",
+        "kind": "教材自編｜考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-3-F-042",
+        "number": 42,
+        "type": "fill",
+        "prompt": "Figure A-13 depicts cumulonimbus without an ___.",
+        "translation": "圖 A-13 積雨雲缺少什麼外觀特徵？",
+        "answers": [
+          "anvil",
+          "anvil head"
+        ],
+        "note": "不是所有 Cb 都有明顯砧狀頂。",
+        "source": "PPT 3.pdf · PDF p.25",
+        "original": "Cumulonimbus (Cb) Without Anvil",
+        "kind": "教材自編｜考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-3-F-043",
+        "number": 43,
+        "type": "fill",
+        "prompt": "The flattened spreading top in Figure A-14 is called an ___.",
+        "translation": "圖 A-14 向外展開的扁平雲頂稱為？",
+        "answers": [
+          "anvil",
+          "anvil head"
+        ],
+        "note": "典型砧狀積雨雲。",
+        "source": "PPT 3.pdf · PDF p.26",
+        "original": "Cumulonimbus (Cb) with Anvil",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-3-F-044",
+        "number": 44,
+        "type": "fill",
+        "prompt": "Cb typically develops from the middle or lower levels into the ___ level.",
+        "translation": "Cb 常由中低層發展至哪個高度層？",
+        "answers": [
+          "upper",
+          "high"
+        ],
+        "note": "積雨雲有高度的垂直發展。",
+        "source": "PPT 3.pdf · PDF p.27",
+        "original": "mostly up-rises into the upper level",
+        "kind": "教材自編｜考題預測",
+        "page": "27"
+      },
+      {
+        "id": "MET-PRED-3-F-045",
+        "number": 45,
+        "type": "fill",
+        "prompt": "Heavy rainfall, thunder, lightning, hail and tornadoes are associated with ___ clouds.",
+        "translation": "強降雨、雷聲、閃電、冰雹及龍捲風與哪種雲相關？",
+        "answers": [
+          "cumulonimbus",
+          "Cb"
+        ],
+        "note": "Cb 為雷暴雲，不應只看雲底高度判斷。",
+        "source": "PPT 3.pdf · PDF p.27",
+        "original": "With heavy rainfall, thunder, lightning, hail, and tornadoes.",
+        "kind": "教材自編｜考題預測",
+        "page": "27"
+      },
+      {
+        "id": "MET-PRED-3-F-046",
+        "number": 46,
+        "type": "fill",
+        "prompt": "The cloud undergoing strong vertical growth in this image is a developing ___.",
+        "translation": "辨認此圖正在垂直發展的雲。",
+        "answers": [
+          "Cb",
+          "cumulonimbus"
+        ],
+        "note": "觀察積雨雲發展外觀。",
+        "source": "PPT 3.pdf · PDF p.28",
+        "original": "Cb developing",
+        "kind": "教材自編｜考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-3-F-047",
+        "number": 47,
+        "type": "fill",
+        "prompt": "A protrusion above the main cumulonimbus top is called an ___ top.",
+        "translation": "突出於主要積雨雲頂的結構名稱是？",
+        "answers": [
+          "overshooting",
+          "overshooting top"
+        ],
+        "note": "圖中凸起為強上升氣流所形成的 overshooting top。",
+        "source": "PPT 3.pdf · PDF p.29",
+        "original": "CB with overshooting",
+        "kind": "教材自編｜考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-3-F-048",
+        "number": 48,
+        "type": "fill",
+        "prompt": "The anvil-topped dome on the historical SIGMET map represents ___.",
+        "translation": "歷史 SIGMET 圖上砧狀圓拱符號代表哪種雲？",
+        "answers": [
+          "cumulonimbus",
+          "Cb"
+        ],
+        "note": "依 p.33 雲種符號表核對，該符號為 clear-top Cb。",
+        "source": "PPT 3.pdf · PDF p.30（另參 p.33）",
+        "original": "p.30 SIGMET map, anvil-topped cloud symbol; p.33 CUMULONIMBUS, clear top",
+        "kind": "教材自編｜考題預測",
+        "page": "30"
+      },
+      {
+        "id": "MET-PRED-3-F-049",
+        "number": 49,
+        "type": "fill",
+        "prompt": "Identify the spreading head of the cloud marked by the slide label.",
+        "translation": "辨認圖內標記的展開雲頂。",
+        "answers": [
+          "anvil head",
+          "anvil"
+        ],
+        "note": "砧狀頂。",
+        "source": "PPT 3.pdf · PDF p.31",
+        "original": "Anvil head",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-3-F-050",
+        "number": 50,
+        "type": "fill",
+        "prompt": "Which cloud in the vertical-distribution diagram spans from low levels to high levels?",
+        "translation": "垂直分布圖中何種雲可由低層延伸到高層？",
+        "answers": [
+          "cumulonimbus",
+          "Cb"
+        ],
+        "note": "圖中右側的垂直雲體一路發展至高空。",
+        "source": "PPT 3.pdf · PDF p.32",
+        "original": "p.32 diagram: cumulonimbus",
+        "kind": "教材自編｜考題預測",
+        "page": "32"
+      },
+      {
+        "id": "MET-PRED-3-F-051",
+        "number": 51,
+        "type": "fill",
+        "prompt": "Which cloud is shown nearest the surface among the layered clouds in the p.32 diagram?",
+        "translation": "p.32 雲高圖中，最接近地面的層狀雲是哪種？",
+        "answers": [
+          "stratus",
+          "St"
+        ],
+        "note": "圖左下方標示 stratus。",
+        "source": "PPT 3.pdf · PDF p.32",
+        "original": "p.32 diagram: stratus",
+        "kind": "教材自編｜考題預測",
+        "page": "32"
+      },
+      {
+        "id": "MET-PRED-3-F-052",
+        "number": 52,
+        "type": "fill",
+        "prompt": "The left diagram relates stable air to ___ clouds.",
+        "translation": "左圖將穩定空氣與哪種外觀的雲相連？",
+        "answers": [
+          "layer",
+          "layer clouds",
+          "stratiform"
+        ],
+        "note": "穩定空氣抑制垂直發展。",
+        "source": "PPT 3.pdf · PDF p.33",
+        "original": "STABLE AIR — LAYER CLOUDS",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-3-F-053",
+        "number": 53,
+        "type": "fill",
+        "prompt": "The left diagram relates unstable air to ___ clouds.",
+        "translation": "左圖將不穩定空氣與哪種外觀的雲相連？",
+        "answers": [
+          "heap",
+          "heap clouds",
+          "cumuliform"
+        ],
+        "note": "不穩定有利垂直對流。",
+        "source": "PPT 3.pdf · PDF p.33",
+        "original": "UNSTABLE AIR — HEAP CLOUDS",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-3-F-054",
+        "number": 54,
+        "type": "fill",
+        "prompt": "In the symbol chart, the simple dome represents cumulus with ___ vertical development.",
+        "translation": "符號表中單純圓拱符號所代表的積雲，其垂直發展程度為？",
+        "answers": [
+          "little"
+        ],
+        "note": "辨認右側第一列第4個符號。",
+        "source": "PPT 3.pdf · PDF p.33",
+        "original": "CUMULUS, little vertical development",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-3-F-055",
+        "number": 55,
+        "type": "fill",
+        "prompt": "A dome topped by an anvil-like trapezoid identifies ___ in the symbol chart.",
+        "translation": "符號表中圓拱上方有砧狀梯形，代表哪種雲？",
+        "answers": [
+          "cumulonimbus",
+          "Cb",
+          "cumulonimbus clear top"
+        ],
+        "note": "右側第二列第2個符號。",
+        "source": "PPT 3.pdf · PDF p.33",
+        "original": "CUMULONIMBUS, clear top",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-3-F-056",
+        "number": 56,
+        "type": "fill",
+        "prompt": "A dome with a divided top identifies ___ when clear-cut tops are lacking.",
+        "translation": "圓拱頂內有分線代表哪種雲，且其雲頂輪廓不清楚？",
+        "answers": [
+          "cumulonimbus",
+          "Cb"
+        ],
+        "note": "右側第二列第1個符號。",
+        "source": "PPT 3.pdf · PDF p.33",
+        "original": "CUMULONIMBUS, clear-cut tops lacking",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-3-F-057",
+        "number": 57,
+        "type": "fill",
+        "prompt": "The solid horizontal line at the lower left is the symbol for stratus and/or ___.",
+        "translation": "右圖左下方水平實線代表 stratus 及／或哪一種雲？",
+        "answers": [
+          "fractostratus",
+          "stratus fractus"
+        ],
+        "note": "對照旁邊虛線 scud 符號，不能混淆。",
+        "source": "PPT 3.pdf · PDF p.33",
+        "original": "STRATUS and/or FRACTOSTRATUS",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-3-F-058",
+        "number": 58,
+        "type": "fill",
+        "prompt": "The dashed horizontal symbol near the bottom denotes fractostratus or ___ (scud).",
+        "translation": "底部水平虛線表示破碎層雲或哪一種雲？",
+        "answers": [
+          "fractocumulus",
+          "cumulus fractus"
+        ],
+        "note": "右側最後一列第2個符號。",
+        "source": "PPT 3.pdf · PDF p.33",
+        "original": "FRACTOSTRATUS, Fractocumulus (Scud)",
+        "kind": "教材自編｜考題預測",
+        "page": "33"
+      },
+      {
+        "id": "MET-PRED-3-F-059",
+        "number": 59,
+        "type": "fill",
+        "prompt": "The pouch-like cloud formations in the photograph are called ___ clouds.",
+        "translation": "照片中的袋狀下垂雲稱為？",
+        "answers": [
+          "mammatus",
+          "mammatus clouds"
+        ],
+        "note": "辨認乳狀雲外觀。",
+        "source": "PPT 3.pdf · PDF p.34",
+        "original": "Mammatus Clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "34"
+      },
+      {
+        "id": "MET-PRED-3-F-060",
+        "number": 60,
+        "type": "fill",
+        "prompt": "Weak winds or exceptionally dense air may cause a mountain to act as a ___.",
+        "translation": "弱風或異常稠密氣團遇山時，山脈可能如同什麼？",
+        "answers": [
+          "dam",
+          "barrier",
+          "block"
+        ],
+        "note": "氣流難以翻越障礙。",
+        "source": "PPT 3.pdf · PDF p.35",
+        "original": "the mountains may act as a dam",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-3-F-061",
+        "number": 61,
+        "type": "fill",
+        "prompt": "Strong winds generally flow over or ___ a mountain barrier.",
+        "translation": "強風通常越過或如何通過山脈？",
+        "answers": [
+          "around"
+        ],
+        "note": "可能翻越或繞過山脈。",
+        "source": "PPT 3.pdf · PDF p.35",
+        "original": "strong winds flow over or around mountains",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-3-F-062",
+        "number": 62,
+        "type": "fill",
+        "prompt": "Vertical displacement of unstable air favors the development of deep ___ clouds.",
+        "translation": "不穩定空氣受迫抬升，有利形成深厚的何種雲？",
+        "answers": [
+          "convective",
+          "convection"
+        ],
+        "note": "不穩定氣塊被抬升後可持續上升。",
+        "source": "PPT 3.pdf · PDF p.35",
+        "original": "deep convective clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-3-F-063",
+        "number": 63,
+        "type": "fill",
+        "prompt": "Strong winds and a stable atmosphere favor the development of a mountain ___.",
+        "translation": "強風與穩定大氣遇山有利形成什麼？",
+        "answers": [
+          "wave",
+          "mountain wave"
+        ],
+        "note": "穩定空氣受擾動後振盪。",
+        "source": "PPT 3.pdf · PDF p.35",
+        "original": "if the wind is sufficiently strong and ... stable, a wave will develop",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-3-F-064",
+        "number": 64,
+        "type": "fill",
+        "prompt": "Gravity waves require at least some degree of static ___.",
+        "translation": "重力波發展需要何種靜力條件？",
+        "answers": [
+          "stability",
+          "static stability"
+        ],
+        "note": "穩定氣塊受擾動有回復力。",
+        "source": "PPT 3.pdf · PDF p.36",
+        "original": "some degree of static stability",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-3-F-065",
+        "number": 65,
+        "type": "fill",
+        "prompt": "When a stable air parcel is lifted, it becomes ___ than its surroundings.",
+        "translation": "穩定氣塊受抬升後，相對周圍空氣重量／密度如何？",
+        "answers": [
+          "heavier",
+          "denser"
+        ],
+        "note": "負浮力使氣塊回到平衡位置。",
+        "source": "PPT 3.pdf · PDF p.36",
+        "original": "it is heavier than the air surrounding it",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-3-F-066",
+        "number": 66,
+        "type": "fill",
+        "prompt": "The restoring force returning displaced stable air to equilibrium is ___.",
+        "translation": "穩定氣塊受到何種回復力？",
+        "answers": [
+          "gravity"
+        ],
+        "note": "重力使較重氣塊下沉回平衡。",
+        "source": "PPT 3.pdf · PDF p.36",
+        "original": "gravity is acting to return it to its equilibrium level",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-3-F-067",
+        "number": 67,
+        "type": "fill",
+        "prompt": "A stationary lens-like cloud downwind of a mountain is called a ___.",
+        "translation": "山脈下風側的固定透鏡狀雲稱為？",
+        "answers": [
+          "standing lenticular cloud",
+          "lenticular cloud"
+        ],
+        "note": "空氣流過波峰時可凝結，雲形維持在固定區域。",
+        "source": "PPT 3.pdf · PDF p.37",
+        "original": "Standing Lenticular Cloud",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-3-F-068",
+        "number": 68,
+        "type": "fill",
+        "prompt": "The rotating airflow below the lee wave is indicated as ___.",
+        "translation": "圖中背風波下方的旋轉氣流名稱？",
+        "answers": [
+          "rotors",
+          "rotor"
+        ],
+        "note": "可能伴隨劇烈亂流。",
+        "source": "PPT 3.pdf · PDF p.37",
+        "original": "Rotors",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-3-F-069",
+        "number": 69,
+        "type": "fill",
+        "prompt": "CAT stands for ___.",
+        "translation": "CAT 的全稱？",
+        "answers": [
+          "clear air turbulence",
+          "clear-air turbulence"
+        ],
+        "note": "山岳波可能在無可見雲時仍存在亂流。",
+        "source": "PPT 3.pdf · PDF p.37",
+        "original": "CAT (diagram); p.43 clear air turbulence",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-3-F-070",
+        "number": 70,
+        "type": "fill",
+        "prompt": "In a mountain-wave diagram, the side downstream of the ridge is the ___ side.",
+        "translation": "在山岳波圖中，山脊下風方向是哪一側？",
+        "answers": [
+          "lee",
+          "leeward"
+        ],
+        "note": "以氣流方向判斷。",
+        "source": "PPT 3.pdf · PDF p.38",
+        "original": "Figure 16-13. Schematic of Mountain Waves and Associated Clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "38"
+      },
+      {
+        "id": "MET-PRED-3-F-071",
+        "number": 71,
+        "type": "fill",
+        "prompt": "Which labeled cloud is directly above the mountain crest?",
+        "translation": "山岳波剖面圖中，山頂上方直接標出的雲為？",
+        "answers": [
+          "cap cloud"
+        ],
+        "note": "圖中 CAP CLOUD 位於山頂。",
+        "source": "PPT 3.pdf · PDF p.38",
+        "original": "Figure 16-13: CAP CLOUD",
+        "kind": "教材自編｜考題預測",
+        "page": "38"
+      },
+      {
+        "id": "MET-PRED-3-F-072",
+        "number": 72,
+        "type": "fill",
+        "prompt": "The lenticular formations shown in the mountain-wave cloud examples indicate a possible mountain ___.",
+        "translation": "此組山岳波雲照片的透鏡形雲提示哪種氣流現象？",
+        "answers": [
+          "wave",
+          "mountain wave"
+        ],
+        "note": "雲形是波動的可見線索。",
+        "source": "PPT 3.pdf · PDF p.39",
+        "original": "Figure 16-14. Examples of Mountain Wave Clouds",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-3-F-073",
+        "number": 73,
+        "type": "fill",
+        "prompt": "In Figure 16-14, which cloud label appears below ACSL?",
+        "translation": "圖 16-14 中 ACSL 下方的雲標示為？",
+        "answers": [
+          "rotor",
+          "rotor cloud"
+        ],
+        "note": "照片中的 rotor 位於較低高度。",
+        "source": "PPT 3.pdf · PDF p.39",
+        "original": "Figure 16-14: CCSL, ACSL, ROTOR",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-3-F-074",
+        "number": 74,
+        "type": "fill",
+        "prompt": "The strongest lee waves occur when the lapse rate indicates a ___ layer above the obstruction.",
+        "translation": "最強背風波常出現在障礙物上方具有哪類氣層？",
+        "answers": [
+          "stable",
+          "stable layer"
+        ],
+        "note": "穩定層具有回復力，受地形擾動易形成明顯振盪。",
+        "source": "PPT 3.pdf · PDF p.40",
+        "original": "a stable layer above the obstruction",
+        "kind": "教材自編｜考題預測",
+        "page": "40"
+      },
+      {
+        "id": "MET-PRED-3-F-075",
+        "number": 75,
+        "type": "fill",
+        "prompt": "Roll clouds form on the ___ side of a ridge.",
+        "translation": "滾軸雲形成於山脊哪一側？",
+        "answers": [
+          "lee",
+          "leeward",
+          "downwind"
+        ],
+        "note": "山脊背風側。",
+        "source": "PPT 3.pdf · PDF p.41",
+        "original": "It forms on the lee side",
+        "kind": "教材自編｜考題預測",
+        "page": "41"
+      },
+      {
+        "id": "MET-PRED-3-F-076",
+        "number": 76,
+        "type": "fill",
+        "prompt": "Roll clouds align ___ to the ridge line.",
+        "translation": "滾軸雲與山脊線的方向關係如何？",
+        "answers": [
+          "parallel"
+        ],
+        "note": "可形成與山脊平行的排列。",
+        "source": "PPT 3.pdf · PDF p.41",
+        "original": "parallel to the ridge line",
+        "kind": "教材自編｜考題預測",
+        "page": "41"
+      },
+      {
+        "id": "MET-PRED-3-F-077",
+        "number": 77,
+        "type": "fill",
+        "prompt": "The cloud covering the summit in the photograph is a ___.",
+        "translation": "照片中覆蓋山頂的雲名稱？",
+        "answers": [
+          "cap cloud"
+        ],
+        "note": "山頂受地形抬升形成。",
+        "source": "PPT 3.pdf · PDF p.42",
+        "original": "A Cap Cloud above the mountain",
+        "kind": "教材自編｜考題預測",
+        "page": "42"
+      },
+      {
+        "id": "MET-PRED-3-F-078",
+        "number": 78,
+        "type": "fill",
+        "prompt": "Mountain waves can have horizontal wavelengths of many tens of ___.",
+        "translation": "山岳波水平波長可達數十什麼單位？",
+        "answers": [
+          "kilometers",
+          "km",
+          "kilometres"
+        ],
+        "note": "講義著重尺度。",
+        "source": "PPT 3.pdf · PDF p.43",
+        "original": "horizontal wavelengths of many tens of kilometers",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-3-F-079",
+        "number": 79,
+        "type": "fill",
+        "prompt": "CCSL stands for ___.",
+        "translation": "CCSL 全稱？",
+        "answers": [
+          "cirrocumulus standing lenticular"
+        ],
+        "note": "透鏡狀卷積雲，與 ACSL 比較。",
+        "source": "PPT 3.pdf · PDF p.43",
+        "original": "cirrocumulus standing lenticular (CCSL)",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-3-F-080",
+        "number": 80,
+        "type": "fill",
+        "prompt": "Mountain waves may produce severe or even ___ clear air turbulence.",
+        "translation": "山岳波可能造成 severe 甚至什麼程度的 CAT？",
+        "answers": [
+          "extreme"
+        ],
+        "note": "山岳波的航空危害不可只依雲量判斷。",
+        "source": "PPT 3.pdf · PDF p.43",
+        "original": "severe or even extreme clear air turbulence",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-3-F-081",
+        "number": 81,
+        "type": "fill",
+        "prompt": "Mountain-wave cloud bands tend to run ___ to the ridges.",
+        "translation": "山岳波的帶狀雲通常與山脊呈何種方向關係？",
+        "answers": [
+          "parallel"
+        ],
+        "note": "衛星圖上可見平行帶狀雲。",
+        "source": "PPT 3.pdf · PDF p.43",
+        "original": "waves running parallel to the ridges",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-3-F-082",
+        "number": 82,
+        "type": "fill",
+        "prompt": "Identify the cloud shown in this photograph.",
+        "translation": "辨認此頁照片的透鏡狀雲種。",
+        "answers": [
+          "ACSL",
+          "altocumulus standing lenticular"
+        ],
+        "note": "辨識高積雲的固定透鏡狀外觀。",
+        "source": "PPT 3.pdf · PDF p.44",
+        "original": "Altocumulus Standing Lenticular (ACSL)",
+        "kind": "教材自編｜考題預測",
+        "page": "44"
+      },
+      {
+        "id": "MET-PRED-3-F-083",
+        "number": 83,
+        "type": "fill",
+        "prompt": "AGL stands for ___.",
+        "translation": "AGL 的全稱？",
+        "answers": [
+          "above ground level"
+        ],
+        "note": "雲底高度以地面為基準。",
+        "source": "PPT 3.pdf · PDF p.45",
+        "original": "Height: base on AGL",
+        "kind": "教材自編｜考題預測",
+        "page": "45"
+      },
+      {
+        "id": "MET-PRED-3-F-084",
+        "number": 84,
+        "type": "fill",
+        "prompt": "METAR cloud-base heights are coded in increments of ___ ft.",
+        "translation": "雲底高度報文以多少ft為單位？",
+        "answers": [
+          "100",
+          "100 ft"
+        ],
+        "note": "三位數乘100 ft。",
+        "source": "PPT 3.pdf · PDF p.45",
+        "original": "by each 100'",
+        "kind": "教材自編｜考題預測",
+        "page": "45"
+      },
+      {
+        "id": "MET-PRED-3-F-085",
+        "number": 85,
+        "type": "fill",
+        "prompt": "SCT003 indicates a cloud base of ___ ft AGL.",
+        "translation": "SCT003 雲底高度為多少ft AGL？",
+        "answers": [
+          "300",
+          "300 ft"
+        ],
+        "note": "003 × 100 = 300 ft。",
+        "source": "PPT 3.pdf · PDF p.46",
+        "original": "SCT003 — 300′",
+        "kind": "教材自編｜考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-3-F-086",
+        "number": 86,
+        "type": "fill",
+        "prompt": "BKN008 indicates a cloud base of ___ ft AGL.",
+        "translation": "BKN008 雲底高度為多少ft AGL？",
+        "answers": [
+          "800",
+          "800 ft"
+        ],
+        "note": "008 × 100 = 800 ft。",
+        "source": "PPT 3.pdf · PDF p.46",
+        "original": "BKN008 — 800′",
+        "kind": "教材自編｜考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-3-F-087",
+        "number": 87,
+        "type": "fill",
+        "prompt": "In sky-cover observations, one okta represents ___ of the sky.",
+        "translation": "1 okta 相當於天空的多少比例？",
+        "answers": [
+          "1/8",
+          "one eighth",
+          "12.5%"
+        ],
+        "note": "天空以八分之一為單位。",
+        "source": "PPT 3.pdf · PDF p.47",
+        "original": "Cloud Amount: Report in Oktas (1/8ths).",
+        "kind": "教材自編｜考題預測",
+        "page": "47"
+      },
+      {
+        "id": "MET-PRED-3-F-088",
+        "number": 88,
+        "type": "fill",
+        "prompt": "A completely empty circle indicates ___ oktas.",
+        "translation": "完全空白圓圈代表幾個 oktas？",
+        "answers": [
+          "0",
+          "zero"
+        ],
+        "note": "無雲。",
+        "source": "PPT 3.pdf · PDF p.48",
+        "original": "Cloud Cover symbol: 0 — Sky completely clear",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-3-F-089",
+        "number": 89,
+        "type": "fill",
+        "prompt": "A half-filled circle represents ___ oktas.",
+        "translation": "半黑圓圈代表幾個 oktas？",
+        "answers": [
+          "4",
+          "4/8",
+          "four"
+        ],
+        "note": "半個天空有雲。",
+        "source": "PPT 3.pdf · PDF p.48",
+        "original": "Cloud Cover symbol: 4 — Sky half cloudy",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-3-F-090",
+        "number": 90,
+        "type": "fill",
+        "prompt": "A completely filled circle represents ___ oktas.",
+        "translation": "全黑圓形代表幾個 oktas？",
+        "answers": [
+          "8",
+          "8/8",
+          "eight"
+        ],
+        "note": "天空完全有雲。",
+        "source": "PPT 3.pdf · PDF p.48",
+        "original": "Cloud Cover symbol: 8 — Sky completely cloudy",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-3-F-091",
+        "number": 91,
+        "type": "fill",
+        "prompt": "A circle with an X represents sky ___ from view.",
+        "translation": "內有 X 的圓形表示天空怎樣？",
+        "answers": [
+          "obstructed",
+          "obscured",
+          "obstructed from view"
+        ],
+        "note": "不能等同於 8 oktas 實際可辨認雲量。",
+        "source": "PPT 3.pdf · PDF p.48",
+        "original": "(9) Sky obstructed from view",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-3-F-092",
+        "number": 92,
+        "type": "fill",
+        "prompt": "At 1,200 ft the diagram shows 2/8 cloud cover; the coded group is ___.",
+        "translation": "圖中 1,200 ft 的雲覆蓋 2/8，應如何編碼？",
+        "answers": [
+          "FEW012"
+        ],
+        "note": "FEW = 1–2 oktas，012 × 100 ft。",
+        "source": "PPT 3.pdf · PDF p.49",
+        "original": "Figure 3-4: FEW012",
+        "kind": "教材自編｜考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-3-F-093",
+        "number": 93,
+        "type": "fill",
+        "prompt": "An additional 1/8 at 3,000 ft gives a summation of ___ oktas.",
+        "translation": "圖中 3,000 ft 額外覆蓋 1/8，累積雲量為多少 oktas？",
+        "answers": [
+          "3",
+          "3/8",
+          "three"
+        ],
+        "note": "2 + 1 = 3；上層按累積遮蔽計算。",
+        "source": "PPT 3.pdf · PDF p.49",
+        "original": "Higher clouds at 3,000 feet obscure an additional 1/8th",
+        "kind": "教材自編｜考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-3-F-094",
+        "number": 94,
+        "type": "fill",
+        "prompt": "With cumulative 3/8 cover at 3,000 ft, the correct group is ___.",
+        "translation": "3,000 ft 累積雲量 3/8，報文編碼為何？",
+        "answers": [
+          "SCT030"
+        ],
+        "note": "SCT = 3–4 oktas。",
+        "source": "PPT 3.pdf · PDF p.49",
+        "original": "Figure 3-4: SCT030",
+        "kind": "教材自編｜考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-3-F-095",
+        "number": 95,
+        "type": "fill",
+        "prompt": "After an additional 2/8 at 5,000 ft, the cumulative amount is ___ oktas.",
+        "translation": "最高層 5,000 ft 再增加 2/8，累積雲量是多少？",
+        "answers": [
+          "5",
+          "5/8",
+          "five"
+        ],
+        "note": "2 + 1 + 2 = 5；因此為 BKN。",
+        "source": "PPT 3.pdf · PDF p.49",
+        "original": "Figure 3-4: highest 5,000 ft layer (BKN)",
+        "kind": "教材自編｜考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-3-F-096",
+        "number": 96,
+        "type": "fill",
+        "prompt": "Encode the entire sky-condition group in Figure 3-4.",
+        "translation": "寫出圖 3-4 的完整雲況編碼。",
+        "answers": [
+          "FEW012 SCT030 BKN050"
+        ],
+        "note": "每層依累積遮蔽量編碼，而非個別增量。",
+        "source": "PPT 3.pdf · PDF p.49",
+        "original": "FEW012 SCT030 BKN050",
+        "kind": "教材自編｜考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-3-F-097",
+        "number": 97,
+        "type": "fill",
+        "prompt": "FEW covers more than zero and up to ___ oktas.",
+        "translation": "FEW 上限為幾個 oktas？",
+        "answers": [
+          "2",
+          "2/8",
+          "two"
+        ],
+        "note": "對應 1–2 oktas。",
+        "source": "PPT 3.pdf · PDF p.50",
+        "original": ">0 to 2/8",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-3-F-098",
+        "number": 98,
+        "type": "fill",
+        "prompt": "SCT means ___ and covers 3–4 oktas.",
+        "translation": "SCT 的英文全稱是？",
+        "answers": [
+          "scattered"
+        ],
+        "note": "3/8 至 4/8。",
+        "source": "PPT 3.pdf · PDF p.50",
+        "original": "SCT — Scattered",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-3-F-099",
+        "number": 99,
+        "type": "fill",
+        "prompt": "BKN corresponds to ___ oktas.",
+        "translation": "BKN 的雲量範圍？",
+        "answers": [
+          "5-7",
+          "5–7",
+          "5 to 7",
+          "5/8-7/8"
+        ],
+        "note": "Broken 雲量超過一半，構成 ceiling 的候選層。",
+        "source": "PPT 3.pdf · PDF p.50",
+        "original": "5/8 to 7/8",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-3-F-100",
+        "number": 100,
+        "type": "fill",
+        "prompt": "OVC means ___ and represents 8/8 sky cover.",
+        "translation": "OVC 的英文全稱？",
+        "answers": [
+          "overcast"
+        ],
+        "note": "天空全覆蓋。",
+        "source": "PPT 3.pdf · PDF p.50",
+        "original": "OVC — Overcast",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-3-F-101",
+        "number": 101,
+        "type": "fill",
+        "prompt": "At manual stations, clear skies are reported as ___.",
+        "translation": "人工觀測站晴空使用哪個縮寫？",
+        "answers": [
+          "SKC"
+        ],
+        "note": "與自動觀測站 CLR 區分。",
+        "source": "PPT 3.pdf · PDF p.50",
+        "original": "SKC will be reported at manual stations.",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-3-F-102",
+        "number": 102,
+        "type": "fill",
+        "prompt": "At automated stations, CLR reports no clouds below ___ ft.",
+        "translation": "自動站 CLR 表示多少ft以下沒有雲？",
+        "answers": [
+          "12000",
+          "12,000",
+          "12000 ft"
+        ],
+        "note": "這不代表 12,000 ft 以上一定沒雲。",
+        "source": "PPT 3.pdf · PDF p.50",
+        "original": "no clouds below 12,000 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-3-F-103",
+        "number": 103,
+        "type": "fill",
+        "prompt": "When present, CB and ___ are specified as cloud types in the report.",
+        "translation": "雲況報文中特別標注 CB 及何種雲？",
+        "answers": [
+          "TCU",
+          "towering cumulus"
+        ],
+        "note": "兩種重要對流雲。",
+        "source": "PPT 3.pdf · PDF p.50",
+        "original": "CB Cumulonimbus; TCU Towering Cumulus",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-3-F-104",
+        "number": 104,
+        "type": "fill",
+        "prompt": "Ceiling is the height above ___ level of the lowest layer exceeding four oktas.",
+        "translation": "Ceiling 是相對何種基準面、超過四個 oktas 的最低雲層高度？",
+        "answers": [
+          "aerodrome",
+          "aerodrome level",
+          "airport",
+          "airport level"
+        ],
+        "note": "此頁定義以機場高度為基準。",
+        "source": "PPT 3.pdf · PDF p.51",
+        "original": "height above aerodrome level",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-3-F-105",
+        "number": 105,
+        "type": "fill",
+        "prompt": "By the cloud-layer definition, the minimum ceiling-forming cloud amount is ___ oktas.",
+        "translation": "就雲層定義而言，構成 ceiling 的最少雲量為幾個 oktas？",
+        "answers": [
+          "5",
+          "5/8",
+          "five"
+        ],
+        "note": "必須 more than 4 oktas，所以 SCT 不構成。",
+        "source": "PPT 3.pdf · PDF p.51",
+        "original": "lowest layer of cloud more than 4 oktas",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-3-F-106",
+        "number": 106,
+        "type": "fill",
+        "prompt": "In SCT004 BKN006 BKN012, the ceiling is ___ ft.",
+        "translation": "此雲況的 ceiling 為多少ft？",
+        "answers": [
+          "600",
+          "600 ft"
+        ],
+        "note": "最低符合條件是 BKN006，非 SCT004。",
+        "source": "PPT 3.pdf · PDF p.51",
+        "original": "METAR RCTP ... SCT004 BKN006 BKN012",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-3-F-107",
+        "number": 107,
+        "type": "fill",
+        "prompt": "In FEW030 BKN035, the ceiling is ___ ft.",
+        "translation": "此雲況的 ceiling 為多少ft？",
+        "answers": [
+          "3500",
+          "3,500",
+          "3500 ft"
+        ],
+        "note": "BKN035 = 3500 ft。",
+        "source": "PPT 3.pdf · PDF p.51",
+        "original": "METAR RJAA ... FEW030 BKN035",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-3-F-108",
+        "number": 108,
+        "type": "fill",
+        "prompt": "In FEW040 alone, the reported cloud layer constitutes ___ ceiling.",
+        "translation": "僅通報 FEW040，是否構成 ceiling？",
+        "answers": [
+          "no",
+          "no ceiling",
+          "none"
+        ],
+        "note": "FEW 不超過 4 oktas。",
+        "source": "PPT 3.pdf · PDF p.51",
+        "original": "METAR ZYTL ... FEW040",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-3-F-109",
+        "number": 109,
+        "type": "fill",
+        "prompt": "In the ZYHB example, the visibility is 4,000 m with haze, and the cloud code is ___.",
+        "translation": "ZYHB 範例能見度4,000 m並有霾，雲況代碼為何？",
+        "answers": [
+          "NSC"
+        ],
+        "note": "此報文仍有視程障礙，不能把 NSC 等同 CAVOK。",
+        "source": "PPT 3.pdf · PDF p.52",
+        "original": "4000 HZ NSC",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-3-F-110",
+        "number": 110,
+        "type": "fill",
+        "prompt": "In the automated NZAA example, the cloud code is ___.",
+        "translation": "NZAA 自動觀測報文中使用何種雲況代碼？",
+        "answers": [
+          "NCD"
+        ],
+        "note": "觀察 AUTO 與 NCD 同時出現。",
+        "source": "PPT 3.pdf · PDF p.52",
+        "original": "AUTO ... 9999 NCD",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-3-F-111",
+        "number": 111,
+        "type": "fill",
+        "prompt": "In the ZWSH example, the code replacing separate visibility and cloud groups is ___.",
+        "translation": "ZWSH 範例以哪個代碼取代獨立能見度與雲況組？",
+        "answers": [
+          "CAVOK"
+        ],
+        "note": "對照本頁另外兩份報文的排列。",
+        "source": "PPT 3.pdf · PDF p.52",
+        "original": "32005MPS CAVOK",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-3-F-112",
+        "number": 112,
+        "type": "fill",
+        "prompt": "VV is the abbreviation for ___.",
+        "translation": "VV 的全稱？",
+        "answers": [
+          "vertical visibility"
+        ],
+        "note": "霧等遮蔽天空時以垂直能見度表達 indefinite ceiling。",
+        "source": "PPT 3.pdf · PDF p.53",
+        "original": "Vertical visibility is coded as VV",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-3-F-113",
+        "number": 113,
+        "type": "fill",
+        "prompt": "Vertical visibility describes visibility upward into ___-based obscuration.",
+        "translation": "垂直能見度是向上看入以何處為基礎的遮蔽物？",
+        "answers": [
+          "surface",
+          "ground"
+        ],
+        "note": "本頁的 indefinite ceiling 定義。",
+        "source": "PPT 3.pdf · PDF p.53",
+        "original": "vertical visibility upward into surface-based obscuration",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-3-F-114",
+        "number": 114,
+        "type": "fill",
+        "prompt": "VV/// indicates vertical visibility whose value is ___.",
+        "translation": "VV/// 表示垂直能見度數值處於什麼狀態？",
+        "answers": [
+          "unknown",
+          "unavailable",
+          "not reported",
+          "missing"
+        ],
+        "note": "斜線代表未提供可用的高度數值。",
+        "source": "PPT 3.pdf · PDF p.53",
+        "original": "METAR VIDP ... FG VV///",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-3-F-115",
+        "number": 115,
+        "type": "fill",
+        "prompt": "In 1ST004, the cloud type is ___.",
+        "translation": "1ST004 中的雲種？",
+        "answers": [
+          "stratus",
+          "St"
+        ],
+        "note": "ST = Stratus；其餘欄位分別是雲量與高度。",
+        "source": "PPT 3.pdf · PDF p.54",
+        "original": "RMK 1ST004",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-3-F-116",
+        "number": 116,
+        "type": "fill",
+        "prompt": "In 3CU014, the base is ___ ft AGL.",
+        "translation": "3CU014 雲底高度是多少ft AGL？",
+        "answers": [
+          "1400",
+          "1,400",
+          "1400 ft"
+        ],
+        "note": "014 × 100 ft。",
+        "source": "PPT 3.pdf · PDF p.54",
+        "original": "RMK 3CU014",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-3-F-117",
+        "number": 117,
+        "type": "fill",
+        "prompt": "In 7AC060, the cloud type is ___.",
+        "translation": "7AC060 中的雲種？",
+        "answers": [
+          "altocumulus",
+          "Ac"
+        ],
+        "note": "AC 為 Altocumulus。",
+        "source": "PPT 3.pdf · PDF p.54",
+        "original": "RMK 7AC060",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-3-F-118",
+        "number": 118,
+        "type": "fill",
+        "prompt": "In 1CU015, the cloud amount is ___ okta(s).",
+        "translation": "1CU015 的雲量是多少 oktas？",
+        "answers": [
+          "1",
+          "1/8",
+          "one"
+        ],
+        "note": "第一個數字代表八分雲量。",
+        "source": "PPT 3.pdf · PDF p.54",
+        "original": "RMK 1CU015",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-3-F-119",
+        "number": 119,
+        "type": "fill",
+        "prompt": "In 7SC060, the cloud base is ___ ft.",
+        "translation": "7SC060 雲底高度為多少ft？",
+        "answers": [
+          "6000",
+          "6,000",
+          "6000 ft"
+        ],
+        "note": "060 × 100 ft。",
+        "source": "PPT 3.pdf · PDF p.54",
+        "original": "RMK 7SC060",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-3-F-120",
+        "number": 120,
+        "type": "fill",
+        "prompt": "SCT/// reports scattered clouds with an ___ base-height value.",
+        "translation": "SCT/// 表示散雲的雲底高度數值為何？",
+        "answers": [
+          "unknown",
+          "unavailable",
+          "missing",
+          "not reported"
+        ],
+        "note": "不能把缺測當作零高度。",
+        "source": "PPT 3.pdf · PDF p.54",
+        "original": "METAR RJCC ... FEW020 SCT///",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      }
+    ]
+  },
+  {
     "name": "PPT 3｜降水",
     "range": "p.56–88",
     "status": "ready",
