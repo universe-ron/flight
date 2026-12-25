@@ -612,28 +612,17 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
         box.append(el('h3',pageNote.title));
         if(pageNote.translation || pageNote.translationParagraphs?.length){
           box.append(el('h4','Translation｜繁體中文翻譯'));
-          // Explicit source paragraphs take priority. Older notes retain all original wording,
-          // separated at existing line or sentence/bullet boundaries rather than rewritten.
-          const sections=Array.isArray(pageNote.translationParagraphs)&&pageNote.translationParagraphs.length
-            ? pageNote.translationParagraphs.map(String).map(t=>t.trim()).filter(Boolean)
-            : String(pageNote.translation||'').split(/\n+/).flatMap(line=>line.match(/[^。！？；]+[。！？；]*|[。！？；]+/g)||[]).map(t=>t.trim()).filter(Boolean);
-          if(sections.length){
-            let paragraph=0;
-            const text=el('p');text.style.whiteSpace='pre-line';text.setAttribute('aria-live','polite');box.append(text);
-            if(sections.length>1){
-              const controls=el('div',null,'quiz-actions');
-              controls.setAttribute('role','group');controls.setAttribute('aria-label','翻譯段落導覽');
-              controls.style.display='flex';controls.style.alignItems='center';controls.style.flexWrap='wrap';controls.style.gap='8px';
-              const position=el('span','','muted');position.setAttribute('aria-live','polite');
-              const previous=btn('← 上一段',()=>{if(paragraph>0){paragraph--;renderParagraph();}},'button secondary');
-              const next=btn('下一段 →',()=>{if(paragraph<sections.length-1){paragraph++;renderParagraph();}},'button secondary');
-              function renderParagraph(){
-                text.textContent=sections[paragraph];
-                position.textContent='第 '+(paragraph+1)+' / '+sections.length+' 段';
-                previous.disabled=paragraph===0;next.disabled=paragraph===sections.length-1;
-              }
-              controls.append(previous,position,next);box.append(controls);renderParagraph();
-            }else{text.textContent=sections[0];}
+          const paragraphs=Array.isArray(pageNote.translationParagraphs)&&pageNote.translationParagraphs.length
+            ? pageNote.translationParagraphs.map(String)
+            : [String(pageNote.translation||'')];
+          const sentences=paragraphs.flatMap(p=>p.split(/\n+/)).flatMap(line=>line.match(/[^。！？；]+[。！？；]*|[。！？；]+/g)||[]).map(t=>t.trim()).filter(Boolean);
+          if(sentences.length){
+            const list=el('ul',null,'met-translation-list');
+            list.style.listStyleType='disc';list.style.paddingInlineStart='1.45em';list.style.margin='0.65em 0 1em';list.style.lineHeight='1.75';
+            for(const sentence of sentences){
+              const item=el('li',sentence);item.style.margin='0.45em 0';item.style.whiteSpace='pre-line';list.append(item);
+            }
+            box.append(list);
           }
         }
         if(pageNote.explanation){
