@@ -1,5 +1,746 @@
 [
   {
+    "name": "PPT 2｜大氣穩定度與雲底",
+    "range": "p.1–119",
+    "status": "ready",
+    "coverage": "第一批完成 p.100–117；p.118–119 為結尾與Q&A。p.1–99 題目待逐頁核對；原始講義仍可翻閱。",
+    "questions": [
+      {
+        "id": "MET-PRED-2-Z-001",
+        "number": 1,
+        "type": "fill",
+        "prompt": "Line A in the stability diagram represents absolute ___.",
+        "translation": "穩定度圖中 A 線代表絕對何種狀態？",
+        "answers": [
+          "instability",
+          "absolute instability"
+        ],
+        "note": "ELR 超過 DALR 時，飽和與未飽和氣塊都不穩定。",
+        "source": "PPT 2.pdf · PDF p.100",
+        "original": "Figure 13-5: A — Absolute Instability",
+        "kind": "教材自編｜考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-2-Z-002",
+        "number": 2,
+        "type": "fill",
+        "prompt": "For line C, the unsaturated parcel is stable while the saturated parcel is ___.",
+        "translation": "C 線未飽和氣塊穩定，飽和氣塊則如何？",
+        "answers": [
+          "unstable"
+        ],
+        "note": "ELR 介於乾、濕絕熱遞減率之間。",
+        "source": "PPT 2.pdf · PDF p.100",
+        "original": "Figure 13-5: C — Conditional Instability",
+        "kind": "教材自編｜考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-2-Z-003",
+        "number": 3,
+        "type": "fill",
+        "prompt": "Line F shows an ___ temperature profile.",
+        "translation": "F 線代表哪種溫度剖面？",
+        "answers": [
+          "isothermal",
+          "isotherm"
+        ],
+        "note": "溫度不隨高度改變。",
+        "source": "PPT 2.pdf · PDF p.100",
+        "original": "Figure 13-5: F — Isothermal",
+        "kind": "教材自編｜考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-2-Z-004",
+        "number": 4,
+        "type": "fill",
+        "prompt": "Line G represents a temperature ___.",
+        "translation": "G 線代表何種溫度結構？",
+        "answers": [
+          "inversion",
+          "temperature inversion"
+        ],
+        "note": "溫度隨高度升高而增加。",
+        "source": "PPT 2.pdf · PDF p.100",
+        "original": "Figure 13-5: G — Inversion",
+        "kind": "教材自編｜考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-2-Z-005",
+        "number": 5,
+        "type": "fill",
+        "prompt": "Forced ascent of stable air typically produces widespread clouds with ___ vertical thickness.",
+        "translation": "穩定空氣受迫上升，形成廣布雲，其垂直厚度如何？",
+        "answers": [
+          "little",
+          "small",
+          "limited"
+        ],
+        "note": "穩定空氣不易持續對流。",
+        "source": "PPT 2.pdf · PDF p.101",
+        "original": "widespread, little vertical thickness",
+        "kind": "教材自編｜考題預測",
+        "page": "101"
+      },
+      {
+        "id": "MET-PRED-2-Z-006",
+        "number": 6,
+        "type": "fill",
+        "prompt": "Unstable air is associated with towering clouds and ___ precipitation.",
+        "translation": "不穩定空氣與塔狀雲及何種強度降水相關？",
+        "answers": [
+          "heavy"
+        ],
+        "note": "不穩定對流有利強降水。",
+        "source": "PPT 2.pdf · PDF p.101",
+        "original": "towering clouds, heavy precipitation",
+        "kind": "教材自編｜考題預測",
+        "page": "101"
+      },
+      {
+        "id": "MET-PRED-2-Z-007",
+        "number": 7,
+        "type": "fill",
+        "prompt": "The photograph of a shallow low-level fog layer represents ___ air.",
+        "translation": "低層薄霧照片對應哪種穩定性？",
+        "answers": [
+          "stable"
+        ],
+        "note": "對比下方強對流雲。",
+        "source": "PPT 2.pdf · PDF p.102",
+        "original": "Stability & Daily Weather — Stable air",
+        "kind": "教材自編｜考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-2-Z-008",
+        "number": 8,
+        "type": "fill",
+        "prompt": "The towering cloud photograph represents ___ air.",
+        "translation": "塔狀對流雲照片對應哪種穩定性？",
+        "answers": [
+          "unstable"
+        ],
+        "note": "不穩定氣流容易向上發展。",
+        "source": "PPT 2.pdf · PDF p.102",
+        "original": "Stability & Daily Weather — Unstable air",
+        "kind": "教材自編｜考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-2-Z-009",
+        "number": 9,
+        "type": "fill",
+        "prompt": "Stratiform clouds and steady rain indicate ___ air in the table.",
+        "translation": "表格中層狀雲及持續降雨指向哪種穩定性？",
+        "answers": [
+          "stable"
+        ],
+        "note": "穩定時常出現層狀雲。",
+        "source": "PPT 2.pdf · PDF p.103",
+        "original": "Stratiform (layer) clouds; steady rain/drizzle — Stable",
+        "kind": "教材自編｜考題預測",
+        "page": "103"
+      },
+      {
+        "id": "MET-PRED-2-Z-010",
+        "number": 10,
+        "type": "fill",
+        "prompt": "Warm air flowing over cold ground tends to make the lower atmosphere more ___.",
+        "translation": "暖空氣流過冷地面使低層大氣變得如何？",
+        "answers": [
+          "stable"
+        ],
+        "note": "下方冷卻，垂直溫差減少。",
+        "source": "PPT 2.pdf · PDF p.103",
+        "original": "Warm air flows over cold GND — Stable",
+        "kind": "教材自編｜考題預測",
+        "page": "103"
+      },
+      {
+        "id": "MET-PRED-2-Z-011",
+        "number": 11,
+        "type": "fill",
+        "prompt": "Cold air passing over warm ground tends to become ___.",
+        "translation": "冷空氣流經暖地面時穩定性如何？",
+        "answers": [
+          "unstable",
+          "more unstable"
+        ],
+        "note": "下方加熱，增加溫度遞減率。",
+        "source": "PPT 2.pdf · PDF p.103",
+        "original": "Cold air flows over warm GND — Unstable",
+        "kind": "教材自編｜考題預測",
+        "page": "103"
+      },
+      {
+        "id": "MET-PRED-2-Z-012",
+        "number": 12,
+        "type": "fill",
+        "prompt": "Cooling in the upper troposphere tends to increase ___.",
+        "translation": "高對流層冷卻會增加何種性質？",
+        "answers": [
+          "instability"
+        ],
+        "note": "上冷下暖有利不穩定。",
+        "source": "PPT 2.pdf · PDF p.103",
+        "original": "Cooling in the higher troposphere — Unstable",
+        "kind": "教材自編｜考題預測",
+        "page": "103"
+      },
+      {
+        "id": "MET-PRED-2-Z-013",
+        "number": 13,
+        "type": "fill",
+        "prompt": "Subsiding air in a high-pressure system tends to be ___.",
+        "translation": "高壓系統中的下沉氣流趨向何種穩定性？",
+        "answers": [
+          "stable"
+        ],
+        "note": "沉降有利增加穩定。",
+        "source": "PPT 2.pdf · PDF p.103",
+        "original": "Subsiding in a higher pressure system — Stable",
+        "kind": "教材自編｜考題預測",
+        "page": "103"
+      },
+      {
+        "id": "MET-PRED-2-Z-014",
+        "number": 14,
+        "type": "fill",
+        "prompt": "Stable air usually provides ___ flying conditions, apart from visibility and other hazards.",
+        "translation": "就亂流而言，穩定空氣通常提供何種飛行狀況？",
+        "answers": [
+          "smooth"
+        ],
+        "note": "穩定空氣常較平順但低空能見度可能差。",
+        "source": "PPT 2.pdf · PDF p.104",
+        "original": "Smooth flying conditions",
+        "kind": "教材自編｜考題預測",
+        "page": "104"
+      },
+      {
+        "id": "MET-PRED-2-Z-015",
+        "number": 15,
+        "type": "fill",
+        "prompt": "In unstable air, winds are often ___ and turbulence may be moderate to severe.",
+        "translation": "不穩定空氣中風的特性通常為何？",
+        "answers": [
+          "gusty"
+        ],
+        "note": "陣風與亂流常伴隨對流。",
+        "source": "PPT 2.pdf · PDF p.104",
+        "original": "gusty winds, turbulence may be moderate to severe",
+        "kind": "教材自編｜考題預測",
+        "page": "104"
+      },
+      {
+        "id": "MET-PRED-2-Z-016",
+        "number": 16,
+        "type": "fill",
+        "prompt": "Stable air often has ___ low-level visibility.",
+        "translation": "穩定空氣常見的低層能見度如何？",
+        "answers": [
+          "poor"
+        ],
+        "note": "霧與污染物可能滯留低層。",
+        "source": "PPT 2.pdf · PDF p.104",
+        "original": "Poor low level visibility, fog may occur",
+        "kind": "教材自編｜考題預測",
+        "page": "104"
+      },
+      {
+        "id": "MET-PRED-2-Z-017",
+        "number": 17,
+        "type": "fill",
+        "prompt": "Increasing the environmental temperature lapse rate ___ atmospheric stability.",
+        "translation": "環境溫度遞減率增加時，穩定性如何變化？",
+        "answers": [
+          "decreases",
+          "reduces"
+        ],
+        "note": "溫度隨高度下降越快，越有利氣塊保持正浮力。",
+        "source": "PPT 2.pdf · PDF p.105",
+        "original": "If temperature lapse rates increase, then stability decreases.",
+        "kind": "教材自編｜考題預測",
+        "page": "105"
+      },
+      {
+        "id": "MET-PRED-2-Z-018",
+        "number": 18,
+        "type": "fill",
+        "prompt": "In Figure 13-6, the column on the right is ___ stable than the left.",
+        "translation": "圖13-6 右側氣柱穩定性相對左側如何？",
+        "answers": [
+          "less"
+        ],
+        "note": "右側環境溫度遞減率較高。",
+        "source": "PPT 2.pdf · PDF p.106",
+        "original": "the column of air on the right is less stable",
+        "kind": "教材自編｜考題預測",
+        "page": "106"
+      },
+      {
+        "id": "MET-PRED-2-Z-019",
+        "number": 19,
+        "type": "fill",
+        "prompt": "Cold air advection at the bottom of an air column increases its ___.",
+        "translation": "氣柱底部冷平流增加哪種性質？",
+        "answers": [
+          "stability"
+        ],
+        "note": "減少低層與上層溫差。",
+        "source": "PPT 2.pdf · PDF p.107",
+        "original": "Stability increases when wind blows colder air into the bottom",
+        "kind": "教材自編｜考題預測",
+        "page": "107"
+      },
+      {
+        "id": "MET-PRED-2-Z-020",
+        "number": 20,
+        "type": "fill",
+        "prompt": "Warm air advection at the top of an air column ___ stability.",
+        "translation": "氣柱頂部暖平流使穩定度如何？",
+        "answers": [
+          "increases"
+        ],
+        "note": "上暖下冷更穩定。",
+        "source": "PPT 2.pdf · PDF p.107",
+        "original": "warmer air at the top",
+        "kind": "教材自編｜考題預測",
+        "page": "107"
+      },
+      {
+        "id": "MET-PRED-2-Z-021",
+        "number": 21,
+        "type": "fill",
+        "prompt": "Warm air advection at the bottom and cold air advection at the top increase ___.",
+        "translation": "底部暖平流及頂部冷平流增加哪種性質？",
+        "answers": [
+          "instability"
+        ],
+        "note": "促使環境溫度遞減率增加。",
+        "source": "PPT 2.pdf · PDF p.107",
+        "original": "stability decreases when ... warmer air into the bottom ... colder air at the top",
+        "kind": "教材自編｜考題預測",
+        "page": "107"
+      },
+      {
+        "id": "MET-PRED-2-Z-022",
+        "number": 22,
+        "type": "fill",
+        "prompt": "In Figure 13-7, the rising column has a bottom-to-top temperature difference of ___ °C.",
+        "translation": "圖13-7 上升氣柱的底頂溫差多少°C？",
+        "answers": [
+          "12",
+          "12°C",
+          "12 C"
+        ],
+        "note": "-27 - (-39) = 12°C。",
+        "source": "PPT 2.pdf · PDF p.108",
+        "original": "Temperature Lapse (bottom – top) = 12°C",
+        "kind": "教材自編｜考題預測",
+        "page": "108"
+      },
+      {
+        "id": "MET-PRED-2-Z-023",
+        "number": 23,
+        "type": "fill",
+        "prompt": "The lower column in Figure 13-7 has a bottom-to-top temperature difference of ___ °C.",
+        "translation": "圖13-7 下方氣柱的底頂溫差為多少°C？",
+        "answers": [
+          "9",
+          "9°C",
+          "9 C"
+        ],
+        "note": "15 - 6 = 9°C。",
+        "source": "PPT 2.pdf · PDF p.108",
+        "original": "Temperature Lapse (bottom – top) = 9°C",
+        "kind": "教材自編｜考題預測",
+        "page": "108"
+      },
+      {
+        "id": "MET-PRED-2-Z-024",
+        "number": 24,
+        "type": "fill",
+        "prompt": "A subsiding air column becomes compressed and shrinks ___.",
+        "translation": "下沉氣柱受壓縮，在哪一方向收縮？",
+        "answers": [
+          "vertically"
+        ],
+        "note": "垂直收縮使溫度遞減率減小。",
+        "source": "PPT 2.pdf · PDF p.109",
+        "original": "shrinks vertically",
+        "kind": "教材自編｜考題預測",
+        "page": "109"
+      },
+      {
+        "id": "MET-PRED-2-Z-025",
+        "number": 25,
+        "type": "fill",
+        "prompt": "On ascent, the bottom of the moist air column becomes ___ first.",
+        "translation": "氣柱上升時，底部先達到何種狀態？",
+        "answers": [
+          "saturated"
+        ],
+        "note": "底部先飽和，之後以較小的 moist adiabatic lapse rate 冷卻。",
+        "source": "PPT 2.pdf · PDF p.109",
+        "original": "the bottom becomes saturated first",
+        "kind": "教材自編｜考題預測",
+        "page": "109"
+      },
+      {
+        "id": "MET-PRED-2-Z-026",
+        "number": 26,
+        "type": "fill",
+        "prompt": "The resulting decrease in stability during ascent of a potentially unstable column is called ___.",
+        "translation": "此類氣柱抬升後穩定度下降的現象名稱？",
+        "answers": [
+          "convective instability"
+        ],
+        "note": "氣柱底部先飽和與上部差異冷卻，促使不穩定。",
+        "source": "PPT 2.pdf · PDF p.109",
+        "original": "This process is called convective instability",
+        "kind": "教材自編｜考題預測",
+        "page": "109"
+      },
+      {
+        "id": "MET-PRED-2-Z-027",
+        "number": 27,
+        "type": "fill",
+        "prompt": "Daytime surface heating ___ temperature lapse rates.",
+        "translation": "白天地表加熱使溫度遞減率如何變化？",
+        "answers": [
+          "increases"
+        ],
+        "note": "地表附近變暖，穩定度下降。",
+        "source": "PPT 2.pdf · PDF p.110",
+        "original": "Daytime heating of the surface increases temperature lapse rates",
+        "kind": "教材自編｜考題預測",
+        "page": "110"
+      },
+      {
+        "id": "MET-PRED-2-Z-028",
+        "number": 28,
+        "type": "fill",
+        "prompt": "Nighttime surface cooling increases atmospheric ___.",
+        "translation": "夜間地表冷卻使何種大氣性質增加？",
+        "answers": [
+          "stability"
+        ],
+        "note": "近地面降溫，環境溫度遞減率減小。",
+        "source": "PPT 2.pdf · PDF p.110",
+        "original": "Nighttime cooling ... increases stability",
+        "kind": "教材自編｜考題預測",
+        "page": "110"
+      },
+      {
+        "id": "MET-PRED-2-Z-029",
+        "number": 29,
+        "type": "fill",
+        "prompt": "Diurnal temperature variations are most pronounced in the ___ troposphere.",
+        "translation": "日夜溫差的影響在對流層哪一部分最明顯？",
+        "answers": [
+          "lower"
+        ],
+        "note": "空氣是熱的不良導體。",
+        "source": "PPT 2.pdf · PDF p.110",
+        "original": "most pronounced in the lower troposphere",
+        "kind": "教材自編｜考題預測",
+        "page": "110"
+      },
+      {
+        "id": "MET-PRED-2-Z-030",
+        "number": 30,
+        "type": "fill",
+        "prompt": "At 4,000 ft in the daybreak panel, the environmental temperature is ___ °C.",
+        "translation": "圖13-8 黎明4,000 ft 的環境溫度是多少°C？",
+        "answers": [
+          "15",
+          "15°C",
+          "15 C"
+        ],
+        "note": "左圖環境氣溫各高度均為 15°C。",
+        "source": "PPT 2.pdf · PDF p.111",
+        "original": "Figure 13-8: Daybreak — 15°C",
+        "kind": "教材自編｜考題預測",
+        "page": "111"
+      },
+      {
+        "id": "MET-PRED-2-Z-031",
+        "number": 31,
+        "type": "fill",
+        "prompt": "At 1,000 ft in the mid-afternoon panel, the environmental temperature is ___ °C.",
+        "translation": "圖13-8 午後1,000 ft 的環境溫度多少°C？",
+        "answers": [
+          "24",
+          "24°C",
+          "24 C"
+        ],
+        "note": "由右欄圖表讀值。",
+        "source": "PPT 2.pdf · PDF p.111",
+        "original": "Figure 13-8: Mid-Afternoon — 24°C",
+        "kind": "教材自編｜考題預測",
+        "page": "111"
+      },
+      {
+        "id": "MET-PRED-2-Z-032",
+        "number": 32,
+        "type": "fill",
+        "prompt": "The temperature profile highlighted after subsidence is called an inversion ___.",
+        "translation": "下沉後圖中標出的逆溫屬於何種位置的逆溫？",
+        "answers": [
+          "aloft",
+          "inversion aloft"
+        ],
+        "note": "圖示為高空沉降逆溫，不是地表輻射逆溫。",
+        "source": "PPT 2.pdf · PDF p.112",
+        "original": "Inversion Aloft - Subsidence",
+        "kind": "教材自編｜考題預測",
+        "page": "112"
+      },
+      {
+        "id": "MET-PRED-2-Z-033",
+        "number": 33,
+        "type": "fill",
+        "prompt": "Nighttime radiation cooling from cloud tops enhances ___.",
+        "translation": "夜間雲頂輻射冷卻會加強何種性質？",
+        "answers": [
+          "instability"
+        ],
+        "note": "上層冷卻使垂直溫差加大。",
+        "source": "PPT 2.pdf · PDF p.113",
+        "original": "Nighttime radiation cooling from cloud tops — Instability increases",
+        "kind": "教材自編｜考題預測",
+        "page": "113"
+      },
+      {
+        "id": "MET-PRED-2-Z-034",
+        "number": 34,
+        "type": "fill",
+        "prompt": "Radiation fog formation is classified as ___ in the table.",
+        "translation": "輻射霧形成在表格中屬何種過程？",
+        "answers": [
+          "non-adiabatic",
+          "nonadiabatic",
+          "diabatic"
+        ],
+        "note": "輻射熱交換引起降溫。",
+        "source": "PPT 2.pdf · PDF p.114",
+        "original": "Formation of radiation fog — Non-adiabatic",
+        "kind": "教材自編｜考題預測",
+        "page": "114"
+      },
+      {
+        "id": "MET-PRED-2-Z-035",
+        "number": 35,
+        "type": "fill",
+        "prompt": "Cooling by lifting is classified as ___ in the table.",
+        "translation": "抬升造成降溫屬何種過程？",
+        "answers": [
+          "adiabatic"
+        ],
+        "note": "膨脹做功，無需對外熱交換。",
+        "source": "PPT 2.pdf · PDF p.114",
+        "original": "Temperature change by lifting — Adiabatic",
+        "kind": "教材自編｜考題預測",
+        "page": "114"
+      },
+      {
+        "id": "MET-PRED-2-Z-036",
+        "number": 36,
+        "type": "fill",
+        "prompt": "Warming by foehn is classified as ___ in the table.",
+        "translation": "焚風升溫依表格屬哪種過程？",
+        "answers": [
+          "adiabatic"
+        ],
+        "note": "此表針對下沉壓縮升溫。",
+        "source": "PPT 2.pdf · PDF p.114",
+        "original": "Warming by foehn — Adiabatic",
+        "kind": "教材自編｜考題預測",
+        "page": "114"
+      },
+      {
+        "id": "MET-PRED-2-Z-037",
+        "number": 37,
+        "type": "fill",
+        "prompt": "Temperature change by advection is classified as ___ in this lecture table.",
+        "translation": "依本講義，平流造成溫度變化列入哪類？",
+        "answers": [
+          "non-adiabatic",
+          "nonadiabatic",
+          "diabatic"
+        ],
+        "note": "依講義表格分類；平流是不同氣團輸送造成局地變溫。",
+        "source": "PPT 2.pdf · PDF p.114",
+        "original": "Temperature change by advection — Non-adiabatic",
+        "kind": "教材自編｜考題預測",
+        "page": "114"
+      },
+      {
+        "id": "MET-PRED-2-Z-038",
+        "number": 38,
+        "type": "fill",
+        "prompt": "At 2,000 ft the air is 7°C and at 5,000 ft it is 1°C, with RH 60%. The ELR is ___ °C per 1,000 ft.",
+        "translation": "RH60%，2,000 ft為7°C、5,000 ft為1°C，環境遞減率是多少°C/1000 ft？",
+        "answers": [
+          "2",
+          "2°C/1000 ft",
+          "2 C"
+        ],
+        "note": "(7−1)/3 = 2°C/1000 ft，低於約3°C/1000 ft 的 DALR。",
+        "source": "PPT 2.pdf · PDF p.115",
+        "original": "Row 1: +7, +1, 60%, Stable",
+        "kind": "教材自編｜考題預測",
+        "page": "115"
+      },
+      {
+        "id": "MET-PRED-2-Z-039",
+        "number": 39,
+        "type": "fill",
+        "prompt": "With temperatures 15°C and 9°C at 2,000 and 5,000 ft and RH 100%, the table classifies the air as ___.",
+        "translation": "2,000與5,000 ft溫度分別15°C和9°C、RH100%，依表格屬何種狀態？",
+        "answers": [
+          "neutral equilibrium",
+          "neutral"
+        ],
+        "note": "ELR=2°C/1000 ft，講義以濕絕熱遞減率約2°C/1000 ft 判定。",
+        "source": "PPT 2.pdf · PDF p.115",
+        "original": "Row 2: Neutral Equilibrium",
+        "kind": "教材自編｜考題預測",
+        "page": "115"
+      },
+      {
+        "id": "MET-PRED-2-Z-040",
+        "number": 40,
+        "type": "fill",
+        "prompt": "With 16°C at 2,000 ft and 2°C at 5,000 ft, RH 75%, the stability state is ___.",
+        "translation": "2,000 ft 16°C、5,000 ft 2°C、RH75%，屬何種狀態？",
+        "answers": [
+          "unstable"
+        ],
+        "note": "(16−2)/3=4.67°C/1000 ft，高於 DALR。",
+        "source": "PPT 2.pdf · PDF p.115",
+        "original": "Row 4: Unstable",
+        "kind": "教材自編｜考題預測",
+        "page": "115"
+      },
+      {
+        "id": "MET-PRED-2-Z-041",
+        "number": 41,
+        "type": "fill",
+        "prompt": "With 0°C at 2,000 ft and −9°C at 5,000 ft, RH 88%, the table classifies the air as ___.",
+        "translation": "2,000 ft 0°C、5,000 ft −9°C、RH88%，依表格穩定性如何？",
+        "answers": [
+          "neutral equilibrium",
+          "neutral"
+        ],
+        "note": "ELR=3°C/1000 ft，按本頁未飽和近似 DALR 判定。",
+        "source": "PPT 2.pdf · PDF p.115",
+        "original": "Row 7: Neutral Equilibrium",
+        "kind": "教材自編｜考題預測",
+        "page": "115"
+      },
+      {
+        "id": "MET-PRED-2-Z-042",
+        "number": 42,
+        "type": "fill",
+        "prompt": "With 10°C at 2,000 ft and 15°C at 5,000 ft, the temperature profile is an ___.",
+        "translation": "2,000 ft 10°C、5,000 ft 15°C，屬何種溫度剖面？",
+        "answers": [
+          "inversion",
+          "temperature inversion"
+        ],
+        "note": "溫度隨高度增加，極穩定。",
+        "source": "PPT 2.pdf · PDF p.115",
+        "original": "Row 12: +10, +15, 100%, Stable",
+        "kind": "教材自編｜考題預測",
+        "page": "115"
+      },
+      {
+        "id": "MET-PRED-2-Z-043",
+        "number": 43,
+        "type": "fill",
+        "prompt": "ELR stands for ___.",
+        "translation": "ELR 全稱？",
+        "answers": [
+          "environmental lapse rate"
+        ],
+        "note": "黑線標示環境溫度隨高度的變化。",
+        "source": "PPT 2.pdf · PDF p.116",
+        "original": "Cloud base figure: ELR",
+        "kind": "教材自編｜考題預測",
+        "page": "116"
+      },
+      {
+        "id": "MET-PRED-2-Z-044",
+        "number": 44,
+        "type": "fill",
+        "prompt": "The lower boundary of the green cloud in the diagram is the cloud ___.",
+        "translation": "圖中綠色雲下側邊界名稱？",
+        "answers": [
+          "base",
+          "cloud base"
+        ],
+        "note": "與上側 cloud top 比較。",
+        "source": "PPT 2.pdf · PDF p.116",
+        "original": "Cloud base (lower arrow)",
+        "kind": "教材自編｜考題預測",
+        "page": "116"
+      },
+      {
+        "id": "MET-PRED-2-Z-045",
+        "number": 45,
+        "type": "fill",
+        "prompt": "DALR stands for ___.",
+        "translation": "DALR 的全稱？",
+        "answers": [
+          "dry adiabatic lapse rate"
+        ],
+        "note": "未飽和氣塊絕熱升降的溫度遞減率。",
+        "source": "PPT 2.pdf · PDF p.117",
+        "original": "Diagram: DALR",
+        "kind": "教材自編｜考題預測",
+        "page": "117"
+      },
+      {
+        "id": "MET-PRED-2-Z-046",
+        "number": 46,
+        "type": "fill",
+        "prompt": "WALR stands for ___.",
+        "translation": "WALR 的全稱？",
+        "answers": [
+          "wet adiabatic lapse rate"
+        ],
+        "note": "飽和空氣絕熱上升的溫度遞減率。",
+        "source": "PPT 2.pdf · PDF p.117",
+        "original": "Diagram: WALR",
+        "kind": "教材自編｜考題預測",
+        "page": "117"
+      },
+      {
+        "id": "MET-PRED-2-Z-047",
+        "number": 47,
+        "type": "fill",
+        "prompt": "The surface temperature required for the illustrated convective cloud to form is called the ___ temperature.",
+        "translation": "此圖中對流雲開始形成所需的地面溫度稱為？",
+        "answers": [
+          "critical",
+          "critical temperature",
+          "convective temperature"
+        ],
+        "note": "圖中以臨界溫度描述雲形成所需的地面加熱。",
+        "source": "PPT 2.pdf · PDF p.117",
+        "original": "Critical Temperature — Cloud Forms",
+        "kind": "教材自編｜考題預測",
+        "page": "117"
+      }
+    ]
+  },
+  {
     "name": "PPT 3｜雲種、山岳波與雲況報文",
     "range": "p.1–55",
     "status": "ready",
@@ -1934,6 +2675,55 @@
         "original": "METAR RJCC ... FEW020 SCT///",
         "kind": "教材自編｜考題預測",
         "page": "54"
+      },
+      {
+        "id": "MET-PRED-3-S-001",
+        "number": 121,
+        "type": "fill",
+        "prompt": "CAVOK stands for ___.",
+        "translation": "CAVOK 的全稱？",
+        "answers": [
+          "ceiling and visibility okay",
+          "ceiling and visibility ok",
+          "ceiling and visibility OK"
+        ],
+        "note": "本頁給 CAVOK 報文範例；全稱為術語補充。",
+        "source": "PPT 3.pdf · PDF p.52",
+        "original": "METAR ZWSH ... CAVOK [全稱補充]",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-3-S-002",
+        "number": 122,
+        "type": "fill",
+        "prompt": "NSC stands for ___.",
+        "translation": "NSC 的全稱？",
+        "answers": [
+          "no significant cloud",
+          "no significant clouds"
+        ],
+        "note": "本頁提供 NSC 範例；不等同完全無雲。",
+        "source": "PPT 3.pdf · PDF p.52",
+        "original": "METAR ZYHB ... NSC [全稱補充]",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-3-S-003",
+        "number": 123,
+        "type": "fill",
+        "prompt": "NCD stands for ___.",
+        "translation": "NCD 的全稱？",
+        "answers": [
+          "no cloud detected",
+          "no clouds detected"
+        ],
+        "note": "自動觀測未偵測到雲；與 NSC 的意義不同。",
+        "source": "PPT 3.pdf · PDF p.52",
+        "original": "METAR NZAA ... AUTO ... NCD [全稱補充]",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
       }
     ]
   },
@@ -7578,9 +8368,1026 @@
   {
     "name": "PPT 4",
     "range": "p.1–144",
-    "status": "pending",
-    "coverage": "尚未完成逐頁核對及出題。",
-    "questions": []
+    "status": "ready",
+    "coverage": "第一批完成 PDF p.1–31；p.1–3、5–6、12–13為封面、章節目錄或重複提要，p.11為結尾。p.32–144 尚待逐頁核對出題；原始講義仍可翻閱。",
+    "questions": [
+      {
+        "id": "MET-PRED-4-A-001",
+        "number": 1,
+        "type": "fill",
+        "prompt": "The three broad observation types listed are surface, satellite and ___ air observations.",
+        "translation": "本頁列出的三種觀測為地面、衛星及哪類觀測？",
+        "answers": [
+          "upper",
+          "upper air"
+        ],
+        "note": "如 weather balloon。",
+        "source": "PPT 4.pdf · PDF p.4",
+        "original": "Surface observations; Satellite observations; Upper air observations",
+        "kind": "教材自編｜考題預測",
+        "page": "4"
+      },
+      {
+        "id": "MET-PRED-4-A-002",
+        "number": 2,
+        "type": "fill",
+        "prompt": "ASOS stands for ___.",
+        "translation": "ASOS 全稱？",
+        "answers": [
+          "automated surface observing system"
+        ],
+        "note": "自動地面觀測。",
+        "source": "PPT 4.pdf · PDF p.5",
+        "original": "Automated Surface Observing System (ASOS)",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-4-A-003",
+        "number": 3,
+        "type": "fill",
+        "prompt": "AWOS stands for ___.",
+        "translation": "AWOS 全稱？",
+        "answers": [
+          "automated weather observing system"
+        ],
+        "note": "自動氣象觀測。",
+        "source": "PPT 4.pdf · PDF p.5",
+        "original": "Automated Weather Observing System (AWOS)",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-4-A-004",
+        "number": 4,
+        "type": "fill",
+        "prompt": "METAR stands for ___ according to the lecture heading.",
+        "translation": "依講義標題，METAR 的英文全稱？",
+        "answers": [
+          "aviation routine weather report"
+        ],
+        "note": "使用講義英文寫法。",
+        "source": "PPT 4.pdf · PDF p.5",
+        "original": "Aviation Routine Weather Report (METAR)",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-4-A-005",
+        "number": 5,
+        "type": "fill",
+        "prompt": "SPECI stands for ___ according to the lecture heading.",
+        "translation": "依講義標題，SPECI 英文全稱？",
+        "answers": [
+          "aviation selected special weather report"
+        ],
+        "note": "特殊氣象報文。",
+        "source": "PPT 4.pdf · PDF p.5",
+        "original": "Aviation Selected Special Weather Report (SPECI)",
+        "kind": "教材自編｜考題預測",
+        "page": "5"
+      },
+      {
+        "id": "MET-PRED-4-A-006",
+        "number": 6,
+        "type": "fill",
+        "prompt": "ASOS disseminates hourly and ___ observations.",
+        "translation": "ASOS 除每小時觀測外，也發布何種觀測？",
+        "answers": [
+          "special"
+        ],
+        "note": "顯著天氣變化時可發特殊觀測。",
+        "source": "PPT 4.pdf · PDF p.7",
+        "original": "disseminating hourly and special observations",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-4-A-007",
+        "number": 7,
+        "type": "fill",
+        "prompt": "ASOS wind direction identifies the direction ___ which the wind is blowing.",
+        "translation": "ASOS 風向代表風從哪一方向吹來或吹向？（填介系詞）",
+        "answers": [
+          "from"
+        ],
+        "note": "風向以來源方向表示。",
+        "source": "PPT 4.pdf · PDF p.7",
+        "original": "direction from which the wind is blowing",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-4-A-008",
+        "number": 8,
+        "type": "fill",
+        "prompt": "National network wind direction is distributed in ___ degrees.",
+        "translation": "全國網路發布的風向以何種北為基準？",
+        "answers": [
+          "true",
+          "true degrees",
+          "true north"
+        ],
+        "note": "與本地語音風向區分。",
+        "source": "PPT 4.pdf · PDF p.7",
+        "original": "National network distribution ... true degrees",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-4-A-009",
+        "number": 9,
+        "type": "fill",
+        "prompt": "Local wind dissemination by radio and telephone uses ___ degrees.",
+        "translation": "當地廣播及電話發布風向以何種北為基準？",
+        "answers": [
+          "magnetic",
+          "magnetic degrees",
+          "magnetic north"
+        ],
+        "note": "依本頁 FAA 觀測系統說明。",
+        "source": "PPT 4.pdf · PDF p.7",
+        "original": "local dissemination ... magnetic degrees",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-4-A-010",
+        "number": 10,
+        "type": "fill",
+        "prompt": "ASOS provides computer-generated voice observations via FAA ground-to-air ___.",
+        "translation": "ASOS 透過 FAA 地空何種方式提供電腦語音天氣？",
+        "answers": [
+          "radio"
+        ],
+        "note": "飛機在機場附近可接收。",
+        "source": "PPT 4.pdf · PDF p.7",
+        "original": "using FAA ground-to-air radio",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-4-A-011",
+        "number": 11,
+        "type": "fill",
+        "prompt": "Compared with ASOS, AWOS generally reports ___ weather elements.",
+        "translation": "相較 ASOS，AWOS 通常提供較多或較少氣象項目？",
+        "answers": [
+          "fewer",
+          "less"
+        ],
+        "note": "講義說 generally does not report all elements；能力依系統而異。",
+        "source": "PPT 4.pdf · PDF p.8",
+        "original": "AWOS does not report all the elements as ASOS",
+        "kind": "教材自編｜考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-4-A-012",
+        "number": 12,
+        "type": "fill",
+        "prompt": "AWOS may have fewer backup ___ than ASOS.",
+        "translation": "AWOS 的備援何種設備可能少於 ASOS？",
+        "answers": [
+          "sensors",
+          "backup sensors"
+        ],
+        "note": "講義另提到 maintenance response levels 可能不同。",
+        "source": "PPT 4.pdf · PDF p.8",
+        "original": "may not have the same level of backup sensors",
+        "kind": "教材自編｜考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-4-A-013",
+        "number": 13,
+        "type": "fill",
+        "prompt": "Weather balloons with radiosondes are typically launched ___ times per day.",
+        "translation": "全球指定地點的探空氣球通常每日施放幾次？",
+        "answers": [
+          "2",
+          "two",
+          "twice"
+        ],
+        "note": "兩次，約 1100、2300 UTC。",
+        "source": "PPT 4.pdf · PDF p.9",
+        "original": "launched twice a day",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-4-A-014",
+        "number": 14,
+        "type": "fill",
+        "prompt": "The routine launch times are around ___ UTC and ___ UTC.",
+        "translation": "例行施放時間約為哪兩個UTC時間？",
+        "answers": [
+          "1100; 2300",
+          "1100 and 2300",
+          "1100 2300",
+          "11:00 and 23:00"
+        ],
+        "note": "施放時間與資料指定觀測時間不同。",
+        "source": "PPT 4.pdf · PDF p.9",
+        "original": "around 1100 UTC and 2300 UTC",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-4-A-015",
+        "number": 15,
+        "type": "fill",
+        "prompt": "A balloon takes approximately ___ minutes to reach 100,000 ft.",
+        "translation": "氣球到達100,000 ft 約需幾分鐘？",
+        "answers": [
+          "90",
+          "90 minutes"
+        ],
+        "note": "這是講義近似值。",
+        "source": "PPT 4.pdf · PDF p.9",
+        "original": "approximately 90 minutes",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-4-A-016",
+        "number": 16,
+        "type": "fill",
+        "prompt": "After the nominal 1100 UTC launch, the observations are assigned to ___ UTC.",
+        "translation": "約1100 UTC施放的氣球，資料指定觀測時間為何？",
+        "answers": [
+          "1200",
+          "1200 UTC",
+          "12:00"
+        ],
+        "note": "另外一組為 2300 施放，0000 觀測。",
+        "source": "PPT 4.pdf · PDF p.9",
+        "original": "observation times of 1200 UTC and 0000 UTC",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-4-A-017",
+        "number": 17,
+        "type": "fill",
+        "prompt": "After the nominal 2300 UTC launch, the observations are assigned to ___ UTC.",
+        "translation": "約2300 UTC施放，資料指定觀測時間為何？",
+        "answers": [
+          "0000",
+          "0000 UTC",
+          "00:00"
+        ],
+        "note": "跨日的觀測時間。",
+        "source": "PPT 4.pdf · PDF p.9",
+        "original": "observation times of 1200 UTC and 0000 UTC",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-4-A-018",
+        "number": 18,
+        "type": "fill",
+        "prompt": "The instrument suspended beneath the weather balloon is a ___.",
+        "translation": "氣球下方所懸掛的氣象儀器名稱？",
+        "answers": [
+          "radiosonde"
+        ],
+        "note": "探空儀用於上空觀測。",
+        "source": "PPT 4.pdf · PDF p.10",
+        "original": "Figure 24-30. Weather Balloon and Radiosonde",
+        "kind": "教材自編｜考題預測",
+        "page": "10"
+      },
+      {
+        "id": "MET-PRED-4-A-019",
+        "number": 19,
+        "type": "fill",
+        "prompt": "A surface weather chart normally depicts weather on a constant-___ surface.",
+        "translation": "地面天氣圖通常採用哪種固定基準面？",
+        "answers": [
+          "altitude",
+          "height"
+        ],
+        "note": "通常為 sea level。",
+        "source": "PPT 4.pdf · PDF p.14",
+        "original": "constant-altitude (usually sea level) surface",
+        "kind": "教材自編｜考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-4-A-020",
+        "number": 20,
+        "type": "fill",
+        "prompt": "An upper-air weather chart depicts weather on a constant-___ surface.",
+        "translation": "高空天氣圖通常採用哪種固定基準面？",
+        "answers": [
+          "pressure"
+        ],
+        "note": "不同高度可對應同一氣壓面。",
+        "source": "PPT 4.pdf · PDF p.14",
+        "original": "constant-pressure surfaces",
+        "kind": "教材自編｜考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-4-A-021",
+        "number": 21,
+        "type": "fill",
+        "prompt": "Satellite sensors can infer winds through the movement of ___.",
+        "translation": "衛星感測器可透過何種物體移動推估風？",
+        "answers": [
+          "clouds",
+          "cloud"
+        ],
+        "note": "GOES 等衛星可依雲移估算風。",
+        "source": "PPT 4.pdf · PDF p.15",
+        "original": "wind (through cloud movement)",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-4-A-022",
+        "number": 22,
+        "type": "fill",
+        "prompt": "The aircraft weather report abbreviation PIREP stands for ___.",
+        "translation": "PIREP 的全稱？",
+        "answers": [
+          "pilot report",
+          "pilot weather report"
+        ],
+        "note": "縮寫見本頁；全稱為術語補充。",
+        "source": "PPT 4.pdf · PDF p.15",
+        "original": "Aircraft (e.g., AIREPs and PIREPs) [全稱補充]",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-4-A-023",
+        "number": 23,
+        "type": "fill",
+        "prompt": "AMDAR stands for ___.",
+        "translation": "AMDAR 全稱？",
+        "answers": [
+          "aircraft meteorological data relay"
+        ],
+        "note": "飛機氣象資料傳送；全稱為航空氣象術語補充。",
+        "source": "PPT 4.pdf · PDF p.15",
+        "original": "AMDAR [全稱補充]",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-4-A-024",
+        "number": 24,
+        "type": "fill",
+        "prompt": "ACARS stands for ___.",
+        "translation": "ACARS 全稱？",
+        "answers": [
+          "aircraft communications addressing and reporting system",
+          "aircraft communication addressing and reporting system"
+        ],
+        "note": "縮寫見本頁；全稱為航空通訊術語補充。",
+        "source": "PPT 4.pdf · PDF p.15",
+        "original": "ACARS [全稱補充]",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-4-A-025",
+        "number": 25,
+        "type": "fill",
+        "prompt": "GOES stands for ___.",
+        "translation": "GOES 全稱？",
+        "answers": [
+          "geostationary operational environmental satellite",
+          "geostationary operational environmental satellites"
+        ],
+        "note": "縮寫見本頁；全稱為衛星術語補充。",
+        "source": "PPT 4.pdf · PDF p.15",
+        "original": "GOES [全稱補充]",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-4-A-026",
+        "number": 26,
+        "type": "fill",
+        "prompt": "Automated weather observations can be augmented by ___ observers.",
+        "translation": "自動氣象觀測可由什麼觀測者補充？",
+        "answers": [
+          "human"
+        ],
+        "note": "人員可補足自動報告。",
+        "source": "PPT 4.pdf · PDF p.15",
+        "original": "Human observers can augment automated reports",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-4-A-027",
+        "number": 27,
+        "type": "fill",
+        "prompt": "In Figure 25-1, the photograph of the weather balloon represents which observation source?",
+        "translation": "圖25-1 探空氣球照片代表哪種觀測來源？",
+        "answers": [
+          "sounding",
+          "upper air sounding",
+          "upper air observations"
+        ],
+        "note": "與地面、海面、飛機、衛星並列。",
+        "source": "PPT 4.pdf · PDF p.16",
+        "original": "Figure 25-1: Sounding",
+        "kind": "教材自編｜考題預測",
+        "page": "16"
+      },
+      {
+        "id": "MET-PRED-4-A-028",
+        "number": 28,
+        "type": "fill",
+        "prompt": "In Figure 25-1, the ship/buoy image represents ___ surface observations.",
+        "translation": "圖25-1 船舶及浮標照片是哪類地表觀測？",
+        "answers": [
+          "marine",
+          "marine surface"
+        ],
+        "note": "對照 land surface。",
+        "source": "PPT 4.pdf · PDF p.16",
+        "original": "Figure 25-1: Marine Surface",
+        "kind": "教材自編｜考題預測",
+        "page": "16"
+      },
+      {
+        "id": "MET-PRED-4-A-029",
+        "number": 29,
+        "type": "fill",
+        "prompt": "Weather chart analysis means drawing and interpreting the ___ of atmospheric elements.",
+        "translation": "天氣圖分析係繪製並判讀各大氣要素的什麼？",
+        "answers": [
+          "patterns"
+        ],
+        "note": "從資料中辨識有意義的氣象結構。",
+        "source": "PPT 4.pdf · PDF p.17",
+        "original": "drawing and interpretation of the patterns",
+        "kind": "教材自編｜考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-4-A-030",
+        "number": 30,
+        "type": "fill",
+        "prompt": "Meteorologists may still perform ___ analysis when needed.",
+        "translation": "需要時氣象人員仍可進行哪種人工分析？",
+        "answers": [
+          "subjective",
+          "subjective analysis"
+        ],
+        "note": "電腦分析可以搭配專業人員判讀。",
+        "source": "PPT 4.pdf · PDF p.17",
+        "original": "perform a subjective analysis",
+        "kind": "教材自編｜考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-4-A-031",
+        "number": 31,
+        "type": "fill",
+        "prompt": "Lines connecting points of equal values are collectively called ___.",
+        "translation": "連接相等數值的各種線統稱什麼？",
+        "answers": [
+          "isopleths",
+          "isopleth"
+        ],
+        "note": "依變數再分類為 isobar、isotherm 等。",
+        "source": "PPT 4.pdf · PDF p.18",
+        "original": "Lines of equal values, or isopleths",
+        "kind": "教材自編｜考題預測",
+        "page": "18"
+      },
+      {
+        "id": "MET-PRED-4-A-032",
+        "number": 32,
+        "type": "fill",
+        "prompt": "The analysis procedure starts with a map of the ___ data.",
+        "translation": "天氣圖分析起始於包含何種資料形式的地圖？",
+        "answers": [
+          "plotted",
+          "plotted data"
+        ],
+        "note": "先標繪觀測，再繪等值線、找特徵。",
+        "source": "PPT 4.pdf · PDF p.18",
+        "original": "a map of the plotted data",
+        "kind": "教材自編｜考題預測",
+        "page": "18"
+      },
+      {
+        "id": "MET-PRED-4-A-033",
+        "number": 33,
+        "type": "fill",
+        "prompt": "An isobar connects points of equal ___.",
+        "translation": "Isobar 連接具有相同哪種變數的點？",
+        "answers": [
+          "pressure",
+          "atmospheric pressure"
+        ],
+        "note": "等壓線。",
+        "source": "PPT 4.pdf · PDF p.19",
+        "original": "Table 25-1: Isobar — Pressure",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-4-A-034",
+        "number": 34,
+        "type": "fill",
+        "prompt": "Isoheight lines represent constant ___ above MSL.",
+        "translation": "Isoheight 等值線表示相同何種 MSL 以上數值？",
+        "answers": [
+          "elevation",
+          "height",
+          "altitude"
+        ],
+        "note": "高空等壓面常用 geopotential height 等高線。",
+        "source": "PPT 4.pdf · PDF p.19",
+        "original": "Contour Line (also called Isoheight) — Height",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-4-A-035",
+        "number": 35,
+        "type": "fill",
+        "prompt": "An isotherm connects points of equal ___.",
+        "translation": "Isotherm 連接相等哪種變數？",
+        "answers": [
+          "temperature"
+        ],
+        "note": "等溫線。",
+        "source": "PPT 4.pdf · PDF p.19",
+        "original": "Isotherm — Temperature",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-4-A-036",
+        "number": 36,
+        "type": "fill",
+        "prompt": "An isotach connects points of equal ___.",
+        "translation": "Isotach 連接相等哪種變數？",
+        "answers": [
+          "wind speed"
+        ],
+        "note": "等風速線，不是風向。",
+        "source": "PPT 4.pdf · PDF p.19",
+        "original": "Isotach — Wind Speed",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-4-A-037",
+        "number": 37,
+        "type": "fill",
+        "prompt": "An isohume connects points of equal ___.",
+        "translation": "Isohume 連接相等哪種變數？",
+        "answers": [
+          "humidity"
+        ],
+        "note": "等濕線。",
+        "source": "PPT 4.pdf · PDF p.19",
+        "original": "Isohume — Humidity",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-4-A-038",
+        "number": 38,
+        "type": "fill",
+        "prompt": "An isodrosotherm connects points of equal ___.",
+        "translation": "Isodrosotherm 連接相等哪種變數？",
+        "answers": [
+          "dewpoint",
+          "dew point",
+          "dew point temperature"
+        ],
+        "note": "等露點線。",
+        "source": "PPT 4.pdf · PDF p.19",
+        "original": "Isodrosotherm — Dewpoint",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-4-A-039",
+        "number": 39,
+        "type": "fill",
+        "prompt": "HDD stands for ___.",
+        "translation": "HDD 的全稱？",
+        "answers": [
+          "heating degree day",
+          "heating degree days"
+        ],
+        "note": "用基準溫度衡量供暖需求。",
+        "source": "PPT 4.pdf · PDF p.20",
+        "original": "Heating degree day (HDD)",
+        "kind": "教材自編｜考題預測",
+        "page": "20"
+      },
+      {
+        "id": "MET-PRED-4-A-040",
+        "number": 40,
+        "type": "fill",
+        "prompt": "The reference temperature used for HDD in the lecture is ___ °F.",
+        "translation": "講義 HDD 的基準溫度為多少°F？",
+        "answers": [
+          "65",
+          "65°F",
+          "65 F"
+        ],
+        "note": "約18°C。",
+        "source": "PPT 4.pdf · PDF p.20",
+        "original": "65°F (18°C)",
+        "kind": "教材自編｜考題預測",
+        "page": "20"
+      },
+      {
+        "id": "MET-PRED-4-A-041",
+        "number": 41,
+        "type": "fill",
+        "prompt": "If the daily mean temperature is 55°F, the heating degree day value is ___.",
+        "translation": "每日均溫55°F，heating degree day 為多少？",
+        "answers": [
+          "10",
+          "10 degree-days",
+          "10 degree days"
+        ],
+        "note": "65−55=10 degree-days。",
+        "source": "PPT 4.pdf · PDF p.20",
+        "original": "55°F ~ this is a ten degree-day",
+        "kind": "教材自編｜考題預測",
+        "page": "20"
+      },
+      {
+        "id": "MET-PRED-4-A-042",
+        "number": 42,
+        "type": "fill",
+        "prompt": "The map of accumulated heating degree days generally shows higher values toward the ___ United States.",
+        "translation": "累積 HDD 地圖通常向美國哪個方向較高？",
+        "answers": [
+          "north",
+          "northern",
+          "northern United States"
+        ],
+        "note": "北部偏冷，通常供暖需求較高；地形亦影響分布。",
+        "source": "PPT 4.pdf · PDF p.21",
+        "original": "HDD map: higher values in northern regions",
+        "kind": "教材自編｜考題預測",
+        "page": "21"
+      },
+      {
+        "id": "MET-PRED-4-A-043",
+        "number": 43,
+        "type": "fill",
+        "prompt": "CDD stands for ___.",
+        "translation": "CDD 的全稱？",
+        "answers": [
+          "cooling degree day",
+          "cooling degree days"
+        ],
+        "note": "以日均溫高於基準的部分衡量冷卻需求。",
+        "source": "PPT 4.pdf · PDF p.22",
+        "original": "cooling degree day (CDD)",
+        "kind": "教材自編｜考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-4-A-044",
+        "number": 44,
+        "type": "fill",
+        "prompt": "The graph shows the largest normal monthly cooling degree days in ___.",
+        "translation": "圖中正常值最大的月份是？",
+        "answers": [
+          "July",
+          "Jul",
+          "7"
+        ],
+        "note": "以 Normal 長條比較各月。",
+        "source": "PPT 4.pdf · PDF p.22",
+        "original": "Monthly Cooling Degree Days — Normal, JUL",
+        "kind": "教材自編｜考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-4-A-045",
+        "number": 45,
+        "type": "fill",
+        "prompt": "GDD stands for ___.",
+        "translation": "GDD 全稱？",
+        "answers": [
+          "growing degree days",
+          "growing degree day"
+        ],
+        "note": "作物累積熱量指標。",
+        "source": "PPT 4.pdf · PDF p.23",
+        "original": "Growing degree days (GDD)",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-4-A-046",
+        "number": 46,
+        "type": "fill",
+        "prompt": "Growing degree days are used to predict flowering or crop ___.",
+        "translation": "GDD 可預估開花或作物何種階段？",
+        "answers": [
+          "maturity",
+          "maturation"
+        ],
+        "note": "需注意極端乾旱、疾病等因素。",
+        "source": "PPT 4.pdf · PDF p.23",
+        "original": "crop reach maturity",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-4-A-047",
+        "number": 47,
+        "type": "fill",
+        "prompt": "Heat index combines air temperature and relative ___.",
+        "translation": "Heat index 結合氣溫及何種濕度？",
+        "answers": [
+          "humidity",
+          "relative humidity",
+          "RH"
+        ],
+        "note": "濕度影響人體汗液蒸發。",
+        "source": "PPT 4.pdf · PDF p.24",
+        "original": "combines air temperature and relative humidity",
+        "kind": "教材自編｜考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-4-A-048",
+        "number": 48,
+        "type": "fill",
+        "prompt": "When relative humidity is high, the evaporation rate from the body is ___.",
+        "translation": "相對濕度高時，人體蒸發速率如何？",
+        "answers": [
+          "reduced",
+          "decreased",
+          "lower",
+          "slower"
+        ],
+        "note": "汗液蒸發散熱效率下降，炎熱時體感上升。",
+        "source": "PPT 4.pdf · PDF p.24",
+        "original": "the evaporation rate is reduced",
+        "kind": "教材自編｜考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-4-A-049",
+        "number": 49,
+        "type": "fill",
+        "prompt": "At 90°F and 50% RH, the heat index in the table is ___ °F.",
+        "translation": "氣溫90°F、RH50%，依表查得 heat index 為多少°F？",
+        "answers": [
+          "96",
+          "96°F",
+          "96 F"
+        ],
+        "note": "依 p.25 表列50%、90°F 交點。",
+        "source": "PPT 4.pdf · PDF p.25",
+        "original": "Heat Index Chart: 90°F, 50% → 96°F",
+        "kind": "教材自編｜考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-4-A-050",
+        "number": 50,
+        "type": "fill",
+        "prompt": "At 90°F and 90% RH, the heat index in the table is ___ °F.",
+        "translation": "氣溫90°F、RH90%，依表查得 heat index 為多少°F？",
+        "answers": [
+          "119",
+          "119°F",
+          "119 F"
+        ],
+        "note": "相同氣溫、高濕時體感更高。",
+        "source": "PPT 4.pdf · PDF p.25",
+        "original": "Heat Index Chart: 90°F, 90% → 119°F",
+        "kind": "教材自編｜考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-4-A-051",
+        "number": 51,
+        "type": "fill",
+        "prompt": "Wind chill is the apparent temperature felt on exposed skin due to ___.",
+        "translation": "Wind chill 是皮膚暴露於哪種因素下的體感溫度？",
+        "answers": [
+          "wind"
+        ],
+        "note": "在寒冷及適用風速範圍內，風速上升加強散熱。",
+        "source": "PPT 4.pdf · PDF p.26",
+        "original": "apparent temperature felt on exposed skin due to wind",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-4-A-052",
+        "number": 52,
+        "type": "fill",
+        "prompt": "As wind speed increases in cold conditions, exposed skin tends to cool more ___.",
+        "translation": "寒冷情況下，風速增加使皮膚冷卻得如何？",
+        "answers": [
+          "rapidly",
+          "quickly",
+          "readily",
+          "faster"
+        ],
+        "note": "空氣對流散熱加強。",
+        "source": "PPT 4.pdf · PDF p.26",
+        "original": "the faster the wind speed, the more readily the surface cools",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-4-A-053",
+        "number": 53,
+        "type": "fill",
+        "prompt": "At air temperature 40°F and wind speed 5 mph, the chart gives wind chill of ___ °F.",
+        "translation": "氣溫40°F、風速5 mph，依圖表 wind chill 為多少°F？",
+        "answers": [
+          "36",
+          "36°F",
+          "36 F"
+        ],
+        "note": "交叉查表。",
+        "source": "PPT 4.pdf · PDF p.27",
+        "original": "Wind Chill Chart: 40°F, 5 mph → 36°F",
+        "kind": "教材自編｜考題預測",
+        "page": "27"
+      },
+      {
+        "id": "MET-PRED-4-A-054",
+        "number": 54,
+        "type": "fill",
+        "prompt": "The wind-speed unit on this wind chill chart is ___.",
+        "translation": "此 wind chill 表上的風速單位？",
+        "answers": [
+          "mph",
+          "miles per hour"
+        ],
+        "note": "注意並非 kt，直接依圖表單位。",
+        "source": "PPT 4.pdf · PDF p.27",
+        "original": "Wind (mph)",
+        "kind": "教材自編｜考題預測",
+        "page": "27"
+      },
+      {
+        "id": "MET-PRED-4-A-055",
+        "number": 55,
+        "type": "fill",
+        "prompt": "The standard NWS surface analysis isobar contour interval is ___ mb.",
+        "translation": "NWS 地面分析圖標準等壓線間隔是多少 mb？",
+        "answers": [
+          "4",
+          "4 mb",
+          "4 hPa"
+        ],
+        "note": "mb 與 hPa 數值相同。",
+        "source": "PPT 4.pdf · PDF p.28",
+        "original": "a contour interval of 4 mb",
+        "kind": "教材自編｜考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-4-A-056",
+        "number": 56,
+        "type": "fill",
+        "prompt": "An appropriate contour interval must reveal significant weather ___.",
+        "translation": "適當等值線間距應足以辨識重要天氣什麼？",
+        "answers": [
+          "features"
+        ],
+        "note": "太密易雜亂，太稀可能漏失特徵。",
+        "source": "PPT 4.pdf · PDF p.28",
+        "original": "identify significant weather features",
+        "kind": "教材自編｜考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-4-A-057",
+        "number": 57,
+        "type": "fill",
+        "prompt": "In the plotted data of Figure 25-2, the highlighted minimum observation is ___ mb.",
+        "translation": "圖25-2 中標出的最低觀測值是多少mb？",
+        "answers": [
+          "991",
+          "991 mb",
+          "991 hPa"
+        ],
+        "note": "紅框 991；此為觀測點而非下一頁估計中心。",
+        "source": "PPT 4.pdf · PDF p.29",
+        "original": "Figure 25-2: 991",
+        "kind": "教材自編｜考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-4-A-058",
+        "number": 58,
+        "type": "fill",
+        "prompt": "The highlighted highest plotted observation in Figure 25-2 is ___ mb.",
+        "translation": "圖25-2 標出最高觀測數值是多少mb？",
+        "answers": [
+          "1018",
+          "1018 mb",
+          "1018 hPa"
+        ],
+        "note": "藍框 1018。",
+        "source": "PPT 4.pdf · PDF p.29",
+        "original": "Figure 25-2: 1018",
+        "kind": "教材自編｜考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-4-A-059",
+        "number": 59,
+        "type": "fill",
+        "prompt": "After drawing isopleths, the estimated high-center value shown is ___ mb.",
+        "translation": "圖25-3 繪製等值線後，標記的高壓中心數值是多少mb？",
+        "answers": [
+          "1019",
+          "1019 mb",
+          "1019 hPa"
+        ],
+        "note": "圖中藍色中心標示1019。",
+        "source": "PPT 4.pdf · PDF p.30",
+        "original": "Figure 25-3: 1019",
+        "kind": "教材自編｜考題預測",
+        "page": "30"
+      },
+      {
+        "id": "MET-PRED-4-A-060",
+        "number": 60,
+        "type": "fill",
+        "prompt": "The estimated low-center value shown in Figure 25-3 is ___ mb.",
+        "translation": "圖25-3 標記的低壓中心數值是多少mb？",
+        "answers": [
+          "989",
+          "989 mb",
+          "989 hPa"
+        ],
+        "note": "圖中紅色中心為989。",
+        "source": "PPT 4.pdf · PDF p.30",
+        "original": "Figure 25-3: 989",
+        "kind": "教材自編｜考題預測",
+        "page": "30"
+      },
+      {
+        "id": "MET-PRED-4-A-061",
+        "number": 61,
+        "type": "fill",
+        "prompt": "On pressure and height charts, H and L indicate high and ___, respectively.",
+        "translation": "氣壓與高度圖上 H 和 L 分別為高及什麼？",
+        "answers": [
+          "low"
+        ],
+        "note": "表示極大值與極小值。",
+        "source": "PPT 4.pdf · PDF p.31",
+        "original": "labels for extrema are H (high) and L (low)",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-4-A-062",
+        "number": 62,
+        "type": "fill",
+        "prompt": "Tropical storms, hurricanes and typhoons are ___-pressure systems.",
+        "translation": "熱帶風暴、颶風、颱風屬何種氣壓系統？",
+        "answers": [
+          "low",
+          "low pressure"
+        ],
+        "note": "中心為低壓。",
+        "source": "PPT 4.pdf · PDF p.31",
+        "original": "are low-pressure systems",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-4-A-063",
+        "number": 63,
+        "type": "fill",
+        "prompt": "Two short lines across a front indicate a change in front ___.",
+        "translation": "橫跨鋒面的兩條短線表示鋒面的哪項特性變化？",
+        "answers": [
+          "type"
+        ],
+        "note": "在分析圖中代表鋒面類型改變。",
+        "source": "PPT 4.pdf · PDF p.31",
+        "original": "Two short lines across a front indicate a change in front type",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      }
+    ]
   },
   {
     "name": "PPT 5",
