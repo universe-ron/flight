@@ -298,11 +298,13 @@ for(const [id,value,kind,coords,rx,ry] of AIRSPACE){
  addIndex([...bounds,id,value,null,0,{kind,coords,rx,ry}]);
 }
 function insidePolygon(x,y,pts){let inside=false;for(let i=0,j=pts.length-1;i<pts.length;j=i++){const a=pts[i],b=pts[j];if((a[1]>y)!==(b[1]>y)&&x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0])inside=!inside;}return inside;}
+function boundaryDistance(g,x,y){if(g.kind==='poly'){let d=Infinity;for(let i=0;i<g.coords.length;i++)d=Math.min(d,segmentDistance(x,y,g.coords[i],g.coords[(i+1)%g.coords.length]));return d;}return Math.abs(Math.hypot((x-g.coords[0])/g.rx,(y-g.coords[1])/g.ry)-1)*Math.min(g.rx,g.ry);}
+function airspaceOrder(a,b,x,y){if(!a[8]||!b[8])return 0;const da=boundaryDistance(a[8],x,y),db=boundaryDistance(b[8],x,y);const nearA=da<=18,nearB=db<=18;if(nearA!==nearB)return Number(nearB)-Number(nearA);if(nearA&&nearB)return da-db;return 0;}
 function areaDistance(g,x,y){if(g.kind==='poly'){if(insidePolygon(x,y,g.coords))return 0;let d=Infinity;for(let i=0;i<g.coords.length;i++)d=Math.min(d,segmentDistance(x,y,g.coords[i],g.coords[(i+1)%g.coords.length]));return Math.max(0,d-10);}const q=Math.hypot((x-g.coords[0])/g.rx,(y-g.coords[1])/g.ry);return Math.max(0,(g.kind==='ring'?Math.abs(q-1):q-1)*Math.min(g.rx,g.ry)-12);}
 function segmentDistance(x,y,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],q=clamp(((x-a[0])*dx+(y-a[1])*dy)/(dx*dx+dy*dy||1),0,1);return Math.hypot(x-a[0]-q*dx,y-a[1]-q*dy)}
 function distance(r,x,y){if(r[8])return areaDistance(r[8],x,y);if(r[6]){let d=Infinity;for(let i=1;i<r[6].length;i++)d=Math.min(d,segmentDistance(x,y,r[6][i-1],r[6][i]));return Math.max(0,d-r[7]);}return Math.hypot(Math.max(r[0]-x,0,x-r[2]),Math.max(r[1]-y,0,y-r[3]));}
 function findRegions(p,wideOnly=false){if(!withinChart(p))return {exact:[],nearby:[],expired:false};const x=p[0]-origin[0],y=p[1]-origin[1],cellX=Math.floor(x/CELL),cellY=Math.floor(y/CELL),list=new Set();for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)for(const r of grid.get((cellX+i)+','+(cellY+j))||[])list.add(r);
-const eligible=[...list].filter(r=>!wideOnly||r[8]);const exact=eligible.filter(r=>distance(r,x,y)===0).sort((a,b)=>Number(!!a[8])-Number(!!b[8])||Number(!!a[6])-Number(!!b[6])||area(a)-area(b));
+const eligible=[...list].filter(r=>!wideOnly||r[8]);const exact=eligible.filter(r=>distance(r,x,y)===0).sort((a,b)=>Number(!!a[8])-Number(!!b[8])||Number(!!a[6])-Number(!!b[6])||airspaceOrder(a,b,x,y)||area(a)-area(b));
 const nearby=eligible.filter(r=>!exact.includes(r)&&distance(r,x,y)<=CELL*.7).sort((a,b)=>distance(a,x,y)-distance(b,x,y)||area(a)-area(b));
 return {exact,nearby:nearby.slice(0,7),expired:false};}
 function findRegion(p){return findRegions(p).exact[0]||null}
