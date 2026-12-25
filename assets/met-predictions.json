@@ -8756,15 +8756,16 @@
         "id": "MET-PRED-4-A-025",
         "number": 25,
         "type": "fill",
-        "prompt": "GOES stands for ___.",
-        "translation": "GOES 全稱？",
+        "prompt": "GOES is an example of a ___ observation source.",
+        "translation": "GOES 屬於哪一類氣象觀測來源？",
         "answers": [
-          "geostationary operational environmental satellite",
-          "geostationary operational environmental satellites"
+          "satellite",
+          "satellite observations",
+          "space-based observation"
         ],
-        "note": "縮寫見本頁；全稱為衛星術語補充。",
+        "note": "GOES（Geostationary Operational Environmental Satellite）是衛星觀測來源，能提供溫度、濕度及雲移等資料；全稱為術語補充。",
         "source": "PPT 4.pdf · PDF p.15",
-        "original": "GOES [全稱補充]",
+        "original": "Satellite (e.g., GOES sensors that provide temperature, moisture, and wind (through cloud movement)).",
         "kind": "教材自編｜考題預測",
         "page": "15"
       },
