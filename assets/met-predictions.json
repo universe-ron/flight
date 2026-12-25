@@ -3522,15 +3522,25 @@
       },
       "20": {
         "title": "Cumulus｜積雲",
-        "translation": "積雲是位於中、低層的堆狀雲，有平坦的雲底，雲體濃厚且翻湧，可單獨或緊密分布。晴天積雲一般不帶明顯降水，但可能出現 virga（未達地面的降水）。",
+        "translation": "晴天積雲（Fair Weather Cumulus）通常不會產生降水；有時外觀類似積雨雲，可能出現幡狀降水（virga）。\n中層或低層的堆狀雲，底部平坦。\n濃密、呈波浪狀且雲底平坦的雲。\n可單獨出現或緊密聚集。",
         "explanation": "空氣對流上升膨脹、冷卻，達到露點後凝結；相鄰氣塊在類似高度飽和，因此底部較平。投影片第一項措辭不完整，依其雲種與 virga 語境解讀。",
-        "source": "PPT 3.pdf · PDF p.20"
+        "source": "PPT 3.pdf · PDF p.20",
+        "translationParagraphs": [
+          "晴天積雲（Fair Weather Cumulus）通常不會產生降水；有時外觀類似積雨雲，可能出現幡狀降水（virga）。",
+          "中層或低層的堆狀雲，底部平坦。",
+          "濃密、呈波浪狀且雲底平坦的雲。",
+          "可單獨出現或緊密聚集。"
+        ]
       },
       "27": {
         "title": "Cb｜積雨雲",
-        "translation": "積雨雲是從中層或低層開始發展，常延伸至高層的雷暴雲。塔狀雲可能形成砧狀雲頂（anvil head），伴隨強降雨、雷聲、閃電、冰雹及龍捲風。",
+        "translation": "在中層或低層發展的雷雨雲（thundercloud），大多會向上發展至高層。\n高聳且具有砧狀雲頂（anvil head）；伴隨大雨、雷聲、閃電、冰雹及龍捲風。",
         "explanation": "強上升氣流帶水滴與冰晶向上；接近穩定的對流層頂後向側面展開形成砧狀頂。沒有砧狀頂不代表不是 Cb。",
-        "source": "PPT 3.pdf · PDF p.27"
+        "source": "PPT 3.pdf · PDF p.27",
+        "translationParagraphs": [
+          "在中層或低層發展的雷雨雲（thundercloud），大多會向上發展至高層。",
+          "高聳且具有砧狀雲頂（anvil head）；伴隨大雨、雷聲、閃電、冰雹及龍捲風。"
+        ]
       },
       "33": {
         "title": "雲種的天氣圖符號",
@@ -3540,15 +3550,26 @@
       },
       "35": {
         "title": "Mountain Weather｜山岳天氣",
-        "translation": "空氣遇山脈時可有不同反應：弱風或異常稠密氣團可能被山脈阻擋；強風更常越過或繞過山脈。若環境不穩定，抬升可形成深厚對流雲；若風足夠強且空氣穩定，便可能形成波動。",
+        "translation": "當大氣遇到山岳障礙時，可能產生多種反應。\n若風很弱或移動氣團的密度特別大，山岳可能像水壩般阻擋空氣越過障礙。\n更常見的情況是強風越過或繞過山脈或山稜。\n若周圍大氣不穩定，空氣的垂直位移會使深厚對流雲發展。\n然而，若風夠強且周圍大氣穩定，便會形成波動。",
         "explanation": "兩種反應的關鍵是大氣穩定度：不穩定氣塊受抬升後傾向繼續上升；穩定氣塊則有回復力而形成振盪。",
-        "source": "PPT 3.pdf · PDF p.35"
+        "source": "PPT 3.pdf · PDF p.35",
+        "translationParagraphs": [
+          "當大氣遇到山岳障礙時，可能產生多種反應。",
+          "若風很弱或移動氣團的密度特別大，山岳可能像水壩般阻擋空氣越過障礙。",
+          "更常見的情況是強風越過或繞過山脈或山稜。",
+          "若周圍大氣不穩定，空氣的垂直位移會使深厚對流雲發展。",
+          "然而，若風夠強且周圍大氣穩定，便會形成波動。"
+        ]
       },
       "36": {
         "title": "Gravity Waves｜重力波",
-        "translation": "形成重力波需要大氣至少具有某種程度的靜力穩定性。穩定空氣受地形垂直偏移時，抬升後相對周圍更重，因此重力作用使它返回平衡高度。",
+        "translation": "要形成重力波（gravity waves），大氣至少必須具備一定程度的靜力穩定度（static stability）。\n當穩定空氣被障礙物迫使垂直偏移時，它會抵抗位移，因為上升時比周圍空氣重，重力會使它回到平衡高度。",
         "explanation": "類似把浮球向下按或把彈簧拉開：有回復力才會反覆振盪。山岳波的回復力來自浮力／重力造成的穩定分層。",
-        "source": "PPT 3.pdf · PDF p.36"
+        "source": "PPT 3.pdf · PDF p.36",
+        "translationParagraphs": [
+          "要形成重力波（gravity waves），大氣至少必須具備一定程度的靜力穩定度（static stability）。",
+          "當穩定空氣被障礙物迫使垂直偏移時，它會抵抗位移，因為上升時比周圍空氣重，重力會使它回到平衡高度。"
+        ]
       },
       "37": {
         "title": "背風山岳波的雲和亂流",
@@ -3558,21 +3579,36 @@
       },
       "40": {
         "title": "最強背風波",
-        "translation": "當溫度遞減率顯示山脈障礙上方有穩定氣層時，往往形成最強背風波。講義提出 Why?",
+        "translation": "當直減率（lapse rate）顯示障礙物上方存在穩定層時，會產生最強的背風波（lee waves）。為什麼？",
         "explanation": "穩定氣層使抬升後的氣塊產生回復力，有利於波動形成；實際強度也受風速、風向及垂直風切等因素影響。",
-        "source": "PPT 3.pdf · PDF p.40"
+        "source": "PPT 3.pdf · PDF p.40",
+        "translationParagraphs": [
+          "當直減率（lapse rate）顯示障礙物上方存在穩定層時，會產生最強的背風波（lee waves）。為什麼？"
+        ]
       },
       "41": {
         "title": "Roll cloud｜滾軸雲",
-        "translation": "滾軸雲看起來像一整列積雲，形成於山脊背風側且與山脊平行。成串平行波常含高積雲、層積雲、波狀雲或 rotor cloud，衛星影像中十分顯著。",
+        "translation": "滾軸雲（roll cloud）類似一列積雲。\n它形成於背風側，並與山稜平行。\n一系列與山稜平行的波動常含高積雲、層積雲、波狀雲或滾軸雲，呈平行帶狀，在衛星影像中可能非常醒目。",
         "explanation": "看到平行於山脊的雲帶，應聯想到山岳波及其相關亂流；雲帶不是沿風方向平行排列的必要特徵。",
-        "source": "PPT 3.pdf · PDF p.41"
+        "source": "PPT 3.pdf · PDF p.41",
+        "translationParagraphs": [
+          "滾軸雲（roll cloud）類似一列積雲。",
+          "它形成於背風側，並與山稜平行。",
+          "一系列與山稜平行的波動常含高積雲、層積雲、波狀雲或滾軸雲，呈平行帶狀，在衛星影像中可能非常醒目。"
+        ]
       },
       "43": {
         "title": "Mountain Wave｜山岳波",
-        "translation": "Foehn、Chinook 或 Bora 風型可伴隨數十公里的水平波長。波狀雲有 ACSL（Altocumulus Standing Lenticular）及 CCSL（Cirrocumulus Standing Lenticular）；可造成 severe 甚至 extreme CAT。波狀及 rotor 雲可形成與山脊平行的帶狀排列。",
+        "translation": "焚風（foehn）、欽諾克風（chinook）或布拉風（bora）的環境中，伴隨可達數十公里的水平波長。\n形成特殊雲形，包括高積站立莢狀雲（ACSL）及卷積站立莢狀雲（CCSL）。\n會產生嚴重甚至極端晴空亂流（CAT）。\n一系列與山稜平行的波動常含高積雲、層積雲、波狀雲或滾軸雲，呈平行帶狀，在衛星影像上可能非常醒目。\n參閱 Chapter 16 Mountain Weather。",
         "explanation": "透鏡雲與 rotor 雲提示機械抬升與波動；沒有雲仍不能排除 CAT。",
-        "source": "PPT 3.pdf · PDF p.43"
+        "source": "PPT 3.pdf · PDF p.43",
+        "translationParagraphs": [
+          "焚風（foehn）、欽諾克風（chinook）或布拉風（bora）的環境中，伴隨可達數十公里的水平波長。",
+          "形成特殊雲形，包括高積站立莢狀雲（ACSL）及卷積站立莢狀雲（CCSL）。",
+          "會產生嚴重甚至極端晴空亂流（CAT）。",
+          "一系列與山稜平行的波動常含高積雲、層積雲、波狀雲或滾軸雲，呈平行帶狀，在衛星影像上可能非常醒目。",
+          "參閱 Chapter 16 Mountain Weather。"
+        ]
       },
       "49": {
         "title": "累積雲量判讀",
@@ -3582,9 +3618,21 @@
       },
       "50": {
         "title": "雲況代碼",
-        "translation": "SKC/CLR＝Clear，人工站 SKC、自動站 CLR 表示 12,000 ft 以下無雲；FEW＝1–2 oktas，SCT＝3–4，BKN＝5–7，OVC＝8；VV＝Vertical Visibility（不定雲幕）；CB＝Cumulonimbus、TCU＝Towering Cumulus，有時須附註。",
+        "translation": "SKC 或 CLR：晴空；雲量為 0，或 12,000 ft 以下為 0。\nFEW：少量，雲量大於 0 至 2/8。\nSCT：疏散，3/8–4/8。\nBKN：裂雲，5/8–7/8。\nOVC：全雲，8/8。\nVV：垂直能見度（不確定雲幕），8/8。\nCB：積雨雲，存在時通報。\nTCU：塔狀積雲，存在時通報。\n人工觀測站使用 SKC。\n自動觀測站在未通報 12,000 ft 以下有雲時使用 CLR。",
         "explanation": "雲量最容易考反向填空，例如 5/8→BKN；Ceiling 取最低 BKN/OVC（或不定雲幕 VV）。SKC 與 CLR 的觀測涵義不同。",
-        "source": "PPT 3.pdf · PDF p.50"
+        "source": "PPT 3.pdf · PDF p.50",
+        "translationParagraphs": [
+          "SKC 或 CLR：晴空；雲量為 0，或 12,000 ft 以下為 0。",
+          "FEW：少量，雲量大於 0 至 2/8。",
+          "SCT：疏散，3/8–4/8。",
+          "BKN：裂雲，5/8–7/8。",
+          "OVC：全雲，8/8。",
+          "VV：垂直能見度（不確定雲幕），8/8。",
+          "CB：積雨雲，存在時通報。",
+          "TCU：塔狀積雲，存在時通報。",
+          "人工觀測站使用 SKC。",
+          "自動觀測站在未通報 12,000 ft 以下有雲時使用 CLR。"
+        ]
       },
       "51": {
         "title": "Ceiling｜雲幕",
@@ -3600,9 +3648,14 @@
       },
       "53": {
         "title": "VV｜垂直能見度",
-        "translation": "當地面起始的遮蔽使天空無法辨識雲層時，以 Vertical Visibility（VV）及其數值表示 indefinite ceiling。VIDP 範例 FG VV/// 即霧且垂直能見度高度缺測。",
+        "translation": "VIDP 的 METAR 範例：能見度 50 m、霧（FG）、垂直能見度無法取得（VV///）。\n何時使用 VV 描述雲況？\n垂直能見度以 VV 編碼，後接進入不確定雲幕的垂直能見度數值。不確定雲幕（indefinite ceiling）是指通報的雲幕高度代表向上進入地面遮蔽物的垂直能見度。",
         "explanation": "VV001 代表 100 ft 垂直能見度，而非某一個普通雲層的雲底；/// 不代表零，而是沒有有效資料。",
-        "source": "PPT 3.pdf · PDF p.53"
+        "source": "PPT 3.pdf · PDF p.53",
+        "translationParagraphs": [
+          "VIDP 的 METAR 範例：能見度 50 m、霧（FG）、垂直能見度無法取得（VV///）。",
+          "何時使用 VV 描述雲況？",
+          "垂直能見度以 VV 編碼，後接進入不確定雲幕的垂直能見度數值。不確定雲幕（indefinite ceiling）是指通報的雲幕高度代表向上進入地面遮蔽物的垂直能見度。"
+        ]
       },
       "54": {
         "title": "日本 METAR 雲種附註",
