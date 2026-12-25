@@ -510,6 +510,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     const group=groups.get(name);
     group.minPage=Math.min(group.minPage,Number(range[1]));group.maxPage=Math.max(group.maxPage,Number(range[2]));
     group.questions.push(...(item.questions||[]));
+    group.pageNotes={...(group.pageNotes||{}),...(item.pageNotes||{})};
   }
   const predictions=[...groups.values()];
   quizDecks=[...quizDecks,...predictions];
@@ -605,6 +606,23 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       card.append(el('h2',deck.name+' · PDF p.'+current));
       const host=el('div','載入講義閱讀器…');card.append(host);panel.append(card);
       import('./met-slides.js?v=1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current);}).catch(()=>{if(host.isConnected)host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';});
+      const pageNote=deck.pageNotes?.[current];
+      if(pageNote){
+        const box=el('section',null,'panel met-slide-card');
+        box.append(el('h3',pageNote.title));
+        const table=el('table');table.style.width='100%';table.style.borderCollapse='collapse';table.style.tableLayout='auto';
+        const head=el('thead'), header=el('tr');
+        for(const value of ['Code','English','中文']){const cell=el('th',value);cell.scope='col';cell.style.textAlign='left';cell.style.padding='8px 6px';header.append(cell);}
+        head.append(header);table.append(head);
+        const body=el('tbody');
+        for(const values of pageNote.rows||[]){
+          const row=el('tr');for(const [i,value] of values.entries()){const cell=el(i===0?'th':'td',value);if(i===0)cell.scope='row';cell.style.textAlign='left';cell.style.verticalAlign='top';cell.style.padding='8px 6px';cell.style.borderTop='1px solid var(--line)';cell.style.overflowWrap='anywhere';row.append(cell);}body.append(row);
+        }
+        table.append(body);box.append(table);
+        if(pageNote.summary)box.append(el('p',pageNote.summary));
+        if(pageNote.source)box.append(el('p','出處：'+pageNote.source,'muted'));
+        panel.append(box);
+      }
       panel.append(el('h2','本頁練習','met-slide-question-heading'));
     }else if(deckIndex!==-1){
       const missing=quizDecks[deckIndex].questions.filter(q=>q.unavailable);
