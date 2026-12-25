@@ -54,3 +54,21 @@ export const practice=[
 {q:'Select DOWN for Generic Timer direction.',zh:'將 Utility 的 Generic Timer 方向設為 DOWN。',key:'Generic Timer direction',value:'DOWN'}];
 export const initialState=()=>({wind:'OFF',hsi:'360 HSI',baroUnit:'IN',CDI:'GPS',xpdr:'STBY',code:'1200',baro:'30.12', 'Time Format':'Local 24hr','Generic Timer direction':'UP','Flight Timer':'PWR-ON','Departure Time':'PWR-ON',inset:'OFF'});
 export const auxOptions={'Time Format':['Local 12hr','Local 24hr','UTC'],'Generic Timer direction':['UP','DOWN'],'Flight Timer':['PWR-ON','IN-AIR'],'Departure Time':['PWR-ON','IN-AIR']};
+
+// Fixed index is the physical softkey number (1–12), based on figures 1-16–1-20.
+export const pfdSlots={
+ TOP:['','INSET','','PFD','OBS','CDI','ADF/DME','XPDR','IDENT','TMR/REF','NRST','ALERTS'],
+ PFD:['','DFLTS','WIND','DME','BRG1','HSI FMT','ARC HSI','BRG2','ALT UNIT','STD BARO','BACK','ALERTS'],
+ WIND:['','','OPTN1','OPTN2','OPTN3','','OFF','','','','BACK','ALERTS'],
+ 'HSI FMT':['','','','','','360 HSI','ARC HSI','','','','BACK','ALERTS'],
+ 'ALT UNIT':['','','','','','METERS','','IN','HPA','','BACK','ALERTS'],
+ INSET:['OFF','DCLTR','','TRAFFIC','TOPO','TERRAIN','STRMSCP','NEXRAD','XM LTNG','','BACK','ALERTS'],
+ XPDR:['','','STBY','ON','ALT','GND','VFR','CODE','IDENT','','BACK','ALERTS'],
+ CODE:['0','1','2','3','4','5','6','7','IDENT','BKSP','BACK','ALERTS']
+};
+export const mfdSlots={
+ TOP:['ENGINE','','MAP','','','','','','','DCLTR','SHW CHRT','CHKLIST'],
+ MAP:['TRAFFIC','','TOPO','TERRAIN','AIRWAYS','STRMSCP','NEXRAD','XM LTNG','','','BACK',''],
+ ENGINE:['ENGINE','','','','','LEAN','','','','DEC FUEL','INC FUEL','RST FUEL'],
+ CHKLIST:['ENGINE','','','','','DONE','','','','','EXIT','EMERGCY']
+};
