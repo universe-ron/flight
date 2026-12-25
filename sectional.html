@@ -3,15 +3,15 @@
 <style>
 :root{color-scheme:light;--ink:#18332d;--muted:#536861;--line:#dae3de;--bg:#edf2ef;--panel:#fff;--accent:#126e58}*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit;background:white;border:1px solid var(--line);border-radius:8px;padding:8px 12px;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #39a17f;outline-offset:2px}a{color:var(--accent)}header{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#17332e;color:white;padding:12px 20px}header a{color:#e6f4ec;text-decoration:none;font-weight:750}header h1{font-size:16px;margin:0;font-weight:650}main{max-width:1700px;margin:auto;padding:12px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:12px;align-items:start}.mapbox,.inspector{border:1px solid var(--line);border-radius:13px;background:white;overflow:hidden}.mapbar{padding:9px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:12px}.map{height:calc(100dvh - 145px);min-height:360px;position:relative;overflow:hidden;background:#dce4d9;touch-action:none;overscroll-behavior:contain;cursor:crosshair;isolation:isolate;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.tiles,.overlays{position:absolute;inset:0;overflow:hidden;pointer-events:none}.tile{position:absolute;left:0;top:0;max-width:none;user-select:none;pointer-events:none}.cross{position:absolute;width:28px;height:28px;border:2px solid #d64135;border-radius:50%;box-shadow:0 0 0 2px white;transform:translate(-50%,-50%);pointer-events:none}.cross:before,.cross:after{content:"";position:absolute;background:#d64135;top:50%;left:50%;transform:translate(-50%,-50%)}.cross:before{height:2px;width:8px}.cross:after{height:8px;width:2px}.attribution{position:absolute;right:0;bottom:0;background:#ffffffe8;color:#273731;font-size:10px;padding:2px 6px;pointer-events:none}.map-error{position:absolute;left:10px;top:10px;max-width:80%;background:#fff;padding:6px 10px;border-radius:6px;color:#9b3029;font-size:12px}.inspector{max-height:calc(100dvh - 80px);overflow:auto}.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}.sheet-head strong{font-size:17px}.sheet-head button{font-size:20px;line-height:1;padding:6px 10px}.content{padding:14px 16px}.intro{color:var(--muted);margin:0 0 10px}.crop{position:relative;margin:0 0 12px;border:1px solid var(--line);border-radius:9px;background:#e5ebdf;overflow:hidden;min-height:75px;aspect-ratio:2/1;display:grid;place-items:center}.crop canvas{width:100%;height:100%;object-fit:contain;display:block}.crop .reticle{position:absolute;top:50%;left:50%;width:24px;height:24px;border:2px solid #d5382d;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 1px white;pointer-events:none}.tag{display:inline-block;border-radius:5px;background:#eaf4ed;color:#235f47;font-size:12px;font-weight:700;padding:3px 7px;margin-bottom:6px}.tag.uncertain{background:#fff1d2;color:#795b19}.detail h2{font-size:23px;line-height:1.25;margin:3px 0}.detail h3{font-size:16px;margin:0 0 8px;color:var(--muted)}.detail p{margin:9px 0}.example{border-left:3px solid var(--accent);background:#f0f6f1;padding:10px 12px;border-radius:0 7px 7px 0}.source{font-size:12px;color:var(--muted);margin:10px 0}.source a{font-weight:600}.search{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fbfdfb;margin:8px 0}.list{display:flex;flex-direction:column;gap:7px}.item{width:100%;text-align:left;display:flex;align-items:center;gap:10px;padding:10px 9px}.item:hover,.item.selected{background:#eaf5ed;border-color:#8dbca7}.swatch{flex:none;min-width:43px;max-width:65px;min-height:31px;display:grid;place-items:center;line-height:1.1;font-weight:800;font-size:14px;text-align:center;border:1px solid #dce2dc;border-radius:6px;background:#fafbf8;color:#235b89;white-space:pre-line}.swatch.magenta{color:#a03878}.swatch.black{color:#303b39}.swatch.dash{border:2px dashed currentColor}.swatch.solid{border:2px solid currentColor}.swatch.vignette{background:linear-gradient(90deg,#9f3776b0,#fdfcf8 85%)}.item strong{display:block;font-size:13px}.item small{display:block;font-size:12px;color:var(--muted)}.group{font-size:11px;letter-spacing:.06em;color:var(--muted);font-weight:700;margin:12px 0 2px}.foot{font-size:11px;color:var(--muted);padding:9px 12px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}.foot a{white-space:nowrap}.sheet-head .close{display:none}.mobileLegend{display:none}.status{font-size:12px;color:var(--muted);margin:9px 0}.smalllink{font-size:12px}.retry{font-size:12px;margin-top:5px}.guide-heading{display:flex;justify-content:space-between;align-items:center;margin-top:14px}.guide-heading strong{font-size:15px}.tap-help{font-size:12px;color:var(--muted)}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:760px){header{padding:10px 12px;gap:6px}header h1{font-size:14px}main{padding:5px}.workspace{display:block}.mapbox{border-radius:9px}.mapbar{padding:7px 9px}.map{height:calc(100dvh - 128px);min-height:310px}.mobileLegend{display:inline-block;padding:5px 9px;font-size:12px}.inspector{display:none;max-height:min(65dvh,620px);position:fixed;bottom:0;left:0;right:0;z-index:5;border-radius:17px 17px 0 0;box-shadow:0 -4px 28px #172d3b45;padding-bottom:env(safe-area-inset-bottom);overscroll-behavior:contain}.inspector.open{display:block}.sheet-head{padding:10px 14px}.sheet-head .close{display:block}.content{padding:12px 14px}.crop{aspect-ratio:3/1;max-height:115px}.detail h2{font-size:20px}.foot{gap:5px;font-size:10px}.sheet-head strong{font-size:16px}.mapbar .gesture{font-size:11px}}
 .region-outline{position:absolute;border:2px solid #0c9c72;border-radius:4px;background:rgba(12,156,114,.09);pointer-events:none;box-shadow:0 0 0 1px #fff8}</style></head><body>
-<header><a href="./index.html#home">‹ Flightdeck</a><h1>San Francisco Sectional</h1><a class="smalllink" href="https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/" target="_blank" rel="noopener">FAA Legend ↗</a></header>
-<main><div class="workspace"><section class="mapbox"><div class="mapbar"><span class="gesture">雙指開合縮放 · 單指拖曳 · 輕點標示查看解釋</span><button class="mobileLegend" id="legendBtn">查閱圖例</button></div><div id="map" class="map" tabindex="0" aria-label="FAA Sectional 航圖，雙指縮放、單指移動、點選標示；電腦可使用滾輪或加減鍵"><div class="tiles" id="tiles"></div><div class="overlays" id="overlays"></div><div class="attribution">FAA Aeronautical Information Services · Esri</div><div id="map-error" class="map-error" hidden>圖磚載入失敗，請稍後重試或查閱官方 PDF。</div></div><div class="foot"><span>僅供地面學習 · 航圖版本以 FAA 為準</span><a href="https://aeronav.faa.gov/visual/12-24-2026/PDFs/San_Francisco.pdf" target="_blank" rel="noopener">完整 FAA Sectional PDF ↗</a></div></section><aside id="inspector" class="inspector" aria-label="航圖標示解釋"><div class="sheet-head"><strong>標示解釋</strong><button class="close" id="close" aria-label="關閉解釋">×</button></div><div class="content" id="content"></div></aside></div></main>
+<header><a href="./index.html#home">‹ Flightdeck</a><h1>San Francisco Sectional · 104th (2020)</h1><a class="smalllink" href="https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/" target="_blank" rel="noopener">FAA Legend ↗</a></header>
+<main><div class="workspace"><section class="mapbox"><div class="mapbar"><span class="gesture">雙指開合縮放 · 單指拖曳 · 輕點標示查看解釋</span><button class="mobileLegend" id="legendBtn">查閱圖例</button></div><div id="map" class="map" tabindex="0" aria-label="FAA Sectional 航圖，雙指縮放、單指移動、點選標示；電腦可使用滾輪或加減鍵"><div class="tiles" id="tiles"></div><div class="overlays" id="overlays"></div><div class="attribution">FAA · historical tiles: archive.aero</div><div id="map-error" class="map-error" hidden>圖磚載入失敗，請稍後重試或查閱歷史航圖來源。</div></div><div class="foot"><span>歷史航圖・104th Edition・2020/02/27–08/13・僅供學習</span><a href="https://archive.aero/sectionals/chart/san_francisco/2020-02-27" target="_blank" rel="noopener">第 104 版歷史來源 ↗</a></div></section><aside id="inspector" class="inspector" aria-label="航圖標示解釋"><div class="sheet-head"><strong>標示解釋</strong><button class="close" id="close" aria-label="關閉解釋">×</button></div><div class="content" id="content"></div></aside></div></main>
 <script>
 'use strict';
 const GUIDE='https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/';
 const GUIDE_PDF='https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf';
 const WX_SOURCE='https://www.faa.gov/air_traffic/flight_info/aeronav/acf/media/RDs/24-01-387_Weather_Camera_Locations_on_VFR_Charts.pdf';
-const CHART='https://aeronav.faa.gov/visual/12-24-2026/PDFs/San_Francisco.pdf';
-const BASE='https://tiles.arcgis.com/tiles/ssFJjBXIUyZDrSYZ/arcgis/rest/services/VFR_Sectional/MapServer/tile/';
+const CHART='https://archive.aero/sectionals/chart/san_francisco/2020-02-27';
+const BASE='https://data.archive.aero/t/sectionals/2020-02-27_to_2020-08-13.54a62c7dcdfa/';
 const el=id=>document.getElementById(id),map=el('map'),tiles=el('tiles'),overlay=el('overlays'),panel=el('inspector'),content=el('content');
 const make=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
 const append=(p,...nodes)=>{p.append(...nodes);return p};
@@ -20,7 +20,7 @@ function button(txt,fn,cls){const b=make('button',txt,cls);b.type='button';b.onc
 // ID, English, Chinese, symbolic example, explanation, example, category, FAA guide page, lecture
 const raw=[
 ['towered','Towered Airport','有塔台機場','●','藍色機場符號表示有 Control Tower，不保證塔台此刻開放。可辨識的跑道配置會畫在機場符號內。','KMHR 的藍色平行跑道符號。','機場',23,'AB 4B p2；AB 4C p3–4'],
-['nonTower','Non-towered Airport','無塔台機場','●','Magenta（洋紅色）機場符號表示沒有 Control Tower；是否公用、是否有燃油或其他服務要看圖例及 Chart Supplement。','McClellan Airport（MCC）的洋紅色跑道圖。','機場',23,'AB 4B p2；AB 4C p3–4','magenta'],
+['nonTower','Non-towered Airport','無塔台機場','●','Magenta（洋紅色）機場符號表示沒有 Control Tower；是否公用、是否有燃油或其他服務要看圖例及 Chart Supplement。','MC CLELLAN（MCC）的洋紅色跑道圖。','機場',23,'AB 4B p2；AB 4C p3–4','magenta'],
 ['airportID','Airport name / identifier','機場名稱與代號','(MHR)','括號內 MHR 是機場 Location Identifier，名稱用來定位這個 airport。美國本土許多機場 ICAO code 前面加 K，但並非所有機場都能直接套用。','SACRAMENTO MATHER (MHR)，ICAO KMHR。','機場',24,'AB 4C p3–4'],
 ['hard','Hard-surfaced runways','硬面跑道形狀','▰','機場符號可畫出可辨識的硬面跑道配置；圖上的長短和方向是示意，並非用於地面滑行。','兩條平行線代表平行跑道。','機場',23,'AB 4C p3–4'],
 ['beacon','Rotating Beacon','旋轉機場燈標','★','機場符號附近的星號表示從日落至日出運作的旋轉燈標。不要和 CT 頻率後的星號混淆：後者表示塔台非全天運作。','星號靠在跑道符號旁。','機場',24,'AB 4B p26'],
@@ -36,7 +36,6 @@ const raw=[
 ['awos','Automated Weather Observing System','自動氣象觀測系統','AWOS-3','AWOS 是自動氣象觀測播報；後面的型號表示設備能力，頻率以 MHz 表示。','AWOS-3 125.975。','機場通訊',24,'AB 4C p3–4'],
 ['asos','Automated Surface Observing System','自動地面觀測系統','ASOS','ASOS 是自動地面氣象觀測設備，可播報觀測資訊。','ASOS 後的頻率以 MHz 表示。','機場通訊',24,'AB 4C p3–4'],
 ['unicom','UNICOM / Aeronautical advisory','航空諮詢電台','122.95','機場資料列末尾常標出航空諮詢電台頻率；與塔台航空交通管制服務不同。','98 *L 113/122.95：122.95 為圖示諮詢頻率。','機場通訊',24,'AB 4C p3–4'],
-['wx','Weather Camera','航空氣象攝影機','Ⓦ WX','圓圈內 WX 表示有 Weather Camera，2026-03-19 起美國本土 VFR 航圖加入此標示，不是 ATIS 或 AWOS。','KMHR 資料列的 WX 圓圈。','機場通訊',null,'FAA 2026 charting notice'],
 ['fss','Flight Service Station','飛航服務站','FSS','FSS 是 Flight Service Station 的縮寫；在機場位置亦可標註。','詳查正式出版物可得服務方式。','機場通訊',24,'AB 4C p3–4'],
 ['approach','Contact Approach Control','聯絡進場管制','CTC APP','方框中的 CTC 是 Contact、APP 是 Approach Control，包含適用距離或位置以及頻率。','CTC NORCAL APP WITHIN 20 NM：此類框是通訊提示。','機場通訊',52,'AB 4D p4–6'],
 ['elev','Airport Elevation','機場標高','98','機場資料列開頭通常是機場 elevation，單位 ft MSL。不是跑道長度或 AGL。','KMHR 資料中 98 代表約 98 ft MSL。','機場資料',24,'AB 4C p3–4'],
@@ -90,220 +89,188 @@ const raw=[
 ['variation','Isogonic Line','等磁差線','14°E','等磁差線連接相同 variation 的位置。True direction 換算 Magnetic direction 時東磁差通常減、西磁差加。','TC 090°，variation 14°E，MC = 076°。','其他標示',10,'Kevin AB 01b p9–14','black'],
 ['latlon','Latitude / Longitude','經緯度格線','38°','經線、緯線與刻度提供地理座標。緯度一分約 1 NM；經度一分距離依緯度而變。','黑色刻度不是航空空域邊界。','其他標示',10,'Kevin AB 01a p12–21, p34–36','black'],
 ['morse','Morse Code Identifier','摩斯電碼識別','· –','導航台資訊框內的點與線是該地台的 Morse code 識別。它與旁邊三字母代號對應。','MCC 或 SAC 的識別電碼。','無線電導航',29,'7 Radio Nav'],
-['compass','VOR Compass Rose','VOR 方位羅盤','◯','環繞 VOR 的羅盤刻度用於辨讀以磁北為基準的方位，通常以十度為刻度。','27 表示 270° 方位刻度。','無線電導航',29,'7 Radio Nav']
-
+['compass','VOR Compass Rose','VOR 方位羅盤','◯','環繞 VOR 的羅盤刻度用於辨讀以磁北為基準的方位，通常以十度為刻度。','27 表示 270° 方位刻度。','無線電導航',29,'7 Radio Nav'],
+["tairway", "RNAV T-route", "低空 RNAV 航路", "T261", "T 加數字表示 T-route，是低空區域導航（RNAV）航路，與 VOR-based Victor airway 的 V 航路不同。", "T261 是航路代號，不是航向或通訊頻率。", "無線電導航", null, null],
+["checkpoint", "VFR Checkpoint", "目視檢查點", "⚑", "航圖上的旗幟代表 VFR checkpoint，可用來辨讀目視通報位置；它與機場燈標的星號不同。", "例如旗幟鄰近機場或城鎮。", "無線電導航", null, null, "magenta"],
+["classchours", "Class C effective hours", "Class C 空域生效時間", "NOTAM", "See NOTAMs/Supplement for Class C eff hrs：提醒使用 NOTAM 及 Chart Supplement 核對 Class C 空域有效時段。", "並非表示 Class C 全日生效。", "空域", null, null, "magenta"],
+["refuge", "National Wildlife Refuge", "國家野生動物保護區", "REFUGE", "航圖上的 National Wildlife Refuge 標示保護區地理位置與範圍；適用飛航要求另查 FAA 圖例及現行資料。", "Sutter National Wildlife Refuge。", "其他標示", null, null],
+['fix','Named fix / waypoint','具名定位點','ROZZY','航圖上的具名定位點可用作航路或導航參考。與 VFR checkpoint 的旗幟不同，是否為特定航路或程序的定位點，需依相鄰的航路、符號及相關出版物判讀。','ROZZY、CORLY、FOLLY。','無線電導航',null,null]
 ];
 const entries=Object.fromEntries(raw.map(r=>[r[0],{id:r[0],en:r[1],zh:r[2],glyph:r[3],desc:r[4],example:r[5],group:r[6],page:r[7],lecture:r[8],cls:r[9]||''}]));
-// Visually annotated hitboxes on FAA z12 tiles 664–671/1568–1575, effective 24 Dec 2026.
+// Visually annotated hitboxes on FAA 2020 archival z11 tiles, edition 104, effective 27 Feb 2020.
 // Rect coordinates refer to the actual unscaled raster pixels, not screen locations.
 const regions=[
-[470,-169,892,-115,"vordme","McClellan VOR/DME"],
-[540,-125,832,-77,"vordme","MC CLELLAN"],
-[472,-79,890,-31,"channel","109.2 MHz · Ch 29 · MCC"],
-[-172,967,288,1029,"vortac","SACRAMENTO VORTAC (SAC)"],
-[-166,1029,272,1081,"channel","115.2 MHz · Ch 99 · SAC"],
-[-198,721,278,761,"airportID","SACRAMENTO EXEC (SAC)"],
-[-222,757,-32,807,"ct","119.5 MHz"],
-[0,757,32,807,"ctstar"],
-[30,757,68,807,"ctaf"],
-[72,755,288,809,"atis","118.075 MHz"],
-[-108,811,-54,853,"elev","23 ft MSL"],
-[-44,815,-6,853,"lighting","*L"],
-[2,815,48,853,"length","55 × 100 = 約 5,500 ft"],
-[58,817,174,855,"unicom","122.95 MHz"],
-[-276,543,-170,625,"dceil","[25] = 2,500 ft MSL"],
-[1094,565,1500,609,"airportID","RANCHO MURIETA (RIU)"],
-[1136,611,1200,647,"elev","144 ft MSL"],
-[1256,611,1304,649,"length","38 × 100 = 約 3,800 ft"],
-[1316,611,1432,649,"unicom","122.8 MHz"],
-[1438,607,1484,655,"ctaf"],
-[1258,647,1358,685,"rp","RP 4"],
-[1190,699,1308,767,"obstacle","536 ft MSL / 219 ft AGL"],
-[-252,-45,-6,-15,"airportID","RIO LINDA (L36)"],
-[-186,15,-76,61,"rp","RP 17"],
-[996,279,1522,391,"approach","CTC NORCAL APP WITHIN 20 NM ON 127.4 / 317.5"],
-[986,529,1019,564,'ctstar'],[1023,525,1066,568,'ctaf'],[1069,525,1111,568,'wx'],
-[781,613,836,651,'elev','98 ft MSL'],[841,614,890,652,'lighting','*L'],[892,614,951,651,'length','113 × 100 = 約 11,300 ft'],[957,613,1098,652,'unicom','122.95 MHz'],
-[766,527,981,566,'ct','120.65 MHz'],[824,567,1067,606,'atis','118.325 MHz'],[840,652,1039,688,'rp','RP 4R,22R'],
-[674,483,1209,524,'airportID','SACRAMENTO MATHER (MHR)'],
-[560,510,649,597,'dceil','[26] = 2,600 ft MSL'],
-[515,496,560,537,'beacon'],[423,438,553,553,'towered'],
-[235,603,670,679,'hours'],
-[625,409,714,481,'bldg','434 ft MSL'],[716,404,773,479,'obstacle'],[788,397,958,480,'groupob','598 ft MSL / 346 ft AGL'],
-[580,666,643,727,'obstacle'],[660,698,769,775,'obstacle','499 ft MSL / 388 ft AGL'],
-[364,758,465,835,'obstacle','407 ft MSL / 328 ft AGL'],
-[90,477,151,530,'obstacle'],[45,549,148,620,'obstacle','343 ft MSL / 300 ft AGL'],
-[1148,651,1215,719,'obstacle'],
-[731,891,779,948,'parachute'],
-[757,188,923,226,'landmark','factories'],
-[285,555,428,590,'landmark','drag strip'],
-[256,52,778,89,'airportID','MC CLELLAN AIRFIELD (MCC)'],
-[352,94,687,132,'awos','AWOS-3 125.975 MHz'],[304,137,356,174,'elev','77 ft MSL'],[374,137,413,173,'lighting','*L'],[422,137,478,174,'length','106 × 100 = 約 10,600 ft'],[490,136,658,176,'unicom','122.975 MHz'],[662,129,708,175,'ctaf'],[453,177,556,212,'rp','RP 16'],
-[202,34,243,71,'beacon'],[151,0,221,136,'nonTower'],
-[313,246,581,294,'urban','CARMICHAEL'],[0,330,335,380,'urban','SACRAMENTO'],
-[867,13,1056,50,'urban','FOLSOM'],[824,933,1017,971,'landmark','fish hatchery'],
-[1020,70,1177,160,'groupob'],[1068,175,1177,252,'obstacle','1110 ft MSL / 328 ft AGL'],
-[-220, -512, -141, -402, "classc", "41/16 = 4,100 / 1,600 ft MSL"],
-[13, -482, 74, -417, "obstacle", "318 ft MSL / 253 ft AGL"],
-[-6, -414, 93, -335, "obstacle", "318 ft MSL / 253 ft AGL"],
-[-451, -359, -321, -325, "urban", "Verona"],
-[-323, -300, -250, -227, "private", "RIEGO FLIGHT STRIP (Pvt)"],
-[-145, -366, -62, -333, "private", "(Pvt)"],
-[-223, -328, 22, -254, "airportID", "RIEGO FLIGHT STRIP"],
-[-173, -252, -116, -219, "elev", "21 ft MSL"],
-[-87, -253, -42, -221, "length", "24 × 100 = 約 2,400 ft"],
-[239, -366, 474, -329, "urban", "ROSEVILLE"],
-[273, -300, 337, -230, "obstacle", "425 ft MSL / 302 ft AGL"],
-[338, -309, 438, -235, "obstacle", "425 ft MSL / 302 ft AGL"],
-[-94, -145, -12, -79, "groupob", "540 ft MSL / 504 ft AGL"],
-[-5, -197, 97, -114, "groupob", "540 ft MSL / 504 ft AGL"],
-[-420, -86, -301, 28, "towered", "Sacramento International：平行跑道"],
-[-382, -69, -340, -27, "beacon"],
-[-266, -64, 12, -29, "airportID", "RIO LINDA (L36)"],
-[-283, -21, -233, 13, "elev", "46 ft MSL"],
-[-201, -21, -152, 15, "length", "26 × 100 = 約 2,600 ft"],
-[-139, -23, -28, 13, "unicom", "123.0 MHz"],
-[-21, -23, 20, 19, "ctaf"],
-[-176, 23, -76, 58, "rp", "RP 17"],
-[12, -15, 111, 82, "nonTower", "RIO LINDA (L36)"],
-[153, -18, 213, 130, "nonTower", "MC CLELLAN AIRFIELD (MCC)"],
-[199, 36, 243, 72, "beacon"],
-[258, -42, 361, 34, "obstacle", "448 ft MSL / 347 ft AGL"],
-[363, -14, 422, 51, "obstacle", "448 ft MSL / 347 ft AGL"],
-[-399, 75, -296, 148, "groupob", "532 ft MSL / 512 ft AGL"],
-[-292, 118, -221, 191, "groupob", "532 ft MSL / 512 ft AGL"],
-[-77, 83, 5, 155, "groupob", "569 ft MSL"],
-[14, 98, 110, 133, "groupob", "569 ft MSL"],
-[-275, 222, -210, 293, "obstacle", "222 ft MSL"],
-[-229, 207, -136, 243, "obstacle", "222 ft MSL"],
-[-329, 284, -245, 365, "private", "圓圈 R：私人 / 限制使用機場"],
-[-248, 339, -155, 405, "groupob", "255 ft MSL / 233 ft AGL"],
-[-175, 399, -78, 473, "groupob", "575 ft MSL / 550 ft AGL"],
-[-144, 312, -66, 397, "groupob", "575 ft MSL / 550 ft AGL"],
-[-304, 399, -230, 464, "groupob"],
-[-476, 392, -396, 511, "classc", "41/16 = 4,100 / 1,600 ft MSL"],
-[-40, 332, 344, 383, "urban", "SACRAMENTO"],
-[218, 226, 315, 343, "radial", "021°"],
-[300, 429, 383, 511, "radial", "036°"],
-[811, -497, 968, -459, "urban", "Loomis"],
-[822, -416, 981, -338, "urban", "Hidden Valley"],
-[686, -452, 811, -321, "airway", "V392-494"],
-[752, -326, 841, -259, "groupob", "708 ft MSL / 435 ft AGL"],
-[687, -261, 764, -199, "groupob", "708 ft MSL / 435 ft AGL"],
-[1075, -436, 1182, -337, "water", "Folsom Lake，圖示水面標高 466 ft MSL"],
-[879, -245, 1047, -127, "water", "Folsom Lake"],
-[1198, -512, 1276, -480, "spot", "1869 ft MSL"],
-[1357, -187, 1467, -158, "spot", "2059 ft MSL"],
-[1370, -149, 1396, -122, "spot", "2059 ft MSL"],
-[1444, -365, 1509, -295, "compass", "27：VOR compass rose 的 270° 方位刻度"],
-[604, -168, 789, -134, "vordme", "VOR-DME"],
-[575, -126, 834, -91, "vordme", "MC CLELLAN"],
-[567, -87, 657, -53, "channel", "Ch 29"],
-[666, -87, 751, -53, "channel", "MCC"],
-[758, -88, 888, -48, "morse", "MCC 的 Morse code"],
-[885, 13, 1052, 53, "urban", "FOLSOM"],
-[1043, -29, 1153, 44, "groupob", "1,130 ft MSL / 300 ft AGL"],
-[1031, 72, 1094, 132, "groupob", "1,130 ft MSL / 300 ft AGL"],
-[1083, 98, 1156, 166, "groupob", "1,110 ft MSL / 328 ft AGL"],
-[1171, -7, 1335, 71, "urban", "Cameron Park"],
-[1349, -53, 1448, 44, "nonTower", "Cameron Park Airport"],
-[1207, 141, 1296, 185, "spot", "1328 ft MSL"],
-[764, 190, 897, 221, "landmark", "factories"],
-[994, 274, 1535, 398, "approach", "CTC NORCAL APP WITHIN 20 NM ON 127.4 / 317.5 MHz"],
-[-482, 538, -383, 620, "groupob", "312 ft MSL / 299 ft AGL"],
-[-381, 602, -307, 667, "groupob", "312 ft MSL / 299 ft AGL"],
-[-281, 551, -179, 654, "dceil", "[25] = 2,500 ft MSL"],
-[-141, 589, -28, 701, "towered", "SACRAMENTO EXEC (SAC)"],
-[-187, 719, 276, 761, "airportID", "SACRAMENTO EXEC (SAC)"],
-[-224, 771, -15, 808, "ct", "119.5 MHz"],
-[-13, 771, 18, 808, "ctstar"],
-[22, 770, 62, 809, "ctaf"],
-[75, 770, 300, 807, "atis", "118.075 MHz"],
-[-105, 823, -50, 856, "elev", "23 ft MSL"],
-[-44, 823, -6, 857, "lighting", "*L"],
-[11, 823, 61, 857, "length", "55 × 100 = 約 5,500 ft"],
-[73, 823, 193, 857, "unicom", "122.95 MHz"],
-[-165, 857, -88, 936, "private", "CLARKSBURG (Pvt)"],
-[-512, 812, -202, 844, "private", "CLARKSBURG (Pvt)"],
-[-463, 853, -417, 884, "length", "22 × 100 = 約 2,200 ft"],
-[-188, 976, 280, 1097, "vortac", "SACRAMENTO VORTAC (SAC)"],
-[-174, 1035, -65, 1073, "channel", "115.2 MHz"],
-[-53, 1040, 35, 1073, "channel", "Ch 99"],
-[40, 1040, 116, 1073, "channel", "SAC"],
-[130, 1028, 246, 1084, "morse", "SAC 的 Morse code"],
-[-95, 1155, 4, 1191, "urban", "Hood"],
-[238, 921, 341, 986, "urban", "Elk Grove"],
-[225, 1110, 281, 1170, "obstacle", "330 ft MSL"],
-[283, 1157, 361, 1196, "obstacle", "330 ft MSL"],
-[137, 1187, 234, 1256, "radial", "113°"],
-[134, 1245, 206, 1301, "airway", "V23"],
-[-164, 1203, -91, 1233, "private", "(Pvt)"],
-[-275, 1234, 25, 1269, "airportID", "FLYING B RANCH"],
-[-200, 1279, -154, 1309, "elev", "19 ft MSL"],
-[-112, 1279, -67, 1309, "length", "14 × 100 = 約 1,400 ft"],
-[41, 1242, 120, 1321, "private", "FLYING B RANCH (Pvt)"],
-[60, 1382, 143, 1459, "nonTower", "FRANKLIN FLD"],
-[185, 1395, 511, 1431, "airportID", "FRANKLIN FLD"],
-[127, 1441, 180, 1471, "elev", "23 ft MSL"],
-[217, 1439, 267, 1471, "length", "31 × 100 = 約 3,100 ft"],
-[271, 1440, 381, 1474, "unicom", "122.9 MHz"],
-[387, 1434, 427, 1478, "ctaf"],
-[-280, 1385, -174, 1461, "obstacle", "2,030 ft MSL / 2,030 ft AGL"],
-[-163, 1357, -72, 1426, "obstacle", "2,030 ft MSL / 2,030 ft AGL"],
-[202, 1320, 259, 1378, "compass", "VOR compass rose"],
-[-451, 1042, -340, 1196, "radial", "195°"],
-[-333, 1047, -272, 1194, "radial", "177°"],
-[1102, 572, 1527, 603, "airportID", "RANCHO MURIETA (RIU)"],
-[1149, 620, 1215, 649, "elev", "144 ft MSL"],
-[1262, 620, 1313, 646, "length", "38 × 100 = 約 3,800 ft"],
-[1323, 619, 1438, 647, "unicom", "122.8 MHz"],
-[1447, 611, 1490, 651, "ctaf"],
-[1274, 660, 1354, 685, "rp", "RP 4"],
-[1001, 667, 1117, 783, "nonTower", "RANCHO MURIETA (RIU)"],
-[1158, 658, 1216, 717, "obstacle", "536 ft MSL / 219 ft AGL"],
-[1219, 703, 1309, 769, "obstacle", "536 ft MSL / 219 ft AGL"],
-[799, 806, 820, 823, "spot", "167 ft MSL"],
-[845, 832, 904, 864, "spot", "167 ft MSL"],
-[732, 890, 781, 953, "parachute"],
-[819, 936, 1011, 963, "landmark", "fish hatchery"],
-[636, 987, 708, 1056, "private", "SKYWAY ESTATES (Pvt)"],
-[737, 1020, 811, 1078, "groupob", "360 ft MSL / 245 ft AGL"],
-[814, 974, 912, 1047, "groupob", "360 ft MSL / 245 ft AGL"],
-[676, 1105, 744, 1173, "private", "ALTA MESA AIRPARK (Pvt)"],
-[834, 1072, 912, 1107, "private", "(Pvt)"],
-[767, 1116, 978, 1186, "airportID", "ALTA MESA AIRPARK"],
-[797, 1187, 859, 1216, "elev", "125 ft MSL"],
-[911, 1186, 957, 1216, "length", "26 × 100 = 約 2,600 ft"],
-[512, 1204, 783, 1236, "private", "MUSTANG (Pvt)"],
-[569, 1243, 616, 1271, "elev", "45 ft MSL"],
-[667, 1243, 713, 1272, "length", "40 × 100 = 約 4,000 ft"],
-[989, 1017, 1111, 1129, "mef", "2² = 2,200 ft MSL"],
-[959, 1209, 1037, 1271, "groupob", "624 ft MSL / 445 ft AGL"],
-[1148, 1143, 1241, 1210, "groupob", "624 ft MSL / 445 ft AGL"],
-[1140, 1218, 1258, 1282, "landmark", "cooling twrs（冷卻塔）"],
-[586, 1382, 666, 1459, "private", "BOTTOMORE RANCH (Pvt)"],
-[806, 1351, 883, 1383, "private", "(Pvt)"],
-[678, 1388, 1034, 1421, "airportID", "BOTTOMORE RANCH"],
-[755, 1423, 806, 1450, "elev", "70 ft MSL"],
-[841, 1422, 891, 1449, "length", "29 × 100 = 約 2,900 ft"],
-[1257, 916, 1348, 1003, "private", "EAGLE / DAVID WA…（私人機場；名稱超出本區）"],
-[1400, 1108, 1434, 1135, "landmark", "礦場符號"],
-[1361, 1044, 1395, 1078, "landmark", "礦場符號"],
-[1488, 1300, 1522, 1331, "landmark", "礦場符號"],
-[1401, 1395, 1484, 1487, "airway", "T331"],
+[158, 0, 201, 68, "classc", "41/16 = 4,100 / 1,600 ft MSL"],
+[251, 8, 299, 79, "obstacle", "318 ft MSL / 253 ft AGL"],
+[43, 13, 124, 56, "private", "RIEGO (Pvt)"],
+[93, 96, 131, 135, "private", "RIEGO (Pvt)"],
+[373, 72, 478, 91, "urban", "ROSEVILLE"],
+[389, 104, 425, 143, "obstacle", "425 ft MSL / 302 ft AGL"],
+[435, 101, 490, 140, "obstacle", "425 ft MSL / 302 ft AGL"],
+[205, 185, 252, 224, "groupob", "540 ft MSL / 504 ft AGL"],
+[253, 158, 303, 196, "groupob", "540 ft MSL / 504 ft AGL"],
+[122, 225, 261, 245, "airportID", "RIO LINDA (L36)"],
+[109, 246, 142, 263, "elev", "46 ft MSL"],
+[151, 246, 181, 263, "length", "26 × 100 = 約 2,600 ft"],
+[194, 246, 251, 263, "unicom", "123.0 MHz"],
+[253, 244, 275, 266, "ctaf"],
+[164, 269, 221, 286, "rp", "RP 17"],
+[263, 248, 310, 295, "nonTower", "RIO LINDA (L36)"],
+[47, 211, 107, 273, "towered", "SACRAMENTO INTL (SMF)"],
+[65, 218, 85, 243, "beacon"],
+[57, 292, 104, 332, "groupob", "533 ft MSL / 512 ft AGL"],
+[111, 314, 149, 351, "groupob", "533 ft MSL / 512 ft AGL"],
+[339, 246, 360, 322, "nonTower", "MC CLELLAN (MCC)"],
+[360, 274, 378, 293, "beacon"],
+[399, 284, 575, 302, "airportID", "MC CLELLAN (MCC)"],
+[407, 304, 562, 324, "awos", "AWOS-3 125.975 MHz"],
+[383, 325, 414, 343, "elev", "77 ft MSL"],
+[415, 325, 438, 343, "lighting", "*L"],
+[440, 325, 469, 343, "length", "106 × 100 = 約 10,600 ft"],
+[479, 325, 563, 343, "unicom", "122.975 MHz"],
+[565, 322, 586, 346, "ctaf"],
+[456, 347, 517, 364, "rp", "RP 16"],
+[388, 235, 436, 273, "obstacle", "436 ft MSL / 335 ft AGL"],
+[437, 247, 470, 281, "obstacle", "436 ft MSL / 335 ft AGL"],
+[432, 179, 471, 212, "groupob", "414 ft MSL"],
+[385, 181, 428, 201, "groupob", "414 ft MSL"],
+[220, 298, 259, 333, "groupob", "569 ft MSL"],
+[261, 303, 310, 322, "groupob", "569 ft MSL"],
+[601, 125, 639, 158, "groupob", "708 ft MSL / 435 ft AGL"],
+[632, 93, 681, 128, "groupob", "708 ft MSL / 435 ft AGL"],
+[604, 33, 673, 95, "airway", "V392-494"],
+[480, 178, 712, 238, "vordme", "MC CLELLAN VOR/DME"],
+[552, 170, 655, 187, "vordme", "VOR-DME"],
+[544, 192, 658, 211, "vordme", "MC CLELLAN"],
+[490, 212, 539, 231, "channel", "109.2 MHz"],
+[540, 212, 583, 231, "channel", "Ch 29"],
+[586, 211, 630, 231, "channel", "MCC"],
+[634, 212, 702, 234, "morse", "MCC 摩斯電碼"],
+[598, 152, 656, 170, "fix", "ROZZY"],
+[773, 138, 835, 158, "fix", "CORLY"],
+[722, 169, 784, 187, "fix", "FOLLY"],
+[791, 36, 848, 88, "water", "Folsom Lake（水面標高 466 ft MSL）"],
+[700, 107, 771, 187, "water", "Folsom Lake"],
+[696, 262, 783, 284, "urban", "FOLSOM"],
+[776, 243, 830, 280, "groupob", "1,130 ft MSL / 300 ft AGL"],
+[765, 291, 805, 323, "groupob", "1,130 ft MSL / 300 ft AGL"],
+[793, 304, 833, 340, "groupob", "1,110 ft MSL / 328 ft AGL"],
+[798, 341, 846, 384, "groupob", "1,110 ft MSL / 328 ft AGL"],
+[840, 251, 919, 294, "urban", "Cameron Park"],
+[929, 230, 976, 278, "nonTower", "CAMERON PARK AIRPORT"],
+[858, 330, 901, 350, "spot", "1,328 ft MSL"],
+[948, 157, 995, 177, "spot", "2,059 ft MSL"],
+[236, 418, 427, 448, "urban", "SACRAMENTO"],
+[419, 372, 553, 394, "urban", "CARMICHAEL"],
+[363, 363, 396, 414, "radial", "021°"],
+[382, 468, 436, 511, "radial", "036°"],
+[635, 350, 710, 370, "landmark", "factories"],
+[750, 393, 1023, 455, "approach", "CTC NORCAL APP WITHIN 20 NM ON 127.4 / 317.5 MHz"],
+[475, 474, 536, 531, "towered", "SACRAMENTO MATHER (MHR)"],
+[514, 502, 538, 527, "beacon"],
+[549, 501, 595, 547, "dceil", "[26] = 2,600 ft MSL"],
+[597, 499, 867, 522, "airportID", "SACRAMENTO MATHER (MHR)"],
+[653, 521, 762, 540, "ct", "120.65 MHz"],
+[763, 519, 781, 539, "ctstar"],
+[783, 517, 804, 540, "ctaf"],
+[673, 541, 790, 561, "atis", "118.325 MHz"],
+[642, 562, 670, 581, "elev", "98 ft MSL"],
+[675, 561, 697, 580, "lighting", "*L"],
+[697, 562, 726, 581, "length", "113 × 100 = 約 11,300 ft"],
+[740, 560, 811, 581, "unicom", "122.95 MHz"],
+[682, 582, 779, 599, "rp", "RP 4R, 22R"],
+[393, 553, 624, 594, "hours", "See NOTAMs/Supplement for Class D sfc eff hrs"],
+[569, 432, 619, 484, "bldg", "434 ft MSL / 220 ft AGL · bldg"],
+[620, 451, 649, 483, "obstacle"],
+[650, 456, 687, 485, "groupob", "598 ft MSL / 346 ft AGL"],
+[686, 451, 737, 490, "groupob", "598 ft MSL / 346 ft AGL"],
+[397, 533, 472, 552, "landmark", "drag strip"],
+[303, 489, 333, 526, "obstacle", "343 ft MSL / 300 ft AGL"],
+[281, 528, 332, 570, "obstacle", "343 ft MSL / 300 ft AGL"],
+[181, 549, 242, 606, "towered", "SACRAMENTO EXEC (SAC)"],
+[113, 531, 169, 583, "dceil", "[25] = 2,500 ft MSL"],
+[164, 619, 400, 638, "airportID", "SACRAMENTO EXEC (SAC)"],
+[156, 643, 260, 664, "ct", "119.5 MHz"],
+[259, 643, 276, 662, "ctstar"],
+[275, 642, 299, 663, "ctaf"],
+[301, 642, 404, 664, "atis", "125.5 MHz"],
+[207, 670, 239, 688, "elev", "23 ft MSL"],
+[239, 670, 260, 688, "lighting", "*L"],
+[264, 670, 283, 688, "length", "55 × 100 = 約 5,500 ft"],
+[287, 670, 357, 688, "unicom", "122.95 MHz"],
+[428, 622, 486, 672, "obstacle", "407 ft MSL / 328 ft AGL"],
+[411, 611, 440, 642, "obstacle", "407 ft MSL / 328 ft AGL"],
+[523, 607, 739, 627, "airportID", "RANCHO MURIETA (RIU)"],
+[544, 630, 583, 647, "elev", "144 ft MSL"],
+[604, 630, 628, 646, "length", "38 × 100 = 約 3,800 ft"],
+[637, 630, 696, 647, "unicom", "122.8 MHz"],
+[696, 628, 718, 649, "ctaf"],
+[613, 649, 651, 666, "rp", "RP 4"],
+[753, 587, 813, 648, "nonTower", "RANCHO MURIETA (RIU)"],
+[821, 555, 866, 593, "obstacle", "536 ft MSL / 219 ft AGL"],
+[826, 593, 857, 626, "obstacle", "536 ft MSL / 219 ft AGL"],
+[657, 653, 673, 665, "spot", "167 ft MSL"],
+[675, 671, 708, 690, "spot", "167 ft MSL"],
+[529, 675, 622, 692, "airportID", "LUCHETTI (Pvt)"],
+[528, 693, 555, 710, "elev", "96 ft MSL"],
+[573, 693, 599, 710, "length", "30 × 100 = 約 3,000 ft"],
+[582, 715, 623, 754, "private", "LUCHETTI (Pvt)"],
+[444, 718, 569, 739, "private", "SKY WAY (Pvt)"],
+[468, 740, 496, 756, "elev", "92 ft MSL"],
+[517, 740, 543, 756, "length", "19 × 100 = 約 1,900 ft"],
+[573, 747, 611, 784, "private", "SKY WAY (Pvt)"],
+[622, 701, 648, 734, "parachute"],
+[663, 723, 761, 740, "landmark", "fish hatchery"],
+[625, 763, 665, 798, "groupob", "360 ft MSL / 245 ft AGL"],
+[672, 747, 720, 784, "groupob", "360 ft MSL / 245 ft AGL"],
+[748, 764, 813, 824, "mef", "2² = 2,200 ft MSL"],
+[256, 750, 344, 775, "vortac", "SACRAMENTO VORTAC (SAC)"],
+[162, 743, 395, 804, "vortac", "SACRAMENTO VORTAC (SAC)"],
+[171, 773, 219, 793, "channel", "115.2 MHz"],
+[230, 773, 276, 794, "channel", "Ch 99"],
+[277, 774, 319, 794, "channel", "SAC"],
+[320, 770, 382, 796, "morse", "SAC Morse code"],
+[296, 698, 355, 738, "urban", "Elk Grove"],
+[205, 835, 261, 852, "urban", "Hood"],
+[641, 810, 757, 848, "private", "ALTA MESA (Pvt)"],
+[591, 806, 629, 845, "private", "ALTA MESA (Pvt)"],
+[654, 849, 690, 868, "elev", "125 ft MSL"],
+[712, 849, 738, 868, "length", "26 × 100 = 約 2,600 ft"],
+[515, 856, 645, 875, "private", "MUSTANG (Pvt)"],
+[539, 878, 566, 894, "elev", "45 ft MSL"],
+[585, 878, 612, 894, "length", "40 × 100 = 約 4,000 ft"],
+[466, 889, 511, 933, "private", "MUSTANG (Pvt)"],
+[832, 830, 877, 866, "groupob", "624 ft MSL / 445 ft AGL"],
+[737, 858, 777, 892, "groupob", "624 ft MSL / 445 ft AGL"],
+[821, 867, 877, 898, "landmark", "cooling twrs"],
+[598, 948, 760, 969, "private", "BOTTIMORE (Pvt)"],
+[550, 944, 589, 987, "private", "BOTTIMORE (Pvt)"],
+[604, 970, 633, 987, "elev", "70 ft MSL"],
+[655, 970, 685, 987, "length", "29 × 100 = 約 2,900 ft"],
+[359, 956, 508, 974, "airportID", "FRANKLIN (F72)"],
+[321, 977, 350, 995, "elev", "23 ft MSL"],
+[362, 976, 387, 995, "length", "31 × 100 = 約 3,100 ft"],
+[389, 976, 441, 995, "unicom", "122.9 MHz"],
+[447, 972, 470, 995, "ctaf"],
+[474, 976, 551, 995, "rp", "RP 9, 36"],
+[288, 944, 327, 985, "nonTower", "FRANKLIN (F72)"]
 ];
-const WORLD=256*2**12,origin=[666*256,1570*256],MIN=8,MAX=15;
-let center=[origin[0]+665,origin[1]+520],zoom=11,selectedPoint=null,selectionId=0,frame=0,activePointers=new Map(),gesture=null,tileNodes=new Map(),imgCache=new Map(),selectedRegion=null;
-function scale(){return 2**(zoom-12)}
+const WORLD=256*2**11,origin=[332*256,784*256],MIN=6.5,MAX=14;
+function project(lon,lat){return [(lon+180)/360*WORLD,(1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)/2*WORLD]}
+const chartNW=project(-125.9466,40.6395),chartSE=project(-117.6331,35.8569);
+function withinChart(p){return p[0]>=chartNW[0]&&p[0]<=chartSE[0]&&p[1]>=chartNW[1]&&p[1]<=chartSE[1]}
+
+let center=[origin[0]+525,origin[1]+516],zoom=10.5,selectedPoint=null,selectionId=0,frame=0,activePointers=new Map(),gesture=null,tileNodes=new Map(),imgCache=new Map(),selectedRegion=null;
+function scale(){return 2**(zoom-11)}
 function clamp(n,a,b){return Math.min(b,Math.max(a,n))}
 function local(x,y){const r=map.getBoundingClientRect();return [x-r.left,y-r.top]}
 function toWorld(p){return [center[0]+(p[0]-map.clientWidth/2)/scale(),center[1]+(p[1]-map.clientHeight/2)/scale()]}
 function toScreen(p){return [(p[0]-center[0])*scale()+map.clientWidth/2,(p[1]-center[1])*scale()+map.clientHeight/2]}
-function boundCenter(){center=center.map(x=>clamp(x,0,WORLD))}
+function boundCenter(){center=center.map((x,i)=>clamp(x,chartNW[i],chartSE[i]))}
 function requestDraw(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
-function draw(){const z=zoom>=10.75?12:clamp(Math.floor(zoom+.25),8,12),factor=2**(12-z),s=256*factor*scale(),cx=center[0]/factor,cy=center[1]/factor,w=map.clientWidth,h=map.clientHeight;
+function draw(){const z=zoom>=9.75?11:clamp(Math.floor(zoom+.25),6,11),factor=2**(11-z),s=256*factor*scale(),cx=center[0]/factor,cy=center[1]/factor,w=map.clientWidth,h=map.clientHeight;
 const tx0=Math.floor((cx-w/(2*scale()*factor))/256),tx1=Math.floor((cx+w/(2*scale()*factor))/256),ty0=Math.floor((cy-h/(2*scale()*factor))/256),ty1=Math.floor((cy+h/(2*scale()*factor))/256),keys=new Set();
-for(let y=ty0;y<=ty1;y++)for(let x=tx0;x<=tx1;x++){if(x<0||y<0||x>=2**z||y>=2**z)continue;const key=z+'/'+y+'/'+x;keys.add(key);let img=tileNodes.get(key);if(!img){img=make('img',undefined,'tile');img.alt='';img.draggable=false;img.src=BASE+key;img.onerror=()=>{el('map-error').hidden=false};tileNodes.set(key,img);tiles.append(img)}img.style.width=(s+.5)+'px';img.style.height=(s+.5)+'px';img.style.transform='translate('+((x*256-cx)*scale()*factor+w/2)+'px,'+((y*256-cy)*scale()*factor+h/2)+'px)'}for(const [key,img] of tileNodes)if(!keys.has(key)){img.remove();tileNodes.delete(key)}overlay.replaceChildren();if(selectedRegion&&!selectedRegion[6]){const r=selectedRegion,a=toScreen([origin[0]+r[0],origin[1]+r[1]]),b=toScreen([origin[0]+r[2],origin[1]+r[3]]);const box=make('div',undefined,'region-outline');Object.assign(box.style,{left:a[0]+'px',top:a[1]+'px',width:(b[0]-a[0])+'px',height:(b[1]-a[1])+'px'});overlay.append(box)}if(selectedPoint){const [x,y]=toScreen(selectedPoint);const mark=make('div',undefined,'cross');mark.style.left=x+'px';mark.style.top=y+'px';overlay.append(mark)}}
+for(let y=ty0;y<=ty1;y++)for(let x=tx0;x<=tx1;x++){if(x<0||y<0||x>=2**z||y>=2**z||((x+1)*256*factor<chartNW[0]||x*256*factor>chartSE[0]||(y+1)*256*factor<chartNW[1]||y*256*factor>chartSE[1]))continue;const key=z+'/'+x+'/'+y;keys.add(key);let img=tileNodes.get(key);if(!img){img=make('img',undefined,'tile');img.alt='';img.draggable=false;img.src=BASE+key;img.onerror=()=>{el('map-error').hidden=false};tileNodes.set(key,img);tiles.append(img)}img.style.width=(s+.5)+'px';img.style.height=(s+.5)+'px';img.style.transform='translate('+((x*256-cx)*scale()*factor+w/2)+'px,'+((y*256-cy)*scale()*factor+h/2)+'px)'}for(const [key,img] of tileNodes)if(!keys.has(key)){img.remove();tileNodes.delete(key)}const nw=toScreen(chartNW),se=toScreen(chartSE);tiles.style.clipPath='inset('+Math.max(0,nw[1])+'px '+Math.max(0,w-se[0])+'px '+Math.max(0,h-se[1])+'px '+Math.max(0,nw[0])+'px)';overlay.replaceChildren();if(selectedRegion&&!selectedRegion[6]){const r=selectedRegion,a=toScreen([origin[0]+r[0],origin[1]+r[1]]),b=toScreen([origin[0]+r[2],origin[1]+r[3]]);const box=make('div',undefined,'region-outline');Object.assign(box.style,{left:a[0]+'px',top:a[1]+'px',width:(b[0]-a[0])+'px',height:(b[1]-a[1])+'px'});overlay.append(box)}if(selectedPoint){const [x,y]=toScreen(selectedPoint);const mark=make('div',undefined,'cross');mark.style.left=x+'px';mark.style.top=y+'px';overlay.append(mark)}}
 function zoomAt(next,p,anchor=toWorld(p)){zoom=clamp(next,MIN,MAX);center=[anchor[0]-(p[0]-map.clientWidth/2)/scale(),anchor[1]-(p[1]-map.clientHeight/2)/scale()];boundCenter();requestDraw()}
 function startGesture(){const ps=[...activePointers.values()];if(ps.length>=2){const [a,b]=ps,m=[(a[0]+b[0])/2,(a[1]+b[1])/2];gesture={type:'pinch',dist:Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1])),z:zoom,anchor:toWorld(m),moved:true}}else if(ps.length===1){gesture={type:'drag',at:ps[0],center:center.slice(),moved:true}}else gesture=null}
 map.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;const p=local(e.clientX,e.clientY);activePointers.set(e.pointerId,p);map.setPointerCapture(e.pointerId);if(activePointers.size===1)gesture={type:'drag',at:p,center:center.slice(),moved:false};else startGesture()});
@@ -316,7 +283,7 @@ new ResizeObserver(requestDraw).observe(map);
 
 // 128-native-pixel spatial grid. A region is registered in every cell it intersects.
 // Rectangles are precise labels; polylines use a distance test, so the empty space inside a curve does not count.
-const CELL=128, grid=new Map(), PATHS=[["classd", "藍色虛線邊界", [[207, 386], [219, 345], [244, 308], [282, 272], [330, 246], [375, 229], [426, 216], [476, 213], [522, 221], [573, 239], [627, 240]], 12], ["classd", "藍色虛線邊界", [[775, 232], [797, 265], [816, 303], [838, 341], [858, 377], [857, 397]], 10], ["classd", "藍色虛線邊界", [[767, 521], [759, 554], [751, 577], [732, 606], [715, 632], [689, 659], [665, 683], [633, 705]], 12], ["classd", "藍色虛線邊界", [[307, 702], [348, 724], [379, 737], [422, 753], [475, 761], [530, 759], [572, 749], [615, 728]], 11], ["classd", "藍色虛線邊界", [[211, 388], [209, 428], [210, 466], [222, 505], [242, 553], [265, 604], [289, 660], [307, 702]], 10], ["latlon", "緯線與刻度", [[0, 690], [303, 690], [619, 690], [950, 690], [1280, 690]], 4], ["latlon", "經線與刻度", [[934, 695], [943, 821], [948, 955], [959, 1100], [963, 1280]], 4]];
+const CELL=64, grid=new Map(), PATHS=[["classd", "Mather 藍色虛線空域邊界", [[361, 434], [374, 409], [396, 389], [425, 373], [460, 365], [491, 365], [525, 372], [551, 384], [576, 401], [599, 428]], 5], ["classd", "Mather 藍色虛線空域邊界", [[634, 511], [633, 531], [625, 552], [614, 571], [600, 592], [584, 607], [564, 622], [544, 632], [521, 638], [496, 639], [472, 638]], 5], ["latlon", "緯線與刻度", [[0, 602], [1023, 602]], 2]];
 function area(r){return (r[2]-r[0])*(r[3]-r[1])}
 function gridKey(x,y){return Math.floor(x/CELL)+','+Math.floor(y/CELL)}
 function addIndex(r){for(let x=Math.floor(r[0]/CELL);x<=Math.floor(r[2]/CELL);x++)for(let y=Math.floor(r[1]/CELL);y<=Math.floor(r[3]/CELL);y++){const k=x+','+y;if(!grid.has(k))grid.set(k,[]);grid.get(k).push(r)}}
@@ -324,7 +291,7 @@ for(const r of regions)addIndex(r);
 for(const [id,value,points,t] of PATHS){const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);addIndex([Math.min(...xs)-t,Math.min(...ys)-t,Math.max(...xs)+t,Math.max(...ys)+t,id,value,points,t]);}
 function segmentDistance(x,y,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],q=clamp(((x-a[0])*dx+(y-a[1])*dy)/(dx*dx+dy*dy||1),0,1);return Math.hypot(x-a[0]-q*dx,y-a[1]-q*dy)}
 function distance(r,x,y){if(r[6]){let d=Infinity;for(let i=1;i<r[6].length;i++)d=Math.min(d,segmentDistance(x,y,r[6][i-1],r[6][i]));return Math.max(0,d-r[7]);}return Math.hypot(Math.max(r[0]-x,0,x-r[2]),Math.max(r[1]-y,0,y-r[3]));}
-function findRegions(p){if(Date.now()>=Date.parse('2027-02-18T09:01:00Z'))return {exact:[],nearby:[],expired:true};const x=p[0]-origin[0],y=p[1]-origin[1],cellX=Math.floor(x/CELL),cellY=Math.floor(y/CELL),list=new Set();for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)for(const r of grid.get((cellX+i)+','+(cellY+j))||[])list.add(r);
+function findRegions(p){if(!withinChart(p))return {exact:[],nearby:[],expired:false};const x=p[0]-origin[0],y=p[1]-origin[1],cellX=Math.floor(x/CELL),cellY=Math.floor(y/CELL),list=new Set();for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)for(const r of grid.get((cellX+i)+','+(cellY+j))||[])list.add(r);
 const exact=[...list].filter(r=>distance(r,x,y)===0).sort((a,b)=>Number(!!a[6])-Number(!!b[6])||area(a)-area(b));
 const nearby=[...list].filter(r=>!exact.includes(r)&&distance(r,x,y)<=CELL*.7).sort((a,b)=>distance(a,x,y)-distance(b,x,y)||area(a)-area(b));
 return {exact,nearby:nearby.slice(0,7),expired:false};}
@@ -333,22 +300,22 @@ function openSheet(){panel.classList.add('open');panel.scrollTop=0}
 function closeSheet(){panel.classList.remove('open');selectionId++;selectedPoint=null;selectedRegion=null;requestDraw();intro()}
 el('close').onclick=closeSheet;el('legendBtn').onclick=()=>{selectionId++;selectedPoint=null;selectedRegion=null;requestDraw();intro();openSheet()};
 function source(e){let d=make('div',undefined,'source');d.append('官方依據：',link('FAA Chart Users’ Guide',e.id==='wx'?WX_SOURCE:GUIDE));if(e.lecture)d.append(make('div','教材參考：'+e.lecture+'（PDF 頁碼）'));return d}
-function renderDetail(target,e,kind,value){target.replaceChildren();append(target,make('div',kind==='verified'?'已核對航圖標示':kind==='nearby'?'附近標示（非點選位置）':'圖例解釋','tag'+(kind==='nearby'?' uncertain':'')),make('h2',e.en),make('h3',e.zh));if(value)target.append(make('p',value,'example'));append(target,make('p',e.desc),make('p','例：'+e.example,'example'),source(e));if(kind==='verified')target.append(make('p','依 2026/12/24–2027/02/18 航圖建立；僅供地面學習，實際飛行須使用現行 FAA 圖資。','status'))}
+function renderDetail(target,e,kind,value){target.replaceChildren();append(target,make('div',kind==='verified'?'已核對航圖標示':kind==='nearby'?'附近標示（非點選位置）':'圖例解釋','tag'+(kind==='nearby'?' uncertain':'')),make('h2',e.en),make('h3',e.zh));if(value)target.append(make('p',value,'example'));append(target,make('p',e.desc),make('p','例：'+e.example,'example'),source(e));if(kind==='verified')target.append(make('p','依第 104 版（2020/02/27–2020/08/13）歷史航圖建立；僅供地面學習，實際飛行須使用現行 FAA 圖資。','status'))}
 function swatch(e){const s=make('span',e.glyph,'swatch '+e.cls);s.setAttribute('aria-hidden','true');return s}
 function catalog(target,detail,ids=[],title='對照航圖標示'){const bar=make('div',undefined,'guide-heading');bar.append(make('strong',title),link('完整 FAA Legend ↗',GUIDE));const input=make('input',undefined,'search');input.placeholder='搜尋文字、代號或顏色，例如 CT、[26]、藍色';input.setAttribute('aria-label','搜尋航圖圖例');const list=make('div',undefined,'list');const order=[...new Set([...ids,...raw.map(r=>r[0])])];function render(){list.replaceChildren();let group='';const q=input.value.toLowerCase().trim();for(const id of order){const e=entries[id];if(q&&!Object.values(e).join(' ').toLowerCase().includes(q))continue;if(e.group!==group){list.append(make('div',e.group,'group'));group=e.group}const b=button('',()=>{selectedRegion=null;requestDraw();renderDetail(detail,e,'legend');detail.scrollIntoView({block:'nearest',behavior:'instant'});for(const it of list.querySelectorAll('button'))it.classList.toggle('selected',it.dataset.id===id)},'item');b.dataset.id=id;append(b,swatch(e),append(make('span'),make('strong',e.en),make('small',e.zh)));list.append(b)}if(!list.childElementCount)list.append(make('p','找不到，請試英文縮寫或參考 FAA 完整圖例。','status'))}input.oninput=render;append(target,bar,input,list);render()}
-function intro(){content.replaceChildren();append(content,make('p','輕點航圖上的數字、文字或符號，查看它的意思。Sacramento 周邊已建置 216 個標示區域及 7 條線段索引。輕點標示直接查看解釋；未建置的位置不會自動猜測。','intro'));const d=make('div',undefined,'detail');content.append(d);catalog(content,d)}
+function intro(){content.replaceChildren();append(content,make('p','輕點航圖上的數字、文字或符號，查看它的意思。' + regions.length + ' 個標示區域、' + PATHS.length + ' 條線段索引已建置（2020 年第 104 版，Sacramento 周邊）。輕點標示直接查看解釋；未建置的位置不會自動猜測。','intro'));const d=make('div',undefined,'detail');content.append(d);catalog(content,d)}
 function loadImage(key){if(imgCache.has(key))return imgCache.get(key);const promise=new Promise((resolve,reject)=>{const im=new Image();im.crossOrigin='anonymous';im.onload=()=>resolve(im);im.onerror=()=>reject(Error('chart image unavailable'));im.src=BASE+key});imgCache.set(key,promise);promise.catch(()=>imgCache.delete(key));if(imgCache.size>60)imgCache.delete(imgCache.keys().next().value);return promise}
-async function cropAt(p,w=192,h=120){const x0=Math.floor(p[0]-w/2),y0=Math.floor(p[1]-h/2),c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d',{willReadFrequently:true});const jobs=[];for(let y=Math.floor(y0/256);y<=Math.floor((y0+h)/256);y++)for(let x=Math.floor(x0/256);x<=Math.floor((x0+w)/256);x++)jobs.push(loadImage('12/'+y+'/'+x).then(img=>ctx.drawImage(img,x*256-x0,y*256-y0)));await Promise.all(jobs);return c}
+async function cropAt(p,w=192,h=120){const x0=Math.floor(p[0]-w/2),y0=Math.floor(p[1]-h/2),c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d',{willReadFrequently:true});const jobs=[];for(let y=Math.floor(y0/256);y<=Math.floor((y0+h)/256);y++)for(let x=Math.floor(x0/256);x<=Math.floor((x0+w)/256);x++)jobs.push(loadImage('11/'+x+'/'+y).then(img=>ctx.drawImage(img,x*256-x0,y*256-y0)));await Promise.all(jobs);return c}
 
 function inspect(p){
  selectedPoint=p;selectedRegion=null;requestDraw();openSheet();const id=++selectionId;content.replaceChildren();
  const crop=make('div',undefined,'crop');crop.append(make('span','讀取點選圖像…','status'),make('div',undefined,'reticle'));
  const detail=make('div',undefined,'detail'),options=make('div'),cat=make('div');append(content,crop,detail,options,cat);
- const {exact,nearby,expired}=zoom<10.75?{exact:[],nearby:[],expired:false}:findRegions(p);
+ const {exact,nearby,expired}=zoom<9.75?{exact:[],nearby:[],expired:false}:findRegions(p);
  function choose(r,kind='verified'){selectedRegion=r;requestDraw();renderDetail(detail,entries[r[4]],kind,r[5]);}
  function choices(items,heading,kind){if(!items.length)return;options.append(make('div',heading,'guide-heading'));const list=make('div',undefined,'list'),seen=new Set();for(const r of items){const key=r[4]+'|'+(r[5]||'');if(seen.has(key))continue;seen.add(key);const e=entries[r[4]];const b=button('',()=>choose(r,kind),'item');append(b,swatch(e),append(make('span'),make('strong',e.zh),make('small',r[5]||e.en)));list.append(b)}options.append(list)}
  if(exact.length){choose(exact[0]);choices(exact.slice(1),'重疊的其他已建置標示','verified');}
- else {detail.append(make('div',expired?'圖版已過期':zoom<10.75?'請放大航圖':'尚未建置','tag uncertain'),make('h2',expired?'需要更新航圖資料庫':zoom<10.75?'請用雙指放大標示':'此處沒有已定義的標示'),make('p',expired?'舊圖版座標已停用。請使用官方現行航圖。':zoom<10.75?'放大後再點選，才能對應到原始航圖的精確標示。':'不會自動猜測。可以放大再點，或從附近已建置的項目中選擇。'));}
+ else {detail.append(make('div',expired?'圖版已過期':zoom<9.75?'請放大航圖':'尚未建置','tag uncertain'),make('h2',expired?'需要更新航圖資料庫':zoom<9.75?'請用雙指放大標示':'此處沒有已定義的標示'),make('p',expired?'航圖僅供地面學習。':zoom<9.75?'放大後再點選，才能對應到原始航圖的精確標示。':'不會自動猜測。可以放大再點，或從附近已建置的項目中選擇。'));}
  choices(nearby,'附近已建置標示（非點選位置）','nearby');
  // Manual legend is a fallback, never an automatic result.
  const show=button('查閱完整圖例',()=>{show.remove();catalog(cat,detail,[],'FAA 圖例索引')});cat.append(show);
