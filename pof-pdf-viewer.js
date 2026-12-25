@@ -30,14 +30,16 @@ export function createPofPdfViewer(){
   finally{if(pending.get(c.id)===token)pending.delete(c.id);}
  }
  function valid(v){return view===v&&v.host.isConnected&&!closed;}
- async function renderCanvas(v,doc,n,canvas,width){
+ async function renderCanvas(v,doc,n,canvas,width,keepAnchor=false){
   const p=await doc.pdf.getPage(n);if(!valid(v))return false;
   const base=p.getViewport({scale:1});const vp=p.getViewport({scale:width/base.width});
+  const anchor=keepAnchor&&v.grid?.getBoundingClientRect();const scrolling=document.scrollingElement;
   canvas.width=Math.ceil(vp.width);canvas.height=Math.ceil(vp.height);
+  if(anchor&&scrolling&&anchor.bottom>0&&anchor.top<innerHeight)scrolling.scrollTop+=v.grid.getBoundingClientRect().top-anchor.top;
   const task=p.render({canvas:canvas,canvasContext:canvas.getContext('2d',{alpha:false}),viewport:vp,background:'white'});v.tasks.add(task);
   try{await task.promise;return valid(v);}finally{v.tasks.delete(task);}
  }
- function mount(host,c,page,go,study=true){
+ function mount(host,c,page,go,study=true,preview=null){
   disposeView();const v={host,c,page,go,tasks:new Set(),observer:null,study,showThumbs:true};view=v;host.replaceChildren();
   host.style.cssText='margin:14px 0;min-width:0;overflow:hidden;';
   const heading=el('h3','原始上課講義');
@@ -58,16 +60,17 @@ export function createPofPdfViewer(){
   const content=el('div');content.hidden=!study;
   if(current){
    const frame=el('div');frame.style.cssText='background:#e5e7eb;border:1px solid #9ca3af;border-radius:8px;overflow:auto;max-width:100%;position:relative;';
-   const canvas=el('canvas');canvas.setAttribute('aria-label','原始講義 PDF 第 '+page+' 頁');canvas.setAttribute('role','img');canvas.style.cssText='display:block;width:100%;height:auto;background:white;';
+   const canvas=el('canvas');if(preview?.canvasWidth&&preview.canvasHeight){canvas.width=preview.canvasWidth;canvas.height=preview.canvasHeight;}canvas.setAttribute('aria-label','原始講義 PDF 第 '+page+' 頁');canvas.setAttribute('role','img');canvas.style.cssText='display:block;width:100%;height:auto;background:white;';
    const caption=el('p','正在渲染 PDF 第 '+page+' 頁…','muted');caption.setAttribute('role','status');frame.append(canvas);content.append(frame,caption);
    // Pixel density improves formula legibility; displayed width is responsive.
    const width=Math.min(1800,Math.max(1100,Math.ceil(host.clientWidth*Math.min(2,devicePixelRatio||1))));
-   renderCanvas(v,current,page,canvas,width).then(ok=>{if(ok)caption.textContent='PDF '+page+' / '+c.pageCount+' · '+(current.isOriginal===true?'原始版本已驗證':'本機 PDF（版本未完全核對）');}).catch(e=>{if(valid(v))caption.textContent='頁面渲染失敗，仍可使用「另開 PDF」查看。';});
+   renderCanvas(v,current,page,canvas,width,!!preview).then(ok=>{if(ok)caption.textContent='PDF '+page+' / '+c.pageCount+' · '+(current.isOriginal===true?'原始版本已驗證':'本機 PDF（版本未完全核對）');}).catch(e=>{if(valid(v))caption.textContent='頁面渲染失敗，仍可使用「另開 PDF」查看。';});
   }
   const title=el('h4',current?'投影片縮圖（點選跳頁）':'頁碼快速導覽');title.style.margin='12px 0 6px';
-  const grid=el('div');grid.setAttribute('aria-label','投影片頁面縮圖');grid.style.cssText='position:relative;display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;max-height:310px;overflow-y:auto;padding:5px;overscroll-behavior:contain;';
+  const grid=el('div');grid.setAttribute('aria-label','投影片頁面縮圖');grid.style.cssText='position:relative;display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;max-height:310px;overflow-y:auto;padding:5px;overscroll-behavior:contain;overflow-anchor:none;';v.grid=grid;
   const toggle=btn('收合頁面預覽',()=>{v.showThumbs=!v.showThumbs;grid.hidden=!v.showThumbs;grid.style.display=v.showThumbs?'grid':'none';toggle.textContent=v.showThumbs?'收合頁面預覽':'展開頁面預覽';});
-  content.append(title,toggle,grid);host.append(content);
+  const legend=el('p','★ 期中考相關題號（依題庫講義出處，包含頁碼範圍）','muted');legend.style.cssText='font-size:12px;margin:6px 0;';
+  content.append(title,toggle,legend,grid);host.append(content);
   const cache=thumbCache.get(c.id)||new Map();thumbCache.set(c.id,cache);
   const queue=[];let running=0;
   function runQueue(){while(valid(v)&&running<2&&queue.length){
@@ -81,14 +84,16 @@ export function createPofPdfViewer(){
    }}
   if(current&&'IntersectionObserver' in globalThis)v.observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){v.observer.unobserve(entry.target);queue.push({n:Number(entry.target.dataset.page),slot:entry.target});}runQueue();},{root:grid,rootMargin:'100px'});
   for(const p of c.pages){
-   const b=btn(String(p.page),()=>go(p.page));b.setAttribute('aria-label','跳到 PDF 第 '+p.page+' 頁 '+p.topic);b.style.cssText='display:flex;flex-direction:column;min-width:0;align-items:stretch;gap:3px;padding:5px;text-align:left;white-space:normal;line-height:1.25;';
+   const nums=p.midtermNumbers||[];const star=nums.length?'★ '+nums.map(n=>'Q'+n).join('、'):'';
+   const b=btn(String(p.page),()=>{if(p.page===page)return;const main=host.querySelector('canvas');go(p.page,{scrollTop:grid.scrollTop,top:grid.getBoundingClientRect().top,canvasWidth:main?.width,canvasHeight:main?.height});});b.setAttribute('aria-label','跳到 PDF 第 '+p.page+' 頁 '+p.topic+(star?' '+star:''));b.style.cssText='display:flex;flex-direction:column;min-width:0;align-items:stretch;gap:3px;padding:5px;text-align:left;white-space:normal;line-height:1.25;';
    if(p.page===page){b.setAttribute('aria-current','page');b.className='button';b.style.outline='2px solid currentColor';}
    if(current){const slot=el('div','…');slot.dataset.page=p.page;slot.style.cssText='display:grid;place-items:center;aspect-ratio:16/9;min-height:45px;background:#e5e7eb;color:#374151;border-radius:3px;';b.append(slot);if(v.observer)v.observer.observe(slot);else if(Math.abs(p.page-page)<8)queue.push({n:p.page,slot});}
-   const topic=el('span',p.topic);topic.style.cssText='font-size:11px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:2.5em;';b.append(topic);grid.append(b);
+   const topic=el('span',p.topic);topic.style.cssText='font-size:11px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:2.5em;';b.append(topic);if(star){const mark=el('span',star);mark.style.cssText='font-size:12px;font-weight:700;color:#b45309;overflow-wrap:anywhere;background:#fff3cc;border-radius:4px;padding:3px;';b.append(mark);}grid.append(b);
   }
   runQueue();
-  requestAnimationFrame(()=>{if(valid(v)){const active=grid.querySelector('[aria-current="page"]');if(active){grid.scrollTop=Math.max(0,active.offsetTop-grid.clientHeight/3);}}});
-  v.content=content;
+  if(preview)grid.scrollTop=preview.scrollTop;
+  else requestAnimationFrame(()=>{if(valid(v)){const active=grid.querySelector('[aria-current="page"]');if(active){grid.scrollTop=Math.max(0,active.offsetTop-grid.clientHeight/3);}}});
+  v.content=content;return grid;
  }
  function setStudy(study){if(view){view.study=study;view.content.hidden=!study;}}
  return {mount,setStudy,disposeView,close};

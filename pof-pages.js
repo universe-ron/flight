@@ -1,4 +1,4 @@
-import {createPofPdfViewer} from './pof-pdf-viewer.js?v=1';
+import {createPofPdfViewer} from './pof-pdf-viewer.js?v=2';
 // POF chapter page study: independent from existing quiz bank and progress.
 const STORAGE='flight-pof-page-study-v1';
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
@@ -6,12 +6,49 @@ const button=(label,action,cls='button secondary')=>{const e=node('button',label
 const label=(name,body)=>{const p=node('p');p.append(node('strong',name+'｜'),document.createTextNode(body));return p;};
 function option(value,text){const o=node('option',text);o.value=String(value);return o;}
 function source(c,p){return c.source+' · PDF 第 '+p.page+' 頁'+(p.slide?'（投影片標示 '+p.slide+'）':'');}
-export async function renderPofPages(panel,back){
+// Match exact lecture filenames, never infer a page from the chapter label.
+export function midtermPageNumbers(catalog,quizDecks){
+ const out=new Map();
+ for(const c of catalog.chapters){
+  const byPage=new Map();out.set(c.id,byPage);
+  const prefix=c.source+' · PDF p.';
+  for(const deck of quizDecks||[])for(const q of deck.questions||[]){
+   if(q.unavailable||!Number.isInteger(q.number)||q.number<1||!q.source?.startsWith(prefix))continue;
+   const raw=q.source.slice(prefix.length).trim();
+   if(!/^\d+(?:\s*[–—-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—-]\s*\d+)?)*$/.test(raw))continue;
+   for(const part of raw.split(',')){
+    const [a,b=a]=part.trim().split(/\s*[–—-]\s*/).map(Number);
+    if(a<1||b<a||b>c.pageCount)continue;
+    for(let n=a;n<=b;n++){if(!byPage.has(n))byPage.set(n,new Set());byPage.get(n).add(q.number);}
+   }
+  }
+  // Ch.8 has direct lecture evidence for earlier wake questions, including
+  // questions withheld from practice for missing original diagrams.
+  // Checked against actual Ch.8 PDF pages 9, 18–20, 29, 33, and 36.
+  if(c.source==='EVA MPL POF_8 Wake turbulence.pdf'){
+   const wakeRefs={
+    'POF-SN-02':[18,19,20],'POF-SEAN-02':[18,19,20],
+    'POF-TRIM-36':[9,33],'POF-TRIM-37':[9,29],
+    'POF-SN-07':[9,36],'POF-SEAN-07':[9,29,36]
+   };
+   for(const deck of quizDecks||[])for(const q of deck.questions||[]){
+    if(!Number.isInteger(q.number)||q.number<1)continue;
+    for(const n of wakeRefs[q.id]||[])if(n<=c.pageCount){if(!byPage.has(n))byPage.set(n,new Set());byPage.get(n).add(q.number);}
+   }
+  }
+  for(const [n,nums] of byPage)byPage.set(n,[...nums].sort((a,b)=>a-b));
+ }
+ return out;
+}
+function examText(p){return p.midtermNumbers?.length?'★ '+p.midtermNumbers.map(n=>'Q'+n).join('、'):'';}
+export async function renderPofPages(panel,back,quizDecks=[]){
  panel.replaceChildren(node('p','正在讀取逐頁學習資料…','muted'));
  let catalog;
  try{const r=await fetch('./assets/pof-pages.json?v=2',{cache:'no-store'});if(!r.ok)throw Error('fetch');catalog=await r.json();if(!Array.isArray(catalog.chapters)||!catalog.chapters.length)throw Error('schema');}
- catch{if(panel.isConnected)panel.replaceChildren(node('p','逐頁學習資料無法讀取。'),button('重試',()=>renderPofPages(panel,back)),button('返回 POF',back));return;}
+ catch{if(panel.isConnected)panel.replaceChildren(node('p','逐頁學習資料無法讀取。'),button('重試',()=>renderPofPages(panel,back,quizDecks)),button('返回 POF',back));return;}
  if(!panel.isConnected)return;
+ const midterm=midtermPageNumbers(catalog,quizDecks);
+ for(const c of catalog.chapters)for(const p of c.pages)p.midtermNumbers=midterm.get(c.id).get(p.page)||[];
  let state={marks:{},last:{}},storageWarning=false;
  try{const saved=JSON.parse(localStorage.getItem(STORAGE)||'{}');state={marks:saved?.marks||{},last:saved?.last||{}};}catch{storageWarning=true;}
  const save=()=>{try{localStorage.setItem(STORAGE,JSON.stringify(state));}catch{storageWarning=true;}};
@@ -61,7 +98,7 @@ export async function renderPofPages(panel,back){
  function forceFigures(target,p){
   for(const d of p.forceDiagrams||[]){const fig=node('figure');fig.style.margin='14px 0';const im=node('img');im.src=d.file;im.alt=d.caption;im.loading='lazy';im.style.cssText='display:block;width:100%;max-width:640px;height:auto;margin:0 auto;background:white;border-radius:8px;';fig.append(im,node('figcaption',d.caption,'muted'));target.append(fig);}
  }
- function show(){
+ function show(preview=null){
   pdfViewer.disposeView();const guard=++renderId;const c=chapter;let pages=selectedPages();
   if(!pages.some(p=>p.page===page)&&pages.length)page=pages[0].page;
   header('Ch. '+c.id+' · '+c.title);
@@ -75,16 +112,17 @@ export async function renderPofPages(panel,back){
   const p=c.pages[page-1];state.last[c.id]=page;save();
   const index=pages.findIndex(x=>x.page===page);
   const navigate=n=>{if(n<0||n>=pages.length)return;page=pages[n].page;show();panel.scrollIntoView({block:'start'});};
-  function jumpTo(n){if(!Number.isInteger(n)||n<1||n>c.pageCount)return;filter='all';page=n;show();panel.scrollIntoView({block:'start'});}
+  function jumpTo(n,preview=null){if(!Number.isInteger(n)||n<1||n>c.pageCount)return;filter='all';page=n;show(preview);if(!preview)panel.scrollIntoView({block:'start'});}
   function nav(){
    const bar=node('div',null,'quiz-actions');bar.style.cssText='display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;';
    const prev=button('← 上一頁',()=>navigate(index-1));prev.disabled=index<=0;
    const next=button('下一頁 →',()=>navigate(index+1),'button');next.disabled=index>=pages.length-1;
-   const jump=node('select');jump.setAttribute('aria-label','跳至實際 PDF 頁碼');for(const x of pages)jump.append(option(x.page,'PDF '+x.page+' / '+c.pageCount+' · '+x.topic));jump.value=String(page);jump.style.cssText='min-width:0;max-width:100%;flex:1 1 150px';jump.onchange=()=>{page=Number(jump.value);show();};
+   const jump=node('select');jump.setAttribute('aria-label','跳至實際 PDF 頁碼');for(const x of pages)jump.append(option(x.page,'PDF '+x.page+' / '+c.pageCount+' · '+x.topic+(examText(x)?' · '+examText(x):'')));jump.value=String(page);jump.style.cssText='min-width:0;max-width:100%;flex:1 1 150px';jump.onchange=()=>{page=Number(jump.value);show();};
    const num=node('input');num.type='number';num.min='1';num.max=String(c.pageCount);num.step='1';num.inputMode='numeric';num.value=String(page);num.setAttribute('aria-label','輸入 PDF 頁碼');num.style.cssText='width:82px;max-width:100%;font:inherit;padding:8px;box-sizing:border-box;';const go=()=>{if(!num.reportValidity()||!num.value)return;jumpTo(Number(num.value));};num.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go();}});bar.append(prev,jump,next,num,button('跳至頁碼',go));return bar;
   }
   panel.append(nav(),node('h2','PDF 第 '+page+' / '+c.pageCount+' 頁｜'+p.topic),node('p',source(c,p),'muted'));
-  const local=node('section',null,'panel');panel.append(local);pdfViewer.mount(local,c,page,jumpTo,study);
+  if(examText(p)){const exam=node('p',examText(p));exam.style.cssText='font-weight:700;color:#b45309;background:#fff3cc;border-radius:5px;padding:5px 8px;width:fit-content;max-width:100%;margin:6px 0;overflow-wrap:anywhere;';exam.setAttribute('aria-label','期中考相關原始題號 '+p.midtermNumbers.map(n=>'Q'+n).join('、'));panel.append(exam);}
+  const local=node('section',null,'panel');panel.append(local);const grid=pdfViewer.mount(local,c,page,jumpTo,study,preview);
   const learning=node('section',null,'panel');learning.style.margin='14px 0';
   const learnBtn=button(study?'隱藏重點，開始自我確認':'顯示知識重點',()=>{study=!study;knowledge.hidden=!study;pdfViewer.setStudy(study);learnBtn.textContent=study?'隱藏重點，開始自我確認':'顯示知識重點';});
   learning.append(node('h3','知識學習'),learnBtn);
@@ -113,6 +151,8 @@ export async function renderPofPages(panel,back){
    bar.append(review,mastered,clear);card.append(bar,status);refresh();panel.append(card);
   }
   panel.append(nav());
+  // Rebuilds the question area without snapping the document or thumbnail list to the top.
+  if(preview&&grid){const restore=()=>{if(guard!==renderId||!grid.isConnected)return;grid.scrollTop=preview.scrollTop;const scrolling=document.scrollingElement;if(scrolling)scrolling.scrollTop+=grid.getBoundingClientRect().top-preview.top;};restore();requestAnimationFrame(restore);}
  }
  overview();
 }
