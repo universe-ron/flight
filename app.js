@@ -612,10 +612,9 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
         box.append(el('h3',pageNote.title));
         if(pageNote.translation || pageNote.translationParagraphs?.length){
           box.append(el('h4','Translation｜繁體中文翻譯'));
-          const paragraphs=Array.isArray(pageNote.translationParagraphs)&&pageNote.translationParagraphs.length
+          const sentences=(Array.isArray(pageNote.translationParagraphs)&&pageNote.translationParagraphs.length
             ? pageNote.translationParagraphs.map(String)
-            : [String(pageNote.translation||'')];
-          const sentences=paragraphs.flatMap(p=>p.split(/\n+/)).flatMap(line=>line.match(/[^。！？；]+[。！？；]*|[。！？；]+/g)||[]).map(t=>t.trim()).filter(Boolean);
+            : String(pageNote.translation||'').split(/\n+/).flatMap(line=>line.match(/[^。！？；]+[。！？；]*|[。！？；]+/g)||[])).map(t=>t.trim()).filter(Boolean);
           if(sentences.length){
             const list=el('ul',null,'met-translation-list');
             list.style.listStyleType='disc';list.style.paddingInlineStart='1.45em';list.style.margin='0.65em 0 1em';list.style.lineHeight='1.75';
