@@ -502,9 +502,47 @@ async function renderMet() {
 
 function showMet(panel,allBank,quizDecks,predictionDecks) {
   const teacherCount=quizDecks.length;
-  const predictions=Array.isArray(predictionDecks)?predictionDecks:[];
+  const groups=new Map();
+  for(const item of (Array.isArray(predictionDecks)?predictionDecks:[])){
+    const name=item.name.match(/^PPT\s+\d+/)?.[0], range=item.range.match(/(\d+)\s*[–-]\s*(\d+)/);
+    if(!name||!range)continue;
+    if(!groups.has(name))groups.set(name,{name,minPage:Number(range[1]),maxPage:Number(range[2]),questions:[]});
+    const group=groups.get(name);
+    group.minPage=Math.min(group.minPage,Number(range[1]));group.maxPage=Math.max(group.maxPage,Number(range[2]));
+    group.questions.push(...(item.questions||[]));
+  }
+  const predictions=[...groups.values()];
   quizDecks=[...quizDecks,...predictions];
-  let bank=allBank, deckIndex=-1;
+  let bank=allBank, deckIndex=-1, slidePage=0;
+  const questionPage=q=>Number(String(q.page||'').match(/^\d+/)?.[0]||0);
+  const lastQuestionPage=q=>Number(String(q.page||'').match(/[–-]\s*(\d+)$/)?.[1]||questionPage(q));
+  const slideKey=deck=>'flight-met-slide-page-v1-'+deck.name;
+  function rememberSlide(deck){try{localStorage.setItem(slideKey(deck),String(slidePage));}catch{}}
+  function goSlide(target){
+    const deck=quizDecks[deckIndex];
+    if(!Number.isInteger(target)||target<deck.minPage||target>deck.maxPage)return;
+    slidePage=target;rememberSlide(deck);practice();panel.scrollIntoView({block:'start'});
+  }
+  function shiftSlide(delta){
+    const deck=quizDecks[deckIndex], target=slidePage+delta;
+    if(target>=deck.minPage&&target<=deck.maxPage){goSlide(target);return;}
+    const next=deckIndex+delta;
+    if(next>=teacherCount&&next<quizDecks.length){
+      openDeck(next,delta>0?quizDecks[next].minPage:quizDecks[next].maxPage);panel.scrollIntoView({block:'start'});
+    }
+  }
+  function slideNav(){
+    const deck=quizDecks[deckIndex],bar=el('div',null,'met-slide-toolbar');
+    bar.setAttribute('role','navigation');bar.setAttribute('aria-label','講義頁面導覽');
+    const prev=btn('← 上一張',()=>shiftSlide(-1)),next=btn('下一張 →',()=>shiftSlide(1),'button');
+    prev.disabled=slidePage===deck.minPage&&deckIndex===teacherCount;
+    next.disabled=slidePage===deck.maxPage&&deckIndex===quizDecks.length-1;
+    const form=el('form',null,'met-slide-jump'),input=el('input');
+    input.type='number';input.min=deck.minPage;input.max=deck.maxPage;input.value=slidePage;input.required=true;input.setAttribute('aria-label','PDF 頁碼');
+    const submit=el('button','前往','button secondary');submit.type='submit';
+    form.append(el('span','PDF p.'),input,el('span','/ '+deck.maxPage),submit);form.onsubmit=e=>{e.preventDefault();goSlide(Number(input.value));};
+    bar.append(prev,form,next);return bar;
+  }
   const normalize = value => String(value).normalize('NFKC').trim().replace(/−/g,'-').replace(/^\+/,'').toLowerCase();
   const key = q => q.id || q.prompt;
   const type = q => q.type || (q.prompt.includes('___') ? 'fill' : 'short');
@@ -517,12 +555,18 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   const rows = new Map();
   const pageSize = 10;
   let filter='all', page=1, refresh;
-  function openDeck(index) {
+  function openDeck(index,preferredPage) {
     deckIndex=index;
     bank=index===-1?allBank:quizDecks[index].questions.filter(q=>!q.unavailable);
+    if(index>=teacherCount){
+      const deck=quizDecks[index];let saved;
+      try{saved=Number(localStorage.getItem(slideKey(deck)));}catch{}
+      slidePage=Math.max(deck.minPage,Math.min(deck.maxPage,preferredPage||saved||deck.minPage));rememberSlide(deck);
+    }
     filter='all'; page=1; rows.clear(); practice();
   }
   function menu() {
+    panel.classList.remove('met-slide-mode');
     panel.replaceChildren();
     panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),el('h1','航空氣象練習'));
     const section=el('section',null,'panel');
@@ -538,40 +582,48 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     const cumulative=el('section',null,'panel');cumulative.style.marginTop='24px';
     cumulative.append(el('h2','第二部分｜累積練習題庫'),el('p','保留原有題目與熟練度，後續新練習仍加到此處。','muted'),btn('全部累積題目 · '+allBank.length+' 題 →',()=>openDeck(-1),'button'));
     const prediction=el('section',null,'panel');prediction.style.marginTop='24px';
-    prediction.append(el('h2','第三部分｜逐頁考題預測'),el('p','Quiz 4 後續課程預習。依講義頁碼順序出題；同類型圖片、目錄與無新增考點頁面合併或略過。皆為教材自編，非正式考題。','muted'));
+    prediction.append(el('h2','第三部分｜逐頁講義與考題預測'),el('p','Quiz 4 後續課程：先閱讀原始 PDF 當頁，再練習該頁題目，然後前往下一張。每張講義均可查看；題目為自編，尚待補題的頁面會明確標示。','muted'));
     if(!predictionDecks)prediction.append(el('p','預測題庫暫時無法讀取，請稍後重試。','muted'));
     for(const [i,deck] of predictions.entries()){
       const line=el('div',null,'quiz-actions');line.style.margin='12px 0';
       const count=(deck.questions||[]).length;
-      if(count){const b=btn(deck.name+' · '+deck.range+' · '+count+' 題 →',()=>openDeck(teacherCount+i),'button secondary');b.style.width='100%';b.style.textAlign='left';line.append(b);}
-      else{line.append(el('p',deck.name+' · '+deck.range+' · 待逐頁整理','muted'));}
+      const b=btn(deck.name+' · p.'+deck.minPage+'–'+deck.maxPage+' · '+(count?count+' 題':'題目待補')+' →',()=>openDeck(teacherCount+i),'button secondary');b.style.width='100%';b.style.textAlign='left';line.append(b);
       prediction.append(line);
     }
     panel.append(section,cumulative,prediction);
   }
   function practice() {
+    const slideMode=deckIndex>=teacherCount;
+    panel.classList.toggle('met-slide-mode',slideMode);
     panel.replaceChildren();
     panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),btn('← 返回 MET 分類',menu),el('h1',deckIndex===-1?'累積練習題庫':quizDecks[deckIndex].name.replace('.pdf','')));
-    if(deckIndex>=teacherCount){
-      const deck=quizDecks[deckIndex];
-      panel.append(el('p','教材自編・考題預測｜'+deck.range+'｜'+(deck.coverage||''),'muted'));
+    if(slideMode){
+      const deck=quizDecks[deckIndex], current=slidePage;
+      panel.append(el('p','逐頁講義・教材自編考題｜PDF p.'+deck.minPage+'–'+deck.maxPage,'muted'));
+      panel.append(slideNav());
+      const card=el('section',null,'panel met-slide-card');
+      card.append(el('h2',deck.name+' · PDF p.'+current));
+      const host=el('div','載入講義閱讀器…');card.append(host);panel.append(card);
+      import('./met-slides.js?v=1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current);}).catch(()=>{if(host.isConnected)host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';});
+      panel.append(el('h2','本頁練習','met-slide-question-heading'));
     }else if(deckIndex!==-1){
       const missing=quizDecks[deckIndex].questions.filter(q=>q.unavailable);
       if(missing.length) panel.append(el('p','原檔缺題：'+missing.map(q=>'Q'+q.number).join('、')+'（僅保留題號，不計分）','muted'));
       panel.append(el('p','原題順序不變；簡答、圖示及題幹不完整題以自我核對為主。','muted'));
     }
     const status=el('p','','muted'); status.setAttribute('role','status'); panel.append(status);
-    const controls=el('div',null,'quiz-actions'); panel.append(controls);
+    const controls=el('div',null,'quiz-actions'); if(!slideMode)panel.append(controls);
     const select=el('select'); select.setAttribute('aria-label','題型篩選');
     for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['review','需要複習']]) { const o=el('option',t); o.value=v; select.append(o); }
     select.value=filter; select.onchange=()=>{filter=select.value;page=1;practice();};
     controls.append(select,btn('重新練習',()=>{for(const q of bank) results.delete(key(q));rows.clear();page=1;practice();}));
-    const items=bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||results.get(key(q))===false):type(q)===filter));
-    const pages = Math.ceil(items.length / pageSize);
+    const items=slideMode?bank.filter(q=>questionPage(q)===slidePage):bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||results.get(key(q))===false):type(q)===filter));
+    const pages = slideMode?1:Math.ceil(items.length / pageSize);
     page = Math.min(page, pages || 1);
-    const start = (page - 1) * pageSize;
-    const visible = items.slice(start, start + pageSize);
+    const start = slideMode?0:(page - 1) * pageSize;
+    const visible = slideMode?items:items.slice(start, start + pageSize);
     function pagination(position) {
+      if(slideMode){if(position==='下方')panel.append(slideNav());return;}
       if (!pages) return;
       const bar = el('div', null, 'met-pages');
       bar.setAttribute('role', 'navigation');
@@ -597,9 +649,15 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     }
     const range = items.length ? '第 '+page+' / '+pages+' 頁 · 第 '+(start+1)+'–'+(start+visible.length)+' 題' : '沒有題目';
     const summary = el('strong', range+'（共 '+items.length+' 題，每頁 10 題）','met-range');
-    controls.before(summary);
+    if(!slideMode)controls.before(summary);
     pagination('上方');
-    if (!items.length) panel.append(el('p','目前沒有符合的題目。','muted'));
+    if(slideMode){
+      const current=slidePage;
+      if(items.length)panel.append(el('p','本頁 '+items.length+' 題。跨頁考點集中在來源的第一頁。','muted'),btn('重練本頁',()=>{for(const q of items){results.delete(key(q));rows.delete(q);}practice();}));
+      const shared=[...new Set(bank.filter(q=>questionPage(q)<current&&lastQuestionPage(q)>=current).map(questionPage))];
+      for(const p of shared)panel.append(btn('共用跨頁考題：前往 PDF p.'+p,()=>goSlide(p)));
+      if(!items.length&&!shared.length)panel.append(el('p','此頁目前沒有獨立題目（尚待補題或無新增考點），仍可閱讀原始講義後前往下一張。','muted'));
+    }else if (!items.length) panel.append(el('p','目前沒有符合的題目。','muted'));
     refresh=()=>{status.textContent='本題庫 '+bank.length+' 題｜已核對 '+bank.filter(q=>results.has(key(q))).length+'｜答對 '+bank.filter(q=>results.get(key(q))===true).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length;};
     refresh();
     for(const [offset,q] of visible.entries()){
