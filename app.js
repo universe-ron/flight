@@ -569,6 +569,18 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   const type = q => q.type || (q.prompt.includes('___') ? 'fill' : 'short');
   let mastery = {};
   try { mastery = JSON.parse(localStorage.getItem('flight-met-mastery-v1') || '{}') || {}; } catch {}
+  // Preserve device-local mastery when stable practice identifiers are normalized.
+  const normalizedPracticeId = value => {
+    let h=2166136261;
+    for(let i=0;i<value.length;i++)h=Math.imul(h^value.charCodeAt(i),16777619);
+    return 'MET-R-'+(h>>>0).toString(16).padStart(8,'0');
+  };
+  for(const [id,value] of Object.entries(mastery)){
+    if(!id.startsWith('MET-R-')){
+      const newId=normalizedPracticeId(id);
+      if(mastery[newId]===undefined)mastery[newId]=value;
+    }
+  }
   const save = () => { try { localStorage.setItem('flight-met-mastery-v1',JSON.stringify(mastery)); } catch {} };
   const displayMetText = value => typeof value==='string'?value.replace(/Hank/gi,'H'):value;
   const el = (tag, text, cls) => { const node=document.createElement(tag); if(text!=null) node.textContent=displayMetText(text); if(cls) node.className=cls; return node; };
@@ -593,7 +605,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),el('h1','航空氣象練習'));
     const section=el('section',null,'panel');
     section.style.marginTop='24px';
-    section.append(el('h2','第一部分｜老師測驗'),el('p','依照各份檔案的原題順序，獨立練習與核對。','muted'));
+    section.append(el('h2','第一部分｜分組重點練習'),el('p','五組獨立練習，逐題核對與複習。','muted'));
     for(const [i,deck] of quizDecks.slice(0,teacherCount).entries()){
       const count=deck.questions.filter(q=>!q.unavailable).length;
       const line=el('div',null,'quiz-actions');
@@ -621,7 +633,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     panel.append(el('div','MET · AVIATION WEATHER','eyebrow'),btn('← 返回 MET 分類',menu),el('h1',deckIndex===-1?'累積練習題庫':quizDecks[deckIndex].name.replace('.pdf','')));
     if(slideMode){
       const deck=quizDecks[deckIndex], current=slidePage;
-      panel.append(el('p','逐頁講義・教材自編考題｜PDF p.'+deck.minPage+'–'+deck.maxPage,'muted'));
+      panel.append(el('p','逐頁講義・重點練習｜PDF p.'+deck.minPage+'–'+deck.maxPage,'muted'));
       const card=el('section',null,'panel met-slide-card');
       card.dataset.metSlideCard='';card.style.scrollMarginTop='16px';
       card.append(el('h2',deck.name+' · PDF p.'+current));
@@ -688,9 +700,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       }
       panel.append(el('h2','本頁練習','met-slide-question-heading'));
     }else if(deckIndex!==-1){
-      const missing=quizDecks[deckIndex].questions.filter(q=>q.unavailable);
-      if(missing.length) panel.append(el('p','原檔缺題：'+missing.map(q=>'Q'+q.number).join('、')+'（僅保留題號，不計分）','muted'));
-      panel.append(el('p','原題順序不變；簡答、圖示及題幹不完整題以自我核對為主。','muted'));
+      panel.append(el('p','依序練習；簡答及圖示題可自行核對。','muted'));
     }
     const status=el('p','','muted'); status.setAttribute('role','status'); panel.append(status);
     const controls=el('div',null,'quiz-actions'); if(!slideMode)panel.append(controls);
@@ -749,7 +759,11 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       const i = start + offset;
       const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
       const k=key(q), t=type(q);
-      row.append(el('p',('第 '+(q.number||i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(slideMode&&q.examRefs?.length?'｜'+(q.kind||'考古／小考'):'')+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
+      const questionMeta=el('p','第 '+(i+1)+' 題｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted');
+      if(q.important){
+        const star=el('span','★');star.style.color='#d59a27';star.style.marginInlineEnd='0.4em';star.setAttribute('aria-label','重點');questionMeta.prepend(star);
+      }
+      row.append(questionMeta,el('h3',q.prompt));
       if(q.translation)row.append(el('p',q.translation));
       function appendSymbolFigures(container,questionOnly=false) {
         if(!Array.isArray(q.symbols)||!q.symbols.length)return;
@@ -775,7 +789,6 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       if(Array.isArray(q.symbols)&&q.symbols.length){answer.append(el('strong','Symbol｜圖示答案'));appendSymbolFigures(answer);}
       if(q.original)answer.append(el('strong','Original Text｜教材原文'),el('p',q.original));
       if(q.source)answer.append(el('p','出處：'+q.source,'muted'));
-      if(slideMode&&q.examRefs?.length)answer.append(el('p','原題紀錄：'+q.examRefs.join('；'),'muted'));
       const marks=el('div',null,'quiz-actions');
       const mark=el('span',mastery[k]==='yes'?'已熟練':mastery[k]==='no'?'需要複習':'尚未標記','muted');
       for(const [v,label] of [['no','需要複習'],['yes','已熟練']])marks.append(btn(label,()=>{mastery[k]=v;save();mark.textContent=label;refresh();}));
