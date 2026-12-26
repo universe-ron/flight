@@ -3,7 +3,7 @@
     "name": "PPT 1｜地球大氣、ISA 與熱和溫度",
     "range": "p.1–105",
     "status": "ready",
-    "coverage": "已逐頁核對 PDF p.1–35：29 個有效內容頁；p.1–3、5、33 為封面或目錄，p.20 為影片導讀。p.36–105 待接續。優先 Hank 筆記、原版核對，Ron 筆記補充。",
+    "coverage": "已逐頁核對 PDF p.1–65，59 個有效內容頁；p.1–3、5、33 為封面或目錄，p.20 為影片導讀。p.66–105 待接續。優先 Hank 筆記、原版核對，Ron 筆記補充。",
     "questions": [
       {
         "id": "MET-PRED-1-A-001",
@@ -1364,6 +1364,1068 @@
         "original": "Heat transfer always occurs from a hot body to a cold body.",
         "kind": "教材自編｜考題預測",
         "page": "35"
+      },
+      {
+        "id": "MET-PRED-1-A-086",
+        "number": 86,
+        "type": "fill",
+        "prompt": "A thermometer measures ___.",
+        "translation": "溫度計測量什麼？",
+        "answers": [
+          "temperature"
+        ],
+        "note": "temperature。熱膨脹讓液柱高度隨溫度改變。",
+        "source": "PPT 1.pdf · PDF p.36；MET-1 NOTE(Hank).pdf · PDF p.36",
+        "original": "A thermometer is an instrument used to measure temperature.",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-1-A-087",
+        "number": 87,
+        "type": "fill",
+        "prompt": "Mercury expands when its temperature ___.",
+        "translation": "水銀溫度如何變化時膨脹？",
+        "answers": [
+          "increases",
+          "rises"
+        ],
+        "note": "increases。熱膨脹讓液柱高度隨溫度改變。",
+        "source": "PPT 1.pdf · PDF p.36；MET-1 NOTE(Hank).pdf · PDF p.36",
+        "original": "expansion and contraction of this volume of mercury",
+        "kind": "教材自編｜考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-1-A-088",
+        "number": 88,
+        "type": "fill",
+        "prompt": "A temperature interval of 5°C equals ___°F.",
+        "translation": "5°C 的溫差等於多少°F？",
+        "answers": [
+          "9"
+        ],
+        "note": "9。Hank 強調溫差不用 ±32；只乘比例。Kelvin 單位寫 K，不加度符號。",
+        "source": "PPT 1.pdf · PDF p.37；MET-1 NOTE(Hank).pdf · PDF p.37",
+        "original": "1°C = 1°K = 1.8°F (intervals)",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-1-A-089",
+        "number": 89,
+        "type": "fill",
+        "prompt": "Convert −10°C to °F: ___.",
+        "translation": "將−10°C轉為°F。",
+        "answers": [
+          "14"
+        ],
+        "note": "14。Hank 強調溫差不用 ±32；只乘比例。Kelvin 單位寫 K，不加度符號。",
+        "source": "PPT 1.pdf · PDF p.37；MET-1 NOTE(Hank).pdf · PDF p.37",
+        "original": "+14 = −10×9/5+32; formula on p.37",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-1-A-090",
+        "number": 90,
+        "type": "fill",
+        "prompt": "Convert 20°C to Kelvin: ___ K.",
+        "translation": "20°C 等於幾 K？",
+        "answers": [
+          "293.15"
+        ],
+        "note": "293.15。Hank 強調溫差不用 ±32；只乘比例。Kelvin 單位寫 K，不加度符號。",
+        "source": "PPT 1.pdf · PDF p.37；MET-1 NOTE(Hank).pdf · PDF p.37",
+        "original": "K = °C + 273.15",
+        "kind": "教材自編｜考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-1-A-091",
+        "number": 91,
+        "type": "fill",
+        "prompt": "0 K is called ___.",
+        "translation": "0 K 叫什麼？",
+        "answers": [
+          "absolute zero"
+        ],
+        "note": "absolute zero。講義列舉使用區域是課程背景；溫度換算採 0 K=−273.15°C 精確值。",
+        "source": "PPT 1.pdf · PDF p.38；MET-1 NOTE(Hank).pdf · PDF p.38",
+        "original": "0°K = −273°C, or absolute zero",
+        "kind": "教材自編｜考題預測",
+        "page": "38"
+      },
+      {
+        "id": "MET-PRED-1-A-092",
+        "number": 92,
+        "type": "fill",
+        "prompt": "The thermodynamic temperature scale used in science is ___.",
+        "translation": "科學使用的熱力學溫標？",
+        "answers": [
+          "Kelvin",
+          "kelvin scale"
+        ],
+        "note": "Kelvin。講義列舉使用區域是課程背景；溫度換算採 0 K=−273.15°C 精確值。",
+        "source": "PPT 1.pdf · PDF p.38；MET-1 NOTE(Hank).pdf · PDF p.38",
+        "original": "thermodynamic temperature using the kelvin scale",
+        "kind": "教材自編｜考題預測",
+        "page": "38"
+      },
+      {
+        "id": "MET-PRED-1-A-093",
+        "number": 93,
+        "type": "fill",
+        "prompt": "The difference between the ice and steam points is ___ Fahrenheit degrees.",
+        "translation": "冰點與沸點華氏溫差？",
+        "answers": [
+          "180"
+        ],
+        "note": "180。在標準大氣壓，水的融點與沸點分別為 0°C、100°C。人體 98.6°F 是常用典型值，不是每人固定體溫。",
+        "source": "PPT 1.pdf · PDF p.39；MET-1 NOTE(Hank).pdf · PDF p.39",
+        "original": "212−32 = 180°F interval.",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-1-A-094",
+        "number": 94,
+        "type": "fill",
+        "prompt": "The conventional body temperature marked on the slide is ___ °F.",
+        "translation": "圖示人體常用參考華氏溫度？",
+        "answers": [
+          "98.6"
+        ],
+        "note": "98.6。在標準大氣壓，水的融點與沸點分別為 0°C、100°C。人體 98.6°F 是常用典型值，不是每人固定體溫。",
+        "source": "PPT 1.pdf · PDF p.39；MET-1 NOTE(Hank).pdf · PDF p.39",
+        "original": "later to be 98.6°F",
+        "kind": "教材自編｜考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-1-A-095",
+        "number": 95,
+        "type": "fill",
+        "prompt": "Celsius divided the interval between the fixed points into ___ equal parts.",
+        "translation": "攝氏兩個固定點中間分成幾等份？",
+        "answers": [
+          "100"
+        ],
+        "note": "100。水可過冷（supercooled）而不在 0°C 立即結冰，冰水共存的熔點更易作為固定參考。",
+        "source": "PPT 1.pdf · PDF p.40；MET-1 NOTE(Hank).pdf · PDF p.40",
+        "original": "Divide the length between the two marks into 100 equal pieces.",
+        "kind": "教材自編｜考題預測",
+        "page": "40"
+      },
+      {
+        "id": "MET-PRED-1-A-096",
+        "number": 96,
+        "type": "fill",
+        "prompt": "Liquid water below 0°C may remain ___ rather than immediately freeze.",
+        "translation": "0°C 以下液態水可能處於何種狀態？",
+        "answers": [
+          "supercooled",
+          "supercooled water"
+        ],
+        "note": "supercooled。水可過冷（supercooled）而不在 0°C 立即結冰，冰水共存的熔點更易作為固定參考。",
+        "source": "PPT 1.pdf · PDF p.40；MET-1 NOTE(Hank).pdf · PDF p.40",
+        "original": "Hank p.40 note on melting vs freezing; supplemental reasoning.",
+        "kind": "教材自編｜考題預測",
+        "page": "40"
+      },
+      {
+        "id": "MET-PRED-1-A-097",
+        "number": 97,
+        "type": "fill",
+        "prompt": "At standard pressure, the Fahrenheit boiling point of water is ___°F.",
+        "translation": "標準壓力水的華氏沸點？",
+        "answers": [
+          "212"
+        ],
+        "note": "212。華氏每度較小：180°F 溫差相當 100°C。",
+        "source": "PPT 1.pdf · PDF p.41；MET-1 NOTE(Hank).pdf · PDF p.41",
+        "original": "the boiling point is 212 degrees Fahrenheit",
+        "kind": "教材自編｜考題預測",
+        "page": "41"
+      },
+      {
+        "id": "MET-PRED-1-A-098",
+        "number": 98,
+        "type": "fill",
+        "prompt": "The absolute zero temperature in Celsius is approximately ___°C.",
+        "translation": "絕對零度約為多少°C？",
+        "answers": [
+          "-273.15",
+          "-273",
+          "−273.15",
+          "−273"
+        ],
+        "note": "-273.15。同一物理溫度可用三個數值表示；圖中 0 K、−273°C、−459°F 為近似絕對零度。",
+        "source": "PPT 1.pdf · PDF p.42；MET-1 NOTE(Hank).pdf · PDF p.42",
+        "original": "Figure 5-1: absolute zero.",
+        "kind": "教材自編｜考題預測",
+        "page": "42"
+      },
+      {
+        "id": "MET-PRED-1-A-099",
+        "number": 99,
+        "type": "fill",
+        "prompt": "Convert 28°C to °F: ___.",
+        "translation": "28°C 轉華氏？",
+        "answers": [
+          "82.4"
+        ],
+        "note": "82.4。Hank 補上 0°C 稱 melting point of ice；標準近似 15−2h/1000=0→7,500 ft；實際 freezing level 要查 sounding。",
+        "source": "PPT 1.pdf · PDF p.43；MET-1 NOTE(Hank).pdf · PDF p.43",
+        "original": "28×9/5+32=82.4",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-1-A-100",
+        "number": 100,
+        "type": "fill",
+        "prompt": "Using ISA 15°C at MSL and 2°C/1,000 ft, the 0°C level is ___ ft.",
+        "translation": "採 ISA 近似，0°C 高度？",
+        "answers": [
+          "7500",
+          "7,500"
+        ],
+        "note": "7500。Hank 補上 0°C 稱 melting point of ice；標準近似 15−2h/1000=0→7,500 ft；實際 freezing level 要查 sounding。",
+        "source": "PPT 1.pdf · PDF p.43；MET-1 NOTE(Hank).pdf · PDF p.43",
+        "original": "MET-1 NOTE(Hank).pdf p.43: 0=15−2×h/1000.",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-1-A-101",
+        "number": 101,
+        "type": "fill",
+        "prompt": "An interval of 1°F equals ___°C (fraction or decimal).",
+        "translation": "1°F 的溫差等於多少°C？",
+        "answers": [
+          "5/9",
+          "0.5556",
+          "0.56",
+          "0.556"
+        ],
+        "note": "5/9。Hank 補上 0°C 稱 melting point of ice；標準近似 15−2h/1000=0→7,500 ft；實際 freezing level 要查 sounding。",
+        "source": "PPT 1.pdf · PDF p.43；MET-1 NOTE(Hank).pdf · PDF p.43",
+        "original": "Δ°C=Δ°F×5/9.",
+        "kind": "教材自編｜考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-1-A-102",
+        "number": 102,
+        "type": "fill",
+        "prompt": "Heat transfer by bulk fluid movement is ___.",
+        "translation": "流體整體移動傳熱稱為？",
+        "answers": [
+          "convection"
+        ],
+        "note": "convection。Hank：radiation 不需接觸；conduction 接觸傳熱；convection 流體移動，空氣不善傳導。",
+        "source": "PPT 1.pdf · PDF p.44；MET-1 NOTE(Hank).pdf · PDF p.44",
+        "original": "Convection (figure 5-5)",
+        "kind": "教材自編｜考題預測",
+        "page": "44"
+      },
+      {
+        "id": "MET-PRED-1-A-103",
+        "number": 103,
+        "type": "fill",
+        "prompt": "Heat transfer without a material medium is ___.",
+        "translation": "不需物質介質也可傳熱的是？",
+        "answers": [
+          "radiation"
+        ],
+        "note": "radiation。Hank：radiation 不需接觸；conduction 接觸傳熱；convection 流體移動，空氣不善傳導。",
+        "source": "PPT 1.pdf · PDF p.44；MET-1 NOTE(Hank).pdf · PDF p.44",
+        "original": "MET-1 NOTE(Hank).pdf p.44: Radiation 不用接觸.",
+        "kind": "教材自編｜考題預測",
+        "page": "44"
+      },
+      {
+        "id": "MET-PRED-1-A-104",
+        "number": 104,
+        "type": "fill",
+        "prompt": "The direct heating felt from a fireplace without contact is primarily ___.",
+        "translation": "不接觸壁爐仍感到熱，直接傳熱主要是哪種方式？",
+        "answers": [
+          "radiation",
+          "thermal radiation"
+        ],
+        "note": "radiation。離壁爐一段距離仍感到熱，主要是輻射；火爐周圍也可能伴隨空氣對流。",
+        "source": "PPT 1.pdf · PDF p.45；MET-1 NOTE(Hank).pdf · PDF p.45",
+        "original": "Figure 5-2: Radiation Example.",
+        "kind": "教材自編｜考題預測",
+        "page": "45"
+      },
+      {
+        "id": "MET-PRED-1-A-105",
+        "number": 105,
+        "type": "fill",
+        "prompt": "As absolute temperature increases, peak emission wavelength becomes ___.",
+        "translation": "絕對溫度越高，峰值波長如何？",
+        "answers": [
+          "shorter",
+          "smaller"
+        ],
+        "note": "shorter。Hank 標注 solar radiation / terrestrial radiation。Wien's displacement law：λmax∝1/T（絕對溫度）。",
+        "source": "PPT 1.pdf · PDF p.46；MET-1 NOTE(Hank).pdf · PDF p.46",
+        "original": "the hotter ... object, the shorter ... wavelength",
+        "kind": "教材自編｜考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-1-A-106",
+        "number": 106,
+        "type": "fill",
+        "prompt": "The peak of terrestrial radiation is in the ___ spectrum.",
+        "translation": "地球輻射峰值在哪一光譜？",
+        "answers": [
+          "infrared",
+          "IR"
+        ],
+        "note": "infrared。Hank 標注 solar radiation / terrestrial radiation。Wien's displacement law：λmax∝1/T（絕對溫度）。",
+        "source": "PPT 1.pdf · PDF p.46；MET-1 NOTE(Hank).pdf · PDF p.46",
+        "original": "centered in the infrared spectrum",
+        "kind": "教材自編｜考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-1-A-107",
+        "number": 107,
+        "type": "fill",
+        "prompt": "The cooler Earth emits ___ wavelengths than the hotter Sun.",
+        "translation": "較冷地球相對太陽發射的波長較如何？",
+        "answers": [
+          "longer"
+        ],
+        "note": "longer。太陽較熱→較短波；地球較冷→較長波。不可把「較長波」等同「溫度較高」。",
+        "source": "PPT 1.pdf · PDF p.47；MET-1 NOTE(Hank).pdf · PDF p.47",
+        "original": "Figure 5-3: cooler objects emit longer wavelengths.",
+        "kind": "教材自編｜考題預測",
+        "page": "47"
+      },
+      {
+        "id": "MET-PRED-1-A-108",
+        "number": 108,
+        "type": "fill",
+        "prompt": "The angle between the Sun and the local zenith is the solar ___.",
+        "translation": "太陽方向與天頂的夾角稱？",
+        "answers": [
+          "zenith angle",
+          "solar zenith angle"
+        ],
+        "note": "zenith angle。角度越小，太陽越接近頭頂，同一束光分布面積越小、單位面積能量越多。",
+        "source": "PPT 1.pdf · PDF p.48；MET-1 NOTE(Hank).pdf · PDF p.48",
+        "original": "Solar zenith angle is the angle ... between the Sun and the zenith.",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-1-A-109",
+        "number": 109,
+        "type": "fill",
+        "prompt": "Insolation is greater with a ___ solar zenith angle, other things equal.",
+        "translation": "其他條件相同，天頂角怎樣時入射輻射較強？",
+        "answers": [
+          "smaller",
+          "lower"
+        ],
+        "note": "smaller。角度越小，太陽越接近頭頂，同一束光分布面積越小、單位面積能量越多。",
+        "source": "PPT 1.pdf · PDF p.48；MET-1 NOTE(Hank).pdf · PDF p.48",
+        "original": "Figure 5-4; p.48 solar zenith angle.",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-1-A-110",
+        "number": 110,
+        "type": "fill",
+        "prompt": "The daily sunrise/sunset cycle is called the ___ cycle.",
+        "translation": "日出與日落相關的日週期英文？",
+        "answers": [
+          "diurnal"
+        ],
+        "note": "diurnal。角度越小，太陽越接近頭頂，同一束光分布面積越小、單位面積能量越多。",
+        "source": "PPT 1.pdf · PDF p.48；MET-1 NOTE(Hank).pdf · PDF p.48",
+        "original": "the diurnal cycle (sunrise/sunset)",
+        "kind": "教材自編｜考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-1-A-111",
+        "number": 111,
+        "type": "fill",
+        "prompt": "When the Sun is directly overhead, the zenith angle is ___ degrees.",
+        "translation": "太陽正上方時天頂角多少度？",
+        "answers": [
+          "0"
+        ],
+        "note": "0。同樣光束在較大天頂角分布於更大地面面積，單位面積照射減少；理想平面投影 ∝ cos θ。",
+        "source": "PPT 1.pdf · PDF p.49；MET-1 NOTE(Hank).pdf · PDF p.49",
+        "original": "Figure 5-4: left panel 0°",
+        "kind": "教材自編｜考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-1-A-112",
+        "number": 112,
+        "type": "fill",
+        "prompt": "Conduction transfers heat through direct ___.",
+        "translation": "傳導藉由直接什麼傳熱？",
+        "answers": [
+          "contact"
+        ],
+        "note": "contact。空氣的導熱性低；地表可透過直接接觸加熱近地面空氣，向上熱輸送則依賴對流。",
+        "source": "PPT 1.pdf · PDF p.50；MET-1 NOTE(Hank).pdf · PDF p.50",
+        "original": "transfer in contact with or through a substance",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-1-A-113",
+        "number": 113,
+        "type": "fill",
+        "prompt": "A larger temperature difference generally ___ the conduction heat-transfer rate.",
+        "translation": "溫差較大通常如何影響傳導速率？",
+        "answers": [
+          "increases",
+          "raises"
+        ],
+        "note": "increases。空氣的導熱性低；地表可透過直接接觸加熱近地面空氣，向上熱輸送則依賴對流。",
+        "source": "PPT 1.pdf · PDF p.50；MET-1 NOTE(Hank).pdf · PDF p.50",
+        "original": "The rate of heat transfer is greater with larger temperature differences.",
+        "kind": "教材自編｜考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-1-A-114",
+        "number": 114,
+        "type": "fill",
+        "prompt": "For identical mass and input heat, water changes temperature ___ than sand.",
+        "translation": "同質量和熱量下水相比沙子的溫度變化如何？",
+        "answers": [
+          "less",
+          "less rapidly",
+          "less than"
+        ],
+        "note": "less。Hank 筆記：每 1 g 水升高 1°C 需要約 4.18 J。圖中同為 1 g，各加 4.18 J，水 25→26°C、沙 25→30°C。Q=mcΔT。",
+        "source": "PPT 1.pdf · PDF p.51；MET-1 NOTE(Hank).pdf · PDF p.51",
+        "original": "Figure 5-6: water 25→26°C; sand 25→30°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-1-A-115",
+        "number": 115,
+        "type": "fill",
+        "prompt": "One gram of water requires about ___ joules to warm by 1°C.",
+        "translation": "1 g 水升溫1°C需約幾 J？",
+        "answers": [
+          "4.18",
+          "4.2"
+        ],
+        "note": "4.18。Hank 筆記：每 1 g 水升高 1°C 需要約 4.18 J。圖中同為 1 g，各加 4.18 J，水 25→26°C、沙 25→30°C。Q=mcΔT。",
+        "source": "PPT 1.pdf · PDF p.51；MET-1 NOTE(Hank).pdf · PDF p.51",
+        "original": "Figure 5-6: 4.18 Joules of heat energy added.",
+        "kind": "教材自編｜考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-1-A-116",
+        "number": 116,
+        "type": "fill",
+        "prompt": "The annual temperature range is typically larger in a ___ climate.",
+        "translation": "年溫差通常在何種氣候更大？",
+        "answers": [
+          "continental",
+          "inland"
+        ],
+        "note": "continental。Hank：海洋溫差較小、內陸較大，主因水比熱較大且混合深。",
+        "source": "PPT 1.pdf · PDF p.52；MET-1 NOTE(Hank).pdf · PDF p.52",
+        "original": "Figure 5-7: St. Louis (Continental) vs San Francisco (Maritime).",
+        "kind": "教材自編｜考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-1-A-117",
+        "number": 117,
+        "type": "fill",
+        "prompt": "Air is a ___ thermal conductor.",
+        "translation": "空氣的熱傳導能力如何？",
+        "answers": [
+          "poor",
+          "bad"
+        ],
+        "note": "poor。暖空氣密度較低而上升，冷空氣可能補入；這是浮力造成的自然對流。",
+        "source": "PPT 1.pdf · PDF p.53；MET-1 NOTE(Hank).pdf · PDF p.53",
+        "original": "air is a poor thermal conductor",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-1-A-118",
+        "number": 118,
+        "type": "fill",
+        "prompt": "Convection occurs in liquids and ___.",
+        "translation": "對流發生於液體及什麼？",
+        "answers": [
+          "gases",
+          "gas"
+        ],
+        "note": "gases。暖空氣密度較低而上升，冷空氣可能補入；這是浮力造成的自然對流。",
+        "source": "PPT 1.pdf · PDF p.53；MET-1 NOTE(Hank).pdf · PDF p.53",
+        "original": "Takes place in liquids and gases",
+        "kind": "教材自編｜考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-1-A-119",
+        "number": 119,
+        "type": "fill",
+        "prompt": "The standard temperature lapse rate is approximately ___°C/km.",
+        "translation": "標準溫度直減率每 km 多少°C？",
+        "answers": [
+          "6.5"
+        ],
+        "note": "6.5。Hank：低於 0°C 的過冷水有積冰風險；應用實測溫度剖面而不是盲目套 ISA。",
+        "source": "PPT 1.pdf · PDF p.54；MET-1 NOTE(Hank).pdf · PDF p.54",
+        "original": "6.5 °C/km",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-1-A-120",
+        "number": 120,
+        "type": "fill",
+        "prompt": "Estimating the freezing level using ISA may be wrong because the boundary layer may be dry ___.",
+        "translation": "估算結冰高度可能出錯，因邊界層常為何種狀況？",
+        "answers": [
+          "adiabatic"
+        ],
+        "note": "adiabatic。Hank：低於 0°C 的過冷水有積冰風險；應用實測溫度剖面而不是盲目套 ISA。",
+        "source": "PPT 1.pdf · PDF p.54；MET-1 NOTE(Hank).pdf · PDF p.54",
+        "original": "boundary layer is dry adiabatic",
+        "kind": "教材自編｜考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-1-A-121",
+        "number": 121,
+        "type": "fill",
+        "prompt": "An atmospheric sounding plots a ___ profile of atmospheric parameters.",
+        "translation": "探空圖呈現大氣參數何種方向的剖面？",
+        "answers": [
+          "vertical"
+        ],
+        "note": "vertical。每個不同高度有實測的 T、Td、pressure、wind；探空可判讀 ELR、inversion、freezing level。",
+        "source": "PPT 1.pdf · PDF p.55；MET-1 NOTE(Hank).pdf · PDF p.55",
+        "original": "vertical profile of one or more atmospheric parameters",
+        "kind": "教材自編｜考題預測",
+        "page": "55"
+      },
+      {
+        "id": "MET-PRED-1-A-122",
+        "number": 122,
+        "type": "fill",
+        "prompt": "Besides temperature and wind, sounding charts commonly plot ___.",
+        "translation": "除溫度與風外，探空圖常繪哪個溫度參數？",
+        "answers": [
+          "dewpoint",
+          "dew point"
+        ],
+        "note": "dewpoint。每個不同高度有實測的 T、Td、pressure、wind；探空可判讀 ELR、inversion、freezing level。",
+        "source": "PPT 1.pdf · PDF p.55；MET-1 NOTE(Hank).pdf · PDF p.55",
+        "original": "temperature, dewpoint, or wind",
+        "kind": "教材自編｜考題預測",
+        "page": "55"
+      },
+      {
+        "id": "MET-PRED-1-A-123",
+        "number": 123,
+        "type": "fill",
+        "prompt": "The present ELR can be determined from a temperature ___.",
+        "translation": "目前的 ELR 可從哪種溫度資料取得？",
+        "answers": [
+          "sounding",
+          "profile",
+          "atmospheric sounding"
+        ],
+        "note": "sounding。使用 radiosonde（探空儀）測量不同高度氣溫，再依 ELR = (低處T−高處T)/高度差 計算。",
+        "source": "PPT 1.pdf · PDF p.56；MET-1 NOTE(Hank).pdf · PDF p.56",
+        "original": "How do you get the present ELR? p.56; radiosondes p.57.",
+        "kind": "教材自編｜考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-1-A-124",
+        "number": 124,
+        "type": "fill",
+        "prompt": "A radiosonde normally ascends beneath a ___.",
+        "translation": "探空儀通常依靠什麼升空？",
+        "answers": [
+          "balloon",
+          "weather balloon"
+        ],
+        "note": "balloon。氣球載運探空儀上升，以無線電傳回高度、氣壓、溫濕等資料；追蹤位置可得風。",
+        "source": "PPT 1.pdf · PDF p.57；MET-1 NOTE(Hank).pdf · PDF p.57",
+        "original": "Balloons",
+        "kind": "教材自編｜考題預測",
+        "page": "57"
+      },
+      {
+        "id": "MET-PRED-1-A-125",
+        "number": 125,
+        "type": "fill",
+        "prompt": "A radiosonde sends observations using a radio ___.",
+        "translation": "探空儀利用何裝置傳回觀測？",
+        "answers": [
+          "transmitter",
+          "radio transmitter"
+        ],
+        "note": "transmitter。氣球載運探空儀上升，以無線電傳回高度、氣壓、溫濕等資料；追蹤位置可得風。",
+        "source": "PPT 1.pdf · PDF p.57；MET-1 NOTE(Hank).pdf · PDF p.57",
+        "original": "Radio transmitters.",
+        "kind": "教材自編｜考題預測",
+        "page": "57"
+      },
+      {
+        "id": "MET-PRED-1-A-126",
+        "number": 126,
+        "type": "fill",
+        "prompt": "The balloon may drift several hundred kilometres during ___ minutes.",
+        "translation": "探空氣球在多少分鐘內漂移數百公里？",
+        "answers": [
+          "90-120",
+          "90–120",
+          "90 to 120"
+        ],
+        "note": "90-120。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "drift several hundred kilometers during the 90 to 120 minute",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-127",
+        "number": 127,
+        "type": "fill",
+        "prompt": "In the p.58 chart, the blue sounding curve represents ___.",
+        "translation": "P58 藍色曲線代表？",
+        "answers": [
+          "temperature",
+          "air temperature"
+        ],
+        "note": "temperature。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "Chart legend: Temperature (blue).",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-128",
+        "number": 128,
+        "type": "fill",
+        "prompt": "The red curve on the p.58 chart represents ___.",
+        "translation": "P58 紅色曲線代表？",
+        "answers": [
+          "dewpoint",
+          "dew point",
+          "dewpoint temperature"
+        ],
+        "note": "dewpoint。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "Chart legend: Dewpoint temperature (red).",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-129",
+        "number": 129,
+        "type": "fill",
+        "prompt": "The dewpoint spread equals T minus ___.",
+        "translation": "露點差公式 T 減什麼？",
+        "answers": [
+          "Td",
+          "dewpoint",
+          "dew point temperature"
+        ],
+        "note": "Td。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "MET-1 NOTE(Hank).pdf p.58: spread: T−Td.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-130",
+        "number": 130,
+        "type": "fill",
+        "prompt": "Using the p.58 surface values 19.3°C and 15.7°C, the dewpoint spread is ___°C.",
+        "translation": "圖表地面 T 19.3、Td 15.7°C，露點差？",
+        "answers": [
+          "3.6"
+        ],
+        "note": "3.6。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "19.3−15.7=3.6°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-131",
+        "number": 131,
+        "type": "fill",
+        "prompt": "The freezing level is read where the temperature curve intersects the ___°C isotherm.",
+        "translation": "結冰高度由溫度曲線與幾度等溫線交點判讀？",
+        "answers": [
+          "0"
+        ],
+        "note": "0。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "Hank p.58 diagram: freezing level / 0°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-132",
+        "number": 132,
+        "type": "fill",
+        "prompt": "One knot equals approximately ___ m/s.",
+        "translation": "1 kt 約等於多少 m/s？",
+        "answers": [
+          "0.514",
+          "0.5144",
+          "0.51",
+          "0.5"
+        ],
+        "note": "0.514。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "1 kt=1852 m/3600 s ≈0.5144 m/s.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-133",
+        "number": 133,
+        "type": "fill",
+        "prompt": "One metre per second is approximately ___ kt.",
+        "translation": "1 m/s 約等於幾 kt？",
+        "answers": [
+          "1.94",
+          "1.944",
+          "1.9438",
+          "2"
+        ],
+        "note": "1.94。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "3600/1852≈1.944 kt.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-134",
+        "number": 134,
+        "type": "fill",
+        "prompt": "In this chart, a full barb of 5 m/s corresponds to about ___ kt.",
+        "translation": "圖中完整風羽 5 m/s 約多少 kt？",
+        "answers": [
+          "10",
+          "9.72",
+          "9.7"
+        ],
+        "note": "10。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "5×3600/1852≈9.72 kt.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-135",
+        "number": 135,
+        "type": "fill",
+        "prompt": "CCL stands for ___.",
+        "translation": "CCL 全稱？",
+        "answers": [
+          "convective condensation level"
+        ],
+        "note": "convective condensation level。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "Parcel Info: CCL; standard expansion.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-136",
+        "number": 136,
+        "type": "fill",
+        "prompt": "The CCL in the printed Parcel Info box is ___ hPa.",
+        "translation": "圖中 Parcel Info 的 CCL 氣壓？",
+        "answers": [
+          "758"
+        ],
+        "note": "758。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "Parcel Info: CCL=758.",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-137",
+        "number": 137,
+        "type": "fill",
+        "prompt": "CAPE stands for ___.",
+        "translation": "CAPE 全稱？",
+        "answers": [
+          "convective available potential energy"
+        ],
+        "note": "convective available potential energy。Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "MET-1 NOTE(Hank).pdf p.58 figure: CAPE 對流可用位能。",
+        "kind": "教材自編｜考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-A-138",
+        "number": 138,
+        "type": "fill",
+        "prompt": "Changes in wind speed and direction with height allow us to derive ___.",
+        "translation": "風速風向隨高度變化可推導哪種現象？",
+        "answers": [
+          "wind shear"
+        ],
+        "note": "wind shear。風切（wind shear）指風速或風向隨距離改變，不是只有風速大。",
+        "source": "PPT 1.pdf · PDF p.59；MET-1 NOTE(Hank).pdf · PDF p.59",
+        "original": "wind speed and wind direction (thus deriving wind shear)",
+        "kind": "教材自編｜考題預測",
+        "page": "59"
+      },
+      {
+        "id": "MET-PRED-1-A-139",
+        "number": 139,
+        "type": "fill",
+        "prompt": "In p.60, the thick red curve shows ___.",
+        "translation": "P60 粗紅線代表？",
+        "answers": [
+          "temperature",
+          "air temperature"
+        ],
+        "note": "temperature。此頁與 p.58 顏色不同！p.60 粗紅線是氣溫、綠線是露點；Hank 標注對流層頂位置與 300 mb≈30,000 ft。先看圖例再判讀。",
+        "source": "PPT 1.pdf · PDF p.60；MET-1 NOTE(Hank).pdf · PDF p.60",
+        "original": "Diagram: Temperature Sounding.",
+        "kind": "教材自編｜考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-1-A-140",
+        "number": 140,
+        "type": "fill",
+        "prompt": "In p.60, the green curve shows ___.",
+        "translation": "P60 綠線代表？",
+        "answers": [
+          "dewpoint",
+          "dew point"
+        ],
+        "note": "dewpoint。此頁與 p.58 顏色不同！p.60 粗紅線是氣溫、綠線是露點；Hank 標注對流層頂位置與 300 mb≈30,000 ft。先看圖例再判讀。",
+        "source": "PPT 1.pdf · PDF p.60；MET-1 NOTE(Hank).pdf · PDF p.60",
+        "original": "Diagram: Dew Point Sounding.",
+        "kind": "教材自編｜考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-1-A-141",
+        "number": 141,
+        "type": "fill",
+        "prompt": "In Hank's approximate reference, 300 mb corresponds to about ___ ft.",
+        "translation": "Hank P60 標示300 mb 約多少 ft？",
+        "answers": [
+          "30000",
+          "30,000"
+        ],
+        "note": "30000。此頁與 p.58 顏色不同！p.60 粗紅線是氣溫、綠線是露點；Hank 標注對流層頂位置與 300 mb≈30,000 ft。先看圖例再判讀。",
+        "source": "PPT 1.pdf · PDF p.60；MET-1 NOTE(Hank).pdf · PDF p.60",
+        "original": "MET-1 NOTE(Hank).pdf p.60 handwritten: 300 mb ≈ 30000 ft.",
+        "kind": "教材自編｜考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-1-A-142",
+        "number": 142,
+        "type": "fill",
+        "prompt": "Routine launches are typically at 0000 UTC and ___ UTC.",
+        "translation": "例行探空放球另一個 UTC 時間？",
+        "answers": [
+          "1200",
+          "12:00"
+        ],
+        "note": "1200。台灣 UTC+8，所以 0000 UTC / 1200 UTC 相當當地 08:00 / 20:00。",
+        "source": "PPT 1.pdf · PDF p.61；MET-1 NOTE(Hank).pdf · PDF p.61",
+        "original": "0000 UTC and 1200 UTC",
+        "kind": "教材自編｜考題預測",
+        "page": "61"
+      },
+      {
+        "id": "MET-PRED-1-A-143",
+        "number": 143,
+        "type": "fill",
+        "prompt": "1200 UTC corresponds to ___ in Taiwan local time (24-hour).",
+        "translation": "1200 UTC 對應台灣時間？",
+        "answers": [
+          "2000",
+          "20:00",
+          "20"
+        ],
+        "note": "2000。台灣 UTC+8，所以 0000 UTC / 1200 UTC 相當當地 08:00 / 20:00。",
+        "source": "PPT 1.pdf · PDF p.61；MET-1 NOTE(Hank).pdf · PDF p.61",
+        "original": "1200 UTC + 8 h = 20:00.",
+        "kind": "教材自編｜考題預測",
+        "page": "61"
+      },
+      {
+        "id": "MET-PRED-1-A-144",
+        "number": 144,
+        "type": "fill",
+        "prompt": "In an isothermal layer, the ELR equals ___.",
+        "translation": "等溫層 ELR 等於多少？",
+        "answers": [
+          "0",
+          "zero"
+        ],
+        "note": "0。ELR=0；圖上溫度（橫軸）不變而高度增加。",
+        "source": "PPT 1.pdf · PDF p.62；MET-1 NOTE(Hank).pdf · PDF p.62",
+        "original": "temperature remains constant with height",
+        "kind": "教材自編｜考題預測",
+        "page": "62"
+      },
+      {
+        "id": "MET-PRED-1-A-145",
+        "number": 145,
+        "type": "fill",
+        "prompt": "Surface-based inversions commonly develop over land on clear nights with ___ wind.",
+        "translation": "地面逆溫通常出現於晴夜、什麼風？",
+        "answers": [
+          "light",
+          "weak",
+          "calm"
+        ],
+        "note": "light。Hank p.63：radiation cooling、radiation fog、暖空氣 overrunning 冷空氣及高壓 subsidence。逆溫抑制垂直對流；若地面溫度降到露點可成霧。",
+        "source": "PPT 1.pdf · PDF p.63；MET-1 NOTE(Hank).pdf · PDF p.63",
+        "original": "over land on clear nights when wind is light",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-1-A-146",
+        "number": 146,
+        "type": "fill",
+        "prompt": "A current of warm air overrunning cold surface air may produce an inversion ___.",
+        "translation": "暖氣覆蓋冷表面空氣形成哪種逆溫？",
+        "answers": [
+          "aloft",
+          "inversion aloft"
+        ],
+        "note": "aloft。Hank p.63：radiation cooling、radiation fog、暖空氣 overrunning 冷空氣及高壓 subsidence。逆溫抑制垂直對流；若地面溫度降到露點可成霧。",
+        "source": "PPT 1.pdf · PDF p.63；MET-1 NOTE(Hank).pdf · PDF p.63",
+        "original": "produces an inversion aloft",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-1-A-147",
+        "number": 147,
+        "type": "fill",
+        "prompt": "High-pressure sinking motion is called ___.",
+        "translation": "高壓下沉作用英文？",
+        "answers": [
+          "subsidence"
+        ],
+        "note": "subsidence。Hank p.63：radiation cooling、radiation fog、暖空氣 overrunning 冷空氣及高壓 subsidence。逆溫抑制垂直對流；若地面溫度降到露點可成霧。",
+        "source": "PPT 1.pdf · PDF p.63；MET-1 NOTE(Hank).pdf · PDF p.63",
+        "original": "High pressure (subsidence)",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-1-A-148",
+        "number": 148,
+        "type": "fill",
+        "prompt": "The principal characteristic of an inversion is marked ___.",
+        "translation": "逆溫層主要特性為顯著什麼？",
+        "answers": [
+          "stability",
+          "stable conditions"
+        ],
+        "note": "stability。Hank p.63：radiation cooling、radiation fog、暖空氣 overrunning 冷空氣及高壓 subsidence。逆溫抑制垂直對流；若地面溫度降到露點可成霧。",
+        "source": "PPT 1.pdf · PDF p.63；MET-1 NOTE(Hank).pdf · PDF p.63",
+        "original": "The principal characteristic is marked stability",
+        "kind": "教材自編｜考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-1-A-149",
+        "number": 149,
+        "type": "fill",
+        "prompt": "An inversion located above the ground rather than touching it is an inversion ___.",
+        "translation": "不接觸地面的逆溫稱為？",
+        "answers": [
+          "aloft"
+        ],
+        "note": "aloft。在高度向上、橫軸溫度向右增加的普通 T-z 圖中，逆溫為向右上傾斜。Skew-T 需依斜等溫線判讀。",
+        "source": "PPT 1.pdf · PDF p.64；MET-1 NOTE(Hank).pdf · PDF p.64",
+        "original": "Figure 5-9: INVERSION (ALOFT).",
+        "kind": "教材自編｜考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-1-A-150",
+        "number": 150,
+        "type": "fill",
+        "prompt": "If temperature increases with altitude, ELR is ___ (sign).",
+        "translation": "溫度隨高度升高，ELR 正負？",
+        "answers": [
+          "negative",
+          "<0",
+          "less than zero"
+        ],
+        "note": "negative。Hank：下面減上面；ELR=0 等溫，ELR<0 逆溫。ELR = (Tlow−Thigh)/(zhigh−zlow)。ELR 越大通常越容易對流，但需與 DALR/SALR 比較判斷穩定性。",
+        "source": "PPT 1.pdf · PDF p.65；MET-1 NOTE(Hank).pdf · PDF p.65",
+        "original": "MET-1 NOTE(Hank).pdf p.65: Temperature Inversion ⇒ ELR<0.",
+        "kind": "教材自編｜考題預測",
+        "page": "65"
+      },
+      {
+        "id": "MET-PRED-1-A-151",
+        "number": 151,
+        "type": "fill",
+        "prompt": "ELR is the ___ of the actual temperature change with altitude.",
+        "translation": "ELR 是實際氣溫高度變率的什麼？",
+        "answers": [
+          "negative",
+          "negative value"
+        ],
+        "note": "negative。Hank：下面減上面；ELR=0 等溫，ELR<0 逆溫。ELR = (Tlow−Thigh)/(zhigh−zlow)。ELR 越大通常越容易對流，但需與 DALR/SALR 比較判斷穩定性。",
+        "source": "PPT 1.pdf · PDF p.65；MET-1 NOTE(Hank).pdf · PDF p.65",
+        "original": "the negative of the actual change of temperature with altitude",
+        "kind": "教材自編｜考題預測",
+        "page": "65"
+      },
+      {
+        "id": "MET-PRED-1-A-152",
+        "number": 152,
+        "type": "fill",
+        "prompt": "Temperatures at 2,000 and 5,000 ft are 10 and 4°C. ELR is ___ °C/1,000 ft.",
+        "translation": "2,000與5,000 ft分別10、4°C，ELR多少？",
+        "answers": [
+          "2",
+          "+2"
+        ],
+        "note": "2。Hank：下面減上面；ELR=0 等溫，ELR<0 逆溫。ELR = (Tlow−Thigh)/(zhigh−zlow)。ELR 越大通常越容易對流，但需與 DALR/SALR 比較判斷穩定性。",
+        "source": "PPT 1.pdf · PDF p.65；MET-1 NOTE(Hank).pdf · PDF p.65",
+        "original": "(10−4)/(5000−2000 in thousands of ft)=2°C/1000 ft.",
+        "kind": "教材自編｜考題預測",
+        "page": "65"
       }
     ],
     "pageNotes": {
@@ -1718,6 +2780,343 @@
         ],
         "explanation": "同溫度的兩物體可有不同總內能；淨熱流方向高溫→低溫，達熱平衡時淨熱流為零。 Hank p.35 有星號，優先熟記 average kinetic energy 與 hot body to cold body。",
         "source": "PPT 1.pdf · PDF p.35；MET-1 NOTE(Hank).pdf · PDF p.35"
+      },
+      "36": {
+        "title": "Thermometer｜溫度計",
+        "translation": "溫度計是用來測量溫度的儀器。\n水銀溫度計末端通常有一個裝有大部分水銀的球泡；水銀體積的膨脹和收縮在較窄的管內被放大。",
+        "translationParagraphs": [
+          "溫度計是用來測量溫度的儀器。",
+          "水銀溫度計末端通常有一個裝有大部分水銀的球泡；水銀體積的膨脹和收縮在較窄的管內被放大。"
+        ],
+        "explanation": "熱膨脹讓液柱高度隨溫度改變。",
+        "source": "PPT 1.pdf · PDF p.36；MET-1 NOTE(Hank).pdf · PDF p.36"
+      },
+      "37": {
+        "title": "Temperature scales｜溫標換算",
+        "translation": "攝氏轉華氏：°F = °C × 9/5 + 32。\n華氏轉攝氏：°C = (°F − 32) × 5/9。\n攝氏轉 Kelvin：K = °C + 273.15。\nKelvin 轉攝氏：°C = K − 273.15。\n溫差換算不同於溫度換算：1°C 的溫差 = 1 K = 1.8°F 的溫差。",
+        "translationParagraphs": [
+          "攝氏轉華氏：°F = °C × 9/5 + 32。",
+          "華氏轉攝氏：°C = (°F − 32) × 5/9。",
+          "攝氏轉 Kelvin：K = °C + 273.15。",
+          "Kelvin 轉攝氏：°C = K − 273.15。",
+          "溫差換算不同於溫度換算：1°C 的溫差 = 1 K = 1.8°F 的溫差。"
+        ],
+        "explanation": "Hank 強調溫差不用 ±32；只乘比例。Kelvin 單位寫 K，不加度符號。",
+        "source": "PPT 1.pdf · PDF p.37；MET-1 NOTE(Hank).pdf · PDF p.37"
+      },
+      "38": {
+        "title": "Scales｜三種溫標",
+        "translation": "Fahrenheit 溫標：講義列舉緬甸、賴比瑞亞與美國。\nCelsius 溫標：世界多數地區。\nKelvin 溫標：科學界使用此熱力學溫標。\n0 K 約等於 −273°C，稱為絕對零度。",
+        "translationParagraphs": [
+          "Fahrenheit 溫標：講義列舉緬甸、賴比瑞亞與美國。",
+          "Celsius 溫標：世界多數地區。",
+          "Kelvin 溫標：科學界使用此熱力學溫標。",
+          "0 K 約等於 −273°C，稱為絕對零度。"
+        ],
+        "explanation": "講義列舉使用區域是課程背景；溫度換算採 0 K=−273.15°C 精確值。",
+        "source": "PPT 1.pdf · PDF p.38；MET-1 NOTE(Hank).pdf · PDF p.38"
+      },
+      "39": {
+        "title": "Fahrenheit reference points｜華氏參考點",
+        "translation": "冰的融點（ice point）：32°F。\n人體溫度曾設定為 96°F，後來常用 98.6°F。\n水的沸點（steam point）：212°F。",
+        "translationParagraphs": [
+          "冰的融點（ice point）：32°F。",
+          "人體溫度曾設定為 96°F，後來常用 98.6°F。",
+          "水的沸點（steam point）：212°F。"
+        ],
+        "explanation": "在標準大氣壓，水的融點與沸點分別為 0°C、100°C。人體 98.6°F 是常用典型值，不是每人固定體溫。",
+        "source": "PPT 1.pdf · PDF p.39；MET-1 NOTE(Hank).pdf · PDF p.39"
+      },
+      "40": {
+        "title": "Celsius scale｜攝氏溫標",
+        "translation": "Anders Celsius 設計攝氏溫標。\n使用兩個固定點：冰的融化溫度及水的沸騰溫度。\n將兩個標記之間分為 100 等份。\n他稱之為 Centigrade。\n為什麼使用融化溫度而不是凍結溫度？",
+        "translationParagraphs": [
+          "Anders Celsius 設計攝氏溫標。",
+          "使用兩個固定點：冰的融化溫度及水的沸騰溫度。",
+          "將兩個標記之間分為 100 等份。",
+          "他稱之為 Centigrade。",
+          "為什麼使用融化溫度而不是凍結溫度？"
+        ],
+        "explanation": "水可過冷（supercooled）而不在 0°C 立即結冰，冰水共存的熔點更易作為固定參考。",
+        "source": "PPT 1.pdf · PDF p.40；MET-1 NOTE(Hank).pdf · PDF p.40"
+      },
+      "41": {
+        "title": "Fahrenheit｜華氏溫標",
+        "translation": "美國一般日常溫度使用華氏（°F）。\n水的冰點為 32°F。\n水的沸點為 212°F。",
+        "translationParagraphs": [
+          "美國一般日常溫度使用華氏（°F）。",
+          "水的冰點為 32°F。",
+          "水的沸點為 212°F。"
+        ],
+        "explanation": "華氏每度較小：180°F 溫差相當 100°C。",
+        "source": "PPT 1.pdf · PDF p.41；MET-1 NOTE(Hank).pdf · PDF p.41"
+      },
+      "42": {
+        "title": "Scale comparison｜溫標比較圖",
+        "translation": "圖 5-1 比較 Kelvin、Celsius、Fahrenheit 三種溫標。",
+        "translationParagraphs": [
+          "圖 5-1 比較 Kelvin、Celsius、Fahrenheit 三種溫標。"
+        ],
+        "explanation": "同一物理溫度可用三個數值表示；圖中 0 K、−273°C、−459°F 為近似絕對零度。",
+        "source": "PPT 1.pdf · PDF p.42；MET-1 NOTE(Hank).pdf · PDF p.42"
+      },
+      "43": {
+        "title": "Temperature exercise｜溫度練習",
+        "translation": "28°C 等於多少°F？\n0°C 稱為什麼？\n（在什麼高度？）原題未寫完整；Hank 筆記按標準大氣求 0°C 高度。\n凍結溫度？\n攝氏與華氏何時相等？\n°C 及 °F 的名稱？\n常用人體溫度是多少°F？\n1°C 的溫差大於 1°F 嗎？",
+        "translationParagraphs": [
+          "28°C 等於多少°F？",
+          "0°C 稱為什麼？",
+          "（在什麼高度？）原題未寫完整；Hank 筆記按標準大氣求 0°C 高度。",
+          "凍結溫度？",
+          "攝氏與華氏何時相等？",
+          "°C 及 °F 的名稱？",
+          "常用人體溫度是多少°F？",
+          "1°C 的溫差大於 1°F 嗎？"
+        ],
+        "explanation": "Hank 補上 0°C 稱 melting point of ice；標準近似 15−2h/1000=0→7,500 ft；實際 freezing level 要查 sounding。",
+        "source": "PPT 1.pdf · PDF p.43；MET-1 NOTE(Hank).pdf · PDF p.43"
+      },
+      "44": {
+        "title": "Heat Transfer｜熱傳遞",
+        "translation": "Radiation：輻射。\nConduction：傳導。\nConvection：對流。\n圖 5-5：熱傳遞的例子。",
+        "translationParagraphs": [
+          "Radiation：輻射。",
+          "Conduction：傳導。",
+          "Convection：對流。",
+          "圖 5-5：熱傳遞的例子。"
+        ],
+        "explanation": "Hank：radiation 不需接觸；conduction 接觸傳熱；convection 流體移動，空氣不善傳導。",
+        "source": "PPT 1.pdf · PDF p.44；MET-1 NOTE(Hank).pdf · PDF p.44"
+      },
+      "45": {
+        "title": "Radiation Example｜輻射實例",
+        "translation": "圖 5-2：壁爐藉輻射傳熱的例子。",
+        "translationParagraphs": [
+          "圖 5-2：壁爐藉輻射傳熱的例子。"
+        ],
+        "explanation": "離壁爐一段距離仍感到熱，主要是輻射；火爐周圍也可能伴隨空氣對流。",
+        "source": "PPT 1.pdf · PDF p.45；MET-1 NOTE(Hank).pdf · PDF p.45"
+      },
+      "46": {
+        "title": "Radiation｜輻射",
+        "translation": "所有物體都會發射輻射能。\n輻射可穿過空氣、水或太空等環境。\n發射物體失去熱能，吸收物體獲得熱能。\n物體最大輻射波長與其溫度成反比；越熱波長越短，越冷波長越長。\n太陽最大輻射波長相對短，集中於可見光；地球最大輻射波長相對長，集中於紅外線。",
+        "translationParagraphs": [
+          "所有物體都會發射輻射能。",
+          "輻射可穿過空氣、水或太空等環境。",
+          "發射物體失去熱能，吸收物體獲得熱能。",
+          "物體最大輻射波長與其溫度成反比；越熱波長越短，越冷波長越長。",
+          "太陽最大輻射波長相對短，集中於可見光；地球最大輻射波長相對長，集中於紅外線。"
+        ],
+        "explanation": "Hank 標注 solar radiation / terrestrial radiation。Wien's displacement law：λmax∝1/T（絕對溫度）。",
+        "source": "PPT 1.pdf · PDF p.46；MET-1 NOTE(Hank).pdf · PDF p.46"
+      },
+      "47": {
+        "title": "Peak wavelength｜輻射波長圖",
+        "translation": "圖 5-3：溫度對輻射波長的影響。",
+        "translationParagraphs": [
+          "圖 5-3：溫度對輻射波長的影響。"
+        ],
+        "explanation": "太陽較熱→較短波；地球較冷→較長波。不可把「較長波」等同「溫度較高」。",
+        "source": "PPT 1.pdf · PDF p.47；MET-1 NOTE(Hank).pdf · PDF p.47"
+      },
+      "48": {
+        "title": "Solar Zenith Angle｜太陽天頂角",
+        "translation": "到達地表的入射太陽輻射強度（insolation）隨太陽天頂角變化；該角度為地表觀測點的太陽方向與天頂（正上方）之夾角。\n太陽天頂角隨下列因素改變：\n緯度。\n季節。\n日變化週期（日出／日落）。",
+        "translationParagraphs": [
+          "到達地表的入射太陽輻射強度（insolation）隨太陽天頂角變化；該角度為地表觀測點的太陽方向與天頂（正上方）之夾角。",
+          "太陽天頂角隨下列因素改變：",
+          "緯度。",
+          "季節。",
+          "日變化週期（日出／日落）。"
+        ],
+        "explanation": "角度越小，太陽越接近頭頂，同一束光分布面積越小、單位面積能量越多。",
+        "source": "PPT 1.pdf · PDF p.48；MET-1 NOTE(Hank).pdf · PDF p.48"
+      },
+      "49": {
+        "title": "Zenith angle diagram｜天頂角圖解",
+        "translation": "圖 5-4：太陽天頂角。左圖 0°，右圖 50°。",
+        "translationParagraphs": [
+          "圖 5-4：太陽天頂角。左圖 0°，右圖 50°。"
+        ],
+        "explanation": "同樣光束在較大天頂角分布於更大地面面積，單位面積照射減少；理想平面投影 ∝ cos θ。",
+        "source": "PPT 1.pdf · PDF p.49；MET-1 NOTE(Hank).pdf · PDF p.49"
+      },
+      "50": {
+        "title": "Conduction｜傳導",
+        "translation": "透過物質接觸或物質內部傳遞熱量稱為傳導。\n熱量由較暖物質流向較冷物質。\n溫差越大，傳熱速率越高，也直接取決於物質傳導熱量的能力。",
+        "translationParagraphs": [
+          "透過物質接觸或物質內部傳遞熱量稱為傳導。",
+          "熱量由較暖物質流向較冷物質。",
+          "溫差越大，傳熱速率越高，也直接取決於物質傳導熱量的能力。"
+        ],
+        "explanation": "空氣的導熱性低；地表可透過直接接觸加熱近地面空氣，向上熱輸送則依賴對流。",
+        "source": "PPT 1.pdf · PDF p.50；MET-1 NOTE(Hank).pdf · PDF p.50"
+      },
+      "51": {
+        "title": "Specific Heat｜比熱容",
+        "translation": "圖 5-6：水和沙的比熱容比較。\n比熱是使單位質量物質的溫度升高所需熱能的量度。",
+        "translationParagraphs": [
+          "圖 5-6：水和沙的比熱容比較。",
+          "比熱是使單位質量物質的溫度升高所需熱能的量度。"
+        ],
+        "explanation": "Hank 筆記：每 1 g 水升高 1°C 需要約 4.18 J。圖中同為 1 g，各加 4.18 J，水 25→26°C、沙 25→30°C。Q=mcΔT。",
+        "source": "PPT 1.pdf · PDF p.51；MET-1 NOTE(Hank).pdf · PDF p.51"
+      },
+      "52": {
+        "title": "Maritime vs Continental｜海洋與大陸氣候",
+        "translation": "圖 5-7：San Francisco（Maritime）與 St. Louis（Continental）的平均日溫隨月份變化。",
+        "translationParagraphs": [
+          "圖 5-7：San Francisco（Maritime）與 St. Louis（Continental）的平均日溫隨月份變化。"
+        ],
+        "explanation": "Hank：海洋溫差較小、內陸較大，主因水比熱較大且混合深。",
+        "source": "PPT 1.pdf · PDF p.52；MET-1 NOTE(Hank).pdf · PDF p.52"
+      },
+      "53": {
+        "title": "Convection｜對流",
+        "translation": "對流發生於液體和氣體，因為它們能自由移動並形成流動。\n鍋中沸水是對流的例子。\n空氣是熱的不良導體，因此對流在地球大氣熱傳遞過程中非常重要。",
+        "translationParagraphs": [
+          "對流發生於液體和氣體，因為它們能自由移動並形成流動。",
+          "鍋中沸水是對流的例子。",
+          "空氣是熱的不良導體，因此對流在地球大氣熱傳遞過程中非常重要。"
+        ],
+        "explanation": "暖空氣密度較低而上升，冷空氣可能補入；這是浮力造成的自然對流。",
+        "source": "PPT 1.pdf · PDF p.53；MET-1 NOTE(Hank).pdf · PDF p.53"
+      },
+      "54": {
+        "title": "Lapse rate｜溫度直減率",
+        "translation": "溫度直減率定義為溫度隨高度降低的速率。\n標準大氣為 6.5°C/km（約 2°C/1,000 ft）。\n平均直減率在真實大氣中很少完全符合。\nELR：Environmental Lapse Rate（Hank 補註）。\n實際對流層中氣溫有時保持不變甚至隨高度升高。\n以標準直減率估計 freezing level 必須小心；邊界層常呈乾絕熱狀況，估算可能錯誤。",
+        "translationParagraphs": [
+          "溫度直減率定義為溫度隨高度降低的速率。",
+          "標準大氣為 6.5°C/km（約 2°C/1,000 ft）。",
+          "平均直減率在真實大氣中很少完全符合。",
+          "ELR：Environmental Lapse Rate（Hank 補註）。",
+          "實際對流層中氣溫有時保持不變甚至隨高度升高。",
+          "以標準直減率估計 freezing level 必須小心；邊界層常呈乾絕熱狀況，估算可能錯誤。"
+        ],
+        "explanation": "Hank：低於 0°C 的過冷水有積冰風險；應用實測溫度剖面而不是盲目套 ISA。",
+        "source": "PPT 1.pdf · PDF p.54；MET-1 NOTE(Hank).pdf · PDF p.54"
+      },
+      "55": {
+        "title": "Atmospheric Sounding｜大氣探空",
+        "translation": "大氣探空圖是描繪一項或多項大氣參數垂直剖面的圖。\n例如某固定位置上方的溫度、露點或風。\n氣象學家廣泛使用探空資料判斷大氣狀態。",
+        "translationParagraphs": [
+          "大氣探空圖是描繪一項或多項大氣參數垂直剖面的圖。",
+          "例如某固定位置上方的溫度、露點或風。",
+          "氣象學家廣泛使用探空資料判斷大氣狀態。"
+        ],
+        "explanation": "每個不同高度有實測的 T、Td、pressure、wind；探空可判讀 ELR、inversion、freezing level。",
+        "source": "PPT 1.pdf · PDF p.55；MET-1 NOTE(Hank).pdf · PDF p.55"
+      },
+      "56": {
+        "title": "Present ELR｜實測直減率",
+        "translation": "如何取得目前的 ELR？\n圖示 Benjamin Franklin 的風箏。",
+        "translationParagraphs": [
+          "如何取得目前的 ELR？",
+          "圖示 Benjamin Franklin 的風箏。"
+        ],
+        "explanation": "使用 radiosonde（探空儀）測量不同高度氣溫，再依 ELR = (低處T−高處T)/高度差 計算。",
+        "source": "PPT 1.pdf · PDF p.56；MET-1 NOTE(Hank).pdf · PDF p.56"
+      },
+      "57": {
+        "title": "Radiosonde｜無線電探空儀",
+        "translation": "Radiosondes：探空。\nBalloons：氣球。\nRadio transmitters：無線電發射器。",
+        "translationParagraphs": [
+          "Radiosondes：探空。",
+          "Balloons：氣球。",
+          "Radio transmitters：無線電發射器。"
+        ],
+        "explanation": "氣球載運探空儀上升，以無線電傳回高度、氣壓、溫濕等資料；追蹤位置可得風。",
+        "source": "PPT 1.pdf · PDF p.57；MET-1 NOTE(Hank).pdf · PDF p.57"
+      },
+      "58": {
+        "title": "Skew-T｜探空圖及 Hank 加註",
+        "translation": "探空氣球可在 90–120 分鐘內漂移數百公里。\n原圖藍線是 Temperature，紅線是 Dewpoint temperature。\n圖右標有風向、風速；風羽圖標示 full barb = 5 m/s。",
+        "translationParagraphs": [
+          "探空氣球可在 90–120 分鐘內漂移數百公里。",
+          "原圖藍線是 Temperature，紅線是 Dewpoint temperature。",
+          "圖右標有風向、風速；風羽圖標示 full barb = 5 m/s。"
+        ],
+        "explanation": "Hank p.58：露點差 Spread = T−Td；氣壓水平線越高氣壓越低。等溫線斜向右上，不可用垂直線找 0°C，應找藍線與 0°C 等溫線交點。1 kt=1852/3600≈0.5144 m/s；1 m/s≈1.944 kt。LCL（Lifting Condensation Level）、LFC（Level of Free Convection）、EL（Equilibrium Level）、CCL（Convective Condensation Level）及 CAPE（Convective Available Potential Energy）為圖表縮寫。圖中 Parcel Info T=19.3°C、Td=15.7°C、LCL=947 hPa、CCL=758 hPa。",
+        "source": "PPT 1.pdf · PDF p.58；MET-1 NOTE(Hank).pdf · PDF p.58"
+      },
+      "59": {
+        "title": "Sounding variables｜探空觀測量",
+        "translation": "氣壓、氣溫、風速、風向（由此推導風切）、液態含水量、臭氧濃度、污染以及其他大氣物理性質的垂直分布。",
+        "translationParagraphs": [
+          "氣壓、氣溫、風速、風向（由此推導風切）、液態含水量、臭氧濃度、污染以及其他大氣物理性質的垂直分布。"
+        ],
+        "explanation": "風切（wind shear）指風速或風向隨距離改變，不是只有風速大。",
+        "source": "PPT 1.pdf · PDF p.59；MET-1 NOTE(Hank).pdf · PDF p.59"
+      },
+      "60": {
+        "title": "Temperature Sounding｜溫度與露點剖面",
+        "translation": "Temperature Sounding：溫度探空曲線。\nDew Point Sounding：露點探空曲線。",
+        "translationParagraphs": [
+          "Temperature Sounding：溫度探空曲線。",
+          "Dew Point Sounding：露點探空曲線。"
+        ],
+        "explanation": "此頁與 p.58 顏色不同！p.60 粗紅線是氣溫、綠線是露點；Hank 標注對流層頂位置與 300 mb≈30,000 ft。先看圖例再判讀。",
+        "source": "PPT 1.pdf · PDF p.60；MET-1 NOTE(Hank).pdf · PDF p.60"
+      },
+      "61": {
+        "title": "Radiosonde launch times｜放球時間",
+        "translation": "全球有超過 800 個探空儀放球站（講義數字）。\n幾乎所有例行放球是在 0000 UTC 與 1200 UTC，以取得全球同時的大氣快照。\n這對數值模式特別重要。\n提供及時高空觀測供天氣預報、劇烈天氣警戒與警報，以及大氣研究使用。",
+        "translationParagraphs": [
+          "全球有超過 800 個探空儀放球站（講義數字）。",
+          "幾乎所有例行放球是在 0000 UTC 與 1200 UTC，以取得全球同時的大氣快照。",
+          "這對數值模式特別重要。",
+          "提供及時高空觀測供天氣預報、劇烈天氣警戒與警報，以及大氣研究使用。"
+        ],
+        "explanation": "台灣 UTC+8，所以 0000 UTC / 1200 UTC 相當當地 08:00 / 20:00。",
+        "source": "PPT 1.pdf · PDF p.61；MET-1 NOTE(Hank).pdf · PDF p.61"
+      },
+      "62": {
+        "title": "Isothermal Layer｜等溫層",
+        "translation": "等溫層是大氣內溫度隨高度保持不變的一個層。",
+        "translationParagraphs": [
+          "等溫層是大氣內溫度隨高度保持不變的一個層。"
+        ],
+        "explanation": "ELR=0；圖上溫度（橫軸）不變而高度增加。",
+        "source": "PPT 1.pdf · PDF p.62；MET-1 NOTE(Hank).pdf · PDF p.62"
+      },
+      "63": {
+        "title": "Temperature Inversion｜逆溫層",
+        "translation": "溫度隨高度增加而上升的一層。\n地面逆溫（surface-based inversion）。\n地面逆溫通常在陸地的晴朗微風夜晚形成。\n地面以輻射方式散熱，比上方空氣冷卻快得多。\n接觸地面的空氣冷卻，但數百英尺上方的溫度幾乎不變。\n高空逆溫（inversion aloft）。\n高空暖氣流覆蓋近地面的冷空氣，形成高空逆溫。\n高壓（subsidence，沉降作用）。\n逆溫常見於平流層。\n主要特性是顯著穩定。",
+        "translationParagraphs": [
+          "溫度隨高度增加而上升的一層。",
+          "地面逆溫（surface-based inversion）。",
+          "地面逆溫通常在陸地的晴朗微風夜晚形成。",
+          "地面以輻射方式散熱，比上方空氣冷卻快得多。",
+          "接觸地面的空氣冷卻，但數百英尺上方的溫度幾乎不變。",
+          "高空逆溫（inversion aloft）。",
+          "高空暖氣流覆蓋近地面的冷空氣，形成高空逆溫。",
+          "高壓（subsidence，沉降作用）。",
+          "逆溫常見於平流層。",
+          "主要特性是顯著穩定。"
+        ],
+        "explanation": "Hank p.63：radiation cooling、radiation fog、暖空氣 overrunning 冷空氣及高壓 subsidence。逆溫抑制垂直對流；若地面溫度降到露點可成霧。",
+        "source": "PPT 1.pdf · PDF p.63；MET-1 NOTE(Hank).pdf · PDF p.63"
+      },
+      "64": {
+        "title": "Inversion diagram｜逆溫圖",
+        "translation": "圖 5-9：含地面逆溫及高空逆溫的探空剖面。",
+        "translationParagraphs": [
+          "圖 5-9：含地面逆溫及高空逆溫的探空剖面。"
+        ],
+        "explanation": "在高度向上、橫軸溫度向右增加的普通 T-z 圖中，逆溫為向右上傾斜。Skew-T 需依斜等溫線判讀。",
+        "source": "PPT 1.pdf · PDF p.64；MET-1 NOTE(Hank).pdf · PDF p.64"
+      },
+      "65": {
+        "title": "ELR｜環境直減率",
+        "translation": "ELR 是特定時間與位置的實際靜止大氣溫度隨高度變化率之負值。\n同一地點的 ELR 每天會改變，一天之內也可能改變。\n等溫層（isothermal layer）。\n逆溫層（temperature inversion）。",
+        "translationParagraphs": [
+          "ELR 是特定時間與位置的實際靜止大氣溫度隨高度變化率之負值。",
+          "同一地點的 ELR 每天會改變，一天之內也可能改變。",
+          "等溫層（isothermal layer）。",
+          "逆溫層（temperature inversion）。"
+        ],
+        "explanation": "Hank：下面減上面；ELR=0 等溫，ELR<0 逆溫。ELR = (Tlow−Thigh)/(zhigh−zlow)。ELR 越大通常越容易對流，但需與 DALR/SALR 比較判斷穩定性。",
+        "source": "PPT 1.pdf · PDF p.65；MET-1 NOTE(Hank).pdf · PDF p.65"
       }
     }
   },
