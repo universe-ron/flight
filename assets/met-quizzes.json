@@ -1,9 +1,9 @@
 [
   {
-    "name": "👍(1).pdf",
+    "name": "重點練習 A",
     "questions": [
       {
-        "id": "MET-THUMB-01",
+        "id": "MET-R-b1614798",
         "number": 1,
         "prompt": "inHg is __",
         "translation": "inHg 的全稱是？",
@@ -13,13 +13,12 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.69–70",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "英吋汞柱。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q1",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-02",
+        "id": "MET-R-b4614c51",
         "number": 2,
         "prompt": "Properties of the Standard Atmosphere, the __ of selected pressure for 500mb is __",
         "translation": "標準大氣中，500 mb 對應哪一種高度及多少英呎？",
@@ -30,14 +29,13 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.26",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "PPT 1 p.26 標準大氣表：500 hPa = 18,289 ft。",
         "multi": true,
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q2",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-03",
+        "id": "MET-R-b3614abe",
         "number": 3,
         "prompt": "If at 8000ft, the delta ISA is +5, OAT is ___ degree Celsius.",
         "translation": "8000 ft，ISA 偏差 +5 時 OAT 是多少？",
@@ -48,13 +46,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.28, 54（依教材推導）",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "用 2°C/1000 ft 粗估：15−16+5=4°C。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q3",
-        "source_status": "derived"
+        "important": true
       },
       {
-        "id": "MET-THUMB-04",
+        "id": "MET-R-b6614f77",
         "number": 4,
         "prompt": "The main reason for Surface-based inversion is __",
         "translation": "地面逆溫主要原因？",
@@ -64,13 +61,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.63",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "夜間地面輻射冷卻使近地面空氣降溫。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q4",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-05",
+        "id": "MET-R-b5614de4",
         "number": 5,
         "prompt": "1 bar is equal to __ mb.",
         "translation": "1 bar 等於多少 mb？",
@@ -80,13 +76,12 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.69–70（依教材推導）",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "1 bar = 1000 mb。\n教材核對：PPT 4 p.69–70 提供壓力單位；1 bar=1000 mb 為 SI 前綴換算，非該頁直接列出的數字。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q5",
-        "source_status": "derived"
+        "important": true
       },
       {
-        "id": "MET-THUMB-06",
+        "id": "MET-R-b861529d",
         "number": 6,
         "prompt": "O3 is called __",
         "translation": "O3 稱作什麼？",
@@ -95,13 +90,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.16",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "臭氧。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q6",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-07",
+        "id": "MET-R-b761510a",
         "number": 7,
         "prompt": "degree Fahrenheit is __",
         "translation": "華氏度符號？",
@@ -111,13 +105,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.37, 43",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "°F。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q7",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-08",
+        "id": "MET-R-aa613c93",
         "number": 8,
         "prompt": "The process of Evaporation and condensation never stopped; it can only be slowed down. Yes or no?",
         "translation": "蒸發和凝結過程不會停止，只能減慢。是或否？",
@@ -125,14 +118,13 @@
           "Yes"
         ],
         "type": "fill",
-        "source": "PPT 2.pdf · PDF p.25–26（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
-        "note": "原檔未附答案；此為分子交換持續的概念，平衡時淨交換可為零。\n教材核對：PPT 2 p.25–26 以分子交換示意蒸發及凝結；未找到原題完整句子。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q8",
-        "source_status": "related"
+        "source": "PPT 2.pdf · PDF p.25–26（觀念參考）",
+        "kind": "重點練習",
+        "note": "分子交換持續進行，平衡時淨交換可為零。PPT 2 p.25–26 以分子交換示意蒸發及凝結。",
+        "important": true
       },
       {
-        "id": "MET-THUMB-09",
+        "id": "MET-R-a9613b00",
         "number": 9,
         "prompt": "The top of lowest layer of atmosphere is called __",
         "translation": "大氣最低層的頂部稱為？",
@@ -141,13 +133,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.10–11",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "對流層頂。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q9",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-10",
+        "id": "MET-R-ac5f0122",
         "number": 10,
         "prompt": "When water vapor changes state, and __ is released or absorbed into the atmosphere.",
         "translation": "水氣相變時，何種熱量釋放或吸收？",
@@ -156,13 +147,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.16–19",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "相變涉及潛熱交換。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q10",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-11",
+        "id": "MET-R-ad5f02b5",
         "number": 11,
         "prompt": "Draw a ground inversion temperature profile.",
         "translation": "畫出地面逆溫溫度剖面。",
@@ -171,13 +161,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.63–64",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "橫軸溫度、縱軸高度；近地面溫度隨高度增加，逆溫層頂部以上通常恢復遞減。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q11",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-12",
+        "id": "MET-R-aa5efdfc",
         "number": 12,
         "prompt": "The process for dry ice as a cooling device is __",
         "translation": "乾冰冷卻所涉及的過程？",
@@ -186,13 +175,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.9, 18",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "固態直接成氣態。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q12",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-13",
+        "id": "MET-R-ab5eff8f",
         "number": 13,
         "prompt": "METAR ESSA 030520Z 08011KT 2800 SN VV018 M08/M10 Q1011 TEMPO 4000= Td is __",
         "translation": "解碼 Td。",
@@ -202,13 +190,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.39",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "M10 表示露點 −10°C。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q13",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-14",
+        "id": "MET-R-a85efad6",
         "number": 14,
         "prompt": "METAR UIII 250400Z VRB01MPS 9999 -RA NSC 20/12 Q1006 R12/CLRD65 NOSIG= Why UIII not fit CAVOK?",
         "translation": "為什麼不符合 CAVOK？",
@@ -218,14 +205,13 @@
           "-RA"
         ],
         "type": "short",
-        "source": "PPT 3.pdf · PDF p.52, 67（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
+        "source": "PPT 3.pdf · PDF p.52, 67（觀念參考）",
+        "kind": "重點練習",
         "note": "存在輕雨 (-RA)，不是無顯著天氣。\n教材核對：PPT 3 p.52、67 為 CAVOK／天氣現象的參考，未找到這筆 UIII 電報。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q14",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-THUMB-15",
+        "id": "MET-R-a95efc69",
         "number": 15,
         "prompt": "METAR NZAA 090600Z AUTO 25005KT 9999 NCD 14/12 Q1011= NCD is __",
         "translation": "NCD 是什麼？",
@@ -233,14 +219,13 @@
           "No cloud detected"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.52（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
+        "source": "PPT 3.pdf · PDF p.52（觀念參考）",
+        "kind": "重點練習",
         "note": "自動觀測未偵測到雲。\n教材核對：PPT 3 p.52 有同機場 NZAA 的 NCD 範例，但日期、數值不同。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q15",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-THUMB-16",
+        "id": "MET-R-a65ef7b0",
         "number": 16,
         "prompt": "Three of which are associated with the release of heat energy by water to the environment (__, __, and __)",
         "translation": "水釋放熱量的三種相變？",
@@ -249,14 +234,13 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.19",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "凝結、凝固、凝華。順序不限。",
         "multi": true,
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q16",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-17",
+        "id": "MET-R-a75ef943",
         "number": 17,
         "prompt": "What clouds will be reported jn METAR?",
         "translation": "METAR 會報告哪些雲？",
@@ -264,14 +248,13 @@
           "Clouds below 5,000 ft or highest MSA, whichever is greater; CB and TCU at any height."
         ],
         "type": "short",
-        "source": "PPT 3.pdf · PDF p.47, 50, 52（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
+        "source": "PPT 3.pdf · PDF p.47, 50, 52（觀念參考）",
+        "kind": "重點練習",
         "note": "依 ICAO METAR 的顯著雲判定；教材版本及地區規則可能不同，供課堂練習。\n教材核對：PPT 3 p.47、50、52 提供雲量與縮寫；完整報雲門檻並未在這幾頁直接列出。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q17",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-THUMB-18",
+        "id": "MET-R-b45f0dba",
         "number": 18,
         "prompt": "Conditional Instability is unsaturated air in the atmosphere when its lapse rate of temperature is less than the dry adiabatic lapse rate, but greater than the __ adiabatic lapse rate. But at some point above LCL it would become unstable.",
         "translation": "條件不穩定的環境遞減率介於 DALR 和哪個遞減率間？",
@@ -282,13 +265,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.97",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "濕絕熱遞減率。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q18",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-19",
+        "id": "MET-R-b55f0f4d",
         "number": 19,
         "prompt": "(following question) Above __, it becomes unstable.",
         "translation": "接上題，超過哪個高度變得不穩定？",
@@ -298,13 +280,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.97–98",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "自由對流高度。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q19",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-20",
+        "id": "MET-R-a65cb919",
         "number": 20,
         "prompt": "Three kinds of high clouds in abbreviation: __ __ __",
         "translation": "三種高雲縮寫？",
@@ -314,14 +295,13 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.8",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "Cirrus、Cirrocumulus、Cirrostratus。",
         "multi": true,
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q20",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-21",
+        "id": "MET-R-a55cb786",
         "number": 21,
         "prompt": "METAR VAAH 250400Z 22008G18KT 4000 FU SCT020 31/20 Q1005 NOSIG= FU is __",
         "translation": "FU 的意思？",
@@ -329,14 +309,13 @@
           "smoke"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.67（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
+        "source": "PPT 3.pdf · PDF p.67（觀念參考）",
+        "kind": "重點練習",
         "note": "煙。\n教材核對：PPT 3 p.67 表格列 FU=Smoke，未找到相同 VAAH 電報。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q21",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-THUMB-22",
+        "id": "MET-R-a45cb5f3",
         "number": 22,
         "prompt": "Mountain wave. Interesting clouds with stable air forms at lee side mountain, including CCSL, ACSL, cap cloud and ___ cloud.",
         "translation": "山岳波雲類型還包括？",
@@ -346,13 +325,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.37, 43",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "Rotor cloud。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q22",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-23",
+        "id": "MET-R-a35cb460",
         "number": 23,
         "prompt": "(following question) producing __ or __ CAT",
         "translation": "接上題，可能造成哪兩種程度的 CAT？",
@@ -362,14 +340,13 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.43",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "嚴重或極端晴空亂流。",
         "multi": true,
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q23",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-24",
+        "id": "MET-R-aa5cbf65",
         "number": 24,
         "prompt": "Could amount: report in oktas (1/8ths) 1 is cloud coverage, 8 is __",
         "translation": "8 oktas 是哪種雲量？",
@@ -379,13 +356,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.47, 50",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "天空完全被雲覆蓋。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q24",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-25",
+        "id": "MET-R-a95cbdd2",
         "number": 25,
         "prompt": "Ceiling is the height above aerodrome level of the ___ layer of cloud more than 4 oktas.",
         "translation": "Ceiling 定義中是哪一層？",
@@ -394,13 +370,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.51",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "最低的 BKN 或 OVC 雲層。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q25",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-26",
+        "id": "MET-R-a85cbc3f",
         "number": 26,
         "prompt": "METAR RJOO 090600Z 15003KT 5000 RA FEW008 SCT015 OVC100 22/19 Q1010 RMK 1ST008 3CU015 8AS100 A2984= decode 8AS100 ____",
         "translation": "解碼 8AS100。",
@@ -408,14 +383,13 @@
           "8 oktas of altostratus at 10000 ft AGL"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.54（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
+        "source": "PPT 3.pdf · PDF p.54（觀念參考）",
+        "kind": "重點練習",
         "note": "8/8 高層雲，雲底 10,000 ft AGL。\n教材核對：PPT 3 p.54 提供相同 RMK 雲量、雲種、雲高編碼格式，非同一筆電報。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q26",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-THUMB-27",
+        "id": "MET-R-a75cbaac",
         "number": 27,
         "prompt": "Decoding a symbol (A circle with a M inside)",
         "translation": "圓圈內有 M 的符號是什麼？",
@@ -425,10 +399,8 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.55",
-        "kind": "測驗檔原題",
-        "note": "原檔答案：sky cover missing symbol。\n符號補充：AWC Clouds 表的 Missing 符號與 PPT 4 p.55 一致；題目區提供符號本身，答案仍隱藏。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q27",
-        "source_status": "direct",
+        "kind": "重點練習",
+        "note": "參考答案：sky cover missing symbol。\n符號補充：AWC Clouds 表的 Missing 符號與 PPT 4 p.55 一致；題目區提供符號本身，答案仍隱藏。",
         "symbols": [
           {
             "code": "M",
@@ -438,10 +410,11 @@
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
         ],
-        "symbol_question": true
+        "symbol_question": true,
+        "important": true
       },
       {
-        "id": "MET-THUMB-28",
+        "id": "MET-R-ae5cc5b1",
         "number": 28,
         "prompt": "Ice pellets (in abbreviation ______) occur when there is a layer aloft with above-freezing temperatures.",
         "translation": "冰珠的縮寫？",
@@ -450,13 +423,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.70",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "PL。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q28",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-29",
+        "id": "MET-R-ad5cc41e",
         "number": 29,
         "prompt": "(following question) with a __ layer of below-freezing air based at the surface.",
         "translation": "接上題，地面零下空氣層須如何？",
@@ -466,13 +438,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.70",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "足夠深，讓融化的降水重新凍結。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q29",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-30",
+        "id": "MET-R-a05a7110",
         "number": 30,
         "prompt": "METAR UUEE 280300Z 24004MPS 9999 -SN SCT009 M03/M04 Q1007 NOSIG= decode -SN ___",
         "translation": "解碼 -SN。",
@@ -480,11 +451,9 @@
           "light snow"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.67, 83（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
+        "source": "PPT 3.pdf · PDF p.67, 83（觀念參考）",
+        "kind": "重點練習",
         "note": "輕雪。\n教材核對：PPT 3 p.83 有相同 UUEE 時間及 -SN，但跑道附加資訊略不同。\n符號補充：AWC 的 -SN：Light snow。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q30",
-        "source_status": "related",
         "symbols": [
           {
             "code": "-SN",
@@ -493,10 +462,11 @@
             "reference": "AWC GFA Help · Symbols",
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
-        ]
+        ],
+        "important": true
       },
       {
-        "id": "MET-THUMB-31",
+        "id": "MET-R-a15a72a3",
         "number": 31,
         "prompt": "Symbol of SN:",
         "translation": "雪的天氣符號？",
@@ -505,10 +475,8 @@
         ],
         "type": "short",
         "source": "PPT 4.pdf · PDF p.52",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "雪通常以星形符號表示。\n符號補充：AWC GFA 分別以兩個、三個、四個雪星表示 -SN、SN、+SN。原本星形說明是基本筆畫，不代表所有強度。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q31",
-        "source_status": "direct",
         "symbols": [
           {
             "code": "-SN",
@@ -532,13 +500,10 @@
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
         ],
-        "previous_answers": [
-          "*",
-          "asterisk"
-        ]
+        "important": true
       },
       {
-        "id": "MET-THUMB-32",
+        "id": "MET-R-a25a7436",
         "number": 32,
         "prompt": "Symbol of FOG",
         "translation": "霧的天氣符號？",
@@ -547,10 +512,8 @@
         ],
         "type": "short",
         "source": "PPT 4.pdf · PDF p.52",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "常用地面天氣符號為三條水平線。\n符號補充：FG 為三條水平線；MIFG 是淺霧，其上方線條中間中斷。",
-        "quiz_source": "👍(1).pdf · PDF p.1 · Q32",
-        "source_status": "direct",
         "symbols": [
           {
             "code": "FG",
@@ -566,10 +529,11 @@
             "reference": "AWC GFA Help · Symbols",
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
-        ]
+        ],
+        "important": true
       },
       {
-        "id": "MET-THUMB-33",
+        "id": "MET-R-a35a75c9",
         "number": 33,
         "prompt": "If fog obstructed to the vision at a height of 2M above, it is called ____. Which in abbreviation is _____.",
         "translation": "若霧在離地 2 m 高度仍妨礙視線，名稱與縮寫？",
@@ -578,11 +542,9 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.67, 92–93（依教材推導）",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "一般霧 FG；若在 2 m 不妨礙視線則是淺霧 MIFG。\n符號補充：對照 FG 與 MIFG 的符號差異。",
         "multi": true,
-        "quiz_source": "👍(1).pdf · PDF pp.1–2 · Q33",
-        "source_status": "derived",
         "symbols": [
           {
             "code": "FG",
@@ -598,10 +560,11 @@
             "reference": "AWC GFA Help · Symbols",
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
-        ]
+        ],
+        "important": true
       },
       {
-        "id": "MET-THUMB-34",
+        "id": "MET-R-a45a775c",
         "number": 34,
         "prompt": "Small Hail in abbreviation is ____.",
         "translation": "小冰雹縮寫？",
@@ -610,13 +573,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.77",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "GS。",
-        "quiz_source": "👍(1).pdf · PDF p.2 · Q34",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-35",
+        "id": "MET-R-a55a78ef",
         "number": 35,
         "prompt": "_____ imagery ______ sunlight from the earth’s surface, clouds,and particular matter in the atmosphere ,which look like black and white photographs,are derived from the satellites signals. That imagery is only useful during daylight hours.",
         "translation": "哪種衛星影像、使用哪種陽光？",
@@ -625,14 +587,13 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.146",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "PPT 3 p.146：可見光影像顯示反射太陽光。",
         "multi": true,
-        "quiz_source": "👍(1).pdf · PDF p.2 · Q35",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-36",
+        "id": "MET-R-a65a7a82",
         "number": 36,
         "prompt": "What enhanced the stability of air? __",
         "translation": "何種作用增強大氣穩定度？",
@@ -641,41 +602,12 @@
         ],
         "type": "short",
         "source": "PPT 2.pdf · PDF p.103, 109, 113",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "下方冷卻或上方增暖皆使 ELR 減小。\n教材核對：PPT 2 p.113 列出的增穩情境還包括冷地表、下沉和夜間地表輻射冷卻。",
-        "quiz_source": "👍(1).pdf · PDF p.2 · Q36",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-37",
-        "number": 37,
-        "prompt": "37 __",
-        "translation": "原檔未載完整題幹。",
-        "answers": [],
-        "type": "missing",
-        "source": "待確認（原檔缺題，無法定位教材）",
-        "kind": "測驗檔原題",
-        "note": "原檔僅留題號，未計入練習題數。",
-        "unavailable": true,
-        "quiz_source": "👍(1).pdf · PDF p.2 · Q37",
-        "source_status": "missing"
-      },
-      {
-        "id": "MET-THUMB-38",
-        "number": 38,
-        "prompt": "38 __",
-        "translation": "原檔未載完整題幹。",
-        "answers": [],
-        "type": "missing",
-        "source": "待確認（原檔缺題，無法定位教材）",
-        "kind": "測驗檔原題",
-        "note": "原檔僅留題號，未計入練習題數。",
-        "unavailable": true,
-        "quiz_source": "👍(1).pdf · PDF p.2 · Q38",
-        "source_status": "missing"
-      },
-      {
-        "id": "MET-THUMB-39",
+        "id": "MET-R-a95a7f3b",
         "number": 39,
         "prompt": "Compare between flying over advection fog and over radiation fog",
         "translation": "比較平流霧與輻射霧。",
@@ -684,13 +616,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.106",
-        "kind": "測驗檔原題（參考解答）",
+        "kind": "重點練習",
         "note": "PPT 3 p.106：平流霧通常範圍較廣、持續較久，可在不同時段移入。",
-        "quiz_source": "👍(1).pdf · PDF p.2 · Q39",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-THUMB-40",
+        "id": "MET-R-aa6bc9ef",
         "number": 40,
         "prompt": "TS will be reported, what will be observed?",
         "translation": "報告 TS 時會觀測到什麼？",
@@ -698,19 +629,18 @@
           "Thunder and lightning"
         ],
         "type": "short",
-        "source": "PPT 3.pdf · PDF p.27, 67（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題（參考解答）",
-        "note": "雷暴伴隨雷電；此為參考答案，原檔未附答案。",
-        "quiz_source": "👍(1).pdf · PDF p.2 · Q40",
-        "source_status": "related"
+        "source": "PPT 3.pdf · PDF p.27, 67（觀念參考）",
+        "kind": "重點練習",
+        "note": "雷暴伴隨雷電。",
+        "important": true
       }
     ]
   },
   {
-    "name": "MET quiz 1.pdf",
+    "name": "重點練習 B",
     "questions": [
       {
-        "id": "MET-1-01",
+        "id": "MET-R-e6ad6121",
         "number": 1,
         "prompt": "Another name of air parcel is _____.",
         "translation": "Air parcel 的另一個名稱？",
@@ -719,13 +649,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.54, 81；PPT 1.pdf · PDF p.7",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q1",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：Air bubble。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-02",
+        "id": "MET-R-e3ad5c68",
         "number": 2,
         "prompt": "The vertical depth of the troposphere varies due to _____.",
         "translation": "對流層垂直厚度因何變化？",
@@ -734,13 +663,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.11",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q2",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：Temperature changes with altitude。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-03",
+        "id": "MET-R-e4ad5dfb",
         "number": 3,
         "prompt": "Boundaries of tropopause:",
         "translation": "對流層頂中斷處兩側的四個空氣區？",
@@ -749,13 +677,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.14",
-        "kind": "測驗檔原題",
-        "note": "PPT 1 p.14：polar cold air and sub-tropical warm air；subtropical and tropical warm air。原圖未附於測驗檔。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q3",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "PPT 1 p.14：polar cold air and subtropical warm air；subtropical and tropical warm air。依講義的對流層頂斷裂圖判讀。",
+        "important": true
       },
       {
-        "id": "MET-1-04",
+        "id": "MET-R-e9ad65da",
         "number": 4,
         "prompt": "hPa is _____.",
         "translation": "hPa 全稱？",
@@ -765,13 +692,12 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.69–70；PPT 1.pdf · PDF p.23",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q4",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：hectopascal／hectoPascal。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-05",
+        "id": "MET-R-eaad676d",
         "number": 5,
         "prompt": "mb is _____.",
         "translation": "mb 全稱？",
@@ -780,13 +706,12 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.69–70；PPT 1.pdf · PDF p.23",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q5",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：millibar。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-06",
+        "id": "MET-R-e7ad62b4",
         "number": 6,
         "prompt": "O3 is called _____.",
         "translation": "O3 稱為？",
@@ -795,13 +720,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.16",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q6",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：Ozone。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-07",
+        "id": "MET-R-e8ad6447",
         "number": 7,
         "prompt": "CO2 is _____.",
         "translation": "CO2 全稱？",
@@ -810,13 +734,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.6, 70",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q7",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：Carbon dioxide。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-08",
+        "id": "MET-R-ddad52f6",
         "number": 8,
         "prompt": "Freezing level is _____.",
         "translation": "冰點高度？",
@@ -826,13 +749,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.13, 54（依教材推導）",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 7500 ft；未附原圖或條件。 \n教材核對：PPT 1 p.54 提醒不能一律用標準遞減率估算冰點高度；7500 ft 是海平面 ISA 15°C、2°C/1000 ft 的近似計算。原題未給條件。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1 · Q8",
-        "source_status": "derived"
+        "kind": "重點練習",
+        "note": "在 ISA 海平面 15°C、遞減率 2°C/1,000 ft 的近似條件下，0°C 高度為 7,500 ft。實際 freezing level 需使用探空資料，不能一律套用標準遞減率（PPT 1 p.54）。",
+        "important": true
       },
       {
-        "id": "MET-1-09",
+        "id": "MET-R-dead5489",
         "number": 9,
         "prompt": "Reason for stratosphere temperature.",
         "translation": "平流層溫度變化原因？",
@@ -842,13 +764,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.16",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "臭氧吸收紫外線使平流層增溫。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.1–2 · Q9",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-1-10",
+        "id": "MET-R-ebafa797",
         "number": 10,
         "prompt": "Purpose of standard atmosphere.",
         "translation": "標準大氣的三個用途？",
@@ -857,13 +778,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.24",
-        "kind": "測驗檔原題",
-        "note": "依原檔 A、B、C 為三項用途。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q10",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "標準大氣的三項用途為高度計校準、飛機性能計算及飛機設計。",
+        "important": true
       },
       {
-        "id": "MET-1-11",
+        "id": "MET-R-eaafa604",
         "number": 11,
         "prompt": "Air pressure decreases _____ inHg per 1,000 ft below 10,000 ft.",
         "translation": "一萬英呎以下每千呎氣壓約減少多少 inHg？",
@@ -873,13 +793,12 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.78",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q11",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：1／1 inHg。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-12",
+        "id": "MET-R-edafaabd",
         "number": 12,
         "prompt": "At low altitude, the altitude difference of 1 mb = _____ ft.",
         "translation": "低高度 1 mb 約對應多少英呎？",
@@ -889,13 +808,12 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.78；PPT 1.pdf · PDF p.26",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q12",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：30／30 ft。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-13",
+        "id": "MET-R-ecafa92a",
         "number": 13,
         "prompt": "Upward movement is _____.",
         "translation": "向上運動稱為？",
@@ -908,13 +826,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.54, 65",
-        "kind": "測驗檔原題",
-        "note": "原檔未附答案；依一般氣象術語補充。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q13",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "依題意使用一般航空氣象術語，並參照對應講義的定義。",
+        "important": true
       },
       {
-        "id": "MET-1-14",
+        "id": "MET-R-e7afa14b",
         "number": 14,
         "prompt": "Downward movement is _____.",
         "translation": "向下運動稱為？",
@@ -927,13 +844,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.54, 65",
-        "kind": "測驗檔原題",
-        "note": "原檔未附答案；依一般氣象術語補充。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q14",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "依題意使用一般航空氣象術語，並參照對應講義的定義。",
+        "important": true
       },
       {
-        "id": "MET-1-15",
+        "id": "MET-R-e6af9fb8",
         "number": 15,
         "prompt": "inHg is _____.",
         "translation": "inHg 全稱？",
@@ -943,13 +859,12 @@
         ],
         "type": "fill",
         "source": "PPT 4.pdf · PDF p.69–70",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q15",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：inches of mercury／inch of mercury。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-16",
+        "id": "MET-R-e9afa471",
         "number": 16,
         "prompt": "°C is _____.",
         "translation": "°C 全稱？",
@@ -959,13 +874,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.10, 37",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q16",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：degree Celsius／degrees Celsius。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-17",
+        "id": "MET-R-e8afa2de",
         "number": 17,
         "prompt": "AMSL is _____.",
         "translation": "AMSL 全稱？",
@@ -973,14 +887,13 @@
           "Above mean sea level"
         ],
         "type": "fill",
-        "source": "PPT 1.pdf · PDF p.30；PPT 4.pdf · PDF p.93（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q17",
-        "source_status": "related"
+        "source": "PPT 1.pdf · PDF p.30；PPT 4.pdf · PDF p.93（觀念參考）",
+        "kind": "重點練習",
+        "note": "重點：Above mean sea level。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-18",
+        "id": "MET-R-e3af9aff",
         "number": 18,
         "prompt": "OAT is _____.",
         "translation": "OAT 全稱？",
@@ -988,14 +901,13 @@
           "Outside air temperature"
         ],
         "type": "fill",
-        "source": "PPT 1.pdf · PDF p.28；PPT 4.pdf · PDF p.101（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2 · Q18",
-        "source_status": "related"
+        "source": "PPT 1.pdf · PDF p.28；PPT 4.pdf · PDF p.101（觀念參考）",
+        "kind": "重點練習",
+        "note": "重點：Outside air temperature。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-19",
+        "id": "MET-R-e2af996c",
         "number": 19,
         "prompt": "The pressure altitude of tropopause is _____.",
         "translation": "對流層頂標準壓力高度？",
@@ -1006,13 +918,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.10, 13, 23",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.2–3 · Q19",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：36,000 ft／36000 ft／36000。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-20",
+        "id": "MET-R-59a805fc",
         "number": 20,
         "prompt": "Properties of standard atmosphere, the _____ of selected pressure 700 mb is _____.",
         "translation": "700 mb 對應的高度種類及數值？",
@@ -1022,14 +933,13 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.26",
-        "kind": "測驗檔原題",
-        "note": "原檔採約 10,000 ft；ISA 表約 9,882 ft。",
+        "kind": "重點練習",
+        "note": "700 mb 在 ISA 表約 9,882 ft，概略為 10,000 ft。",
         "multi": true,
-        "quiz_source": "MET quiz 1.pdf · PDF p.3 · Q20",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-1-21",
+        "id": "MET-R-5aa8078f",
         "number": 21,
         "prompt": "Properties of standard atmosphere, the temperature of tropopause is _____.",
         "translation": "ISA 對流層頂溫度？",
@@ -1039,13 +949,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.13, 23",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.3 · Q21",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：-56.5°C／-56.5。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-1-22",
+        "id": "MET-R-5ba80922",
         "number": 22,
         "prompt": "Properties of air, the freezing level is _____.",
         "translation": "冰點高度？",
@@ -1055,13 +964,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.13, 54（依教材推導）",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 7500 ft；未附條件。\n教材核對：同上：7500 ft 為海平面 ISA 15°C、2°C/1000 ft 的近似結果，實際冰點高度依探空。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.3 · Q22",
-        "source_status": "derived"
+        "kind": "重點練習",
+        "note": "在 ISA 海平面 15°C、遞減率 2°C/1,000 ft 的近似條件下，0°C 高度為 7,500 ft。實際冰點高度依探空資料判斷。",
+        "important": true
       },
       {
-        "id": "MET-1-23",
+        "id": "MET-R-5ca80ab5",
         "number": 23,
         "prompt": "The altitude = 8,000 ft, OAT = 10°C, ΔISA = _____.",
         "translation": "ISA 偏差？",
@@ -1072,13 +980,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.28（依教材推導）",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "15−2×8=−1°C；10−(−1)=+11°C。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.3 · Q23",
-        "source_status": "derived"
+        "important": true
       },
       {
-        "id": "MET-1-24",
+        "id": "MET-R-55a7ffb0",
         "number": 24,
         "prompt": "At 40,000 ft, OAT is _____, so ISA deviation is -15 K.",
         "translation": "40,000 ft，ISA 偏差 −15 K 的 OAT？",
@@ -1088,13 +995,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.13, 28（依教材推導）",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "−56.5−15=−71.5°C。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.3 · Q24",
-        "source_status": "derived"
+        "important": true
       },
       {
-        "id": "MET-1-25",
+        "id": "MET-R-56a80143",
         "number": 25,
         "prompt": "Heat transfer between them can never be stopped; it can only be slowed down.",
         "translation": "熱傳遞只能減慢而不能停止，是或否？",
@@ -1103,18 +1009,17 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.35",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 Yes；此為隔熱的語境，熱平衡時淨熱流為零。",
-        "quiz_source": "MET quiz 1.pdf · PDF p.3 · Q25",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "此為隔熱的語境，熱平衡時淨熱流為零。",
+        "important": true
       }
     ]
   },
   {
-    "name": "MET quiz 2.pdf",
+    "name": "重點練習 C",
     "questions": [
       {
-        "id": "MET-2-01",
+        "id": "MET-R-9b7136ea",
         "number": 1,
         "prompt": "1 度 C= __ 度 F",
         "translation": "攝氏一度溫差等於華氏多少度？",
@@ -1123,13 +1028,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.37",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "溫差換算 Δ°F=1.8Δ°C，不是絕對溫度。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q1",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-2-02",
+        "id": "MET-R-9a713557",
         "number": 2,
         "prompt": "Earth radiation is __. The wavelength is relative __ and is centered in __.",
         "translation": "地球輻射名稱、波長及主要光譜？",
@@ -1138,14 +1042,13 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.46, 69",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "kind": "重點練習",
+        "note": "重點：Terrestrial radiation; long; infrared spectrum。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q2",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-2-03",
+        "id": "MET-R-997133c4",
         "number": 3,
         "prompt": "The intensity of the Sun’s radiation hitting the Earth’s surface is __",
         "translation": "到達地表的太陽輻射強度？",
@@ -1156,13 +1059,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.48",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 radiation heating / solar radiation；常用術語 insolation。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q3",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "Insolation 指到達地表的入射太陽輻射；PPT 1 p.48 使用此術語。",
+        "important": true
       },
       {
-        "id": "MET-2-04",
+        "id": "MET-R-98713231",
         "number": 4,
         "prompt": "ELR is __",
         "translation": "ELR 全稱？",
@@ -1171,13 +1073,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.65",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q4",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：environmental lapse rate。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-2-05",
+        "id": "MET-R-9771309e",
         "number": 5,
         "prompt": "Under what temperature range is the supercooled water?",
         "translation": "過冷水的溫度範圍？",
@@ -1188,13 +1089,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.62, 65",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 −20～0°C，實際液態過冷水可能至約 −40°C。\n教材核對：PPT 3 p.62 明確指出過冷水可接近 −42°C，低於 −20°C 時結冰較少見；原答 −20～0°C 不是完整過冷水溫度範圍。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q5",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "液態過冷水在 0°C 以下仍可維持液態；PPT 3 p.62 指出可接近 −42°C，低於 −20°C 時液態水較少見。",
+        "important": true
       },
       {
-        "id": "MET-2-06",
+        "id": "MET-R-96712f0b",
         "number": 6,
         "prompt": "38 °C = ____ °F",
         "translation": "38°C 等於幾 °F？",
@@ -1204,13 +1104,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.37（依教材推導）",
-        "kind": "測驗檔原題",
-        "note": "38×1.8+32=100.4°F，原檔約 100°F。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q6",
-        "source_status": "derived"
+        "kind": "重點練習",
+        "note": "38×1.8+32=100.4°F，約 100°F。",
+        "important": true
       },
       {
-        "id": "MET-2-07",
+        "id": "MET-R-95712d78",
         "number": 7,
         "prompt": "Under ISA condition, the level when the temperature is -40c is __",
         "translation": "ISA −40°C 對應高度？",
@@ -1220,13 +1119,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.13, 54（依教材推導）",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "採 2°C/1000 ft：55÷2×1000=27,500 ft。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q7",
-        "source_status": "derived"
+        "important": true
       },
       {
-        "id": "MET-2-08",
+        "id": "MET-R-94712be5",
         "number": 8,
         "prompt": "Sounding is observation or forecast?",
         "translation": "Sounding 是觀測還是預報？",
@@ -1235,13 +1133,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.55–59；PPT 4.pdf · PDF p.9",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 observation。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q8",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "探空是對大氣垂直結構的觀測，可用於預報分析。",
+        "important": true
       },
       {
-        "id": "MET-2-09",
+        "id": "MET-R-93712a52",
         "number": 9,
         "prompt": "Inversions are common in the ______.",
         "translation": "逆溫常見於哪一層？",
@@ -1250,13 +1147,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.63",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q9",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：stratosphere。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-2-10",
+        "id": "MET-R-966ef074",
         "number": 10,
         "prompt": "Reason for surface-based inversion.",
         "translation": "地面逆溫原因？",
@@ -1266,13 +1162,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.63",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "夜間地面輻射冷卻。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q10",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-2-11",
+        "id": "MET-R-976ef207",
         "number": 11,
         "prompt": "main reason caused the inversion aloft?",
         "translation": "高空逆溫主要原因？",
@@ -1281,13 +1176,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.63；PPT 2.pdf · PDF p.109, 112",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "下沉空氣絕熱增溫。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q11",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-2-12",
+        "id": "MET-R-986ef39a",
         "number": 12,
         "prompt": "The greatest turbulence is called __ turbulence.",
         "translation": "最強的亂流等級？",
@@ -1295,14 +1189,13 @@
           "extreme"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.43（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "原檔寫 extreme/severe；若問最強等級，Extreme 高於 Severe。\n教材核對：PPT 3 p.43 明確區分 severe 與 extreme，原檔兩者並列時依題幹 greatest 應選 extreme。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q12",
-        "source_status": "related"
+        "source": "PPT 3.pdf · PDF p.43（觀念參考）",
+        "kind": "重點練習",
+        "note": "PPT 3 p.43 區分 severe 和 extreme；若問最強等級，Extreme 高於 Severe。",
+        "important": true
       },
       {
-        "id": "MET-2-13",
+        "id": "MET-R-996ef52d",
         "number": 13,
         "prompt": "The rain with small amount of precipitation during a time range is?",
         "translation": "一定時間降雨量小的雨稱為？",
@@ -1311,13 +1204,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.75",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 Light rain。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.1 · Q13",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "Light rain（小雨）依題意辨識。",
+        "important": true
       },
       {
-        "id": "MET-2-14",
+        "id": "MET-R-926eea28",
         "number": 14,
         "prompt": "Green house gases is",
         "translation": "兩種溫室氣體？",
@@ -1326,13 +1218,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.70",
-        "kind": "測驗檔原題",
-        "note": "水氣與二氧化碳；原檔列舉。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.2 · Q14",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "水氣與二氧化碳都是重要溫室氣體。",
+        "important": true
       },
       {
-        "id": "MET-2-15",
+        "id": "MET-R-936eebbb",
         "number": 15,
         "prompt": "Temperature range is greater on __ conditions.",
         "translation": "什麼天況日溫差較大？",
@@ -1343,13 +1234,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.74",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.2 · Q15",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：sky clear／clear sky／clear skies。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-2-16",
+        "id": "MET-R-946eed4e",
         "number": 16,
         "prompt": "Cloud can ___ the energy of earth's green house effect at night.",
         "translation": "夜間雲如何影響地球能量？",
@@ -1358,13 +1248,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.73",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.2 · Q16",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：trap。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-2-17",
+        "id": "MET-R-956eeee1",
         "number": 17,
         "prompt": "the highest temperature in a day happens when ___",
         "translation": "一天最高溫通常何時出現？",
@@ -1374,14 +1263,13 @@
           "14:00-15:00"
         ],
         "type": "fill",
-        "source": "PPT 1.pdf · PDF p.86–87（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。\n教材核對：PPT 1 p.87 寫的是最高溫通常 2 P.M.–5 P.M.；原測驗答案是 2–3 P.M.，兩者範圍不完全相同。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.2 · Q17",
-        "source_status": "related"
+        "source": "PPT 1.pdf · PDF p.86–87（觀念參考）",
+        "kind": "重點練習",
+        "note": "PPT 1 p.87 說明一般最高溫出現在 2–5 pm。日射正午達峰，但午後地面仍累積熱量，因此氣溫最高點延後。",
+        "important": true
       },
       {
-        "id": "MET-2-18",
+        "id": "MET-R-8e6ee3dc",
         "number": 18,
         "prompt": "What will occurred during ground inversion?",
         "translation": "地面逆溫常見條件？",
@@ -1390,13 +1278,12 @@
         ],
         "type": "short",
         "source": "PPT 1.pdf · PDF p.63；PPT 3.pdf · PDF p.97",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "晴朗、微風或無風、夜間。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.2 · Q18",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-2-19",
+        "id": "MET-R-8f6ee56f",
         "number": 19,
         "prompt": "When ELR is 0/1000ft, it is __.",
         "translation": "ELR 為零時的氣層？",
@@ -1405,13 +1292,12 @@
         ],
         "type": "fill",
         "source": "PPT 1.pdf · PDF p.62, 65",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 2.pdf · PDF p.2 · Q19",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：isothermal layer。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-2-20",
+        "id": "MET-R-08765faf",
         "number": 20,
         "prompt": "The horizontal movement of L pressure is ______, vertical movement is _______or______.",
         "translation": "低壓水平及垂直氣流運動？",
@@ -1421,19 +1307,18 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.73–74, 103",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "水平輻合，垂直上升。",
         "multi": true,
-        "quiz_source": "MET quiz 2.pdf · PDF p.2 · Q20",
-        "source_status": "direct"
+        "important": true
       }
     ]
   },
   {
-    "name": "MET quiz 3.pdf",
+    "name": "重點練習 D",
     "questions": [
       {
-        "id": "MET-3-01",
+        "id": "MET-R-b2963353",
         "number": 1,
         "prompt": "The processes for frost is ____",
         "translation": "霜形成過程？",
@@ -1442,13 +1327,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.10, 18",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q1",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：deposition。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-3-02",
+        "id": "MET-R-b39634e6",
         "number": 2,
         "prompt": "Is ISA include vapor ?",
         "translation": "ISA 是否含水氣？",
@@ -1456,14 +1340,13 @@
           "No"
         ],
         "type": "fill",
-        "source": "PPT 1.pdf · PDF p.6, 23–24（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
+        "source": "PPT 1.pdf · PDF p.6, 23–24（觀念參考）",
+        "kind": "重點練習",
         "note": "標準大氣以乾空氣為假設。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q2",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-3-03",
+        "id": "MET-R-b4963679",
         "number": 3,
         "prompt": "How about if we add more water vapor to the parcel of saturated air?",
         "translation": "飽和氣塊再添加水氣會如何？",
@@ -1472,13 +1355,12 @@
         ],
         "type": "short",
         "source": "PPT 2.pdf · PDF p.31–32",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "在溫度壓力不變時多餘水氣凝結。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q3",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-04",
+        "id": "MET-R-b596380c",
         "number": 4,
         "prompt": "The abbreviation of dewpoint is ___",
         "translation": "露點縮寫？",
@@ -1487,13 +1369,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.36",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q4",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：Td。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-3-05",
+        "id": "MET-R-b696399f",
         "number": 5,
         "prompt": "__ is the phase transition by which solid is changed into vapor without passing through the liquid phase.",
         "translation": "固態直接轉為氣態的相變？",
@@ -1502,13 +1383,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.9",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q5",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：Sublimation。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-3-06",
+        "id": "MET-R-b7963b32",
         "number": 6,
         "prompt": "In atmosphere, condensation appears as___, ___.",
         "translation": "大氣凝結的可見形式？",
@@ -1519,14 +1399,13 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.11",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 Fog, mist, clouds，雖只有兩空。",
+        "kind": "重點練習",
+        "note": "凝結形成 fog、mist 或 clouds；三者與空氣達飽和及水滴形成有關。",
         "multi": true,
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q6",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-07",
+        "id": "MET-R-b8963cc5",
         "number": 7,
         "prompt": "Horizontal air movement is ___",
         "translation": "水平空氣運動稱為？",
@@ -1534,14 +1413,13 @@
           "Advection"
         ],
         "type": "fill",
-        "source": "PPT 2.pdf · PDF p.12, 114（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q7",
-        "source_status": "related"
+        "source": "PPT 2.pdf · PDF p.12, 114（觀念參考）",
+        "kind": "重點練習",
+        "note": "重點：Advection。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-3-08",
+        "id": "MET-R-b9963e58",
         "number": 8,
         "prompt": "The term “_______ air” is an air parcel has hold all of water vapor it can take. The term “________air” is an air parcel that still can hold more water vapor.",
         "translation": "兩種氣塊狀態名稱？",
@@ -1550,14 +1428,13 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.20",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "kind": "重點練習",
+        "note": "重點：Saturated; Unsaturated。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q8",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-09",
+        "id": "MET-R-ba963feb",
         "number": 9,
         "prompt": "When a ground inversion develops due to radiational cooling and the air temperature is reduced to or below its dewpoint, _____ fog may form.",
         "translation": "當輻射冷卻造成地面逆溫，且氣溫降至露點或以下時，可能形成哪一種霧？",
@@ -1567,13 +1444,12 @@
         ],
         "type": "fill",
         "source": "PPT 1_Ron.pdf · PDF p.63；PPT 1.pdf · PDF p.63；PPT 3.pdf · PDF p.95–97",
-        "kind": "測驗檔原題（題幹依講義補全）",
-        "note": "Radiation fog（輻射霧）。晴朗夜晚、微風時，地面透過 terrestrial radiation 散熱，降溫較上方空氣快，形成 surface-based inversion（地面逆溫）。若近地面空氣冷卻至露點或以下，水氣凝結成霧。並非所有地面逆溫都會形成霧，還需足夠水氣及冷卻至飽和。\n原始題幹：Ground inversion⋯⋯ ‘radiation’ fog occurs.（原測驗題幹不完整，依講義補全，非原始完整題幹。）\nOriginal Text｜PPT 1.pdf p.63: “The ground radiates and cools much faster than the overlying air.”\nPPT 3.pdf p.95: “produced over a land area when radiational cooling reduces the air temperature to or below its dewpoint.”\nPPT 1_Ron.pdf p.63 手寫筆記：ground inversion（日夜輻射）→ radiation fog。PPT 3 p.97 列出潮濕近地面空氣、晴空、微風等有利條件。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q9",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "Radiation fog（輻射霧）。晴朗夜晚、微風時，地面透過 terrestrial radiation 散熱，降溫較上方空氣快，形成 surface-based inversion（地面逆溫）。若近地面空氣冷卻至露點或以下，水氣凝結成霧。並非所有地面逆溫都會形成霧，還需足夠水氣及冷卻至飽和。\nOriginal Text｜PPT 1.pdf p.63: “The ground radiates and cools much faster than the overlying air.”\nPPT 3.pdf p.95: “produced over a land area when radiational cooling reduces the air temperature to or below its dewpoint.”\nPPT 1_Ron.pdf p.63 手寫筆記：ground inversion（日夜輻射）→ radiation fog。PPT 3 p.97 列出潮濕近地面空氣、晴空、微風等有利條件。",
+        "important": true
       },
       {
-        "id": "MET-3-10",
+        "id": "MET-R-37994349",
         "number": 10,
         "prompt": "When the air parcel is unsaturated and rising, its temperature decreases at ___per 1,000ft, which is called the ___",
         "translation": "未飽和氣塊上升的遞減率數值及名稱？",
@@ -1583,14 +1459,13 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.54, 57",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "kind": "重點練習",
+        "note": "重點：3 degrees Celsius; dry adiabatic lapse rate／3°C; DALR。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q10",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-11",
+        "id": "MET-R-369941b6",
         "number": 11,
         "prompt": "The height LFC(L F C) is above the LCL (L C L). YES OR NO?",
         "translation": "LFC、LCL 全稱與判斷？",
@@ -1599,13 +1474,12 @@
         ],
         "type": "short",
         "source": "PPT 2.pdf · PDF p.57, 97–98",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 Yes；此為一般課堂情境。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q11",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "依題目設定的一般課堂情境判斷。",
+        "important": true
       },
       {
-        "id": "MET-3-12",
+        "id": "MET-R-35994023",
         "number": 12,
         "prompt": "If the T at ground is 20°C, Td= 15 °C, how is the LCL and T, Td at LCL?",
         "translation": "地面溫度及露點如題，求 LCL 高度及該處溫度露點。",
@@ -1614,13 +1488,12 @@
         ],
         "type": "short",
         "source": "PPT 2.pdf · PDF p.57–60",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "差 5°C，採 2.5°C/1000 ft，LCL=2000 ft；T=20−3×2=14°C。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.1 · Q12",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-13",
+        "id": "MET-R-34993e90",
         "number": 13,
         "prompt": "Further lifting of the saturated parcel results in condensation, cloud formation, and latent heat release. Because the heat added during condensation offsets some of the cooling due to expansion, the parcel now cools at the?",
         "translation": "飽和氣塊繼續抬升時的遞減率？",
@@ -1633,13 +1506,12 @@
         ],
         "type": "short",
         "source": "PPT 2.pdf · PDF p.62",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "潛熱釋放抵銷部分膨脹冷卻。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q13",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-14",
+        "id": "MET-R-3b994995",
         "number": 14,
         "prompt": "Common lifting sources are _ ,_ ,_",
         "translation": "三種常見抬升來源？",
@@ -1648,13 +1520,12 @@
         ],
         "type": "short",
         "source": "PPT 2.pdf · PDF p.66",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。\n教材核對：PPT 2 p.66 其實列四種常見抬升來源，原題只要求三個；第四個是 Buoyancy。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q14",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "PPT 2 p.66 列出四種常見抬升來源，本題列舉其中三項即可；第四項為 Buoyancy。",
+        "important": true
       },
       {
-        "id": "MET-3-15",
+        "id": "MET-R-3a994802",
         "number": 15,
         "prompt": "foehn winds are __, __ downward wind on the __ side of the mountain",
         "translation": "焚風特性及所在山側？",
@@ -1663,14 +1534,13 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.68",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "kind": "重點練習",
+        "note": "重點：dry; warm; leeward。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q15",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-16",
+        "id": "MET-R-3999466f",
         "number": 16,
         "prompt": "Due to frictional effect, wind __ into surface low pressure.",
         "translation": "摩擦效應造成風如何流入地面低壓？",
@@ -1680,13 +1550,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.73",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q16",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：convergence／converges。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-3-17",
+        "id": "MET-R-389944dc",
         "number": 17,
         "prompt": "When something tends to continue in the direction it is initially moved. It’s called ___",
         "translation": "物體受到擾動後傾向持續原運動方向，稱為？",
@@ -1696,13 +1565,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.83",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q17",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：unstable／instability。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-3-18",
+        "id": "MET-R-3f994fe1",
         "number": 18,
         "prompt": "___ instability is the state of a column of air in the atmosphere when it environmental lapse rate of temperature is greater than the dry adiabatic lapse rate. An air parcel displaced vertically would be accelerated in the direction of the displacement.",
         "translation": "ELR 大於 DALR 的不穩定類型？",
@@ -1712,13 +1580,12 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.95",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q18",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：Absolute／Absolute instability。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-3-19",
+        "id": "MET-R-3e994e4e",
         "number": 19,
         "prompt": "___ instability is unsaturated air in the atmosphere when its lapse rate of temperature is less than the dry adiabatic lapse rate, but greater than the moist adiabatic lapse rate. An air parcel lifted initially ___, but at some point above its LCL it would become unstable. The ___, is the level it would become unstable.",
         "translation": "填寫不穩定類型、初始狀態與轉為不穩定高度。",
@@ -1727,14 +1594,13 @@
         ],
         "type": "fill",
         "source": "PPT 2.pdf · PDF p.97",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "kind": "重點練習",
+        "note": "重點：Conditional; stable; LFC。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q19",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-3-20",
+        "id": "MET-R-3d9b8b52",
         "number": 20,
         "prompt": "The stability of air and daily weather is 1. 2. 3.",
         "translation": "穩定空氣的三種天氣特徵？",
@@ -1743,18 +1609,17 @@
         ],
         "type": "short",
         "source": "PPT 2.pdf · PDF p.101–104",
-        "kind": "測驗檔原題",
-        "note": "原檔答案列舉穩定降水、低能見度、飛行平穩。",
-        "quiz_source": "MET quiz 3.pdf · PDF p.2 · Q20",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "層狀雲通常伴隨較穩定的降水、較低能見度及相對平穩的飛行條件。",
+        "important": true
       }
     ]
   },
   {
-    "name": "MET quiz 4.pdf",
+    "name": "重點練習 E",
     "questions": [
       {
-        "id": "MET-4-01",
+        "id": "MET-R-74148f44",
         "number": 1,
         "prompt": "Ten types of clouds",
         "translation": "列出十種雲。",
@@ -1763,13 +1628,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.8, 12, 17, 33",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "Cirrus、Cirrocumulus、Cirrostratus、Altocumulus、Altostratus、Nimbostratus、Stratocumulus、Stratus、Cumulus、Cumulonimbus。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q1",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-4-02",
+        "id": "MET-R-771493fd",
         "number": 2,
         "prompt": "4 cloud forms",
         "translation": "四種基本雲形？",
@@ -1778,13 +1642,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.4–5",
-        "kind": "測驗檔原題",
-        "note": "依原檔答案，分別為卷狀、雨狀、積狀與層狀。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q2",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "依序為卷狀、雨狀、積狀與層狀，分別對應不同雲形含義。",
+        "important": true
       },
       {
-        "id": "MET-4-03",
+        "id": "MET-R-7614926a",
         "number": 3,
         "prompt": "Why cloud bases off the surface of ground?",
         "translation": "為什麼雲底以離地高度表示？",
@@ -1793,13 +1656,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.45–46",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 observation on ground；METAR 雲底以機場地面以上高度報告。\n教材核對：PPT 3 p.45–46 直接提供雲底高度以 AGL、每 100 ft 表示的圖示。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q3",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "METAR 雲底以機場地面以上高度（AGL）、每 100 ft 為單位報告，參照 PPT 3 p.45–46。",
+        "important": true
       },
       {
-        "id": "MET-4-04",
+        "id": "MET-R-71148a8b",
         "number": 4,
         "prompt": "Towering with __ head. With heavy rainfall, ____ , ____ , hail, and tornadoes.",
         "translation": "高聳的雲頂及隨伴現象？",
@@ -1808,14 +1670,13 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.27",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "kind": "重點練習",
+        "note": "重點：Anvil; thunder; lightning。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q4",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-4-05",
+        "id": "MET-R-701488f8",
         "number": 5,
         "prompt": "Cb symbol",
         "translation": "畫出 Cb 符號。",
@@ -1824,10 +1685,8 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.30, 33",
-        "kind": "測驗檔原題",
-        "note": "PPT 3.pdf p.33 的兩種 Cumulonimbus 圖示：圓拱頂內有分線，或圓拱上方帶倒梯形的砧狀頂；原測驗未指明哪個圖示。\n符號補充：AWC 指定頁的 Clouds 表只列雲量符號，沒有 Cb 雲屬圖示；依 PPT 3 p.30、33 原圖描繪。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q5",
-        "source_status": "direct",
+        "kind": "重點練習",
+        "note": "PPT 3.pdf p.33 的兩種 Cumulonimbus 圖示：圓拱頂內有分線，或圓拱上方帶倒梯形的砧狀頂。\n符號補充：AWC 指定頁的 Clouds 表只列雲量符號，沒有 Cb 雲屬圖示；依 PPT 3 p.30、33 原圖描繪。",
         "symbols": [
           {
             "code": "Cb",
@@ -1841,10 +1700,11 @@
             "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2036%22%3E%3Cpath%20d%3D%22M5%2030%20Q5%2016%2020%2016%20Q35%2016%2035%2030%20Z%20M12%2018%20Q13%209%2020%209%20Q27%209%2028%2018%20M20%209%20L20%2022%22%20stroke%3D%22black%22%20stroke-width%3D%221.9%22%20fill%3D%22none%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
             "reference": "PPT 3.pdf · PDF p.33（依圖示描繪）"
           }
-        ]
+        ],
+        "important": true
       },
       {
-        "id": "MET-4-06",
+        "id": "MET-R-73148db1",
         "number": 6,
         "prompt": "Symbol of Cb can be found on _____.",
         "translation": "Cb 符號可以在哪裡找到？",
@@ -1853,10 +1713,8 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.27, 30, 33, 163",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "SIGMET = Significant Meteorological Information（重要氣象情報）。用於通報已發生或預期發生、可能影響航空器飛行安全的重要航路天氣現象。\nPPT 3 p.30（SIGMET）左側直接展示 Cb 符號，右側為 International SIGMETs 圖；p.163 另展示 SIGMET 天氣區域圖。p.27 說明 Cb（Cumulonimbus，積雨雲）可能伴隨強降雨、雷聲、閃電、冰雹及龍捲風，因此符合發布條件的雷暴會透過 SIGMET 通報。p.33 為雲屬氣象符號表。\n補充：SIGMET 也可通報 severe turbulence、severe icing、volcanic ash 等危險天氣（依地區及產品規則）；並非每朵 Cb 都會發布 SIGMET，Cb 符號也不限於 SIGMET 圖。美國本土雷暴使用 Convective SIGMET，與一般 Non-Convective SIGMET 區分。\n英文背誦：A SIGMET warns pilots of significant en route weather that may affect flight safety.\n教材原文（PPT 3 p.27）：‘With heavy rainfall, thunder, lightning, hail, and tornadoes.’\n定義補充來源：Aviation Weather Handbook.pdf，PDF p.382（§26.2）；Cb cloud tops 與 SIGMET 的關係：PDF p.64。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q6",
-        "source_status": "direct",
         "symbols": [
           {
             "code": "Cb",
@@ -1864,10 +1722,11 @@
             "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2036%22%3E%3Cpath%20d%3D%22M5%2030%20Q5%2016%2020%2016%20Q35%2016%2035%2030%20Z%20M13%2017%20L8%207%20L32%207%20L27%2017%22%20stroke%3D%22black%22%20stroke-width%3D%221.9%22%20fill%3D%22none%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
             "reference": "PPT 3.pdf · PDF p.30, 33（依圖示描繪）"
           }
-        ]
+        ],
+        "important": true
       },
       {
-        "id": "MET-4-07",
+        "id": "MET-R-72148c1e",
         "number": 7,
         "prompt": "As ___ air is deflected vertically by an obstacle, it resists the displacement because as it rises, it is heavier than the air surrounding it, and gravity is acting to return it to its equilibrium level.",
         "translation": "哪種空氣受到障礙物抬升時傾向恢復原位？",
@@ -1876,13 +1735,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.36",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q7",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：stable。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-4-08",
+        "id": "MET-R-6d14843f",
         "number": 8,
         "prompt": "The interesting cloud form of mountain wave includes _______, _______, ________, _______, cause severe or even extreme ______.",
         "translation": "山岳波四種雲及可能造成的現象？",
@@ -1891,14 +1749,13 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.37–43",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "kind": "重點練習",
+        "note": "重點：Cap cloud; rotors; ACSL; CCSL; CAT。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q8",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-4-09",
+        "id": "MET-R-6c1482ac",
         "number": 9,
         "prompt": "Cloud Amount: Report in ___ (1/8ths)",
         "translation": "雲量的單位？",
@@ -1907,13 +1764,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.47",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q9",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：oktas。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-4-10",
+        "id": "MET-R-6f1248ce",
         "number": 10,
         "prompt": "____ is the height above aerodrome level of the lowest cloud layer more than 4 oktas.",
         "translation": "此定義的名稱？",
@@ -1922,13 +1778,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.51",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q10",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "重點：ceiling。請參照下方教材頁碼核對相關定義。",
+        "important": true
       },
       {
-        "id": "MET-4-11",
+        "id": "MET-R-70124a61",
         "number": 11,
         "prompt": "decode BKN006",
         "translation": "解碼 BKN006。",
@@ -1938,13 +1793,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.46, 50–51",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "5–7 oktas，雲底 600 ft AGL。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q11",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-4-12",
+        "id": "MET-R-6d1245a8",
         "number": 12,
         "prompt": "decoding FEW 030=__",
         "translation": "解碼 FEW030。",
@@ -1954,13 +1808,12 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.45, 47, 51",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "1–2 oktas，雲底 3000 ft AGL。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q12",
-        "source_status": "direct"
+        "important": true
       },
       {
-        "id": "MET-4-13",
+        "id": "MET-R-6e12473b",
         "number": 13,
         "prompt": "denotes NSC",
         "translation": "NSC 代表？",
@@ -1968,14 +1821,13 @@
           "no significant cloud"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.52（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 No significant cloud。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.1 · Q13",
-        "source_status": "related"
+        "source": "PPT 3.pdf · PDF p.52（觀念參考）",
+        "kind": "重點練習",
+        "note": "NSC = No significant cloud，依報文的適用條件判讀。",
+        "important": true
       },
       {
-        "id": "MET-4-14",
+        "id": "MET-R-73124f1a",
         "number": 14,
         "prompt": "Decode VV",
         "translation": "VV 全稱？",
@@ -1984,10 +1836,8 @@
         ],
         "type": "fill",
         "source": "PPT 3.pdf · PDF p.53",
-        "kind": "測驗檔原題",
+        "kind": "重點練習",
         "note": "垂直能見度。\n符號補充：VV/OVX 的官方圖示。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q14",
-        "source_status": "direct",
         "symbols": [
           {
             "code": "VV/OVX",
@@ -1996,10 +1846,11 @@
             "reference": "AWC GFA Help · Symbols",
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
-        ]
+        ],
+        "important": true
       },
       {
-        "id": "MET-4-15",
+        "id": "MET-R-741250ad",
         "number": 15,
         "prompt": "When is VV used",
         "translation": "何時使用 VV？",
@@ -2009,13 +1860,12 @@
         ],
         "type": "short",
         "source": "PPT 3.pdf · PDF p.53",
-        "kind": "測驗檔原題",
-        "note": "原檔答案 poor horizontal visibility；實際用於天空被遮蔽且無法判定雲底時。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q15",
-        "source_status": "direct"
+        "kind": "重點練習",
+        "note": "VV 用於天空被遮蔽、無法判定雲底時的垂直能見度；不等同水平能見度。",
+        "important": true
       },
       {
-        "id": "MET-4-16",
+        "id": "MET-R-71124bf4",
         "number": 16,
         "prompt": "VV symbol",
         "translation": "畫出 VV 符號。",
@@ -2023,11 +1873,9 @@
           "A circle containing an X (VV/OVX)."
         ],
         "type": "short",
-        "source": "PPT 3.pdf · PDF p.48, 53；PPT 4.pdf · PDF p.55（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "PPT 3.pdf p.53 僅列 VV 編碼（例如 VV///）；原檔未附所要求的圖示。\n教材核對：PPT 3 p.48、PPT 4 p.55 圖示：天空被遮蔽（sky obscured）為圓圈內 X；PPT 3 p.53 則解釋 METAR VV。原題未明定符號系統。\n符號補充：AWC Clouds 表可確認 VV/OVX 圓圈內 X，表示天空被遮蔽時的垂直能見度。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q16",
-        "source_status": "related",
+        "source": "PPT 3.pdf · PDF p.48, 53；PPT 4.pdf · PDF p.55（觀念參考）",
+        "kind": "重點練習",
+        "note": "PPT 3.pdf p.53 僅列 VV 編碼（例如 VV///）。\n教材核對：PPT 3 p.48、PPT 4 p.55 圖示：天空被遮蔽（sky obscured）為圓圈內 X；PPT 3 p.53 則解釋 METAR VV。\n符號補充：AWC Clouds 表可確認 VV/OVX 圓圈內 X，表示天空被遮蔽時的垂直能見度。",
         "symbols": [
           {
             "code": "VV/OVX",
@@ -2037,12 +1885,10 @@
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
         ],
-        "previous_answers": [
-          "原檔未附符號圖，待確認"
-        ]
+        "important": true
       },
       {
-        "id": "MET-4-17",
+        "id": "MET-R-72124d87",
         "number": 17,
         "prompt": "SPECI KDCA 280323Z 35005KT 2SM -DZ BR OVC005 12/11 A2975 RMK AO2 DZB22 P0000 T01170111 $= Decode T01170111 ___.",
         "translation": "解碼精確氣溫與露點。",
@@ -2051,15 +1897,14 @@
           "11.7; 11.1"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.83；PPT 2.pdf · PDF p.39（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
+        "source": "PPT 3.pdf · PDF p.83；PPT 2.pdf · PDF p.39（觀念參考）",
+        "kind": "重點練習",
         "note": "T0 為正溫；117、111 各為十分之一攝氏度。",
         "multi": true,
-        "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q17",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-4-18",
+        "id": "MET-R-67123c36",
         "number": 18,
         "prompt": "Is NSC same condition as SKC?",
         "translation": "NSC 與 SKC 是否相同？",
@@ -2067,14 +1912,13 @@
           "No"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.50, 52（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
+        "source": "PPT 3.pdf · PDF p.50, 52（觀念參考）",
+        "kind": "重點練習",
         "note": "NSC 指無顯著雲，不等於完全無雲。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q18",
-        "source_status": "related"
+        "important": true
       },
       {
-        "id": "MET-4-19",
+        "id": "MET-R-68123dc9",
         "number": 19,
         "prompt": "TS symbol",
         "translation": "畫出 TS 符號。",
@@ -2083,10 +1927,8 @@
         ],
         "type": "short",
         "source": "PPT 4.pdf · PDF p.52",
-        "kind": "測驗檔原題",
-        "note": "原檔未附圖；依教材圖示自我核對。\n教材核對：PPT 4 p.52 的 NWS 天氣符號圖中列有 Thunder（伴雨、雪或無降水）三種符號，依圖核對。\n符號補充：AWC Weather Symbols 的 TS 圖示；PPT 4 p.52 的 Thunder 圖示依伴隨降水狀態有所不同。",
-        "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q19",
-        "source_status": "direct",
+        "kind": "重點練習",
+        "note": "依教材圖示自我核對。\n教材核對：PPT 4 p.52 的 NWS 天氣符號圖中列有 Thunder（伴雨、雪或無降水）三種符號，依圖核對。\n符號補充：AWC Weather Symbols 的 TS 圖示；PPT 4 p.52 的 Thunder 圖示依伴隨降水狀態有所不同。",
         "symbols": [
           {
             "code": "TS",
@@ -2096,12 +1938,10 @@
             "url": "https://aviationweather.gov/gfa/help/#symbols"
           }
         ],
-        "previous_answers": [
-          "原檔未附符號圖，待確認"
-        ]
+        "important": true
       },
       {
-        "id": "MET-4-20",
+        "id": "MET-R-e90f3745",
         "number": 20,
         "prompt": "TS occurs when ___ and ___ happens.",
         "translation": "TS 發生涉及哪兩種現象？",
@@ -2109,12 +1949,11 @@
           "thunder; lightning"
         ],
         "type": "fill",
-        "source": "PPT 3.pdf · PDF p.27, 67（觀念參考，非完全相同原題）",
-        "kind": "測驗檔原題",
-        "note": "依原檔參考答案核對。",
+        "source": "PPT 3.pdf · PDF p.27, 67（觀念參考）",
+        "kind": "重點練習",
+        "note": "重點：thunder; lightning。請參照下方教材頁碼核對相關定義。",
         "multi": true,
-        "quiz_source": "MET quiz 4.pdf · PDF p.2 · Q20",
-        "source_status": "related"
+        "important": true
       }
     ]
   }
