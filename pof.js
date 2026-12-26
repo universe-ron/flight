@@ -60,7 +60,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
     cumulative.append(el('h2','第二部分｜累積練習題庫'),el('p','保留原有題目與熟練度，後續新練習仍加到此處。','muted'),btn('全部累積題目 · '+allBank.length+' 題 →',()=>openDeck(-1),'button'));
     const pageStudy=el('section',null,'panel');pageStudy.style.marginTop='24px';
     const studyButton=btn('開啟逐頁學習 · Ch.1–8 →',async()=>{
-      try{const m=await import('./pof-pages.js?v=5');if(panel.isConnected)m.renderPofPages(panel,menu,quizDecks);}
+      try{const m=await import('./pof-pages.js?v=6');if(panel.isConnected)m.renderPofPages(panel,menu,quizDecks);}
       catch{if(panel.isConnected)pageStudy.append(el('p','無法載入逐頁學習，請稍後重試。','muted'));}
     },'button');
     pageStudy.append(el('h2','第三部分｜逐頁知識學習與確認'),el('p','依 9 份上課講義的實際 PDF 頁碼逐頁學習，確認重點並追蹤熟練度。','muted'),studyButton);
@@ -75,7 +75,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
       panel.append(el('p','原題順序不變；簡答、圖示及題幹不完整題以自我核對為主。','muted'));
     }
     const status=el('p','','muted'); status.setAttribute('role','status'); panel.append(status);
-    const controls=el('div',null,'quiz-actions'); panel.append(controls);
+    const controls=el('div',null,'quiz-actions');controls.style.cssText='display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;'; panel.append(controls);
     const select=el('select'); select.setAttribute('aria-label','題型篩選');
     for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['drawing','繪圖題']]) { const o=el('option',t); o.value=v; select.append(o); }
     select.value=filter; select.onchange=()=>{filter=select.value;page=1;practice();};
@@ -88,7 +88,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
     function pagination(position) {
       if (!pages) return;
       const bar = el('div', null, 'met-pages');
-      bar.setAttribute('role', 'navigation');
+      bar.style.justifyContent='flex-end';bar.setAttribute('role', 'navigation');
       bar.setAttribute('aria-label', position + '分頁');
       function link(label, target) {
         const current = target === page;
@@ -147,7 +147,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
       const review=btn('＋ 複習',()=>{try{const items=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}');const id='POF:bank:'+k;if(items[id])delete items[id];else items[id]={subject:'POF',deck:q.chapter?'Ch. '+q.chapter:'綜合練習',page:Number(String(q.source||'').match(/PDF p\.(\d+)/)?.[1]||0),prompt:q.prompt,translation:q.translation,answers:q.answers||[],note:q.note,source:q.source,symbols:q.diagram?[q.diagram]:[]};localStorage.setItem('flight-subject-review-v1',JSON.stringify(items));refreshReview();}catch{alert('無法儲存複習列表');}});
       function refreshReview(){try{review.textContent=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}')['POF:bank:'+k]?'✓ 已加入':'＋ 複習';}catch{}}refreshReview();
       const reveal=btn('顯示答案',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案':'收合答案';});
-      const bar=el('div',null,'quiz-actions');bar.style.cssText='display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;';bar.append(review,reveal);row.append(bar);
+      const bar=el('div',null,'quiz-actions');bar.style.cssText='display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;';bar.style.flexShrink='0';bar.append(review,reveal);const head=el('div');head.style.cssText='display:flex;align-items:center;gap:8px;';const wording=el('div');wording.style.cssText='flex:1;min-width:0;overflow-wrap:anywhere;';while(row.firstChild)wording.append(row.firstChild);head.append(wording,bar);row.append(head);
       if(t==='choice'){const group=el('div');for(const [j,opt] of (q.options||[]).entries())group.append(el('p',String.fromCharCode(65+j)+'. '+opt));row.append(group);}
       rows.set(q,row);row.append(answer);panel.append(row);
     }
