@@ -17,7 +17,7 @@ export function renderInsLearning(root,active=()=>true){
   const panel=node('section',null,'panel met-practice');panel.append(node('h1','INS 航空儀表學習'));
   const trainer=node('section',null,'panel');trainer.append(node('h2','G1000 操作練習'),node('p','沿用 DA40 G1000 原有操作、導覽與練習。','muted'),button('開始 G1000 練習',async()=>{close();const token=generation;root.replaceChildren();const back=button('← 返回 INS',menu);const host=node('div');root.append(back,host);try{const m=await import('./ins-trainer.js?v=2');if(alive()&&token===generation&&host.isConnected)m.renderINS(host);}catch{if(host.isConnected)host.textContent='G1000 載入失敗，請重試。';}},'button'));
   const study=node('section',null,'panel');study.style.marginTop='14px';study.append(node('h2','逐頁知識學習與確認'),node('p','原始 PPT、逐項中英對照、觀念解析及獨立練習。','muted'),button('選擇講義',load,'button'));
-  panel.append(trainer,study);root.append(panel);
+  trainer.classList.add('course-nav-card');study.classList.add('course-nav-card');panel.append(trainer,study);root.append(panel);
  }
  async function load(){
   close();const token=generation;root.replaceChildren();studyHost=node('section',null,'panel met-slide-mode met-practice');root.append(studyHost);studyHost.append(node('p','正在讀取 INS 逐頁資料…','muted'));
@@ -34,7 +34,7 @@ export function renderInsLearning(root,active=()=>true){
    card.append(node('h2',c.title),node('p',c.completedThrough+' / '+c.pageCount+' 頁已整理 · '+n.total+' 題','muted'),button('開啟講義',()=>open(c,state.last[c.id]||1),'button'));
    if(state.last[c.id])card.append(button('接續第 '+state.last[c.id]+' 頁',()=>open(c,state.last[c.id])));
    if(c.nextPage<=c.pageCount)card.append(node('p','下次資料整理起點：PDF 第 '+c.nextPage+' 頁','muted'));
-   studyHost.append(card);
+   card.classList.add('course-nav-card');studyHost.append(card);
   }
   studyHost.append(node('p','PDF 在本機載入，不上傳至網站。內容按教材逐批整理；尚未整理的頁面仍可預覽原始 PDF。','muted'));
  }
