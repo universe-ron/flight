@@ -749,7 +749,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       const i = start + offset;
       const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
       const k=key(q), t=type(q);
-      row.append(el('p',('第 '+(q.number||i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
+      row.append(el('p',('第 '+(q.number||i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(slideMode&&q.examRefs?.length?'｜'+(q.kind||'考古／小考'):'')+(q.source?'｜'+q.source:''),'muted'),el('h3',q.prompt));
       if(q.translation)row.append(el('p',q.translation));
       function appendSymbolFigures(container,questionOnly=false) {
         if(!Array.isArray(q.symbols)||!q.symbols.length)return;
@@ -775,6 +775,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       if(Array.isArray(q.symbols)&&q.symbols.length){answer.append(el('strong','Symbol｜圖示答案'));appendSymbolFigures(answer);}
       if(q.original)answer.append(el('strong','Original Text｜教材原文'),el('p',q.original));
       if(q.source)answer.append(el('p','出處：'+q.source,'muted'));
+      if(slideMode&&q.examRefs?.length)answer.append(el('p','原題紀錄：'+q.examRefs.join('；'),'muted'));
       const marks=el('div',null,'quiz-actions');
       const mark=el('span',mastery[k]==='yes'?'已熟練':mastery[k]==='no'?'需要複習':'尚未標記','muted');
       for(const [v,label] of [['no','需要複習'],['yes','已熟練']])marks.append(btn(label,()=>{mastery[k]=v;save();mark.textContent=label;refresh();}));
