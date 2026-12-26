@@ -34,8 +34,19 @@
 <div class="tool-row">
 <button id="homeBtn" type="button">定位 KMHR</button>
 <button id="homeMarkerBtn" type="button" aria-pressed="false">KMHR 標記：關</button>
+<button id="quickSettingsBtn" type="button" aria-controls="quickPicker" aria-expanded="false">設定定位 ▾</button>
 <button id="airportToolsBtn" type="button" aria-controls="airportPicker" aria-expanded="false">機場 ▾</button>
 <button id="lineModeBtn" type="button" aria-pressed="false" aria-controls="lineTools">兩點連線</button>
+</div>
+<div id="quickPicker" class="airport-picker" hidden>
+<div class="airport-selectors">
+<label for="quickCategorySelect">定位機場類型<select id="quickCategorySelect" aria-label="選擇定位機場類型"></select></label>
+<label for="quickAirportSelect">定位機場名稱<select id="quickAirportSelect" aria-label="選擇快速定位機場"></select></label>
+</div>
+<div class="tool-row">
+<button id="quickConfirmBtn" type="button">確認定位機場</button>
+<button id="quickResetBtn" type="button">恢復 KMHR</button>
+</div><p id="quickStatus" class="status" aria-live="polite"></p>
 </div>
 <div id="airportPicker" class="airport-picker" hidden>
 <div class="airport-selectors">
@@ -44,7 +55,6 @@
 </div>
 <div class="tool-row">
 <button id="airportGoBtn" type="button">移至機場</button>
-<button id="airportQuickBtn" type="button" aria-pressed="false">設為快速定位</button>
 <button id="airportMarkBtn" type="button" aria-pressed="false">顯示標記</button>
 <button id="airportAllBtn" type="button" aria-pressed="false">顯示全部已定位機場</button>
 <button id="airportClearBtn" type="button">取消全部標記</button>
@@ -170,7 +180,7 @@ let center=[origin[0]+525,origin[1]+516],zoom=10.5,selectedPoint=null,selectionI
 const AIRPORT_POINTS=[["AHLEM",1038.5,2654.5,"private"],["AKIN (Pvt)",1078.0,105.5,"private"],["ALTA MESA (Pvt)",610.0,825.5,"private"],["ALTA SIERRA (Pvt)",851.0,-540.5,"private"],["AMADOR CO (JAQ)",1234.0,834.0,"nonTower"],["BEALE AFB (BAB)",305,-599,"towered"],["BLUE CANYON-NYACK (BLU)",1366.5,-855.5,"nonTower"],["BOBS (Pvt)",-110.0,-50.0,"private"],["BONNY DOON (Pvt)",-709.5,3235.5,"private"],["BORGES-CLARKSBURG (Pvt)",190,704,"private"],["BOTTIMORE (Pvt)",569.5,965.5,"private"],["BOWLES (Pvt)",-84,-868,"private"],["BROWNSVILLE (Pvt)",507.5,-1190.0,"private"],["BUCHANAN (CCR)",-605.5,1553.5,"towered"],["BYRON (C83)",25.0,1843.5,"nonTower"],["CAMERON PARK (O61)",951.0,253.0,"nonTower"],["CHICO (CIC)",-317.0,-1827.5,"towered"],["CHP (Pvt)",111,418,"private"],["CORNING (0O4)",-769.5,-2118.0,"nonTower"],["CROWS LANDING (CLOSED)",773.0,2613.0,"abandoned"],["DARROW (Pvt)",4042.0,-1180.0,"private"],["DEER CREEK (Pvt)",-520.0,-2124.5,"private"],["DEL MAR (Pvt)",705.0,2366.0,"private"],["DOUBLE TREE (Pvt)",416.0,-901.0,"private"],["FLYING B (Pvt)",296,896,"private"],["FLYING EAGLE",2845.5,-1930.0,"private"],["FLYING GLUEPIE (Pvt)",1222.0,662.5,"private"],["FOWLERS (Pvt)",756.5,1525.5,"private"],["FRANKLIN (F72)",307.5,964.5,"nonTower"],["GEORGETOWN (E36)",1132.5,-188.5,"nonTower"],["GNOSS (DVO)",-1333.0,1266.0,"nonTower"],["GUSTINE (3O1)",995.0,2893.5,"nonTower"],["H BAR H (Pvt)",2536.0,-1710.0,"private"],["HAIGH (O37)",-734.0,-1688.0,"nonTower"],["HAYWARD EXEC (HWD)",-701.0,2152.5,"towered"],["HERITAGE",216.0,1542.5,"private"],["HORSE SHOE A (Pvt)",1093.5,696.5,"private"],["J-B (Pvt)",885.0,1619.0,"private"],["JOHNSEN (Pvt)",-362.0,-1606.0,"private"],["JONES/AG-VIATION (Pvt)",-76.5,-1199.5,"private"],["KINGDON (O20)",411.5,1358.0,"nonTower"],["LAKE OROVILLE (O06)",251.0,-1421.5,"seaplane"],["LAS TRANCAS (Pvt)",-932.5,3182.5,"private"],["LIMBERLOST (Pvt)",618.0,-744.0,"private"],["LINCOLN RGNL/HARDER (LHM)",423.5,-157.0,"nonTower"],["LIVERMORE (LVK)",-259,2090,"towered"],["LODI (1O3)",542.5,1159.0,"nonTower"],["LODI AIRPARK (L53)",470.5,1371.5,"nonTower"],["LOST ISLE (S74)",272,1521,"seaplane"],["LUCHETTI (Pvt)",602.5,734.5,"private"],["MAPES",643.5,2141.0,"private"],["MC CLELLAN (MCC)",349.5,284.0,"nonTower"],["MEDLOCK (Pvt)",-156,386,"private"],["METROPOLITAN OAKLAND INTL (OAK)",-841,2019,"towered"],["MILHOUS (Pvt)",815.5,-970.0,"private"],["MILLERS MOTHER LODE",1174.0,-49.5,"private"],["MINETA SAN JOSE INTL (SJC)",-413,2700,"towered"],["MODESTO CITY-CO-SHAM (MOD)",995.5,2220.5,"towered"],["MOFFETT FEDERAL (NUQ)",-594,2606,"towered"],["MUSTANG (Pvt)",488.5,911.0,"private"],["NAPA CO (APC)",-936.5,1137.0,"towered"],["NEVADA CO (GOO)",924,-750,"nonTower"],["NEW JERUSALEM (1Q4)",494.0,2124.0,"nonTower"],["OLD AERODROME (Pvt)",404.0,-971.0,"private"],["OROVILLE (OVE)",25.0,-1249.5,"nonTower"],["PALO ALTO (PAO)",-688.5,2522.5,"towered"],["PARADISE (Pvt)",36,-1669,"private"],["PERRYMAN (Pvt)",1322.0,211.5,"private"],["PETALUMA (O69)",-1404.0,1052.5,"nonTower"],["PLACERVILLE (PVF)",1293.5,178.5,"nonTower"],["QUEEN OF THE VALLEY (Pvt)",-953.0,915.0,"heli"],["RANCHAERO (Pvt)",-335.5,-1686.5,"private"],["RANCHO MURIETA (RIU)",783.0,617.5,"nonTower"],["REID-HILLVIEW (RHV)",-255.5,2749.5,"towered"],["RENO/STEAD (RTS)",2569.0,-1599.5,"nonTower"],["RENO/TAHOE INTL (RNO)",2725.0,-1276.5,"towered"],["RICHVALE (Pvt)",-195.5,-1266.5,"private"],["RIEGO (Pvt)",112.0,115.5,"private"],["RIO LINDA (L36)",286.5,271.5,"nonTower"],["RIO VISTA (O88)",-87.5,1170.5,"nonTower"],["ROLLING THUNDER",2894.5,-1895.0,"private"],["SACRAMENTO EXEC (SAC)",211.5,577.5,"towered"],["SACRAMENTO INTL (SMF)",77.0,242.0,"towered"],["SACRAMENTO MATHER (MHR)",501.5,502.0,"towered"],["SAN CARLOS (SQL)",-887.0,2431.0,"towered"],["SAN FRANCISCO INTL (SFO)",-1069,2229,"towered"],["SAN RAFAEL (Pvt)",-1285.5,1495.5,"private"],["SANBORN (Pvt)",-360,-540,"private"],["SCHEIDEL (Pvt)",119.0,-55.0,"private"],["SILVER SPRINGS (SPZ)",3483.5,-1086.5,"nonTower"],["SKY WAY (Pvt)",592.0,765.5,"private"],["SKYDIVE (Pvt)",440.5,2029.0,"private"],["SONOMA SKYPARK (0Q9)",-1155.5,1043.0,"nonTower"],["SONOMA VALLEY (0Q3)",-1181.5,1115.5,"nonTower"],["SPANISH SPRINGS (N86)",2782.0,-1598.5,"nonTower"],["SPEZIA (Pvt)",154.5,1125.0,"private"],["STOCKTON METRO (SCK)",582.0,1727.0,"towered"],["SUNRISE (Pvt)",-107.0,-97.0,"private"],["SUTTER BUTTE DUSTERS (Pvt)",-69,-760,"private"],["SUTTER CO (O52)",53.5,-564.5,"nonTower"],["SWANSBORO",1320.5,43.0,"private"],["TIGER (N58)",3491.0,-1391.0,"nonTower"],["TRACY (TCY)",293,2097,"nonTower"],["TRAVIS AFB (SUU)",-435.5,1055.5,"towered"],["TURLOCK AIRPARK",1162.0,2506.0,"private"],["VALLEY CROP DUSTERS",625.0,2349.0,"private"],["VAN DYKE (Pvt)",218.0,-92.0,"private"],["VETTERS",616.0,1087.0,"private"],["WALLOM (Pvt)",630.0,1418.0,"private"],["WILLIAMS (Pvt)",-174.5,-1135.0,"private"],["WILLOWS / GLENN CO (WLW)",-842,-1300,"nonTower"],["YUBA-CO (MYV)",101.5,-501.5,"nonTower"]];
 const airportList=AIRPORT_POINTS.map(([name,x,y,kind],i)=>({id:String(i),name,point:[origin[0]+x,origin[1]+y],kind})).filter(a=>withinChart(a.point));
 const homeAirport=airportList.find(a=>a.name.endsWith('(MHR)'));
-const QUICK_AIRPORT_KEY='sectional104-quick-airport';
+const QUICK_AIRPORT_KEY='sectional104-quick-airport-v2';
 function loadQuickAirport(){try{const name=localStorage.getItem(QUICK_AIRPORT_KEY);return airportList.find(a=>a.name===name)||homeAirport}catch{return homeAirport}}
 let quickAirport=loadQuickAirport();
 let activeAirports=new Set(),showAllAirports=false,focusedAirport=null,linePoints=[],lineActive=false,lineVisible=true;
@@ -191,25 +201,40 @@ function airportCategory(a){
 function categoryLabel(a){return AIRPORT_CATEGORIES.find(c=>c[0]===airportCategory(a))?.[1]||'其他 Other'}
 function selectedAirport(){return airportList.find(a=>a.id===el('airportSelect').value)||null}
 function quickCode(a){return a===homeAirport?'KMHR':airportCode(a)}
-function fillAirportSelect(kind,preferred=null){
- const select=el('airportSelect');select.replaceChildren();
+function fillAirportSelect(kind,preferred=null,selectId='airportSelect'){
+ const select=el(selectId);select.replaceChildren();
  const placeholder=make('option','請選擇機場');placeholder.value='';placeholder.disabled=true;select.append(placeholder);
  const matches=airportList.filter(a=>airportCategory(a)===kind);
- for(const a of matches){const o=make('option',a.name);o.value=a.id;select.append(o)}
+ for(const a of matches){const o=make('option',a===homeAirport?'KMHR — '+a.name:a.name);o.value=a.id;select.append(o)}
  select.value=preferred&&matches.includes(preferred)?preferred.id:'';
  select.disabled=!matches.length;
+}
+function selectedQuickAirport(){return airportList.find(a=>a.id===el('quickAirportSelect').value)||null}
+function updateQuickControls(){
+ const a=selectedQuickAirport();el('quickConfirmBtn').disabled=!a||a===quickAirport;
+ el('quickStatus').textContent='目前快速定位：'+quickCode(quickAirport)+' · '+quickAirport.name+'。選擇後按確認才會變更。';
+}
+function showQuickPicker(open){
+ const picker=el('quickPicker');picker.hidden=!open;
+ el('quickSettingsBtn').setAttribute('aria-expanded',String(open));el('quickSettingsBtn').textContent=open?'設定定位 ▴':'設定定位 ▾';
+ if(open){showAirportPicker(false);const c=el('quickCategorySelect');c.value=airportCategory(quickAirport);fillAirportSelect(c.value,quickAirport,'quickAirportSelect');updateQuickControls()}
+ requestDraw();
+}
+function showAirportPicker(open){
+ const picker=el('airportPicker');picker.hidden=!open;el('airportToolsBtn').setAttribute('aria-expanded',String(open));el('airportToolsBtn').textContent=open?'機場 ▴':'機場 ▾';
+ if(open)showQuickPicker(false);
+ requestDraw();
 }
 function setQuickAirport(a){
  if(!a)return;
  quickAirport=a;try{localStorage.setItem(QUICK_AIRPORT_KEY,a.name)}catch{}
- updateAirportControls();goAirport(a);
+ updateAirportControls();showQuickPicker(false);goAirport(a);
 }
 function markerIsVisible(a){return showAllAirports||activeAirports.has(a.id)}
 function updateAirportControls(){
  const a=selectedAirport(),visible=!!a&&markerIsVisible(a);
  el('airportMarkBtn').textContent=visible?'取消標記':'顯示標記';el('airportMarkBtn').setAttribute('aria-pressed',String(visible));
  el('airportMarkBtn').disabled=!a;el('airportGoBtn').disabled=!a;
- el('airportQuickBtn').disabled=!a||a===quickAirport;el('airportQuickBtn').textContent=a===quickAirport?'目前定位機場':'設為快速定位';el('airportQuickBtn').setAttribute('aria-pressed',String(!!a&&a===quickAirport));
  el('airportAllBtn').textContent=showAllAirports?'取消全部顯示':'顯示全部已定位機場';el('airportAllBtn').setAttribute('aria-pressed',String(showAllAirports));
  const home=markerIsVisible(quickAirport),code=quickCode(quickAirport);
  el('homeBtn').textContent='定位 '+code;el('homeBtn').title='定位 '+quickAirport.name;
@@ -254,20 +279,25 @@ function drawStudyOverlays(){
  if(lineVisible)linePoints.forEach((p,i)=>{const q=toScreen(p);if(!visible(q))return;const pin=make('div',i?'B':'A','line-pin');pin.style.left=q[0]+'px';pin.style.top=q[1]+'px';overlay.append(pin)})
 }
 function setupStudyTools(){
- const select=el('airportSelect'),category=el('airportCategorySelect');
- for(const [kind,label] of AIRPORT_CATEGORIES){const n=airportList.filter(a=>airportCategory(a)===kind).length;if(!n)continue;const o=make('option',label+'（'+n+'）');o.value=kind;category.append(o)}
- category.value=airportCategory(quickAirport);fillAirportSelect(category.value,quickAirport);
+ const select=el('airportSelect'),category=el('airportCategorySelect'),qc=el('quickCategorySelect'),qs=el('quickAirportSelect');
+ for(const [kind,label] of AIRPORT_CATEGORIES){const n=airportList.filter(a=>airportCategory(a)===kind).length;if(!n)continue;for(const target of [category,qc]){const o=make('option',label+'（'+n+'）');o.value=kind;target.append(o)}}
+ category.value=airportCategory(homeAirport);fillAirportSelect(category.value,homeAirport);
+ qc.value=airportCategory(quickAirport);fillAirportSelect(qc.value,quickAirport,'quickAirportSelect');
  category.onchange=()=>{fillAirportSelect(category.value);focusedAirport=null;updateAirportControls();requestDraw()};
+ qc.onchange=()=>{fillAirportSelect(qc.value,null,'quickAirportSelect');updateQuickControls()};
+ qs.onchange=updateQuickControls;
  el('homeBtn').onclick=()=>goAirport(quickAirport);el('homeMarkerBtn').onclick=()=>toggleAirport(quickAirport);
- el('airportQuickBtn').onclick=()=>setQuickAirport(selectedAirport());
- el('airportToolsBtn').onclick=()=>{const picker=el('airportPicker');picker.hidden=!picker.hidden;el('airportToolsBtn').setAttribute('aria-expanded',String(!picker.hidden));el('airportToolsBtn').textContent=picker.hidden?'機場 ▾':'機場 ▴';requestDraw()};
+ el('quickSettingsBtn').onclick=()=>showQuickPicker(el('quickPicker').hidden);
+ el('quickConfirmBtn').onclick=()=>setQuickAirport(selectedQuickAirport());
+ el('quickResetBtn').onclick=()=>setQuickAirport(homeAirport);
+ el('airportToolsBtn').onclick=()=>showAirportPicker(el('airportPicker').hidden);
  select.onchange=()=>{focusedAirport=selectedAirport();updateAirportControls();requestDraw()};
  el('airportGoBtn').onclick=()=>{const a=selectedAirport();if(a)goAirport(a)};el('airportMarkBtn').onclick=()=>{const a=selectedAirport();if(!a)return;const was=markerIsVisible(a);toggleAirport(a);if(!was)goAirport(a)};
  el('airportAllBtn').onclick=()=>{if(showAllAirports){showAllAirports=false;activeAirports.clear()}else{showAllAirports=true;fitAirports()}updateAirportControls();requestDraw()};
  el('airportClearBtn').onclick=()=>{activeAirports.clear();showAllAirports=false;updateAirportControls();requestDraw()};
  el('lineModeBtn').onclick=()=>{if(linePoints.length===2){lineVisible=!lineVisible;updateLineControls();requestDraw()}else if(lineActive)clearLine();else beginLine()};
  el('lineToggleBtn').onclick=()=>{lineVisible=!lineVisible;updateLineControls();requestDraw()};el('lineResetBtn').onclick=beginLine;el('lineClearBtn').onclick=clearLine;
- updateAirportControls();updateLineControls()
+ updateAirportControls();updateQuickControls();updateLineControls()
 }
 function scale(){return 2**(zoom-11)}
 function clamp(n,a,b){return Math.min(b,Math.max(a,n))}
