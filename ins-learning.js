@@ -31,8 +31,9 @@ export function renderInsLearning(root,active=()=>true){
   const total=all.reduce((s,c)=>s+counts(c).total,0),ready=all.reduce((s,c)=>s+c.pages.filter(p=>p.status==='ready').length,0),max=all.reduce((s,c)=>s+c.pageCount,0);
   studyHost.append(node('p',all.length+' 份講義 · '+ready+' / '+max+' 頁已整理 · '+total+' 題練習'));
   for(const c of all){const card=node('section',null,'panel met-slide-card'),n=counts(c);
-   card.append(node('h2',c.title),node('p',c.completedThrough+' / '+c.pageCount+' 頁已整理 · '+n.total+' 題','muted'),button('開啟講義',()=>open(c,state.last[c.id]||1),'button'));
-   if(state.last[c.id])card.append(button('接續第 '+state.last[c.id]+' 頁',()=>open(c,state.last[c.id])));
+   card.append(node('h2',c.title),node('p',c.completedThrough+' / '+c.pageCount+' 頁已整理 · '+n.total+' 題','muted'));
+   const actions=node('div',null,'course-nav-actions');actions.style.cssText='grid-column:2;grid-row:1 / span 2;display:flex;align-items:center;justify-content:flex-end;gap:6px;';actions.append(button('開啟講義',()=>open(c,state.last[c.id]||1),'button'));
+   if(state.last[c.id])actions.append(button('接續第 '+state.last[c.id]+' 頁',()=>open(c,state.last[c.id])));card.append(actions);
    if(c.nextPage<=c.pageCount)card.append(node('p','下次資料整理起點：PDF 第 '+c.nextPage+' 頁','muted'));
    card.classList.add('course-nav-card');studyHost.append(card);
   }
