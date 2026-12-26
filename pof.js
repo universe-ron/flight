@@ -42,17 +42,18 @@ function showPof(panel,allBank,quizDecks,formulaData) {
     bank=index===-1?allBank:quizDecks[index].questions.filter(q=>!q.unavailable);
     filter='all'; chapter='all'; page=1; rows.clear(); practice();
   }
+  const deckLabel=i=>'練習 '+String.fromCharCode(65+i);
   function menu() {
     panel.replaceChildren();
     panel.append(el('div','POF · PRINCIPLES OF FLIGHT','eyebrow'),el('h1','航空原理練習'));
     const section=el('section',null,'panel');
     section.style.marginTop='24px';
-    section.append(el('h2','第一部分｜綜合練習'),el('p','依照各份檔案的原題順序，獨立練習與核對。','muted'));
+    section.append(el('h2','第一部分｜綜合練習'),el('p','選擇各組練習，獨立作答與核對。','muted'));
     for(const [i,deck] of quizDecks.entries()){
       const count=deck.questions.filter(q=>!q.unavailable).length;
       const line=el('div',null,'quiz-actions');
       line.style.margin='12px 0';
-      const b=btn(deck.name.replace('.pdf','')+' · '+count+' 題 →',()=>openDeck(i),'button secondary');
+      const b=btn(deckLabel(i)+' · '+count+' 題 →',()=>openDeck(i),'button secondary');
       b.style.width='100%';b.style.textAlign='left';line.append(b);section.append(line);
     }
     const cumulative=el('section',null,'panel');cumulative.style.marginTop='24px';
@@ -67,7 +68,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
   }
   function practice() {
     panel.replaceChildren();
-    panel.append(el('div','POF · PRINCIPLES OF FLIGHT','eyebrow'),btn('← 返回 POF 分類',menu),el('h1',deckIndex===-1?'累積練習題庫':quizDecks[deckIndex].name.replace('.pdf','')));
+    panel.append(el('div','POF · PRINCIPLES OF FLIGHT','eyebrow'),btn('← 返回 POF 分類',menu),el('h1',deckIndex===-1?'累積練習題庫':deckLabel(deckIndex)));
     if(deckIndex!==-1){
       const missing=quizDecks[deckIndex].questions.filter(q=>q.unavailable);
       if(missing.length) panel.append(el('p','暫不開放（原圖缺失／直接教材未核對）：'+missing.map(q=>'Q'+q.number).join('、')+'（僅保留題號，不計分）','muted'));
