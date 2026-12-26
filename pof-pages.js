@@ -121,9 +121,9 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   }
   panel.append(nav(),node('h2','PDF 第 '+page+' / '+c.pageCount+' 頁｜'+p.topic),node('p',source(c,p),'muted'));
   if(examText(p)){const exam=node('p',examText(p));exam.style.cssText='font-weight:700;color:#b45309;background:#fff3cc;border-radius:5px;padding:5px 8px;width:fit-content;max-width:100%;margin:6px 0;overflow-wrap:anywhere;';exam.setAttribute('aria-label','期中考相關原始題號 '+p.midtermNumbers.map(n=>'Q'+n).join('、'));panel.append(exam);}
-  const local=node('section',null,'panel');panel.append(local);const grid=pdfViewer.mount(local,c,page,jumpTo,study,preview);
+  const local=node('section',null,'panel');panel.append(local);const grid=pdfViewer.mount(local,c,page,jumpTo,true,preview);
   const learning=node('section',null,'panel');learning.style.margin='14px 0';
-  const learnBtn=button(study?'隱藏重點':'顯示知識重點',()=>{study=!study;knowledge.hidden=!study;pdfViewer.setStudy(study);learnBtn.textContent=study?'隱藏重點，開始自我確認':'顯示知識重點';});
+  const learnBtn=button(study?'隱藏重點':'顯示知識重點',()=>{study=!study;knowledge.hidden=!study;learnBtn.textContent=study?'隱藏重點':'顯示知識重點';});
   const learningHead=node('div');learningHead.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;';const learningTitle=node('h3','知識學習');learningTitle.style.margin='0';learnBtn.style.cssText='margin:0;min-height:44px;padding:6px 8px;';learningHead.append(learningTitle,learnBtn);learning.append(learningHead);
   const knowledge=node('div');knowledge.hidden=!study;knowledge.append(node('p',p.knowledge));
   if(p.formula)knowledge.append(label('公式',p.formula));figure(knowledge,p,c,guard);forceFigures(knowledge,p);
