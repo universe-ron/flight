@@ -524,7 +524,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   function slideViewport(position,preview){
     if(position==='preview'&&preview){
       const host=panel.querySelector('[data-met-slide-host]');
-      return {mode:'preview',offset:preview.top,scrollTop:preview.scrollTop,frameHeight:preview.frameHeight,hostHeight:host?.getBoundingClientRect().height??0};
+      return {mode:'preview',offset:preview.top,scrollLeft:preview.scrollLeft??preview.scrollTop??0,frameHeight:preview.frameHeight,hostHeight:host?.getBoundingClientRect().height??0};
     }
     if(position!=='top')return {mode:'slide'};
     const nav=panel.querySelector('[data-met-slide-nav="top"]');
@@ -536,7 +536,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     if(viewport.mode==='preview'){
       const grid=panel.querySelector('[data-met-slide-thumbnails]');
       if(grid){
-        grid.scrollTop=viewport.scrollTop;
+        grid.scrollLeft=viewport.scrollLeft;
         window.scrollBy({top:grid.getBoundingClientRect().top-viewport.offset,behavior:'instant'});
       }
     }else if(viewport.mode==='keep'){
@@ -669,7 +669,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
           });
         }
       };
-      import('./met-slides.js?v=thumb-preview1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current,releaseHeight,(target,preview)=>goSlide(target,'preview',preview),viewport);}).catch(()=>{if(host.isConnected){host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';releaseHeight();}});
+      import('./met-slides.js?v=thumb-horizontal1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current,releaseHeight,(target,preview)=>goSlide(target,'preview',preview),viewport);}).catch(()=>{if(host.isConnected){host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';releaseHeight();}});
       panel.append(slideNav('top'));
       const pageNote=deck.pageNotes?.[current];
       if(pageNote){
