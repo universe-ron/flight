@@ -77,7 +77,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
     const status=el('p','','muted'); status.setAttribute('role','status'); panel.append(status);
     const controls=el('div',null,'quiz-actions'); panel.append(controls);
     const select=el('select'); select.setAttribute('aria-label','題型篩選');
-    for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['drawing','繪圖題'],['review','需要複習'],['mastered','已熟練'],['unmarked','尚未標記']]) { const o=el('option',t); o.value=v; select.append(o); }
+    for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['drawing','繪圖題']]) { const o=el('option',t); o.value=v; select.append(o); }
     select.value=filter; select.onchange=()=>{filter=select.value;page=1;practice();};
     const chapterSelect=el('select');chapterSelect.setAttribute('aria-label','教材章節篩選');for (const [v,t] of [['all','所有章節'],['1','Ch.1 Basics'],['2','Ch.2(a) Aerodynamics'],['2b','Ch.2(b) Lift and drag'],['3','Ch.3 High-lift devices'],['4','Ch.4 Controls'],['5','Ch.5 Stability'],['6','Ch.6 Stall'],['7','Ch.7 Maneuvers']]) { const o=el('option',t);o.value=v;chapterSelect.append(o); } chapterSelect.value=chapter;chapterSelect.onchange=()=>{chapter=chapterSelect.value;page=1;practice();};controls.append(select,chapterSelect,btn('重新練習',()=>{if(!confirm('清除本分類的答對／答錯紀錄？熟練度會保留。'))return;for(const q of bank) results.delete(key(q));save();rows.clear();page=1;practice();}));
     const items=bank.filter(q=>(chapter==='all'||q.chapter===chapter)&&(filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||(results.get(key(q))===false&&mastery[key(q)]!=='yes')):filter==='mastered'?mastery[key(q)]==='yes':filter==='unmarked'?!mastery[key(q)]:type(q)===filter)));
@@ -114,7 +114,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
     controls.before(summary);
     pagination('上方');
     if (!items.length) panel.append(el('p','目前沒有符合的題目。','muted'));
-    refresh=()=>{status.textContent='本題庫 '+bank.length+' 題｜已作答 '+bank.filter(q=>results.has(key(q))).length+'｜答對 '+bank.filter(q=>results.get(key(q))===true).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length+(panel.dataset.storageWarning?'｜無法儲存本機紀錄':'');};
+    refresh=()=>{status.textContent='本題庫 '+bank.length+' 題';};
     refresh();
     for(const [offset,q] of visible.entries()){
       if (rows.has(q)) {
@@ -144,19 +144,12 @@ function showPof(panel,allBank,quizDecks,formulaData) {
       if(q.diagram?.src?.startsWith('data:image/svg+xml;charset=utf-8,')){const figure=el('figure');figure.style.margin='12px 0';const img=el('img');img.src=q.diagram.src;img.alt=q.diagram.label;img.style.width='100%';img.style.maxWidth='620px';img.style.height='auto';img.style.display='block';figure.append(img,el('figcaption',q.diagram.label,'muted'));answer.append(figure);}
       if(q.original)answer.append(el('strong','Original Text｜教材原文、公式或圖表標題'),el('p',q.original));
       if(q.source)answer.append(el('p','Source｜'+q.source,'muted'));
-      const marks=el('div',null,'quiz-actions');
-      const mark=el('span',mastery[k]==='yes'?'已熟練':mastery[k]==='no'?'需要複習':'尚未標記','muted');
-      for(const [v,label] of [['no','需要複習'],['yes','已熟練']])marks.append(btn(label,()=>{mastery[k]=v;save();mark.textContent=label;refresh();}));
-      marks.append(mark);row.append(marks);
-      const reveal=btn('顯示答案與解析',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案與解析':'隱藏答案';});
-      function check(value){const ok=(q.answers||[]).some(a=>equivalent(a,value));results.set(k,ok);save();feedback.className=ok?'met-ok':'met-error';feedback.textContent=ok?'✓ Correct — 正確':'✗ Incorrect — 再複習';answer.hidden=false;reveal.textContent='隱藏答案';if(!ok){mastery[k]='no';save();mark.textContent='需要複習';}refresh();}
-      if(t==='choice'){
-        const group=el('div'); for(const [j,opt] of (q.options||[]).entries()){const label=el('label');label.style.display='block';label.style.margin='10px 0';const radio=el('input');radio.type='radio';radio.name='pof-choice-'+k;radio.value=opt;radio.style.width='auto';radio.onchange=()=>check(opt);label.append(radio,' '+String.fromCharCode(65+j)+'. '+opt);group.append(label);}row.append(group);
-      }else if(t==='fill'){
-        const form=el('form');const input=el('input');input.autocomplete='off';input.spellcheck=false;input.style.width='min(100%, 28em)';input.placeholder=q.multi?'多個答案請以分號 ; 隔開':'輸入英文答案或數值';input.setAttribute('aria-label','填充答案');const submit=el('button','確認答案','button');submit.type='submit';form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(input.value.trim())check(input.value);};row.append(form);
-      }else {row.append(el('p',t==='drawing'?'先在紙上畫圖，再揭曉對照。':'先口頭作答，再揭曉對照。','muted'));const self=el('div',null,'quiz-actions'); self.append(btn('自評：答對',()=>{results.set(k,true);save();feedback.className='met-ok';feedback.textContent='✓ 自評正確';refresh();}),btn('自評：答錯',()=>{results.set(k,false);mastery[k]='no';save();mark.textContent='需要複習';feedback.className='met-error';feedback.textContent='需複習';refresh();}));answer.append(self);}
-      rows.set(q,row);
-      row.append(feedback,reveal,answer);panel.append(row);
+      const review=btn('＋ 複習',()=>{try{const items=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}');const id='POF:bank:'+k;if(items[id])delete items[id];else items[id]={subject:'POF',deck:q.chapter?'Ch. '+q.chapter:'綜合練習',page:Number(String(q.source||'').match(/PDF p\.(\d+)/)?.[1]||0),prompt:q.prompt,translation:q.translation,answers:q.answers||[],note:q.note,source:q.source,symbols:q.diagram?[q.diagram]:[]};localStorage.setItem('flight-subject-review-v1',JSON.stringify(items));refreshReview();}catch{alert('無法儲存複習列表');}});
+      function refreshReview(){try{review.textContent=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}')['POF:bank:'+k]?'✓ 已加入':'＋ 複習';}catch{}}refreshReview();
+      const reveal=btn('顯示答案',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案':'收合答案';});
+      const bar=el('div',null,'quiz-actions');bar.style.cssText='display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;';bar.append(review,reveal);row.append(bar);
+      if(t==='choice'){const group=el('div');for(const [j,opt] of (q.options||[]).entries())group.append(el('p',String.fromCharCode(65+j)+'. '+opt));row.append(group);}
+      rows.set(q,row);row.append(answer);panel.append(row);
     }
     pagination('下方');
   }
