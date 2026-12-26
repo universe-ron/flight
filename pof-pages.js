@@ -1,4 +1,4 @@
-import {createPofPdfViewer} from './pof-pdf-viewer.js?v=2';
+import {createPofPdfViewer} from './pof-pdf-viewer.js?v=3';
 // POF chapter page study: independent from existing quiz bank and progress.
 const STORAGE='flight-pof-page-study-v1';
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
@@ -52,7 +52,7 @@ export async function renderPofPages(panel,back,quizDecks=[]){
  let state={marks:{},last:{}},storageWarning=false;
  try{const saved=JSON.parse(localStorage.getItem(STORAGE)||'{}');state={marks:saved?.marks||{},last:saved?.last||{}};}catch{storageWarning=true;}
  const save=()=>{try{localStorage.setItem(STORAGE,JSON.stringify(state));}catch{storageWarning=true;}};
- const imgs=new Map(),pdfViewer=createPofPdfViewer();let chapter=null,page=1,filter='all',study=true,renderId=0;
+ const imgs=new Map(),pdfViewer=createPofPdfViewer({horizontal:true});let chapter=null,page=1,filter='all',study=true,renderId=0;
  function counts(c){const qs=c.pages.flatMap(p=>p.questions);return {total:qs.length,mastered:qs.filter(q=>state.marks[q.id]==='mastered').length,review:qs.filter(q=>state.marks[q.id]==='review').length};}
  function progress(c){const a=counts(c);return a.mastered+' / '+a.total+' 題已熟練 · '+a.review+' 題需複習';}
  function header(title){
@@ -152,7 +152,7 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   }
   panel.append(nav());
   // Rebuilds the question area without snapping the document or thumbnail list to the top.
-  if(preview&&grid){const restore=()=>{if(guard!==renderId||!grid.isConnected)return;grid.scrollTop=preview.scrollTop;const scrolling=document.scrollingElement;if(scrolling)scrolling.scrollTop+=grid.getBoundingClientRect().top-preview.top;};restore();requestAnimationFrame(restore);}
+  if(preview&&grid){const restore=()=>{if(guard!==renderId||!grid.isConnected)return;grid.scrollLeft=preview.scrollLeft??0;const scrolling=document.scrollingElement;if(scrolling)scrolling.scrollTop+=grid.getBoundingClientRect().top-preview.top;};restore();requestAnimationFrame(restore);}
  }
  overview();
 }
