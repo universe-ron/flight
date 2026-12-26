@@ -4918,6 +4918,3449 @@
           "MET quiz 2.pdf｜Q17"
         ],
         "original": "PPT 1 p.87: Maximum temperature happens during in 2 P.M. and 5 P.M."
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-004-01",
+        "number": 288,
+        "type": "fill",
+        "prompt": "The atmosphere contains gases and suspended ___.",
+        "translation": "大氣除了氣體以外也含有何種懸浮物？",
+        "answers": [
+          "solids",
+          "solid particles",
+          "particles"
+        ],
+        "note": "課堂描述大氣由氣體及懸浮固體構成，亦含水氣與雲降水。",
+        "source": "PPT 1.pdf · PDF p.4",
+        "original": "a cloud of gas and suspended solids.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "4"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-004-02",
+        "number": 289,
+        "type": "short",
+        "prompt": "Name three examples of atmospheric moisture listed in the lecture.",
+        "translation": "依講義列出三個大氣水分的例子。",
+        "answers": [
+          "Vapor, clouds and precipitation."
+        ],
+        "note": "按教材列出的 water-related examples。",
+        "source": "PPT 1.pdf · PDF p.4",
+        "original": "moisture (e.g., vapor, clouds, and precipitation).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "4"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-006-01",
+        "number": 290,
+        "type": "fill",
+        "prompt": "Oxygen comprises ___% of dry air by volume in Table 4-1.",
+        "translation": "乾空氣成分表中 O₂ 體積百分比？",
+        "answers": [
+          "20.947",
+          "20.95",
+          "20.9",
+          "21"
+        ],
+        "note": "按本教材舊表數字 20.947%，概略 21%。",
+        "source": "PPT 1.pdf · PDF p.6",
+        "original": "Table 4-1: Oxygen 20.947%.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-006-02",
+        "number": 291,
+        "type": "fill",
+        "prompt": "Argon comprises ___% of dry air by volume in the table.",
+        "translation": "乾空氣成分表中 Ar 體積百分比？",
+        "answers": [
+          "0.934",
+          "0.93",
+          "0.9"
+        ],
+        "note": "按表，氬為第三大成分。",
+        "source": "PPT 1.pdf · PDF p.6",
+        "original": "Table 4-1: Argon 0.934%.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-006-03",
+        "number": 292,
+        "type": "fill",
+        "prompt": "According to this historical table, CO2 is listed as ___% by volume.",
+        "translation": "按這份教材的舊資料表，CO₂ 體積百分比多少？",
+        "answers": [
+          "0.033",
+          "0.03"
+        ],
+        "note": "依舊講義表作答，並非目前實際大氣 CO₂ 濃度。",
+        "source": "PPT 1.pdf · PDF p.6",
+        "original": "Table 4-1: Carbon Dioxide 0.033%.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-006-04",
+        "number": 293,
+        "type": "fill",
+        "prompt": "What is the full meaning of ppm, used for trace gases in Table 4-1? ___",
+        "translation": "微量氣體單位 ppm 全稱？",
+        "answers": [
+          "parts per million",
+          "part per million"
+        ],
+        "note": "百萬分率，1 ppm 等於 0.0001%。",
+        "source": "PPT 1.pdf · PDF p.6",
+        "original": "Table 4-1: parts per million.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-007-01",
+        "number": 294,
+        "type": "fill",
+        "prompt": "According to the slide, a convenient but non-mandatory example size of an air parcel is one cubic ___.",
+        "translation": "講義舉例的 air parcel 體積單位為一立方什麼？",
+        "answers": [
+          "centimeter",
+          "centimetre",
+          "cm"
+        ],
+        "note": "講義強調沒有精確數值定義，只舉一立方公分作為方便概念。",
+        "source": "PPT 1.pdf · PDF p.7",
+        "original": "a cubic centimeter of air might fit well into most contexts.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-007-02",
+        "number": 295,
+        "type": "short",
+        "prompt": "Why must an air parcel be small enough while containing a large number of molecules?",
+        "translation": "為何 air parcel 要夠小，但同時又包含大量分子？",
+        "answers": [
+          "It contains enough molecules to define bulk properties, while remaining small enough for those properties to be approximately uniform."
+        ],
+        "note": "足夠分子使巨觀量可定義，範圍夠小使其性質近似一致。",
+        "source": "PPT 1.pdf · PDF p.7",
+        "original": "large enough ... number of molecules, but small enough ... approximately uniform.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-01",
+        "number": 296,
+        "type": "fill",
+        "prompt": "What is the full name of the unit “mi” on the right-hand vertical axis? ___",
+        "translation": "右側高度刻度 mi 的英文全稱？",
+        "answers": [
+          "mile",
+          "miles",
+          "statute mile"
+        ],
+        "note": "圖的 mi 是英里（statute mile），不是 NM 海里。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: right axis “mi”.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-02",
+        "number": 297,
+        "type": "fill",
+        "prompt": "One statute mile is approximately ___ km.",
+        "translation": "一英里約等於多少公里？",
+        "answers": [
+          "1.609",
+          "1.61",
+          "1.6"
+        ],
+        "note": "1 mi = 1609.344 m；不要與 1 NM = 1852 m 混淆。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: km and mi axes; unit conversion (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-03",
+        "number": 298,
+        "type": "fill",
+        "prompt": "Which axis represents temperature in Figure 4-1? The ___ axis.",
+        "translation": "圖中哪一個軸是溫度？",
+        "answers": [
+          "horizontal",
+          "x",
+          "x-axis"
+        ],
+        "note": "橫軸為 °C，縱軸才是高度。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Temperature °C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-04",
+        "number": 299,
+        "type": "fill",
+        "prompt": "The yellow line represents the change of ___ with height.",
+        "translation": "黃色線代表哪個物理量隨高度變化？",
+        "answers": [
+          "temperature",
+          "air temperature"
+        ],
+        "note": "沿黃色線由下往上可判斷不同高度的升溫、降溫或等溫。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Temperature change with height.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-05",
+        "number": 300,
+        "type": "fill",
+        "prompt": "In the troposphere, the yellow line slopes toward ___ temperatures as height increases.",
+        "translation": "對流層中，往上沿黃線會往較高或較低溫度？",
+        "answers": [
+          "lower",
+          "colder"
+        ],
+        "note": "向左代表溫度降低，故 troposphere 的 T 通常隨高度下降。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: yellow temperature profile.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-06",
+        "number": 301,
+        "type": "fill",
+        "prompt": "Near the tropopause, a vertical segment of the temperature curve indicates a(n) ___ layer.",
+        "translation": "在對流層頂附近，溫度曲線垂直代表什麼層？",
+        "answers": [
+          "isothermal",
+          "isothermal layer"
+        ],
+        "note": "縱軸高度增加而橫軸溫度近乎不變；不是溫度快速變化。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: nearly vertical segment near tropopause.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-07",
+        "number": 302,
+        "type": "fill",
+        "prompt": "The approximate mean height of the tropopause is ___ metres (use the 11 km label).",
+        "translation": "根據 11 km 標示，對流層頂平均約幾公尺？",
+        "answers": [
+          "11000",
+          "11,000",
+          "11000 m"
+        ],
+        "note": "11 km × 1000 = 11,000 m。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: 11 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-08",
+        "number": 303,
+        "type": "fill",
+        "prompt": "Convert the 11 km tropopause height to feet, rounded to the nearest thousand feet: ___ ft.",
+        "translation": "11 km 換算成英尺，取最接近千英尺？",
+        "answers": [
+          "36000",
+          "36,000",
+          "36,000 ft"
+        ],
+        "note": "11,000 ÷ 0.3048 = 36,089.2 ft，概略 36,000 ft。",
+        "source": "PPT 1.pdf · PDF p.8；PPT 1.pdf · PDF p.10, 23",
+        "original": "Fig. 4-1: 11 km; PPT 1 p.10: 36,000 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-09",
+        "number": 304,
+        "type": "fill",
+        "prompt": "The 11 km tropopause corresponds to approximately ___ statute miles (one decimal place).",
+        "translation": "11 km 約等於幾英里？取小數一位。",
+        "answers": [
+          "6.8",
+          "6.84"
+        ],
+        "note": "11 ÷ 1.609344 = 6.835 mi，約 6.8 mi。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: km/mi scale; conversion (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-10",
+        "number": 305,
+        "type": "fill",
+        "prompt": "What is the name of the flat, spreading top of the thunderstorm drawn near the tropopause? ___",
+        "translation": "接近對流層頂的雷雨雲平坦外展頂部稱為什麼？",
+        "answers": [
+          "anvil",
+          "anvil head",
+          "anvil top",
+          "incus"
+        ],
+        "note": "Cb 到達穩定層後垂直發展受抑制，冰晶雲頂常向水平方向展開成砧狀。強對流仍可能 overshoot。",
+        "source": "PPT 1.pdf · PDF p.8；PPT 3.pdf · PDF p.26–27（雲種補充）",
+        "original": "Fig. 4-1: anvil-shaped cloud at tropopause; PPT 3.pdf p.27: Towering with “Anvil head”.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-11",
+        "number": 306,
+        "type": "fill",
+        "prompt": "The thunderstorm cloud shown with a flattened top is a ___ cloud (cloud genus).",
+        "translation": "圖中帶有平坦雲頂的雷雨雲雲屬為何？",
+        "answers": [
+          "cumulonimbus",
+          "Cb"
+        ],
+        "note": "Cumulonimbus（積雨雲）可形成 anvil，圖示是垂直發展的雷雨雲。",
+        "source": "PPT 1.pdf · PDF p.8；PPT 3.pdf · PDF p.26–27（雲種補充）",
+        "original": "Fig. 4-1: thunderstorm illustration (圖形判讀); PPT 3.pdf p.26–27: Cumulonimbus (Cb) with Anvil.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-12",
+        "number": 307,
+        "type": "short",
+        "prompt": "Why does a cumulonimbus anvil tend to spread horizontally near the tropopause? ",
+        "translation": "為什麼積雨雲的砧狀頂在對流層頂附近向水平方向展開？",
+        "answers": [
+          "Stable air near the tropopause limits vertical development, so the cloud spreads horizontally."
+        ],
+        "note": "對流層頂附近的穩定層阻礙繼續上升，故向水平擴散；強上升氣流可能短暫突破。",
+        "source": "PPT 1.pdf · PDF p.8；PPT 3.pdf · PDF p.26–27（雲種補充）",
+        "original": "Fig. 4-1: anvil shape and near-isothermal profile; physical interpretation.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-13",
+        "number": 308,
+        "type": "fill",
+        "prompt": "Which atmospheric layer is depicted with a weather balloon? ___",
+        "translation": "左側小圖的氣象探空氣球位在哪一層？",
+        "answers": [
+          "stratosphere"
+        ],
+        "note": "圖將氣球畫在約 20–30 km 的平流層；探空氣球由地面上升，並非永遠只在該層。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Weather Balloon.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-14",
+        "number": 309,
+        "type": "fill",
+        "prompt": "Which layer is depicted with meteors? ___",
+        "translation": "流星在圖中標示在哪一層？",
+        "answers": [
+          "mesosphere"
+        ],
+        "note": "流星多在中氣層附近發光／燒蝕，圖以此代表該層。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Meteors.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-15",
+        "number": 310,
+        "type": "fill",
+        "prompt": "Which layer contains the aurora illustration? ___",
+        "translation": "極光圖示在哪一層？",
+        "answers": [
+          "thermosphere"
+        ],
+        "note": "圖中極光標於 thermosphere 的較低部分。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Aurora.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-16",
+        "number": 311,
+        "type": "fill",
+        "prompt": "The shuttle illustration is placed in the ___.",
+        "translation": "太空梭圖示在哪一層？",
+        "answers": [
+          "thermosphere"
+        ],
+        "note": "按左側示意圖判讀，非指所有太空梭任務都固定在同一高度。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Shuttle.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-17",
+        "number": 312,
+        "type": "fill",
+        "prompt": "The outermost layer shown on the left is the ___.",
+        "translation": "左側圖最外面一層叫什麼？",
+        "answers": [
+          "exosphere"
+        ],
+        "note": "Exosphere 在圖上約自 600 km 開始，邊界為示意值。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Exosphere.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-18",
+        "number": 313,
+        "type": "fill",
+        "prompt": "The approximate altitude of the start of the exosphere in the left-hand diagram is ___ km.",
+        "translation": "左圖外氣層起點約幾公里？",
+        "answers": [
+          "600",
+          "600 km"
+        ],
+        "note": "依示意圖約 600 km，並非固定不變的物理邊界。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: 600 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-19",
+        "number": 314,
+        "type": "fill",
+        "prompt": "What is the general temperature trend with height in the upper stratosphere? ___",
+        "translation": "上部平流層溫度隨高度如何變化？",
+        "answers": [
+          "increases",
+          "increasing",
+          "warms",
+          "rises"
+        ],
+        "note": "臭氧吸收 UV，使中上部平流層增溫。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: upward-right segment in stratosphere.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-20",
+        "number": 315,
+        "type": "fill",
+        "prompt": "Which layer shows decreasing temperature between the stratopause and mesopause? ___",
+        "translation": "平流層頂與中氣層頂之間，哪一層溫度隨高度降低？",
+        "answers": [
+          "mesosphere"
+        ],
+        "note": "黃線在這段往左移，代表中氣層隨高度降溫。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Mesosphere.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-21",
+        "number": 316,
+        "type": "fill",
+        "prompt": "In which layer above the mesopause does temperature rise strongly with height? ___",
+        "translation": "中氣層頂以上，哪一層溫度隨高度大幅上升？",
+        "answers": [
+          "thermosphere"
+        ],
+        "note": "圖中 thermosphere 黃線明顯往右上。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Thermosphere.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-22",
+        "number": 317,
+        "type": "fill",
+        "prompt": "At roughly 50 km, the right-hand scale reads approximately ___ mi.",
+        "translation": "右側英里刻度，50 km 約對應幾英里？",
+        "answers": [
+          "31",
+          "31.1"
+        ],
+        "note": "50 ÷ 1.609344 ≈ 31.1 mi；圖上 31 mi。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: 50 km / 31 mi.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-23",
+        "number": 318,
+        "type": "fill",
+        "prompt": "Which boundary is near the coldest point of the upper-atmosphere profile around 85–90 km? ___",
+        "translation": "圖上約 85–90 km 的高層大氣低溫轉折點稱為什麼？",
+        "answers": [
+          "mesopause"
+        ],
+        "note": "中氣層頂附近曲線由降溫轉升溫。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Mesopause.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-24",
+        "number": 319,
+        "type": "short",
+        "prompt": "List the five atmospheric layers from the surface outward.",
+        "translation": "由地表往外依序列出五個大氣層。",
+        "answers": [
+          "Troposphere, stratosphere, mesosphere, thermosphere, exosphere."
+        ],
+        "note": "重點順序：對流層、平流層、中氣層、熱氣層、外氣層。pause 是分界，不是額外一個主要層。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: five layers.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-25",
+        "number": 320,
+        "type": "short",
+        "prompt": "Besides average temperature changes, name the other three properties used to classify the layers.",
+        "translation": "除平均溫度變化外，列出劃分大氣層的另外三項特性。",
+        "answers": [
+          "Chemical composition, movement, and density."
+        ],
+        "note": "其他三項為化學組成、運動與密度，按講義逐字考點。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Based on ... chemical composition, movement, and density.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-26",
+        "number": 321,
+        "type": "fill",
+        "prompt": "What suffix is used for a boundary between two atmospheric layers, such as the tropopause? ___",
+        "translation": "例如 tropopause，這種大氣層轉折分界的英文後綴？",
+        "answers": [
+          "pause",
+          "-pause"
+        ],
+        "note": "H 筆記補充 pause 為溫度垂直變化的轉折位置；不表示所有邊界都是一整段等溫。",
+        "source": "PPT 1.pdf · PDF p.8; MET-1 NOTE(Hank).pdf · PDF p.8",
+        "original": "H p.8: pause (handwritten).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-27",
+        "number": 322,
+        "type": "fill",
+        "prompt": "In the standard atmosphere, what is the temperature at the tropopause? ___ °C.",
+        "translation": "標準大氣的對流層頂溫度為多少攝氏度？",
+        "answers": [
+          "-56.5",
+          "−56.5",
+          "-56.5°C"
+        ],
+        "note": "p.8 圖是概略示意溫度剖面，數值以 p.9、10、13、23 ISA 表為準，不直接從 p.8 示意黃線取精確值。",
+        "source": "PPT 1.pdf · PDF p.8；PPT 1.pdf · PDF p.9, 13, 23",
+        "original": "PPT 1 p.9: −56.5°C; p.13 standard atmosphere.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-28",
+        "number": 323,
+        "type": "fill",
+        "prompt": "In Figure 4-1, the nearly vertical yellow segment above the 11 km mark extends to about ___ km.",
+        "translation": "Figure 4-1 中，11 km 上方近乎垂直的等溫線段延伸至約多少公里？",
+        "answers": [
+          "20",
+          "20 km"
+        ],
+        "note": "圖與 Ron 筆記標出等溫段約到 20 km；ISA 11–20 km 為等溫。",
+        "source": "PPT 1.pdf · PDF p.8; PPT 1_Ron.pdf · PDF p.8",
+        "original": "Fig. 4-1: vertical line ending near 20 km; PPT 1_Ron p.8.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-008-29",
+        "number": 324,
+        "type": "fill",
+        "prompt": "How much temperature change occurs when ascending along an exactly vertical segment on this height–temperature graph? ___ °C.",
+        "translation": "沿本頁高度－溫度圖的完全垂直線段上升，溫度變化量為多少？",
+        "answers": [
+          "0",
+          "zero"
+        ],
+        "note": "橫軸是溫度，垂直線的橫座標固定；溫度不變。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Fig. 4-1: Temperature °C (horizontal).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-009-01",
+        "number": 325,
+        "type": "fill",
+        "prompt": "Using the 48 km label on this slide, stratopause height is approximately ___ ft (nearest thousand).",
+        "translation": "按本頁 48 km，換算平流層頂約多少英尺（取千位）？",
+        "answers": [
+          "157000",
+          "157,000",
+          "157000 ft",
+          "157480"
+        ],
+        "note": "48,000 ÷ 0.3048 = 157,480 ft，約 157,000 ft。p.8、15 則使用約 50 km，題目要看指定頁。",
+        "source": "PPT 1.pdf · PDF p.9",
+        "original": "Stratopause - 48 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-009-02",
+        "number": 326,
+        "type": "fill",
+        "prompt": "Using 85 km, the mesopause lies approximately ___ ft high (nearest thousand).",
+        "translation": "85 km 的中氣層頂約多少英尺（取千位）？",
+        "answers": [
+          "279000",
+          "279,000",
+          "278871"
+        ],
+        "note": "85,000 ÷ 0.3048 = 278,871 ft。",
+        "source": "PPT 1.pdf · PDF p.9",
+        "original": "Mesopause - 85 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-009-03",
+        "number": 327,
+        "type": "fill",
+        "prompt": "The 100 km reference line in the right-hand diagram is called the ___ line.",
+        "translation": "右圖 100 km 的參考界線稱為什麼？",
+        "answers": [
+          "Karman",
+          "Kármán",
+          "Karman line",
+          "Kármán line"
+        ],
+        "note": "Kármán line 是常用的太空高度參考界線。",
+        "source": "PPT 1.pdf · PDF p.9",
+        "original": "100 km (Kármán line).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-009-04",
+        "number": 328,
+        "type": "fill",
+        "prompt": "The temperature label at the tropopause on the simplified profile is ___ °C.",
+        "translation": "簡化剖面圖在對流層頂標示的溫度是多少？",
+        "answers": [
+          "-56.5",
+          "−56.5",
+          "-56.5°C"
+        ],
+        "note": "按本頁標示 -56.5°C，標準海平面 +15°C；不是說實際所有 tropopause 都同溫。",
+        "source": "PPT 1.pdf · PDF p.9",
+        "original": "Fig. p.9: −56.5°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-010-01",
+        "number": 329,
+        "type": "fill",
+        "prompt": "In the troposphere, the approximate standard temperature drop from sea level to the tropopause is ___ °C.",
+        "translation": "從標準海平面到對流層頂，溫度總共下降幾度？",
+        "answers": [
+          "71.5",
+          "71.5°C"
+        ],
+        "note": "15 − (−56.5) = 71.5°C；溫差是正的下降幅度。",
+        "source": "PPT 1.pdf · PDF p.10",
+        "original": "15°C to −56.5°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "10"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-010-02",
+        "number": 330,
+        "type": "fill",
+        "prompt": "The Fahrenheit temperature at the standard tropopause is about ___ °F on this slide.",
+        "translation": "按本頁標示，標準對流層頂約多少華氏度？",
+        "answers": [
+          "-70",
+          "−70",
+          "-69.7"
+        ],
+        "note": "−56.5 × 1.8 + 32 = −69.7°F；此頁取整 −70°F。",
+        "source": "PPT 1.pdf · PDF p.10",
+        "original": "−56.5°C (−70°F).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "10"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-01",
+        "number": 331,
+        "type": "fill",
+        "prompt": "At the equator, the tropopause is approximately ___ ft according to the handwritten note (rounded).",
+        "translation": "根據手寫筆記，赤道對流層頂高度概略幾英尺？",
+        "answers": [
+          "60000",
+          "60,000"
+        ],
+        "note": "18–20 km = 59,055–65,617 ft；筆記概略 60,000 ft。",
+        "source": "PPT 1.pdf · PDF p.11; PPT 1_Ron.pdf · PDF p.11; MET-1 NOTE(Hank).pdf · PDF p.11",
+        "original": "PPT 1_Ron p.11 and H p.11: 60000 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-02",
+        "number": 332,
+        "type": "fill",
+        "prompt": "At 50° N or S, the 9 km tropopause height is approximately ___ ft (rounded to ten thousand).",
+        "translation": "50° 南北緯 9 km 的對流層頂，約幾英尺（取萬位）？",
+        "answers": [
+          "30000",
+          "30,000"
+        ],
+        "note": "9,000 ÷ 0.3048 ≈ 29,528 ft；筆記為 30,000 ft。",
+        "source": "PPT 1.pdf · PDF p.11; PPT 1_Ron.pdf · PDF p.11; MET-1 NOTE(Hank).pdf · PDF p.11",
+        "original": "PPT 1_Ron p.11 and H p.11: 30000 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-03",
+        "number": 333,
+        "type": "fill",
+        "prompt": "At the poles, a 6 km tropopause is about ___ ft, rounded to ten thousand.",
+        "translation": "極地 6 km 的對流層頂約幾英尺（取萬位）？",
+        "answers": [
+          "20000",
+          "20,000"
+        ],
+        "note": "6,000 ÷ 0.3048 ≈ 19,685 ft。",
+        "source": "PPT 1.pdf · PDF p.11; MET-1 NOTE(Hank).pdf · PDF p.11",
+        "original": "H p.11: 20000 ft; PPT 1 p.11: 6 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-04",
+        "number": 334,
+        "type": "fill",
+        "prompt": "At the equator, the slide gives ___ statute miles for the tropopause height.",
+        "translation": "赤道的對流層頂，本頁標示多少英里？",
+        "answers": [
+          "11-12",
+          "11–12",
+          "11 to 12"
+        ],
+        "note": "講義以 18–20 km 對應概略 11–12 mi。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "18–20 km (11–12 miles (mi)).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-05",
+        "number": 335,
+        "type": "fill",
+        "prompt": "At 50° latitude the 9 km height corresponds to ___ mi on the slide.",
+        "translation": "50° 緯度的 9 km，本頁標示幾英里？",
+        "answers": [
+          "5.6"
+        ],
+        "note": "9 ÷ 1.609344 ≈ 5.59 mi。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "9 km (5.6 mi).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-06",
+        "number": 336,
+        "type": "fill",
+        "prompt": "At the poles, 6 km corresponds to ___ mi on the slide.",
+        "translation": "極地 6 km，本頁標示幾英里？",
+        "answers": [
+          "3.7"
+        ],
+        "note": "6 ÷ 1.609344 ≈ 3.73 mi。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "6 km (3.7 mi).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-07",
+        "number": 337,
+        "type": "fill",
+        "prompt": "The troposphere and tropopause collectively are termed the ___.",
+        "translation": "對流層與對流層頂合稱什麼？",
+        "answers": [
+          "lower atmosphere"
+        ],
+        "note": "依本頁定義合稱 lower atmosphere。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "Both the tropopause and the troposphere are known as the lower atmosphere.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-011-08",
+        "number": 338,
+        "type": "short",
+        "prompt": "Name the two main factors related to tropospheric depth variations.",
+        "translation": "對流層厚度變化主要與哪兩個因素有關？",
+        "answers": [
+          "Latitude and season.",
+          "Season and latitude."
+        ],
+        "note": "溫度與緯度、季節相關；赤道與夏季通常較厚。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "temperature variations ... closely associated with latitude and season.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-012-01",
+        "number": 339,
+        "type": "short",
+        "prompt": "Which colored layer surrounds Earth immediately in the p.12 illustration? Name the atmospheric layer.",
+        "translation": "第 12 頁緊貼地球的黃色區域是哪個大氣層？",
+        "answers": [
+          "Troposphere."
+        ],
+        "note": "依圖黃色區包住地球，外側黑色分界是 tropopause。",
+        "source": "PPT 1.pdf · PDF p.12",
+        "original": "p.12 concentric layer illustration.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "12"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-013-01",
+        "number": 340,
+        "type": "fill",
+        "prompt": "What pressure is listed at 11 km in the standard atmosphere table? ___ hPa.",
+        "translation": "標準大氣表中 11 km 的氣壓是多少？",
+        "answers": [
+          "226",
+          "226.00",
+          "226 hPa"
+        ],
+        "note": "本頁列 226.00 hPa；p.26 另一表列 228.2 mb，依指定表作答。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "11 km / 36,000 ft / −56.5°C / 226.00 hPa.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-013-02",
+        "number": 341,
+        "type": "fill",
+        "prompt": "At 20 km, the table gives an altitude of ___ ft.",
+        "translation": "本頁 20 km 對照多少英尺？",
+        "answers": [
+          "65000",
+          "65,000"
+        ],
+        "note": "表中 65,000 ft 為取整值；精確換算約 65,617 ft。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "20 km / 65,000 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-013-03",
+        "number": 342,
+        "type": "fill",
+        "prompt": "The pressure at 20 km in this table is ___ hPa.",
+        "translation": "本表 20 km 的氣壓是多少？",
+        "answers": [
+          "54.7",
+          "54.70"
+        ],
+        "note": "高度增加，標準大氣氣壓降低。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "20 km / 54.70 hPa.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-013-04",
+        "number": 343,
+        "type": "fill",
+        "prompt": "At 32 km, the table lists a temperature of ___ °C.",
+        "translation": "32 km 的表列溫度是多少？",
+        "answers": [
+          "-44.5",
+          "−44.5"
+        ],
+        "note": "此段平流層升溫；不能沿用對流層 2°C/1000ft。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "32 km / −44.5°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-013-05",
+        "number": 344,
+        "type": "fill",
+        "prompt": "What is the listed pressure at 32 km? ___ hPa.",
+        "translation": "32 km 表列氣壓為多少？",
+        "answers": [
+          "8.68"
+        ],
+        "note": "按表讀值 8.68 hPa。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "32 km / 8.68 hPa.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-013-06",
+        "number": 345,
+        "type": "fill",
+        "prompt": "From 20 to 32 km, the temperature increases by ___ °C.",
+        "translation": "20–32 km 溫度上升幾度？",
+        "answers": [
+          "12",
+          "12.0"
+        ],
+        "note": "−44.5 − (−56.5) = 12°C。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "20 km: −56.5°C; 32 km: −44.5°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-014-01",
+        "number": 346,
+        "type": "short",
+        "prompt": "Why is the tropopause not a continuous level surface from the equator to the poles?",
+        "translation": "為什麼對流層頂不是由赤道到極地的單一水平面？",
+        "answers": [
+          "Air masses of different temperatures have different tropospheric depths, creating breaks near their boundaries."
+        ],
+        "note": "暖空氣柱通常較厚，冷空氣柱較薄，氣團交界處高度可出現明顯改變。",
+        "source": "PPT 1.pdf · PDF p.14",
+        "original": "Boundaries of air masses with differing temperature.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-015-01",
+        "number": 347,
+        "type": "short",
+        "prompt": "Name three disadvantages of flying in the stratosphere listed on the slide.",
+        "translation": "列出講義中在平流層飛行的三個缺點。",
+        "answers": [
+          "Increased fuel consumption due to warmer temperatures, increased radiation, and higher ozone concentrations."
+        ],
+        "note": "依講義列舉；燃油影響須視實際飛行高度、溫度及性能而定。",
+        "source": "PPT 1.pdf · PDF p.15",
+        "original": "increased fuel consumption ... increased levels of radiation ... increased concentration of ozone.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-015-02",
+        "number": 348,
+        "type": "fill",
+        "prompt": "What is the normally calm layer immediately above the tropopause? ___",
+        "translation": "對流層頂上方通常較平靜的一層稱為什麼？",
+        "answers": [
+          "stratosphere"
+        ],
+        "note": "穩定環境限制對流，但仍可能有湍流。",
+        "source": "PPT 1.pdf · PDF p.15",
+        "original": "It a calm layer.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-016-01",
+        "number": 349,
+        "type": "fill",
+        "prompt": "In ozone formation, a single oxygen atom combines with an ___ molecule to produce O3.",
+        "translation": "臭氧生成過程中，單一氧原子與哪種分子結合？",
+        "answers": [
+          "O2",
+          "O₂",
+          "oxygen molecule"
+        ],
+        "note": "O + O₂ → O₃ 是簡化反應。",
+        "source": "PPT 1.pdf · PDF p.16",
+        "original": "O + O2 → O3.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "16"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-017-01",
+        "number": 350,
+        "type": "short",
+        "prompt": "Give the approximate lower and upper altitude limits of the broad ozone-containing region described.",
+        "translation": "依本頁，臭氧主要分布區的廣義高度範圍為何？",
+        "answers": [
+          "Approximately 10 to 50 km."
+        ],
+        "note": "需與濃度最高的 20–40 km 區分。",
+        "source": "PPT 1.pdf · PDF p.17",
+        "original": "approximately 10 km to 50 km above earth.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-017-02",
+        "number": 351,
+        "type": "short",
+        "prompt": "Name two health effects of overexposure to ultraviolet radiation listed on the slide.",
+        "translation": "依講義列出過量 UV 暴露的兩項健康影響。",
+        "answers": [
+          "Sunburn and some forms of skin cancer."
+        ],
+        "note": "臭氧吸收有害 UV，故保護地表生命。",
+        "source": "PPT 1.pdf · PDF p.17",
+        "original": "sunburn and some forms of skin cancer.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-018-01",
+        "number": 352,
+        "type": "fill",
+        "prompt": "According to the slide's approximate relationship, 5% ozone depletion corresponds to about ___% more UV radiation.",
+        "translation": "以本頁近似關係，臭氧減少 5% 對應 UV 增加多少百分比？",
+        "answers": [
+          "10",
+          "10%"
+        ],
+        "note": "5 × 2% = 10%，僅是講義近似比例。",
+        "source": "PPT 1.pdf · PDF p.18",
+        "original": "Each 1% decreases O3 ... increases ... UV radiation by about 2%.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "18"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-019-01",
+        "number": 353,
+        "type": "fill",
+        "prompt": "In what year was the Montreal Protocol signed according to the slide? ___",
+        "translation": "依講義，蒙特婁議定書簽署年份？",
+        "answers": [
+          "1987"
+        ],
+        "note": "本頁列 1987。",
+        "source": "PPT 1.pdf · PDF p.19",
+        "original": "1987年...《關於消耗臭氧層物質的蒙特利爾議定書》。",
+        "kind": "教材自編｜細節考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-021-01",
+        "number": 354,
+        "type": "fill",
+        "prompt": "Which atmospheric boundary lies between the mesosphere and thermosphere in Figure 4-1? ___",
+        "translation": "重複圖中的中氣層與熱氣層分界？",
+        "answers": [
+          "mesopause"
+        ],
+        "note": "依圖辨識中氣層頂。",
+        "source": "PPT 1.pdf · PDF p.21",
+        "original": "Figure 4-1: Mesopause.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "21"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-022-01",
+        "number": 355,
+        "type": "fill",
+        "prompt": "In this specific comparison diagram, the tropical tropopause is at ___ km.",
+        "translation": "這張比較圖中，熱帶對流層頂標在幾公里？",
+        "answers": [
+          "16"
+        ],
+        "note": "圖示 16 km；不同於 p.11 的赤道 18–20 km 說明，不能混用。",
+        "source": "PPT 1.pdf · PDF p.22",
+        "original": "Tropical Tropopause 16 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-022-02",
+        "number": 356,
+        "type": "fill",
+        "prompt": "In this specific comparison diagram, the polar tropopause is at ___ km.",
+        "translation": "這張比較圖中，極地對流層頂標在幾公里？",
+        "answers": [
+          "9"
+        ],
+        "note": "p.22 示意 9 km；p.11 給另一概略值 6 km。",
+        "source": "PPT 1.pdf · PDF p.22",
+        "original": "Polar Tropopause 9 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-022-03",
+        "number": 357,
+        "type": "fill",
+        "prompt": "Using the p.22 diagram, what is the height difference between the tropical and polar tropopauses? ___ km.",
+        "translation": "按本頁比較圖，兩者高度差多少公里？",
+        "answers": [
+          "7"
+        ],
+        "note": "16 − 9 = 7 km。",
+        "source": "PPT 1.pdf · PDF p.22",
+        "original": "16 km / 9 km.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-023-01",
+        "number": 358,
+        "type": "fill",
+        "prompt": "ISA sea-level pressure is ___ inHg.",
+        "translation": "ISA 海平面氣壓多少英寸汞柱？",
+        "answers": [
+          "29.92",
+          "29.92 inHg"
+        ],
+        "note": "表列對照 1013.25 hPa = 29.92 inHg（取整）。",
+        "source": "PPT 1.pdf · PDF p.23",
+        "original": "Sea level pressure: 29.92 inches of mercury (inHg).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-023-02",
+        "number": 359,
+        "type": "fill",
+        "prompt": "Express ISA sea-level pressure in bar: ___ bar.",
+        "translation": "ISA 海平面氣壓換成 bar？",
+        "answers": [
+          "1.01325",
+          "1.013",
+          "1.0133"
+        ],
+        "note": "1013.25 hPa ÷ 1000 = 1.01325 bar。",
+        "source": "PPT 1.pdf · PDF p.23; PPT 1_Ron.pdf · PDF p.23",
+        "original": "PPT 1_Ron p.23: 1.01325 bar.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-023-03",
+        "number": 360,
+        "type": "fill",
+        "prompt": "The table lists the standard tropospheric lapse rate as ___ °F per 1,000 ft.",
+        "translation": "本表標準對流層遞減率的華氏單位數值為何？",
+        "answers": [
+          "3.57",
+          "3.6"
+        ],
+        "note": "1.98°C/1000 ft × 1.8 ≈ 3.57°F/1000 ft。",
+        "source": "PPT 1.pdf · PDF p.23",
+        "original": "3.57°F/1,000 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-023-04",
+        "number": 361,
+        "type": "fill",
+        "prompt": "The pressure altitude of the tropopause is exactly ___ ft to the nearest foot in Table 4-2.",
+        "translation": "按 Table 4-2，對流層頂壓力高度取最接近英尺整數是多少？",
+        "answers": [
+          "36089",
+          "36,089"
+        ],
+        "note": "11,000 ÷ 0.3048 = 36,089.24 ft。與約 36,000 ft 分開。",
+        "source": "PPT 1.pdf · PDF p.23",
+        "original": "Pressure altitude ... 11,000 m / 36,089 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-023-05",
+        "number": 362,
+        "type": "fill",
+        "prompt": "One foot equals ___ centimetres.",
+        "translation": "一英尺等於幾公分？",
+        "answers": [
+          "30.48"
+        ],
+        "note": "1 ft = 12 in × 2.54 cm/in = 30.48 cm。",
+        "source": "PPT 1.pdf · PDF p.23; PPT 1_Ron.pdf · PDF p.23; MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "PPT 1_Ron p.23: 英尺 30.48; H p.23.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-023-06",
+        "number": 363,
+        "type": "fill",
+        "prompt": "One inch equals ___ centimetres.",
+        "translation": "一英寸等於幾公分？",
+        "answers": [
+          "2.54"
+        ],
+        "note": "精確換算 1 in = 2.54 cm。",
+        "source": "PPT 1.pdf · PDF p.23; MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "H p.23: 1 inch = 2.54 cm.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-024-01",
+        "number": 364,
+        "type": "short",
+        "prompt": "What three atmospheric variables are specified in the ISA definition?",
+        "translation": "ISA 定義中列出的三項大氣變數是什麼？",
+        "answers": [
+          "Temperature, pressure and density."
+        ],
+        "note": "ISA 是國際約定的假想垂直分布，不是某一天的觀測紀錄。",
+        "source": "PPT 1.pdf · PDF p.24",
+        "original": "hypothetical vertical distribution of atmospheric temperature, pressure, and density.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-024-02",
+        "number": 365,
+        "type": "fill",
+        "prompt": "Besides altimeter calibration and performance calculation, ISA is used for aircraft ___.",
+        "translation": "除高度計校準與性能計算外，ISA 還用於飛機什麼用途？",
+        "answers": [
+          "design",
+          "aircraft design"
+        ],
+        "note": "本頁第三項用途為 Aircraft design。",
+        "source": "PPT 1.pdf · PDF p.24",
+        "original": "Aircraft design.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-025-01",
+        "number": 366,
+        "type": "fill",
+        "prompt": "The left axis of Figure 4-2 gives pressure in ___.",
+        "translation": "Figure 4-2 左縱軸使用哪個氣壓單位？",
+        "answers": [
+          "millibars",
+          "millibar",
+          "mb",
+          "hPa"
+        ],
+        "note": "圖標 Pressure (millibars)，1 mb = 1 hPa。",
+        "source": "PPT 1.pdf · PDF p.25",
+        "original": "Figure 4-2: PRESSURE (MILLIBARS).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-025-02",
+        "number": 367,
+        "type": "fill",
+        "prompt": "Approximately what pressure corresponds to 30,000 ft on Figure 4-2? ___ mb.",
+        "translation": "圖中 30,000 ft 約對應幾 mb？",
+        "answers": [
+          "300"
+        ],
+        "note": "用右側高度對照左側氣壓刻度。",
+        "source": "PPT 1.pdf · PDF p.25",
+        "original": "Figure 4-2: 300 mb near 30,000 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-026-01",
+        "number": 368,
+        "type": "fill",
+        "prompt": "According to the ICAO table, the 850 mb surface is located at ___ ft.",
+        "translation": "本表 850 mb 氣壓面高度為多少英尺？",
+        "answers": [
+          "4781",
+          "4,781"
+        ],
+        "note": "表列 4,781 ft，密度 87.3%（相對標準海平面）。",
+        "source": "PPT 1.pdf · PDF p.26",
+        "original": "850 mb / 4,781 ft.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-026-02",
+        "number": 369,
+        "type": "fill",
+        "prompt": "At 200 mb, the table gives ___ ft of height change per millibar.",
+        "translation": "200 mb 每 1 mb 對應多少英尺高度變化？",
+        "answers": [
+          "103",
+          "103 ft"
+        ],
+        "note": "越高密度越低，相同壓差對應更大高度差。",
+        "source": "PPT 1.pdf · PDF p.26",
+        "original": "200 mb / 103 ft per mb.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-026-03",
+        "number": 370,
+        "type": "fill",
+        "prompt": "At 10,000 ft, the table gives a relative density of ___%.",
+        "translation": "10,000 ft 表列相對密度是多少百分比？",
+        "answers": [
+          "73.8"
+        ],
+        "note": "表列 73.8%，是相對標準海平面，而非氣壓比例的必然等值。",
+        "source": "PPT 1.pdf · PDF p.26",
+        "original": "10,000 ft / 73.8%.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-026-04",
+        "number": 371,
+        "type": "fill",
+        "prompt": "At 50,000 ft, what temperature is listed? ___ °C.",
+        "translation": "表列 50,000 ft 的溫度是多少？",
+        "answers": [
+          "-56.5",
+          "−56.5"
+        ],
+        "note": "11–20 km ISA 為等溫層，因此不可無限用 2°C/1000ft。",
+        "source": "PPT 1.pdf · PDF p.26",
+        "original": "50,000 ft / −56.5°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-026-05",
+        "number": 372,
+        "type": "fill",
+        "prompt": "From the table, pressure at 45,000 ft is ___ mb.",
+        "translation": "45,000 ft 氣壓表列多少 mb？",
+        "answers": [
+          "148.2"
+        ],
+        "note": "按 ICAO 表讀值。",
+        "source": "PPT 1.pdf · PDF p.26",
+        "original": "45,000 ft / 148.2 mb.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-026-06",
+        "number": 373,
+        "type": "fill",
+        "prompt": "At 36,090 ft, the table lists density as ___% of sea-level value.",
+        "translation": "36,090 ft 的相對密度是多少？",
+        "answers": [
+          "29.7"
+        ],
+        "note": "按本頁 density (%) 欄。",
+        "source": "PPT 1.pdf · PDF p.26",
+        "original": "36,090 ft / 29.7%.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-027-01",
+        "number": 374,
+        "type": "fill",
+        "prompt": "A positive ISA deviation means the observed air is ___ than ISA at the same pressure altitude.",
+        "translation": "正的 ISA deviation 代表實際空氣較 ISA 如何？",
+        "answers": [
+          "warmer",
+          "hotter"
+        ],
+        "note": "ΔISA=OAT−ISA T；正值表示較暖。",
+        "source": "PPT 1.pdf · PDF p.27",
+        "original": "consider them relative to the ISA; p.28 formula.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "27"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-028-01",
+        "number": 375,
+        "type": "fill",
+        "prompt": "Using 2°C/1,000 ft, what is the ISA deviation at 8,000 ft with OAT −10°C? ___ °C.",
+        "translation": "8,000 ft、OAT −10°C 的 ISA deviation？",
+        "answers": [
+          "-9",
+          "−9"
+        ],
+        "note": "ISA T=15−2×8=−1°C；ΔISA=−10−(−1)=−9°C。",
+        "source": "PPT 1.pdf · PDF p.28",
+        "original": "p.28 example: 8000 ft and OAT −10.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-028-02",
+        "number": 376,
+        "type": "fill",
+        "prompt": "At 41,000 ft, OAT is −48°C. Using ISA −56.5°C above the tropopause, ΔISA is ___ °C.",
+        "translation": "41,000 ft、OAT −48°C，以 ISA 等溫段計算偏差？",
+        "answers": [
+          "+8.5",
+          "8.5"
+        ],
+        "note": "−48−(−56.5)=+8.5°C；不能延伸對流層遞減率。",
+        "source": "PPT 1.pdf · PDF p.28；PPT 1.pdf · PDF p.13",
+        "original": "p.28 ISA deviation formula; p.13 isothermal range (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-029-01",
+        "number": 377,
+        "type": "fill",
+        "prompt": "Using 2°C/1,000 ft, calculate ΔISA for 5,000 ft and +15°C: ___ °C.",
+        "translation": "講義練習 5,000 ft、+15°C 的偏差？",
+        "answers": [
+          "+10",
+          "10"
+        ],
+        "note": "ISA=15−10=5°C；15−5=+10°C。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "p.29 row: 5,000 / +15.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-029-02",
+        "number": 378,
+        "type": "fill",
+        "prompt": "Using 2°C/1,000 ft, calculate ΔISA for 9,500 ft and −5°C: ___ °C.",
+        "translation": "9,500 ft、−5°C 的偏差？",
+        "answers": [
+          "-1",
+          "−1"
+        ],
+        "note": "ISA=15−19=−4°C；−5−(−4)=−1°C。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "p.29 row: 9,500 / −5.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-029-03",
+        "number": 379,
+        "type": "fill",
+        "prompt": "Using 2°C/1,000 ft, calculate ΔISA for 17,500 ft and −18°C: ___ °C.",
+        "translation": "17,500 ft、−18°C 的偏差？",
+        "answers": [
+          "+2",
+          "2"
+        ],
+        "note": "ISA=15−35=−20°C；−18−(−20)=+2°C。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "p.29 row: 17,500 / −18.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-029-04",
+        "number": 380,
+        "type": "fill",
+        "prompt": "Using 2°C/1,000 ft, calculate ΔISA for 31,000 ft and −50°C: ___ °C.",
+        "translation": "31,000 ft、−50°C 的偏差？",
+        "answers": [
+          "-3",
+          "−3"
+        ],
+        "note": "ISA=15−62=−47°C；−50−(−47)=−3°C。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "p.29 row: 31,000 / −50.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-030-01",
+        "number": 381,
+        "type": "fill",
+        "prompt": "At 5,000 ft, with a limit of ISA+10 and OAT 16°C, the limit is exceeded by ___ °C (use 2°C/1,000 ft).",
+        "translation": "5,000 ft、ISA+10 限制、OAT 16°C，超出限值幾度？",
+        "answers": [
+          "1",
+          "1°C"
+        ],
+        "note": "ISA=5°C，最大 15°C；16−15=1°C。",
+        "source": "PPT 1.pdf · PDF p.30",
+        "original": "p.30 Exercise (補充應用).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "30"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-031-01",
+        "number": 382,
+        "type": "fill",
+        "prompt": "At an airport above MSL, if actual air is colder than ISA, QFF is generally ___ than QNH (same station pressure and elevation).",
+        "translation": "高於 MSL 的機場，實際較 ISA 冷，QFF 與 QNH 大小關係？",
+        "answers": [
+          "higher",
+          "greater",
+          "larger"
+        ],
+        "note": "較冷氣柱較密，向下換算 MSL 的壓力增量較大，因此 QFF>QNH（簡化相同條件）。",
+        "source": "PPT 1.pdf · PDF p.31; PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1_Ron p.31: temperature-dependent MSL reduction (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-031-02",
+        "number": 383,
+        "type": "fill",
+        "prompt": "At an airport below MSL, if actual air is colder than ISA, QFF is generally ___ than QNH (same station pressure and elevation).",
+        "translation": "低於 MSL 的機場，實際較 ISA 冷，QFF 與 QNH 大小關係？",
+        "answers": [
+          "lower",
+          "less",
+          "smaller"
+        ],
+        "note": "向上換算 MSL，較冷氣柱壓降較大，故 QFF<QNH。",
+        "source": "PPT 1.pdf · PDF p.31; PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1_Ron p.31: temperature-dependent reduction (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-031-03",
+        "number": 384,
+        "type": "fill",
+        "prompt": "Which pressure setting represents station/airfield pressure and indicates approximately zero at its datum? ___",
+        "translation": "以機場參考位置為基準、在該位置高度計約顯示零的氣壓設定？",
+        "answers": [
+          "QFE"
+        ],
+        "note": "QFE 的基準是指定場站 datum，非 MSL。",
+        "source": "PPT 1.pdf · PDF p.31; PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1_Ron p.31: QFE, station pressure.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-031-04",
+        "number": 385,
+        "type": "fill",
+        "prompt": "Using Central Standard Time, add ___ hours to obtain UTC according to the conversion chart.",
+        "translation": "按本頁標準時間換算表，美國中部標準時間需加幾小時成 UTC？",
+        "answers": [
+          "6"
+        ],
+        "note": "Central +6 hr；日光節約時間另減一小時。",
+        "source": "PPT 1.pdf · PDF p.31",
+        "original": "Central +6 hr = UTC.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-031-05",
+        "number": 386,
+        "type": "fill",
+        "prompt": "Using Mountain Standard Time, add ___ hours to obtain UTC.",
+        "translation": "美國山區標準時間轉 UTC 加幾小時？",
+        "answers": [
+          "7"
+        ],
+        "note": "Mountain +7 hr；只適用標準時間。",
+        "source": "PPT 1.pdf · PDF p.31",
+        "original": "Mountain +7 hr = UTC.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-031-06",
+        "number": 387,
+        "type": "fill",
+        "prompt": "Using the chart, what correction is applied to the standard-time offset during daylight saving time? ___ hour.",
+        "translation": "按本表，日光節約時間要將標準時間偏移量減少幾小時？",
+        "answers": [
+          "1",
+          "one"
+        ],
+        "note": "表列 subtract one hour for Daylight Time。",
+        "source": "PPT 1.pdf · PDF p.31",
+        "original": "Subtract one hour for Daylight Time.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-032-01",
+        "number": 388,
+        "type": "short",
+        "prompt": "Name four ways air temperature varies according to the chapter introduction.",
+        "translation": "依章節導言列出四種氣溫變化來源。",
+        "answers": [
+          "Season, day/night, time of day, location, altitude or latitude (any four)."
+        ],
+        "note": "氣溫不是固定值，時間及空間皆可能改變。",
+        "source": "PPT 1.pdf · PDF p.32",
+        "original": "season ... day and night ... one hour ... one location ... altitudes and latitudes.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "32"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-034-01",
+        "number": 389,
+        "type": "fill",
+        "prompt": "In the slide's description, heat concerns total kinetic energy, whereas temperature concerns ___ kinetic energy.",
+        "translation": "講義將 heat 與 temperature 區分為總和及哪種動能？",
+        "answers": [
+          "average",
+          "mean"
+        ],
+        "note": "依課堂簡化定義；熱力學嚴格的 heat 是因溫差而傳遞的能量。",
+        "source": "PPT 1.pdf · PDF p.34；PPT 1.pdf · PDF p.35",
+        "original": "p.34 total kinetic energy; p.35 average kinetic energy.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "34"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-035-01",
+        "number": 390,
+        "type": "fill",
+        "prompt": "At a higher temperature, molecules have a higher average ___ of motion.",
+        "translation": "溫度越高，分子運動的哪個平均物理量會變大？",
+        "answers": [
+          "speed"
+        ],
+        "note": "平均動能較高，分子運動通常較快。",
+        "source": "PPT 1.pdf · PDF p.35",
+        "original": "higher average kinetic energy ... due to faster speeds.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-036-01",
+        "number": 391,
+        "type": "fill",
+        "prompt": "The narrow bore of a mercury thermometer ___ the visible change of the mercury column.",
+        "translation": "水銀溫度計細管使液柱變化產生何種效果？",
+        "answers": [
+          "amplifies",
+          "magnifies"
+        ],
+        "note": "細管截面較小，相同體積膨脹對應較大液柱高度變化。",
+        "source": "PPT 1.pdf · PDF p.36",
+        "original": "expansion and contraction ... amplified in the much narrower bore.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "36"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-037-01",
+        "number": 392,
+        "type": "fill",
+        "prompt": "Convert −56.5°C to Kelvin: ___ K.",
+        "translation": "−56.5°C 換算成 Kelvin？",
+        "answers": [
+          "216.65",
+          "216.7"
+        ],
+        "note": "−56.5 + 273.15 = 216.65 K。",
+        "source": "PPT 1.pdf · PDF p.37",
+        "original": "K = °C + 273.15.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-037-02",
+        "number": 393,
+        "type": "fill",
+        "prompt": "A temperature interval of 10 K is equal to ___ °C.",
+        "translation": "10 K 溫差相當於多少攝氏溫差？",
+        "answers": [
+          "10"
+        ],
+        "note": "溫差換算不加 273.15，1 K=1°C 的間隔。",
+        "source": "PPT 1.pdf · PDF p.37",
+        "original": "For temperature intervals ... 1°C = 1 K.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "37"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-038-01",
+        "number": 394,
+        "type": "short",
+        "prompt": "According to the slide, name the three countries using Fahrenheit scales.",
+        "translation": "依講義列出的三個使用華氏溫標國家？",
+        "answers": [
+          "Myanmar, Liberia and the United States."
+        ],
+        "note": "按講義列表作答，不代表目前所有使用華氏的地區或實際使用比例。",
+        "source": "PPT 1.pdf · PDF p.38",
+        "original": "Myanmar, Liberia and the United States.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "38"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-039-01",
+        "number": 395,
+        "type": "fill",
+        "prompt": "The ice point on the Fahrenheit scale is ___ °F.",
+        "translation": "華氏冰點為幾度？",
+        "answers": [
+          "32"
+        ],
+        "note": "相同常壓基準下，0°C = 32°F。",
+        "source": "PPT 1.pdf · PDF p.39",
+        "original": "Melting point of ice ... 32.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "39"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-040-01",
+        "number": 396,
+        "type": "fill",
+        "prompt": "The original alternative name of the Celsius scale given on the slide is ___.",
+        "translation": "本頁攝氏溫標的另一個名稱？",
+        "answers": [
+          "Centigrade"
+        ],
+        "note": "Celsius 兩定點分成 100 等份。",
+        "source": "PPT 1.pdf · PDF p.40",
+        "original": "He named it Centigrade.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "40"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-041-01",
+        "number": 397,
+        "type": "fill",
+        "prompt": "At 32°F, water is at its normal ___ point.",
+        "translation": "正常氣壓下，水在 32°F 對應哪一個相變溫度？",
+        "answers": [
+          "freezing",
+          "melting",
+          "freezing point",
+          "melting point"
+        ],
+        "note": "32°F=0°C，為正常冰點／熔點。",
+        "source": "PPT 1.pdf · PDF p.41",
+        "original": "the freezing point ... of water is 32 degrees Fahrenheit.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "41"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-042-01",
+        "number": 398,
+        "type": "fill",
+        "prompt": "The diagram places the boiling point of water at ___ K (rounded).",
+        "translation": "圖示水沸點對應約幾 K？",
+        "answers": [
+          "373",
+          "373.15"
+        ],
+        "note": "100+273.15=373.15 K，圖取 373 K。",
+        "source": "PPT 1.pdf · PDF p.42",
+        "original": "Figure 5-1: 373 K / 100°C / 212°F.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "42"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-042-02",
+        "number": 399,
+        "type": "fill",
+        "prompt": "The diagram places the standard sea-level temperature at ___ K (rounded).",
+        "translation": "圖示標準海平面溫度約幾 K？",
+        "answers": [
+          "288",
+          "288.15"
+        ],
+        "note": "15+273.15=288.15 K。",
+        "source": "PPT 1.pdf · PDF p.42",
+        "original": "Figure 5-1: 288 K / 15°C / 59°F.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "42"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-043-01",
+        "number": 400,
+        "type": "short",
+        "prompt": "How do you read the units °C and °F in English?",
+        "translation": "°C 和 °F 的英文完整名稱？",
+        "answers": [
+          "Degrees Celsius and degrees Fahrenheit."
+        ],
+        "note": "單數 degree，複數 degrees。",
+        "source": "PPT 1.pdf · PDF p.43",
+        "original": "p.43: How to call °C and °F?",
+        "kind": "教材自編｜細節考題預測",
+        "page": "43"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-044-01",
+        "number": 401,
+        "type": "fill",
+        "prompt": "Heat transferred through the metal pan in Figure 5-5 is principally ___.",
+        "translation": "圖 5-5 中熱沿金屬鍋傳遞主要是哪種方式？",
+        "answers": [
+          "conduction"
+        ],
+        "note": "金屬內部透過微觀能量傳遞，並非整塊金屬流動。",
+        "source": "PPT 1.pdf · PDF p.44",
+        "original": "Figure 5-5: Conduction.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "44"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-045-01",
+        "number": 402,
+        "type": "short",
+        "prompt": "Why can a person feel heat from the fireplace without touching it?",
+        "translation": "為何不接觸壁爐也感受到熱？",
+        "answers": [
+          "Thermal radiation transfers energy from the fire to the person without direct contact."
+        ],
+        "note": "電磁波可傳遞熱能；對流也可能同時存在。",
+        "source": "PPT 1.pdf · PDF p.45",
+        "original": "Figure 5-2: Radiation Example.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "45"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-046-01",
+        "number": 403,
+        "type": "fill",
+        "prompt": "The Sun's peak radiation is centered in the ___ spectrum.",
+        "translation": "太陽最大輻射主要位於哪一個光譜？",
+        "answers": [
+          "visible",
+          "visible spectrum"
+        ],
+        "note": "太陽較熱，最大輻射波長比地球短。",
+        "source": "PPT 1.pdf · PDF p.46",
+        "original": "centered in the visible spectrum.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-046-02",
+        "number": 404,
+        "type": "fill",
+        "prompt": "An object that absorbs radiation ___ heat energy in the slide's description.",
+        "translation": "物體吸收輻射時，熱能增加或減少？",
+        "answers": [
+          "gains",
+          "increases"
+        ],
+        "note": "吸收輻射讓物體獲得能量；其溫度仍取決於淨能量收支。",
+        "source": "PPT 1.pdf · PDF p.46",
+        "original": "absorbing object gains heat energy.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "46"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-047-01",
+        "number": 405,
+        "type": "short",
+        "prompt": "What physical quantity determines which object has the shorter peak radiation wavelength?",
+        "translation": "決定兩物體最大輻射波長長短的物理量？",
+        "answers": [
+          "Absolute temperature."
+        ],
+        "note": "Wien 位移關係：最高輻射波長與絕對溫度反比。",
+        "source": "PPT 1.pdf · PDF p.47",
+        "original": "Figure 5-3: hotter objects emit shorter wavelengths.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "47"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-048-01",
+        "number": 406,
+        "type": "short",
+        "prompt": "Name the three factors that change solar zenith angle.",
+        "translation": "列出影響 solar zenith angle 的三個因素。",
+        "answers": [
+          "Latitude, season and the diurnal cycle."
+        ],
+        "note": "按本頁逐項列出。",
+        "source": "PPT 1.pdf · PDF p.48",
+        "original": "Solar zenith angle varies with latitude, season, and the diurnal cycle.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "48"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-049-01",
+        "number": 407,
+        "type": "fill",
+        "prompt": "In the right-hand illustration, the solar zenith angle is ___ degrees.",
+        "translation": "右圖標示的太陽天頂角幾度？",
+        "answers": [
+          "50",
+          "50°"
+        ],
+        "note": "從垂直方向量到光線方向，為 50°，不是太陽仰角。",
+        "source": "PPT 1.pdf · PDF p.49",
+        "original": "Figure 5-4: 50°.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-049-02",
+        "number": 408,
+        "type": "fill",
+        "prompt": "For a solar zenith angle of 50°, the solar elevation angle is ___ degrees.",
+        "translation": "天頂角 50° 時，太陽仰角等於幾度？",
+        "answers": [
+          "40",
+          "40°"
+        ],
+        "note": "仰角=90°−天頂角=40°。",
+        "source": "PPT 1.pdf · PDF p.49",
+        "original": "Figure 5-4: 50°; complementary angle (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-049-03",
+        "number": 409,
+        "type": "fill",
+        "prompt": "In Figure 5-4, the oblique beam covers a ___ surface area than the vertical beam of equal width.",
+        "translation": "圖中相同寬度斜射光束在地表覆蓋面積較大或較小？",
+        "answers": [
+          "larger",
+          "greater"
+        ],
+        "note": "斜射使同一束能量分布於更大面積，單位面積日射較弱。",
+        "source": "PPT 1.pdf · PDF p.49",
+        "original": "Fig. 5-4: x vs y illuminated width.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "49"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-050-01",
+        "number": 410,
+        "type": "fill",
+        "prompt": "In addition to temperature difference, the rate of conduction depends on the material's thermal ___.",
+        "translation": "除溫差以外，傳導速率取決於物質何種特性？",
+        "answers": [
+          "conductivity",
+          "thermal conductivity"
+        ],
+        "note": "金屬導熱能力大於空氣等。",
+        "source": "PPT 1.pdf · PDF p.50",
+        "original": "depends directly on the ability ... to conduct heat.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "50"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-051-01",
+        "number": 411,
+        "type": "fill",
+        "prompt": "In the illustration, 1 gram of sand warms from 25°C to ___°C after the same heat addition.",
+        "translation": "圖中 1 g 沙從 25°C 經相同加熱後升至幾度？",
+        "answers": [
+          "30"
+        ],
+        "note": "沙升溫 5°C，水升溫 1°C。",
+        "source": "PPT 1.pdf · PDF p.51",
+        "original": "Figure 5-6: 1 g sand / 30°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-051-02",
+        "number": 412,
+        "type": "fill",
+        "prompt": "Using the illustration, sand's specific heat is approximately ___ J/(g·°C), given 4.18 J raises 1 g by 5°C.",
+        "translation": "用圖例數據計算沙的比熱（J/(g·°C)）？",
+        "answers": [
+          "0.836",
+          "0.84",
+          "0.8"
+        ],
+        "note": "c=Q/(mΔT)=4.18/(1×5)=0.836 J/(g·°C)。",
+        "source": "PPT 1.pdf · PDF p.51",
+        "original": "Figure 5-6: 4.18 joules / 1 gram / 25→30°C (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "51"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-052-01",
+        "number": 413,
+        "type": "fill",
+        "prompt": "Which city in the chart is maritime? ___",
+        "translation": "圖中哪個城市為海洋性氣候？",
+        "answers": [
+          "San Francisco"
+        ],
+        "note": "San Francisco 海洋性，St. Louis 大陸性；水比熱較高，年溫差較小。",
+        "source": "PPT 1.pdf · PDF p.52",
+        "original": "Figure 5-7: San Francisco (Maritime).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-052-02",
+        "number": 414,
+        "type": "fill",
+        "prompt": "Which city has the higher mean summer temperature in the graph? ___",
+        "translation": "圖中夏季平均溫度較高的城市？",
+        "answers": [
+          "St. Louis",
+          "Saint Louis"
+        ],
+        "note": "夏季陸地升溫較快；St. Louis 曲線高於 San Francisco。",
+        "source": "PPT 1.pdf · PDF p.52",
+        "original": "Figure 5-7: summer peaks.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "52"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-053-01",
+        "number": 415,
+        "type": "short",
+        "prompt": "Why is convection especially important in the atmospheric heat transfer process?",
+        "translation": "為何對流在大氣熱傳中格外重要？",
+        "answers": [
+          "Air is a poor conductor of heat, but it can move freely and transfer heat by convection."
+        ],
+        "note": "空氣導熱能力差，但能以氣流搬運能量。",
+        "source": "PPT 1.pdf · PDF p.53",
+        "original": "Because air is a poor thermal conductor, convection plays a vital role.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "53"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-054-01",
+        "number": 416,
+        "type": "fill",
+        "prompt": "Convert a standard lapse rate of 6.5°C/km to °C per 1,000 ft (two decimal places): ___.",
+        "translation": "6.5°C/km 換成 °C/1,000 ft，取兩位小數？",
+        "answers": [
+          "1.98",
+          "1.9812"
+        ],
+        "note": "1000 ft=0.3048 km；6.5×0.3048=1.9812°C。",
+        "source": "PPT 1.pdf · PDF p.54",
+        "original": "6.5°C/km (2°C/1,000 ft).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "54"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-055-01",
+        "number": 417,
+        "type": "fill",
+        "prompt": "Sounding measurements describe the atmosphere above a ___ location.",
+        "translation": "探空圖描述哪種位置上方的大氣？",
+        "answers": [
+          "fixed",
+          "specific"
+        ],
+        "note": "定點探空近似描述垂直結構，實際探空氣球會漂移。",
+        "source": "PPT 1.pdf · PDF p.55",
+        "original": "above a fixed location.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "55"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-056-01",
+        "number": 418,
+        "type": "fill",
+        "prompt": "Which historical instrument-carrying method is illustrated besides Benjamin Franklin? ___",
+        "translation": "本頁 Benjamin Franklin 旁圖示哪種升空工具？",
+        "answers": [
+          "kite",
+          "kites"
+        ],
+        "note": "圖示風箏，作為上空探測方法的歷史引入。",
+        "source": "PPT 1.pdf · PDF p.56",
+        "original": "p.56 kite illustration.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "56"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-057-01",
+        "number": 419,
+        "type": "short",
+        "prompt": "Explain why a radiosonde needs both a balloon and a radio transmitter.",
+        "translation": "解釋 radiosonde 為何要有氣球和無線電發射器。",
+        "answers": [
+          "The balloon carries the instruments upward, and the transmitter sends the measurements to the ground."
+        ],
+        "note": "升空取得各高度量測值，透過無線電回傳資料。",
+        "source": "PPT 1.pdf · PDF p.57",
+        "original": "Balloons; Radio transmitters.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "57"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-01",
+        "number": 420,
+        "type": "fill",
+        "prompt": "LCL stands for ___.",
+        "translation": "LCL 英文全稱？",
+        "answers": [
+          "Lifting Condensation Level"
+        ],
+        "note": "未飽和氣塊被迫抬升後達飽和的高度。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: Lifting Condensation Level.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-02",
+        "number": 421,
+        "type": "fill",
+        "prompt": "LFC stands for ___.",
+        "translation": "LFC 英文全稱？",
+        "answers": [
+          "Level of Free Convection"
+        ],
+        "note": "氣塊達到可因正浮力自由上升的高度（視氣塊路徑）。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: Level of Free Convection.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-03",
+        "number": 422,
+        "type": "fill",
+        "prompt": "EL stands for ___.",
+        "translation": "EL 英文全稱？",
+        "answers": [
+          "Equilibrium Level"
+        ],
+        "note": "上升氣塊浮力由正轉回零的平衡高度。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: Equilibrium Level.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-04",
+        "number": 423,
+        "type": "fill",
+        "prompt": "CIN stands for ___.",
+        "translation": "CIN 英文全稱？",
+        "answers": [
+          "Convective Inhibition",
+          "convective inhibition energy"
+        ],
+        "note": "阻礙氣塊自由對流的負浮力能量障礙，通常用 J/kg。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: Convective Inhibition.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-05",
+        "number": 424,
+        "type": "fill",
+        "prompt": "In the Parcel Info box, the LCL is ___ hPa.",
+        "translation": "圖中 Parcel Info 的 LCL 氣壓讀值？",
+        "answers": [
+          "947"
+        ],
+        "note": "框內 LCL=947；hPa 為氣壓座標，非 ft。",
+        "source": "PPT 1.pdf · PDF p.58",
+        "original": "p.58 Parcel Info: LCL = 947.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-06",
+        "number": 425,
+        "type": "fill",
+        "prompt": "In the Parcel Info box, the listed CAPE is ___ J/kg.",
+        "translation": "圖中 CAPE 的數值？",
+        "answers": [
+          "0"
+        ],
+        "note": "框內 CAPE=0，表示此計算氣塊沒有列出正浮力能量。",
+        "source": "PPT 1.pdf · PDF p.58",
+        "original": "p.58 Parcel Info: CAPE = 0.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-07",
+        "number": 426,
+        "type": "fill",
+        "prompt": "What does a horizontal line of constant pressure on the sounding chart represent? ___",
+        "translation": "探空圖上等氣壓水平線稱作什麼？",
+        "answers": [
+          "isobar",
+          "isobars"
+        ],
+        "note": "等壓線；與等溫線、乾濕絕熱線區分。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: Isobars.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-08",
+        "number": 427,
+        "type": "fill",
+        "prompt": "What do the diagonal lines labeled by temperature in a Skew-T diagram represent? ___",
+        "translation": "Skew-T 斜向且標有溫度的線稱作什麼？",
+        "answers": [
+          "isotherms",
+          "isotherm"
+        ],
+        "note": "等溫線；不能單純以畫面垂直方向判斷同溫，須沿等溫線比較。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: Isotherms.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-09",
+        "number": 428,
+        "type": "fill",
+        "prompt": "The dashed mixing-ratio lines commonly use ___ as their unit.",
+        "translation": "探空圖上的混合比線常用何種單位？",
+        "answers": [
+          "g/kg",
+          "grams per kilogram"
+        ],
+        "note": "水氣質量除以乾空氣質量，常用 g/kg。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: Mixing ratio lines (補充單位).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-10",
+        "number": 429,
+        "type": "fill",
+        "prompt": "A full wind barb on this specific chart is labeled 5 m/s. What does a half barb represent in m/s? ___",
+        "translation": "本圖一全羽 5 m/s；半羽代表多少 m/s？",
+        "answers": [
+          "2.5"
+        ],
+        "note": "全羽的一半為 2.5 m/s；不可直接當 5 kt。",
+        "source": "PPT 1.pdf · PDF p.58; MET-1 NOTE(Hank).pdf · PDF p.58",
+        "original": "p.58: Full barb: 5 m/s; H note.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-058-11",
+        "number": 430,
+        "type": "fill",
+        "prompt": "If a wind barb chart uses knots, one pennant, two full barbs and one half barb represent ___ kt.",
+        "translation": "若風羽使用 kt，一三角旗、兩全羽及一半羽代表多少 kt？",
+        "answers": [
+          "75"
+        ],
+        "note": "50+10+10+5=75 kt；注意本頁實際圖例使用 m/s，此題明定 kt。",
+        "source": "PPT 1.pdf · PDF p.58; PPT 1_Ron.pdf · PDF p.58",
+        "original": "PPT 1_Ron p.58: wind barb notation (補充應用).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "58"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-059-01",
+        "number": 431,
+        "type": "short",
+        "prompt": "Which two wind measurements are needed to identify vertical wind shear?",
+        "translation": "要判斷垂直風切，需觀察哪兩項風資料？",
+        "answers": [
+          "Wind speed and wind direction at different heights."
+        ],
+        "note": "垂直風切是風向量隨高度改變，速度或方向皆可改變。",
+        "source": "PPT 1.pdf · PDF p.59",
+        "original": "wind speed and wind direction (thus deriving wind shear).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "59"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-059-02",
+        "number": 432,
+        "type": "short",
+        "prompt": "Name two additional atmospheric properties besides temperature, pressure and wind that are listed on this slide.",
+        "translation": "除氣溫、氣壓及風之外，本頁列出哪兩項大氣物理量？",
+        "answers": [
+          "Liquid water content, ozone concentration or pollution (any two)."
+        ],
+        "note": "本頁列液態水含量、臭氧濃度、污染等。",
+        "source": "PPT 1.pdf · PDF p.59",
+        "original": "liquid water content, ozone concentration, pollution.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "59"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-060-01",
+        "number": 433,
+        "type": "fill",
+        "prompt": "In the sounding illustration, the green dewpoint curve approaching the red temperature curve suggests ___ relative humidity.",
+        "translation": "探空圖上綠色露點與紅色溫度線接近，代表相對濕度較高或較低？",
+        "answers": [
+          "high",
+          "higher"
+        ],
+        "note": "同一高度 T−Td 越小，通常越接近飽和。",
+        "source": "PPT 1.pdf · PDF p.60",
+        "original": "p.60 Temperature Sounding / Dew Point Sounding (圖形推論).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "60"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-061-01",
+        "number": 434,
+        "type": "fill",
+        "prompt": "Approximately how many radiosonde launch sites are there worldwide according to the lecture? More than ___.",
+        "translation": "依教材，全球探空站超過多少個？",
+        "answers": [
+          "800"
+        ],
+        "note": "按本頁教材數字記憶；非最新即時統計。",
+        "source": "PPT 1.pdf · PDF p.61",
+        "original": "Worldwide there are more than 800 radiosonde launch sites.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "61"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-061-02",
+        "number": 435,
+        "type": "fill",
+        "prompt": "0000 UTC corresponds to ___ in Taiwan local time (24-hour HHMM).",
+        "translation": "0000 UTC 換成臺灣時間（四碼）？",
+        "answers": [
+          "0800",
+          "08:00"
+        ],
+        "note": "UTC+8；每天上午八點。",
+        "source": "PPT 1.pdf · PDF p.61",
+        "original": "0000 UTC; Taiwan UTC+8 (換算).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "61"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-062-01",
+        "number": 436,
+        "type": "fill",
+        "prompt": "What physical quantity stays constant in an isothermal layer? ___",
+        "translation": "等溫層中哪個物理量維持不變？",
+        "answers": [
+          "temperature",
+          "air temperature"
+        ],
+        "note": "溫度不隨高度變化，但氣壓、密度仍可改變。",
+        "source": "PPT 1.pdf · PDF p.62",
+        "original": "temperature remains constant with height.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "62"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-063-01",
+        "number": 437,
+        "type": "fill",
+        "prompt": "During a ground inversion, the air a few hundred feet above the surface changes temperature relatively ___ compared with the air touching the ground.",
+        "translation": "地面逆溫形成時，離地幾百英尺處氣溫的變化量，和貼地空氣相比如何？",
+        "answers": [
+          "little",
+          "less",
+          "slightly"
+        ],
+        "note": "講義指出上層空氣溫度幾乎不變，而貼地空氣隨地表迅速冷卻。",
+        "source": "PPT 1.pdf · PDF p.63",
+        "original": "the temperature a few hundred feet above changes very little.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "63"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-064-01",
+        "number": 438,
+        "type": "fill",
+        "prompt": "What pressure range is marked as the inversion aloft in Figure 5-9? ___ mb.",
+        "translation": "Figure 5-9 高空逆溫層的標示氣壓範圍？",
+        "answers": [
+          "600-700",
+          "600–700",
+          "700-600",
+          "700 to 600"
+        ],
+        "note": "由 700 mb 上升至 600 mb 時溫度上升。",
+        "source": "PPT 1.pdf · PDF p.64",
+        "original": "Fig. 5-9: inversion aloft bracket at 600–700 mb.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-064-02",
+        "number": 439,
+        "type": "short",
+        "prompt": "Approximately what altitude range in feet corresponds to the inversion aloft in the figure?",
+        "translation": "圖中高空逆溫層約多少英尺至多少英尺？",
+        "answers": [
+          "10,000–14,000 ft",
+          "10000-14000 ft",
+          "10,000 to 15,000 ft"
+        ],
+        "note": "700 mb 約 10,000 ft，600 mb 約 14,000 ft，依右側刻度取近似。",
+        "source": "PPT 1.pdf · PDF p.64",
+        "original": "Fig. 5-9: pressure and altitude scales.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-064-03",
+        "number": 440,
+        "type": "fill",
+        "prompt": "What type of layer is indicated by the almost vertical uppermost red segment near 200 mb? ___",
+        "translation": "近 200 mb 最上端近乎垂直紅線代表哪種層？",
+        "answers": [
+          "isothermal",
+          "isothermal layer"
+        ],
+        "note": "本圖橫軸溫度，縱軸高度；同溫且高度增加即等溫。",
+        "source": "PPT 1.pdf · PDF p.64; PPT 1_Ron.pdf · PDF p.64",
+        "original": "PPT 1_Ron p.64: Isothermal layer.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "64"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-065-01",
+        "number": 441,
+        "type": "fill",
+        "prompt": "The actual ELR is defined for a specific time and a specific ___.",
+        "translation": "實際 ELR 的定義需限定特定時間與什麼？",
+        "answers": [
+          "location",
+          "place"
+        ],
+        "note": "ELR 因時空而異，非 ISA 固定值。",
+        "source": "PPT 1.pdf · PDF p.65",
+        "original": "at a specific time and specific location.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "65"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-066-01",
+        "number": 442,
+        "type": "fill",
+        "prompt": "In row 2, temperatures are 15°C at 2,000 ft and 9°C at 5,000 ft. ELR = ___ °C/1,000 ft.",
+        "translation": "第 2 列 ELR？",
+        "answers": [
+          "2"
+        ],
+        "note": "−(9−15)/3=2°C/1000ft。",
+        "source": "PPT 1.pdf · PDF p.66",
+        "original": "p.66 row 2.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-066-02",
+        "number": 443,
+        "type": "fill",
+        "prompt": "In row 3, temperatures are 12°C at 2,000 ft and 9°C at 5,000 ft. ELR = ___ °C/1,000 ft.",
+        "translation": "第 3 列 ELR？",
+        "answers": [
+          "1"
+        ],
+        "note": "−(9−12)/3=1。",
+        "source": "PPT 1.pdf · PDF p.66",
+        "original": "p.66 row 3.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-066-03",
+        "number": 444,
+        "type": "fill",
+        "prompt": "In row 5, temperatures are 11°C at 2,000 ft and 5°C at 5,000 ft. ELR = ___ °C/1,000 ft.",
+        "translation": "第 5 列 ELR？",
+        "answers": [
+          "2"
+        ],
+        "note": "−(5−11)/3=2。",
+        "source": "PPT 1.pdf · PDF p.66",
+        "original": "p.66 row 5.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-066-04",
+        "number": 445,
+        "type": "fill",
+        "prompt": "In row 6, temperatures are 11°C at 2,000 ft and 8°C at 5,000 ft. ELR = ___ °C/1,000 ft.",
+        "translation": "第 6 列 ELR？",
+        "answers": [
+          "1"
+        ],
+        "note": "−(8−11)/3=1。",
+        "source": "PPT 1.pdf · PDF p.66",
+        "original": "p.66 row 6.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-066-05",
+        "number": 446,
+        "type": "fill",
+        "prompt": "In row 8, temperatures are 11°C at 2,000 ft and 4°C at 5,000 ft. ELR = ___ °C/1,000 ft (two decimals).",
+        "translation": "第 8 列 ELR（兩位小數）？",
+        "answers": [
+          "2.33",
+          "2.333"
+        ],
+        "note": "−(4−11)/3=7/3≈2.33。",
+        "source": "PPT 1.pdf · PDF p.66",
+        "original": "p.66 row 8.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-066-06",
+        "number": 447,
+        "type": "fill",
+        "prompt": "In row 9, temperatures are 15°C at 2,000 ft and 3°C at 5,000 ft. ELR = ___ °C/1,000 ft.",
+        "translation": "第 9 列 ELR？",
+        "answers": [
+          "4"
+        ],
+        "note": "−(3−15)/3=4。",
+        "source": "PPT 1.pdf · PDF p.66",
+        "original": "p.66 row 9.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-066-07",
+        "number": 448,
+        "type": "fill",
+        "prompt": "In row 10, temperatures are 5°C at 2,000 ft and 0°C at 5,000 ft. ELR = ___ °C/1,000 ft (two decimals).",
+        "translation": "第 10 列 ELR（兩位小數）？",
+        "answers": [
+          "1.67",
+          "1.667"
+        ],
+        "note": "−(0−5)/3=5/3≈1.67。",
+        "source": "PPT 1.pdf · PDF p.66",
+        "original": "p.66 row 10.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-067-01",
+        "number": 449,
+        "type": "short",
+        "prompt": "What two radiational processes cause heating and cooling of the Earth respectively?",
+        "translation": "什麼兩種輻射過程分別造成地球加熱與冷卻？",
+        "answers": [
+          "Absorption of incoming solar radiation and emission of outgoing terrestrial radiation."
+        ],
+        "note": "吸收日射加熱；放射長波使能量流失。",
+        "source": "PPT 1.pdf · PDF p.67",
+        "original": "The absorption of incoming solar radiation causes heating ... emission ... causes cooling.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-069-01",
+        "number": 450,
+        "type": "fill",
+        "prompt": "The lecture compares Earth's average surface temperature of 15°C with the Moon's ___ °C.",
+        "translation": "講義比較地球平均地表溫度 15°C 與月球約幾度？",
+        "answers": [
+          "-18",
+          "−18"
+        ],
+        "note": "依教材示意對照值作答，用來理解大氣溫室效應；非月面各地實際溫度。",
+        "source": "PPT 1.pdf · PDF p.69",
+        "original": "average surface temperature of the moon ... −18°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-069-02",
+        "number": 451,
+        "type": "fill",
+        "prompt": "By how many degrees does the Earth–Moon temperature comparison in the lecture differ? ___ °C.",
+        "translation": "依講義兩個平均值，地球與月球溫差多少？",
+        "answers": [
+          "33"
+        ],
+        "note": "15−(−18)=33°C。",
+        "source": "PPT 1.pdf · PDF p.69",
+        "original": "p.69: −18°C and 15°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-070-01",
+        "number": 452,
+        "type": "fill",
+        "prompt": "In the lecture's simplified percentages, water vapor contributes about ___ times as much as CO2.",
+        "translation": "依講義簡化比例，水氣約為 CO₂ 的幾倍？",
+        "answers": [
+          "3",
+          "three"
+        ],
+        "note": "60÷20=3；此為圖示簡化比例，不是固定科學常數。",
+        "source": "PPT 1.pdf · PDF p.70",
+        "original": "60% water vapor; 20% carbon dioxide.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "70"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-01",
+        "number": 453,
+        "type": "fill",
+        "prompt": "Of 100 incoming radiation units, how many are directly absorbed by the Earth's surface in Figure 7-1? ___",
+        "translation": "圖 7-1 入射 100 單位中，地表直接吸收多少單位？",
+        "answers": [
+          "46",
+          "46%"
+        ],
+        "note": "圖上地表左下標 46。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: Absorbed 46.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-02",
+        "number": 454,
+        "type": "fill",
+        "prompt": "How many units of incoming radiation are reflected by clouds in Figure 7-1? ___",
+        "translation": "圖中雲反射多少入射輻射單位？",
+        "answers": [
+          "17",
+          "17%"
+        ],
+        "note": "入射 100 中雲反射 17。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: Reflected by clouds 17.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-03",
+        "number": 455,
+        "type": "fill",
+        "prompt": "How many units of incoming radiation are backscattered by air? ___",
+        "translation": "圖中空氣向太空反向散射多少單位？",
+        "answers": [
+          "8",
+          "8%"
+        ],
+        "note": "按圖 8 單位。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: Backscattered by air 8.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-04",
+        "number": 456,
+        "type": "fill",
+        "prompt": "How many units of incoming radiation are reflected by the surface? ___",
+        "translation": "地表反射多少入射輻射單位？",
+        "answers": [
+          "6",
+          "6%"
+        ],
+        "note": "按圖讀取黃色 6。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: Reflected by surface 6.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-05",
+        "number": 457,
+        "type": "fill",
+        "prompt": "Using this diagram, what fraction of incoming radiation is reflected or backscattered to space altogether? ___ units out of 100.",
+        "translation": "按圖，總共多少入射單位被反射或散射回太空？",
+        "answers": [
+          "31",
+          "31%"
+        ],
+        "note": "8+17+6=31；此為該圖簡化能量收支。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: 8, 17, 6.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-06",
+        "number": 458,
+        "type": "fill",
+        "prompt": "How many units of latent heat transfer from the surface are illustrated? ___",
+        "translation": "圖中地表向大氣的 latent heat transfer 是多少單位？",
+        "answers": [
+          "24"
+        ],
+        "note": "圖中地表往上潛熱箭頭標 24。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: Latent heat transfer 24.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-07",
+        "number": 459,
+        "type": "fill",
+        "prompt": "How many units of sensible heat transfer from the surface are illustrated? ___",
+        "translation": "圖中地表向大氣的 sensible heat transfer 是多少單位？",
+        "answers": [
+          "7"
+        ],
+        "note": "顯熱箭頭標 7；與潛熱 24 區分。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: Sensible heat transfer 7.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-071-08",
+        "number": 460,
+        "type": "fill",
+        "prompt": "How many units of surface longwave radiation escape directly to space in this figure? ___",
+        "translation": "圖中地表長波直接逃逸到太空是多少單位？",
+        "answers": [
+          "9"
+        ],
+        "note": "地表長波 15，其中 6 被大氣吸收，9 直接逸出。",
+        "source": "PPT 1.pdf · PDF p.71",
+        "original": "Figure 7-1: outgoing longwave 9.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-072-01",
+        "number": 461,
+        "type": "fill",
+        "prompt": "Approximately what fraction of solar energy reaches the Earth's surface according to the slide? ___",
+        "translation": "依本頁，大約幾分之幾的太陽能抵達地表？",
+        "answers": [
+          "one half",
+          "half",
+          "1/2",
+          "50%"
+        ],
+        "note": "講義約一半，p.71 簡化圖的直接吸收量為 46/100。",
+        "source": "PPT 1.pdf · PDF p.72",
+        "original": "one half of the solar energy hits the surface.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "72"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-073-01",
+        "number": 462,
+        "type": "fill",
+        "prompt": "In Figure 7-2, clear-night temperature is illustrated as ___ °F.",
+        "translation": "圖中晴朗夜間氣溫示意值多少華氏？",
+        "answers": [
+          "25"
+        ],
+        "note": "圖例 25°F 約 −4°C，晴夜長波較易逸出。",
+        "source": "PPT 1.pdf · PDF p.73",
+        "original": "Figure 7-2: 25°F.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-073-02",
+        "number": 463,
+        "type": "fill",
+        "prompt": "In Figure 7-2, overcast-night temperature is illustrated as ___ °F.",
+        "translation": "圖中厚雲覆蓋夜間溫度示意值多少華氏？",
+        "answers": [
+          "45"
+        ],
+        "note": "圖例 45°F 約 7°C。雲吸收與再放射長波。",
+        "source": "PPT 1.pdf · PDF p.73",
+        "original": "Figure 7-2: 45°F.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-073-03",
+        "number": 464,
+        "type": "fill",
+        "prompt": "The illustrated clear/overcast night temperature difference is ___ Fahrenheit degrees.",
+        "translation": "圖中晴朗與厚雲夜間示意溫差幾華氏度？",
+        "answers": [
+          "20"
+        ],
+        "note": "45−25=20°F，溫差換成攝氏為 20×5/9≈11.1°C。",
+        "source": "PPT 1.pdf · PDF p.73",
+        "original": "Figure 7-2: 25°F and 45°F.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-074-01",
+        "number": 465,
+        "type": "fill",
+        "prompt": "Which line style represents the overcast day in the graph? ___",
+        "translation": "圖中哪種線型代表陰天？",
+        "answers": [
+          "dotted",
+          "dashed",
+          "broken",
+          "dotted line"
+        ],
+        "note": "陰天是點線，晴天為實線。",
+        "source": "PPT 1.pdf · PDF p.74",
+        "original": "p.74: Overcast Day dotted curve.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "74"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-074-02",
+        "number": 466,
+        "type": "fill",
+        "prompt": "The overcast daytime maximum in the graph is approximately ___ °C.",
+        "translation": "圖中陰天日最高溫約多少度？",
+        "answers": [
+          "26",
+          "26.2"
+        ],
+        "note": "圖點線峰值約 26°C；晴天約 31°C。",
+        "source": "PPT 1.pdf · PDF p.74",
+        "original": "p.74 graph: dotted peak near 26°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "74"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-074-03",
+        "number": 467,
+        "type": "fill",
+        "prompt": "The clear-day minimum in the graph is approximately ___ °C.",
+        "translation": "晴天實線最低溫約幾度？",
+        "answers": [
+          "16",
+          "15.5",
+          "15.7"
+        ],
+        "note": "圖示約 16°C；僅為示意日，非普遍固定最低溫時間。",
+        "source": "PPT 1.pdf · PDF p.74",
+        "original": "p.74 graph: solid trough near 16°C.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "74"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-075-01",
+        "number": 468,
+        "type": "fill",
+        "prompt": "The three snapshots in Figure 7-3 are at 0, 15 and ___ minutes.",
+        "translation": "熱氣泡發展的第三個圖示時間是多少分鐘？",
+        "answers": [
+          "30"
+        ],
+        "note": "示意 0 分鐘形成、15 分鐘伸展、30 分鐘脫離。",
+        "source": "PPT 1.pdf · PDF p.75",
+        "original": "Figure 7-3: Time = 30 minutes.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-075-02",
+        "number": 469,
+        "type": "fill",
+        "prompt": "What type of surrounding air moves inward near the ground as the hot air rises? ___",
+        "translation": "熱空氣上升時，近地面補充進來的是什麼空氣？",
+        "answers": [
+          "cool air",
+          "cooler air",
+          "cold air"
+        ],
+        "note": "較冷空氣向近地面熱源補充，形成循環。",
+        "source": "PPT 1.pdf · PDF p.75",
+        "original": "Figure 7-3: Cool Air arrows.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-076-01",
+        "number": 470,
+        "type": "fill",
+        "prompt": "The upward yellow arrows beneath clouds represent rising air driven by ___.",
+        "translation": "雲下黃色向上箭頭主要代表何種熱傳？",
+        "answers": [
+          "convection",
+          "thermal convection"
+        ],
+        "note": "受地表加熱的空氣因浮力上升。",
+        "source": "PPT 1.pdf · PDF p.76",
+        "original": "Figure 7-4: Example of Convection in the Atmosphere.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-077-01",
+        "number": 471,
+        "type": "fill",
+        "prompt": "Which phase change during cloud formation releases latent heat: evaporation or condensation? ___",
+        "translation": "雲形成時，蒸發或凝結哪個釋放潛熱？",
+        "answers": [
+          "condensation"
+        ],
+        "note": "水氣凝結成液態水釋放潛熱；蒸發反而吸熱。",
+        "source": "PPT 1.pdf · PDF p.77",
+        "original": "During cloud formation ... latent heat is released.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-078-01",
+        "number": 472,
+        "type": "fill",
+        "prompt": "At low latitudes, annual absorbed solar energy generally ___ outgoing terrestrial radiation.",
+        "translation": "低緯度全年吸收日射通常大於或小於向外長波？",
+        "answers": [
+          "exceeds",
+          "is greater than"
+        ],
+        "note": "低緯度熱量盈餘、高緯度虧損，全球平均近似平衡。",
+        "source": "PPT 1.pdf · PDF p.78",
+        "original": "p.78: heat imbalances with latitude.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-079-01",
+        "number": 473,
+        "type": "short",
+        "prompt": "Why is insolation per unit area weaker at high latitudes for a larger solar zenith angle?",
+        "translation": "為何高緯度較大天頂角造成單位面積日射較弱？",
+        "answers": [
+          "The beam travels through a longer atmospheric path and spreads over a larger surface area."
+        ],
+        "note": "斜射路徑長，且同一束能量分布面積較大。",
+        "source": "PPT 1.pdf · PDF p.79",
+        "original": "Figure 7-5: long distance / large area.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "79"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-080-01",
+        "number": 474,
+        "type": "fill",
+        "prompt": "According to the figure, Northern Hemisphere summer solstice is on approximately ___ (month and day).",
+        "translation": "按圖北半球夏至約幾月幾日？",
+        "answers": [
+          "June 22",
+          "6/22",
+          "22 June"
+        ],
+        "note": "講義示意 6/22，實際天文日期可能略有變化。",
+        "source": "PPT 1.pdf · PDF p.80",
+        "original": "Figure 7-6: June 22.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "80"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-080-02",
+        "number": 475,
+        "type": "fill",
+        "prompt": "The September 23 position is labeled the ___ equinox in the diagram.",
+        "translation": "圖示 9 月 23 日屬何種分點？",
+        "answers": [
+          "autumnal",
+          "autumn",
+          "fall"
+        ],
+        "note": "北半球秋分，南半球同日為春分。",
+        "source": "PPT 1.pdf · PDF p.80",
+        "original": "Figure 7-6: September 23 Autumnal Equinox.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "80"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-081-01",
+        "number": 476,
+        "type": "short",
+        "prompt": "What is the principal cause of seasons according to the slide?",
+        "translation": "依講義，季節形成的主要原因？",
+        "answers": [
+          "The tilt of Earth's rotational axis as Earth orbits the Sun."
+        ],
+        "note": "地軸傾斜改變日照角度與日照長度，不是主要由與太陽距離變化造成。",
+        "source": "PPT 1.pdf · PDF p.81",
+        "original": "Seasons are caused by the tilt ... as the Earth Orbits the sun.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "81"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-082-01",
+        "number": 477,
+        "type": "fill",
+        "prompt": "In the orbit diagram, Northern Hemisphere winter occurs near the ___ point (perihelion or aphelion).",
+        "translation": "圖中北半球冬季接近近日點或遠日點？",
+        "answers": [
+          "perihelion"
+        ],
+        "note": "地球在北半球冬季附近更接近太陽，說明季節主因不是距離。",
+        "source": "PPT 1.pdf · PDF p.82",
+        "original": "p.82: 近日點 near 冬至.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "82"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-083-01",
+        "number": 478,
+        "type": "fill",
+        "prompt": "The coldest days of the Northern Hemisphere generally occur ___ the winter solstice.",
+        "translation": "北半球最冷日通常在冬至之前或之後？",
+        "answers": [
+          "after"
+        ],
+        "note": "地表熱收支及熱容量造成季節溫度滯後。",
+        "source": "PPT 1.pdf · PDF p.83",
+        "original": "coldest days ... occur after ... winter solstice.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-084-01",
+        "number": 479,
+        "type": "short",
+        "prompt": "What is the difference between a thermometer and a thermograph?",
+        "translation": "thermometer 與 thermograph 有什麼差別？",
+        "answers": [
+          "A thermometer measures temperature",
+          " a thermograph continuously records temperature over time."
+        ],
+        "note": "溫度計量測、溫度記錄器可記錄連續變化。",
+        "source": "PPT 1.pdf · PDF p.84；PPT 1.pdf · PDF p.36",
+        "original": "Thermograph – records temperature; p.36 thermometer.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "84"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-085-01",
+        "number": 480,
+        "type": "short",
+        "prompt": "Why does a louvered instrument shelter permit ventilation while blocking direct sunlight?",
+        "translation": "百葉式儀器箱為什麼通風但遮住直射日光？",
+        "answers": [
+          "To measure representative ambient air temperature while reducing direct radiative heating of the sensor."
+        ],
+        "note": "避免太陽直接照射造成溫度偏高，通風保留與環境空氣的熱交換。",
+        "source": "PPT 1.pdf · PDF p.85",
+        "original": "p.85 Instrument shelter (圖形推論).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-086-01",
+        "number": 481,
+        "type": "fill",
+        "prompt": "At approximately what time does incoming solar radiation peak in the graph? ___",
+        "translation": "圖中的入射太陽輻射何時達峰值？",
+        "answers": [
+          "noon",
+          "solar noon",
+          "12:00"
+        ],
+        "note": "黃色入射線在正午附近達峰值，氣溫峰值延後。",
+        "source": "PPT 1.pdf · PDF p.86",
+        "original": "p.86 bottom graph: incoming solar radiation.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-086-02",
+        "number": 482,
+        "type": "fill",
+        "prompt": "Between noon and the afternoon temperature maximum, net radiation is generally ___ (positive or negative).",
+        "translation": "正午到午後最高溫之間，淨輻射通常是正還是負？",
+        "answers": [
+          "positive"
+        ],
+        "note": "入射仍大於出射，地表繼續累積熱量；示意圖簡化忽略其他熱通量。",
+        "source": "PPT 1.pdf · PDF p.86",
+        "original": "p.86: incoming vs outgoing radiation curves.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-087-01",
+        "number": 483,
+        "type": "short",
+        "prompt": "Why does maximum air temperature occur later than maximum solar radiation?",
+        "translation": "為何最高氣溫晚於最大日射？",
+        "answers": [
+          "The surface continues gaining heat after solar noon and heats the air until energy losses catch up."
+        ],
+        "note": "正午後仍有淨熱量輸入，地面加熱空氣，所以氣溫延後達峰值。",
+        "source": "PPT 1.pdf · PDF p.87",
+        "original": "Lag of the Maximum.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "87"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-088-01",
+        "number": 484,
+        "type": "fill",
+        "prompt": "At the same season, poleward regions generally receive less direct radiation because the solar zenith angle is ___.",
+        "translation": "同季節較高緯地區的太陽天頂角通常較大或較小？",
+        "answers": [
+          "larger",
+          "greater"
+        ],
+        "note": "太陽高度角較低；同光束照到更大面積。",
+        "source": "PPT 1.pdf · PDF p.88",
+        "original": "Sun angle and length of daylight are a function of latitude.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-089-01",
+        "number": 485,
+        "type": "short",
+        "prompt": "List four temperature controls besides variations in solar radiation.",
+        "translation": "列出本頁除日射變化之外的四種溫度控制因素。",
+        "answers": [
+          "Differential heating of land and water, ocean currents, altitude, and geographic position."
+        ],
+        "note": "依講義四點完整記憶。",
+        "source": "PPT 1.pdf · PDF p.89",
+        "original": "p.89 list 1–4.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "89"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-090-01",
+        "number": 486,
+        "type": "fill",
+        "prompt": "According to the table, what is the Northern Hemisphere annual temperature range at 90° latitude? ___ °C.",
+        "translation": "表中北半球 90° 年溫差？",
+        "answers": [
+          "40"
+        ],
+        "note": "按 N.H. 欄讀值 40°C，南半球 31°C。",
+        "source": "PPT 1.pdf · PDF p.90",
+        "original": "90° / N.H. 40 / S.H. 31.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "90"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-090-02",
+        "number": 487,
+        "type": "fill",
+        "prompt": "What is the difference between NH and SH temperature ranges at 60° latitude in the table? ___ °C.",
+        "translation": "本表南北半球緯度 60° 年溫差相差幾度？",
+        "answers": [
+          "19"
+        ],
+        "note": "30−11=19°C。",
+        "source": "PPT 1.pdf · PDF p.90",
+        "original": "60° / N.H. 30 / S.H. 11.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "90"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-091-01",
+        "number": 488,
+        "type": "fill",
+        "prompt": "Which ocean current is cited as influencing Hawaiian climate in the slide? ___",
+        "translation": "依教材，本頁列出哪一洋流影響夏威夷氣候？",
+        "answers": [
+          "California Current"
+        ],
+        "note": "按本頁講義文字作答；實際夏威夷氣候有多種控制因素。",
+        "source": "PPT 1.pdf · PDF p.91",
+        "original": "because of the California Current.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "91"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-092-01",
+        "number": 489,
+        "type": "fill",
+        "prompt": "In the ocean-current map, what do red arrows generally indicate? ___",
+        "translation": "洋流圖中紅色箭頭通常代表哪一類洋流？",
+        "answers": [
+          "warm currents",
+          "warm current",
+          "warm"
+        ],
+        "note": "依圖例，紅色為暖流，藍色為寒流。",
+        "source": "PPT 1.pdf · PDF p.92",
+        "original": "p.92 Surface Ocean Current Map: Warm Current.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "92"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-093-01",
+        "number": 490,
+        "type": "fill",
+        "prompt": "Does the Kuroshio flow generally northward or southward past Japan? ___",
+        "translation": "黑潮在日本外海大致向北或向南？",
+        "answers": [
+          "northward",
+          "north"
+        ],
+        "note": "黑潮暖流向北，親潮寒流向南。",
+        "source": "PPT 1.pdf · PDF p.93",
+        "original": "Running northward off the coast of Japan.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "93"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-094-01",
+        "number": 491,
+        "type": "fill",
+        "prompt": "What is the approximate elevation difference between Quito and Guayaquil? ___ m.",
+        "translation": "Quito 與 Guayaquil 高度差幾公尺？",
+        "answers": [
+          "2788",
+          "2,788"
+        ],
+        "note": "2800−12=2788 m。",
+        "source": "PPT 1.pdf · PDF p.94",
+        "original": "Quito 2800 meters MSL; Guayaquil 12 meters MSL.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "94"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-094-02",
+        "number": 492,
+        "type": "fill",
+        "prompt": "Using the two annual means, calculate the apparent temperature difference per km of elevation, rounded to one decimal: ___ °C/km.",
+        "translation": "用兩城市年均溫差與高度差估計每公里差幾度（小數一位）？",
+        "answers": [
+          "4.4",
+          "4.38"
+        ],
+        "note": "12.2÷2.788≈4.4°C/km；不是同一氣柱的真實 ELR。",
+        "source": "PPT 1.pdf · PDF p.94",
+        "original": "p.94 values (補充推導).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "94"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-095-01",
+        "number": 493,
+        "type": "fill",
+        "prompt": "Assuming ISA and 2°C/1,000 ft, what is temperature at 2,000 ft? ___ °C.",
+        "translation": "假設 ISA、每千英尺降 2°C，2,000 ft 溫度？",
+        "answers": [
+          "11",
+          "+11"
+        ],
+        "note": "15−2×2=11°C。",
+        "source": "PPT 1.pdf · PDF p.95",
+        "original": "p.95: Figure out the air Temperature at 2000’.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "95"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-095-02",
+        "number": 494,
+        "type": "fill",
+        "prompt": "Assuming ISA and 2°C/1,000 ft, what is temperature at 10,000 ft? ___ °C.",
+        "translation": "假設 ISA、每千英尺降 2°C，10,000 ft 溫度？",
+        "answers": [
+          "-5",
+          "−5"
+        ],
+        "note": "15−2×10=−5°C。",
+        "source": "PPT 1.pdf · PDF p.95",
+        "original": "p.95: Figure out ... at 10,000’.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "95"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-096-01",
+        "number": 495,
+        "type": "fill",
+        "prompt": "Which coastal exposure is more strongly influenced by maritime air when prevailing winds blow inland? ___",
+        "translation": "盛行風由海吹向陸地時，哪側海岸較受海洋氣團影響？",
+        "answers": [
+          "windward",
+          "windward coast"
+        ],
+        "note": "迎風側接受海洋氣團調節，背風側更具大陸性。",
+        "source": "PPT 1.pdf · PDF p.96",
+        "original": "A windward coastal location ... cool summers and mild winters.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "96"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-097-01",
+        "number": 496,
+        "type": "fill",
+        "prompt": "With prevailing westerlies in the Pacific Northwest diagram, which side of the continent encounters maritime air first? ___",
+        "translation": "圖中北太平洋盛行西風先到大陸哪一側？",
+        "answers": [
+          "west",
+          "western",
+          "west coast"
+        ],
+        "note": "西風吹自西，先到西岸迎風側。",
+        "source": "PPT 1.pdf · PDF p.97",
+        "original": "p.97: Prevailing westerly winds.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-098-01",
+        "number": 497,
+        "type": "fill",
+        "prompt": "How much colder is Spokane than Seattle in January according to the slide? ___ °C.",
+        "translation": "依本頁，Spokane 一月比 Seattle 冷幾度？",
+        "answers": [
+          "7"
+        ],
+        "note": "Seattle 4°C，Spokane −3°C，差 7°C。",
+        "source": "PPT 1.pdf · PDF p.98",
+        "original": "Spokane is 7°C cooler in Jan.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-098-02",
+        "number": 498,
+        "type": "fill",
+        "prompt": "Using the table, what is Seattle's annual temperature range from the coldest to warmest monthly mean? ___ °C.",
+        "translation": "依表 Seattle 最冷與最暖月平均氣溫差？",
+        "answers": [
+          "13"
+        ],
+        "note": "最冷月 4°C，最暖月 17°C，差 13°C。",
+        "source": "PPT 1.pdf · PDF p.98",
+        "original": "p.98 Seattle monthly means.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-099-01",
+        "number": 499,
+        "type": "fill",
+        "prompt": "Can two isotherms with different temperature values cross each other at the same level and time? ___",
+        "translation": "同一高度、同一時間的不同溫度等溫線是否可交叉？",
+        "answers": [
+          "no",
+          "cannot"
+        ],
+        "note": "同一點不能同時有兩個不同溫度。",
+        "source": "PPT 1.pdf · PDF p.99",
+        "original": "p.99 sketch isotherms (補充圖形規則).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "99"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-099-02",
+        "number": 500,
+        "type": "fill",
+        "prompt": "Between stations reporting 10°C and 20°C, a linear interpolation places the 15°C isotherm approximately ___ between them.",
+        "translation": "兩測站報 10°C、20°C，線性內插下 15°C 等溫線在哪？",
+        "answers": [
+          "halfway",
+          "midway",
+          "in the middle"
+        ],
+        "note": "15 是兩數平均；按假設可畫在中點。",
+        "source": "PPT 1.pdf · PDF p.99",
+        "original": "p.99 sketch isotherms (補充內插).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "99"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-100-01",
+        "number": 501,
+        "type": "fill",
+        "prompt": "A 10°C temperature difference over 100 km corresponds to a gradient magnitude of ___ °C/km.",
+        "translation": "100 km 溫差 10°C，溫度梯度大小？",
+        "answers": [
+          "0.1"
+        ],
+        "note": "10÷100=0.1°C/km。",
+        "source": "PPT 1.pdf · PDF p.100",
+        "original": "Temperature gradient is the degree of temperature change per distance (補充計算).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-101-01",
+        "number": 502,
+        "type": "short",
+        "prompt": "What information is used to construct the isotherm analysis shown on the right?",
+        "translation": "右側等溫線分析圖由左側何種資料建構？",
+        "answers": [
+          "Surface temperature observations from weather stations."
+        ],
+        "note": "先觀測各站氣溫，再內插同溫線。",
+        "source": "PPT 1.pdf · PDF p.101",
+        "original": "p.101 Surface Observations / Surface Temperature.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "101"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-102-01",
+        "number": 503,
+        "type": "short",
+        "prompt": "Why are Southern Hemisphere isotherms generally more regular than Northern Hemisphere isotherms?",
+        "translation": "為何南半球等溫線通常較北半球規則？",
+        "answers": [
+          "The Southern Hemisphere has more ocean area, which moderates temperature differences compared with land."
+        ],
+        "note": "海陸比熱差異使北半球大陸的季節溫差更明顯。",
+        "source": "PPT 1.pdf · PDF p.102",
+        "original": "p.102 regularity; p.51–52 land/water response (補充因果).",
+        "kind": "教材自編｜細節考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-103-01",
+        "number": 504,
+        "type": "fill",
+        "prompt": "What month is depicted on the map of global isotherms? ___",
+        "translation": "本頁世界等溫線圖是何月份？",
+        "answers": [
+          "January",
+          "Jan"
+        ],
+        "note": "圖下標示全球一月平均氣溫分布。",
+        "source": "PPT 1.pdf · PDF p.103",
+        "original": "全球一月平均氣溫分布.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "103"
+      },
+      {
+        "id": "MET-PRED-1-DETAIL-104-01",
+        "number": 505,
+        "type": "fill",
+        "prompt": "What month is depicted on this global isotherm map? ___",
+        "translation": "本頁是何月份等溫線圖？",
+        "answers": [
+          "July",
+          "Jul"
+        ],
+        "note": "與前頁一月圖比較季節性的緯向移動。",
+        "source": "PPT 1.pdf · PDF p.104",
+        "original": "全球七月平均氣溫分布.",
+        "kind": "教材自編｜細節考題預測",
+        "page": "104"
       }
     ],
     "pageNotes": {
