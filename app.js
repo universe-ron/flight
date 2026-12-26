@@ -574,7 +574,6 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     form.append(el('span','PDF p.'),input,el('span','/ '+deck.maxPage),submit);form.onsubmit=e=>{e.preventDefault();goSlide(Number(input.value),position);};
     bar.append(prev,form,next);return bar;
   }
-  const normalize = value => String(value).normalize('NFKC').trim().replace(/−/g,'-').replace(/^\+/,'').toLowerCase();
   const key = q => q.id || q.prompt;
   const type = q => q.type || (q.prompt.includes('___') ? 'fill' : 'short');
   let mastery = {};
@@ -595,7 +594,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   const displayMetText = value => typeof value==='string'?value.replace(/Hank/gi,'H'):value;
   const el = (tag, text, cls) => { const node=document.createElement(tag); if(text!=null) node.textContent=displayMetText(text); if(cls) node.className=cls; return node; };
   const btn = (text, action, cls='button secondary') => { const b=el('button',text,cls); b.type='button'; b.onclick=action; return b; };
-  const results = new Map();
+  const reviewed = new Set();
   const rows = new Map();
   const pageSize = 10;
   let filter='all', page=1, refresh;
@@ -710,15 +709,15 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       }
       panel.append(el('h2','本頁練習','met-slide-question-heading'));
     }else if(deckIndex!==-1){
-      panel.append(el('p','依序練習；簡答及圖示題可自行核對。','muted'));
+      panel.append(el('p','先在心中作答，再點選右側答案與解析自行核對。','muted'));
     }
     const status=el('p','','muted'); status.setAttribute('role','status'); panel.append(status);
     const controls=el('div',null,'quiz-actions'); if(!slideMode)panel.append(controls);
     const select=el('select'); select.setAttribute('aria-label','題型篩選');
     for(const [v,t] of [['all','全部題目'],['choice','選擇題'],['fill','填充題'],['short','簡答題'],['review','需要複習']]) { const o=el('option',t); o.value=v; select.append(o); }
     select.value=filter; select.onchange=()=>{filter=select.value;page=1;practice();};
-    controls.append(select,btn('重新練習',()=>{for(const q of bank) results.delete(key(q));rows.clear();page=1;practice();}));
-    const items=slideMode?bank.filter(q=>questionPage(q)===slidePage):bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'||results.get(key(q))===false):type(q)===filter));
+    controls.append(select,btn('重新練習',()=>{for(const q of bank) reviewed.delete(key(q));rows.clear();page=1;practice();}));
+    const items=slideMode?bank.filter(q=>questionPage(q)===slidePage):bank.filter(q=>filter==='all'||(filter==='review'?(mastery[key(q)]==='no'):type(q)===filter));
     const pages = slideMode?1:Math.ceil(items.length / pageSize);
     page = Math.min(page, pages || 1);
     const start = slideMode?0:(page - 1) * pageSize;
@@ -754,12 +753,12 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     pagination('上方');
     if(slideMode){
       const current=slidePage;
-      if(items.length)panel.append(el('p','本頁 '+items.length+' 題。跨頁考點集中在來源的第一頁。','muted'),btn('重練本頁',()=>{for(const q of items){results.delete(key(q));rows.delete(q);}practice();}));
+      if(items.length)panel.append(el('p','本頁 '+items.length+' 題。跨頁考點集中在來源的第一頁。','muted'),btn('重練本頁',()=>{for(const q of items){reviewed.delete(key(q));rows.delete(q);}practice();}));
       const shared=[...new Set(bank.filter(q=>questionPage(q)<current&&lastQuestionPage(q)>=current).map(questionPage))];
       for(const p of shared)panel.append(btn('共用跨頁考題：前往 PDF p.'+p,()=>goSlide(p)));
       if(!items.length&&!shared.length)panel.append(el('p','此頁目前沒有獨立題目（尚待補題或無新增考點），仍可閱讀原始講義後前往下一張。','muted'));
     }else if (!items.length) panel.append(el('p','目前沒有符合的題目。','muted'));
-    refresh=()=>{status.textContent='本題庫 '+bank.length+' 題｜已核對 '+bank.filter(q=>results.has(key(q))).length+'｜答對 '+bank.filter(q=>results.get(key(q))===true).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length;};
+    refresh=()=>{status.textContent='本題庫 '+bank.length+' 題｜已查看答案 '+bank.filter(q=>reviewed.has(key(q))).length+'｜已熟練 '+bank.filter(q=>mastery[key(q)]==='yes').length+'｜需要複習 '+bank.filter(q=>mastery[key(q)]==='no').length;};
     refresh();
     for(const [offset,q] of visible.entries()){
       if (rows.has(q)) {
@@ -767,13 +766,14 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
         continue;
       }
       const i = start + offset;
-      const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
+      const row=el('article',null,'panel met-self-question');
       const k=key(q), t=type(q);
       const questionMeta=el('p','第 '+(i+1)+' 題｜'+({choice:'選擇題',fill:'填充題',short:'簡答題'}[t]||t)+(q.source?'｜'+q.source:''),'muted');
       if(q.important){
         const star=el('span','★');star.style.color='#d59a27';star.style.marginInlineEnd='0.4em';star.setAttribute('aria-label','重點');questionMeta.prepend(star);
       }
-      row.append(questionMeta,el('h3',q.prompt));
+      const questionHead=el('div',null,'met-question-head');questionHead.append(questionMeta);
+      row.append(questionHead,el('h3',q.prompt));
       if(q.translation)row.append(el('p',q.translation));
       function appendSymbolFigures(container,questionOnly=false) {
         if(!Array.isArray(q.symbols)||!q.symbols.length)return;
@@ -793,8 +793,8 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
         container.append(group);
       }
       if(q.symbol_question)appendSymbolFigures(row,true);
-      const feedback=el('p'); feedback.setAttribute('role','status');
-      const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
+      const answer=el('div',null,'panel met-self-answer'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
+      answer.id='met-answer-'+deckIndex+'-'+i;
       answer.append(el('strong','Answer｜英文答案'),el('p',(q.answers||[]).join(' ／ ')||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
       if(Array.isArray(q.symbols)&&q.symbols.length){answer.append(el('strong','Symbol｜圖示答案'));appendSymbolFigures(answer);}
       if(q.original)answer.append(el('strong','Original Text｜教材原文'),el('p',q.original));
@@ -803,16 +803,23 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       const mark=el('span',mastery[k]==='yes'?'已熟練':mastery[k]==='no'?'需要複習':'尚未標記','muted');
       for(const [v,label] of [['no','需要複習'],['yes','已熟練']])marks.append(btn(label,()=>{mastery[k]=v;save();mark.textContent=label;refresh();}));
       marks.append(mark);answer.append(marks);
-      const reveal=btn('顯示答案與解析',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案與解析':'隱藏答案';});
-      function check(value){const canonical=v=>normalize(v).replace(/\s*([;,，；])\s*/g,';').replace(/\s+/g,' ');
-        const ok=(q.answers||[]).some(a=>canonical(a)===canonical(value));results.set(k,ok);feedback.className=ok?'met-ok':'met-error';feedback.textContent=ok?'✓ Correct — 正確':'✗ Incorrect — 再複習';answer.hidden=false;reveal.textContent='隱藏答案';if(!ok){mastery[k]='no';save();mark.textContent='需要複習';}refresh();}
+      const reveal=btn('答案與解析 ▾',()=>toggleAnswer(answer.hidden),'button secondary met-answer-toggle');
+      reveal.setAttribute('aria-expanded','false');reveal.setAttribute('aria-controls',answer.id);
+      questionHead.append(reveal);
+      function toggleAnswer(open){
+        answer.hidden=!open;reveal.textContent=open?'收合答案 ▴':'答案與解析 ▾';
+        reveal.setAttribute('aria-expanded',String(open));
+        if(open){reviewed.add(k);refresh();}
+      }
+      const close=btn('收合 ▴',()=>{toggleAnswer(false);reveal.focus({preventScroll:true});reveal.scrollIntoView({block:'nearest',inline:'nearest'});},'button secondary met-answer-close');
+      marks.append(close);
       if(t==='choice'){
-        const group=el('div'); for(const [j,opt] of (q.options||[]).entries()){const label=el('label');label.style.display='block';label.style.margin='10px 0';const radio=el('input');radio.type='radio';radio.name='met-choice-'+bank.indexOf(q);radio.value=opt;radio.style.width='auto';radio.onchange=()=>check(opt);label.append(radio,' '+String.fromCharCode(65+j)+'. '+displayMetText(opt));group.append(label);}row.append(group);
-      }else if(t==='fill'){
-        const form=el('form');const input=el('input');input.autocomplete='off';input.spellcheck=false;input.placeholder=q.multi?'多個答案請以分號 ; 隔開':'輸入英文答案或數值';input.setAttribute('aria-label','填充答案');const submit=el('button','確認答案','button');submit.type='submit';form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(input.value.trim())check(input.value);};row.append(form);
+        const group=el('div',null,'met-self-options');
+        for(const [j,opt] of (q.options||[]).entries())group.append(el('div',String.fromCharCode(65+j)+'. '+displayMetText(opt)));
+        row.append(group);
       }
       rows.set(q,row);
-      row.append(feedback,reveal,answer);panel.append(row);
+      row.append(answer);panel.append(row);
     }
     pagination('下方');
     if(slideMode&&viewport){
