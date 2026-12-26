@@ -570,7 +570,8 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   let mastery = {};
   try { mastery = JSON.parse(localStorage.getItem('flight-met-mastery-v1') || '{}') || {}; } catch {}
   const save = () => { try { localStorage.setItem('flight-met-mastery-v1',JSON.stringify(mastery)); } catch {} };
-  const el = (tag, text, cls) => { const node=document.createElement(tag); if(text!=null) node.textContent=text; if(cls) node.className=cls; return node; };
+  const displayMetText = value => typeof value==='string'?value.replace(/Hank/gi,'H'):value;
+  const el = (tag, text, cls) => { const node=document.createElement(tag); if(text!=null) node.textContent=displayMetText(text); if(cls) node.className=cls; return node; };
   const btn = (text, action, cls='button secondary') => { const b=el('button',text,cls); b.type='button'; b.onclick=action; return b; };
   const results = new Map();
   const rows = new Map();
@@ -756,7 +757,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
         for(const symbol of q.symbols){
           if(typeof symbol.src!=='string'||!symbol.src.startsWith('data:image/svg+xml;charset=utf-8,'))continue;
           const fig=el('figure'); fig.style.margin='0';fig.style.padding='12px';fig.style.border='1px solid #c6d4d0';fig.style.borderRadius='10px';fig.style.textAlign='center';fig.style.minWidth='100px';
-          const img=el('img'); img.src=symbol.src; img.alt=questionOnly?'Weather symbol to identify':symbol.label;img.width=100;img.height=100;img.style.background='white';img.style.borderRadius='6px';img.style.objectFit='contain';fig.append(img);
+          const img=el('img'); img.src=symbol.src; img.alt=questionOnly?'Weather symbol to identify':displayMetText(symbol.label);img.width=100;img.height=100;img.style.background='white';img.style.borderRadius='6px';img.style.objectFit='contain';fig.append(img);
           if(!questionOnly){
             fig.append(el('figcaption',symbol.code+' — '+symbol.label));
             if(symbol.url==='https://aviationweather.gov/gfa/help/#symbols'){
@@ -782,7 +783,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       function check(value){const canonical=v=>normalize(v).replace(/\s*([;,，；])\s*/g,';').replace(/\s+/g,' ');
         const ok=(q.answers||[]).some(a=>canonical(a)===canonical(value));results.set(k,ok);feedback.className=ok?'met-ok':'met-error';feedback.textContent=ok?'✓ Correct — 正確':'✗ Incorrect — 再複習';answer.hidden=false;reveal.textContent='隱藏答案';if(!ok){mastery[k]='no';save();mark.textContent='需要複習';}refresh();}
       if(t==='choice'){
-        const group=el('div'); for(const [j,opt] of (q.options||[]).entries()){const label=el('label');label.style.display='block';label.style.margin='10px 0';const radio=el('input');radio.type='radio';radio.name='met-choice-'+bank.indexOf(q);radio.value=opt;radio.style.width='auto';radio.onchange=()=>check(opt);label.append(radio,' '+String.fromCharCode(65+j)+'. '+opt);group.append(label);}row.append(group);
+        const group=el('div'); for(const [j,opt] of (q.options||[]).entries()){const label=el('label');label.style.display='block';label.style.margin='10px 0';const radio=el('input');radio.type='radio';radio.name='met-choice-'+bank.indexOf(q);radio.value=opt;radio.style.width='auto';radio.onchange=()=>check(opt);label.append(radio,' '+String.fromCharCode(65+j)+'. '+displayMetText(opt));group.append(label);}row.append(group);
       }else if(t==='fill'){
         const form=el('form');const input=el('input');input.autocomplete='off';input.spellcheck=false;input.placeholder=q.multi?'多個答案請以分號 ; 隔開':'輸入英文答案或數值';input.setAttribute('aria-label','填充答案');const submit=el('button','確認答案','button');submit.type='submit';form.append(input,submit);form.onsubmit=e=>{e.preventDefault();if(input.value.trim())check(input.value);};row.append(form);
       }
