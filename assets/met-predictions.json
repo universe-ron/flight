@@ -8074,6 +8074,33 @@
       }
     ],
     "pageNotes": {
+      "1": {
+        "title": "Aviation Weather Handbook｜航空氣象手冊",
+        "translation": "航空氣象手冊，第一份簡報。",
+        "translationParagraphs": [
+          "航空氣象手冊，第一份簡報。"
+        ],
+        "explanation": "PPT = PowerPoint presentation（簡報）。",
+        "source": "PPT 1.pdf · PDF p.1"
+      },
+      "2": {
+        "title": "Weather Theory and Aviation Hazards｜氣象理論與航空危害",
+        "translation": "第二部分：氣象理論與航空危害。",
+        "translationParagraphs": [
+          "第二部分：氣象理論與航空危害。"
+        ],
+        "explanation": "本頁為章節導讀。",
+        "source": "PPT 1.pdf · PDF p.2"
+      },
+      "3": {
+        "title": "Table of Contents｜目錄",
+        "translation": "第4章 地球大氣；附錄B 標準換算表；第5章 熱與溫度；第7章 地球與大氣熱量不平衡。",
+        "translationParagraphs": [
+          "第4章 地球大氣；附錄B 標準換算表；第5章 熱與溫度；第7章 地球與大氣熱量不平衡。"
+        ],
+        "explanation": "P1 指第一份簡報。",
+        "source": "PPT 1.pdf · PDF p.3"
+      },
       "4": {
         "title": "Atmosphere｜大氣",
         "translation": "地球大氣是由氣體及懸浮固體組成的氣團，從地面延伸至數千英里外，並隨距離增加而變稀薄。\n大氣受地球引力維持。\n大氣由環繞地球的不同層次組成。\n大氣保留人們呼吸的空氣、保護我們免受外太空影響，並含有水分（例如水氣、雲與降水）、氣體及微小粒子。",
@@ -8083,8 +8110,17 @@
           "大氣由環繞地球的不同層次組成。",
           "大氣保留人們呼吸的空氣、保護我們免受外太空影響，並含有水分（例如水氣、雲與降水）、氣體及微小粒子。"
         ],
-        "explanation": "重力使空氣留在地球附近；越高通常密度越低。",
+        "explanation": "重力使空氣留在地球附近；越高通常密度越低。\n補充：大氣受地球重力束縛；高度增加時，上方空氣柱重量減少，氣壓通常下降。",
         "source": "PPT 1.pdf · PDF p.4"
+      },
+      "5": {
+        "title": "Introduction｜導論",
+        "translation": "大氣組成、氣塊、垂直結構、對流層、平流層、中氣層、熱氣層、外氣層及標準大氣。",
+        "translationParagraphs": [
+          "大氣組成、氣塊、垂直結構、對流層、平流層、中氣層、熱氣層、外氣層及標準大氣。"
+        ],
+        "explanation": "本頁為章節目錄。",
+        "source": "PPT 1.pdf · PDF p.5"
       },
       "6": {
         "title": "Composition｜乾燥大氣組成",
@@ -8095,7 +8131,7 @@
           "植物利用二氧化碳製造氧氣。",
           "二氧化碳也像一層毯子，阻止熱量逸散至外太空。"
         ],
-        "explanation": "乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "explanation": "乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。\n符號全稱：N₂ Nitrogen（氮氣）；O₂ Oxygen（氧氣）；Ar Argon（氬）；CO₂ Carbon Dioxide（二氧化碳）；Ne Neon（氖）；He Helium（氦）；CH₄ Methane（甲烷）；Kr Krypton（氪）；SO₂ Sulfur Dioxide（二氧化硫）；H₂ Hydrogen（氫）；N₂O Nitrous Oxide（一氧化二氮）；Xe Xenon（氙）；O₃ Ozone（臭氧）；NO₂ Nitrogen Dioxide（二氧化氮）；I₂ Iodine（碘）；CO Carbon Monoxide（一氧化碳）；NH₃ Ammonia（氨）；H₂O Water（水）。ppm = Parts Per Million（百萬分率）。",
         "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6"
       },
       "7": {
@@ -8107,7 +8143,7 @@
           "氣塊沒有精確數值定義，但一立方公分空氣在許多討論情境中是合適的尺度。",
           "氣象學將氣塊當作描述特定大氣過程的工具，本手冊也會使用此概念。"
         ],
-        "explanation": "氣塊是理想化模型，不是實際有外殼的球；便於追蹤抬升時溫度、密度變化。 Hank p.7 將氣塊想像成 bubble air，方便描述溫度、密度、氣壓等屬性。",
+        "explanation": "氣塊是理想化模型，不是實際有外殼的球；便於追蹤抬升時溫度、密度變化。 Hank p.7 將氣塊想像成 bubble air，方便描述溫度、密度、氣壓等屬性。\n氣塊沒有固定尺寸；其內部性質近似均勻，是分析大氣運動的理想化工具。",
         "source": "PPT 1.pdf · PDF p.7；MET-1 NOTE(Hank).pdf · PDF p.7"
       },
       "8": {
@@ -8119,7 +8155,7 @@
           "其依平均氣溫垂直變化、化學組成、運動及密度的垂直剖面劃分。",
           "最後一項「Topped by a」在原投影片下緣截斷，不自行補寫。"
         ],
-        "explanation": "由低至高依序為 Troposphere、Stratosphere、Mesosphere、Thermosphere、Exosphere。溫度變化方向是主要判讀方式。",
+        "explanation": "由低至高依序為 Troposphere、Stratosphere、Mesosphere、Thermosphere、Exosphere。溫度變化方向是主要判讀方式。\n圖表判讀：縱軸為高度，橫軸為溫度；km = kilometer（公里），mi = mile（英里），°C = degree Celsius（攝氏度）。對流層降溫、平流層下部近等溫而上部升溫、中氣層降溫、熱氣層升溫。各層交界稱為 pause。",
         "source": "PPT 1.pdf · PDF p.8"
       },
       "9": {
@@ -8131,7 +8167,7 @@
           "中氣層頂 Mesopause：約 85 km。",
           "圖中地面溫度 15°C，對流層頂約 −56.5°C。"
         ],
-        "explanation": "按圖由近地面開始：對流層降溫、平流層上部升溫、中氣層降溫、熱氣層升溫。",
+        "explanation": "按圖由近地面開始：對流層降溫、平流層上部升溫、中氣層降溫、熱氣層升溫。\n圖示答案：Tropopause 約 11 km、Stratopause 約 48 km、Mesopause 約 85 km；地面 15°C、對流層頂 −56.5°C。H = Height（高度）；km = kilometer（公里）；°C = degree Celsius（攝氏度）。",
         "source": "PPT 1.pdf · PDF p.9"
       },
       "10": {
@@ -8145,7 +8181,7 @@
           "溫度由約 15°C（59°F）降至 −56.5°C（−70°F）。",
           "幾乎所有天氣現象都出現在這一層。"
         ],
-        "explanation": "熱源主要是地表，水氣及對流集中在對流層。實際 ELR 不一定永遠為正。",
+        "explanation": "熱源主要是地表，水氣及對流集中在對流層。實際 ELR 不一定永遠為正。\n縮寫及單位：ELR = Environmental Lapse Rate（環境溫度遞減率）；km = kilometer（公里）；ft = foot/feet（英尺）；°C = degree Celsius（攝氏度）；°F = degree Fahrenheit（華氏度）。11 km 約 36,089 ft，教材取約 36,000 ft。",
         "source": "PPT 1.pdf · PDF p.10"
       },
       "11": {
