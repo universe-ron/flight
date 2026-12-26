@@ -55,7 +55,9 @@ async function readDocument(key,value,expected){
 }
 const errorText=e=>String(e?.message||e).startsWith('PAGECOUNT:')?'PDF 頁數不符：選到 '+String(e.message).split(':')[1]+' 頁的檔案，請確認講義版本。':'無法載入或渲染 PDF。請確認 PDF 未加密、網路可載入 PDF 閱讀器，或重新選取原始檔案。';
 function make(tag,text){const e=document.createElement(tag);if(text!=null)e.textContent=text;return e;}
-export function mountMetSlide(host,deck,page){
+export function mountMetSlide(host,deck,page,onReady){
+  let ready=false;
+  const notifyReady=()=>{if(!ready&&host.isConnected){ready=true;onReady?.();}};
   host.replaceChildren();
   const key=deck.name.match(/PPT\s+\d+/)?.[0]||deck.name, expected=deck.maxPage;
   const header=make('div');header.className='met-slide-file';
@@ -85,10 +87,12 @@ export function mountMetSlide(host,deck,page){
       if(!host.isConnected||stamp!==token)return;
       frame.replaceChildren(canvas);
       state.textContent=value.name+' · PDF '+page+' / '+pdf.numPages+(value.remembered===false?' · 此次工作階段可使用，瀏覽器未能保存檔案':' · 本機講義');
+      notifyReady();
     }catch(e){
       if(!host.isConnected||stamp!==token)return;
       state.textContent=errorText(e);
       frame.replaceChildren(make('p','請選取正確的原始 PDF，題目仍可在下方練習。'));
+      notifyReady();
     }
   };
   input.addEventListener('change',()=>{
@@ -102,5 +106,6 @@ export function mountMetSlide(host,deck,page){
     if(value){present(value);return;}
     state.textContent='首次請從裝置選取 '+key+'.pdf（應有 '+expected+' 頁）。原始教材不會上傳，瀏覽器可記住檔案供下次使用。';
     frame.append(make('p','選取講義後，此處會顯示原始 PPT 第 '+page+' 頁。'));
+    notifyReady();
   });
 }
