@@ -2240,27 +2240,120 @@
         {
           "page": 1,
           "topic": "• G1000 introduction",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "G1000 introduction",
+              "zh": "G1000 系統介紹"
+            }
+          ],
+          "explanation": "G1000 是整合式航電系統，而非單一儀表；感測器、運算單元與顯示器分工。",
+          "questions": [],
+          "important": false
         },
         {
           "page": 2,
           "topic": "What is a “Glass” Cockpit?",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "What is a “Glass” Cockpit?",
+              "zh": "什麼是玻璃座艙？"
+            }
+          ],
+          "explanation": "以電子顯示器整合飛行與導航資訊，取代多個獨立機械儀表。電子顯示仍依賴感測器及電源。",
+          "questions": [
+            {
+              "id": "ins-3-p2-q1",
+              "page": 2,
+              "type": "short",
+              "prompt": "What is a glass cockpit?",
+              "translation": "何謂玻璃座艙？",
+              "answers": [
+                "A cockpit using electronic flight displays."
+              ],
+              "note": "電子顯示不代表不需要實體感測器。",
+              "important": false,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.2"
+            }
+          ],
+          "important": false
         },
         {
           "page": 3,
           "topic": "Glass Cockpits",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Glass Cockpits",
+              "zh": "玻璃座艙"
+            }
+          ],
+          "explanation": "辨識電子式飛行顯示器與傳統指針儀表的差異；不同機型的配置不一定相同。",
+          "questions": [],
+          "important": false
         },
         {
           "page": 4,
           "topic": "History",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Average transport aircraft in 1970s had over 100 cockpit instruments",
+              "zh": "1970 年代運輸機平均有超過 100 個座艙儀表"
+            },
+            {
+              "en": "Increase complexity required a change",
+              "zh": "複雜度增加促使設計改變"
+            },
+            {
+              "en": "NASA spearheaded research",
+              "zh": "NASA 主導相關研究"
+            },
+            {
+              "en": "Boeing 767 in 1982 – first aircraft with glass",
+              "zh": "講義以 1982 年 Boeing 767 為玻璃座艙發展里程碑"
+            },
+            {
+              "en": "Became standard in Airliners, Military and Space Travel",
+              "zh": "逐漸成為民航、軍用與太空飛行的標準"
+            },
+            {
+              "en": "Is now the standard in new General Aviation aircraft",
+              "zh": "亦普及於新型通用航空飛機"
+            }
+          ],
+          "explanation": "整合資訊可降低掃描多個儀表的負擔，但仍需交叉檢查。767 的歷史敘述不宜理解為全球第一架使用任何電子顯示的飛機。",
+          "questions": [
+            {
+              "id": "ins-3-p4-q1",
+              "page": 4,
+              "type": "short",
+              "prompt": "Why were glass cockpits developed?",
+              "translation": "為何發展玻璃座艙？",
+              "answers": [
+                "To reduce cockpit complexity and integrate flight information."
+              ],
+              "note": "整合大量儀表資訊。",
+              "important": false,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.4"
+            }
+          ],
+          "important": false
         },
         {
           "page": 5,
           "topic": "737 – old and new",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "737 – old and new",
+              "zh": "737 新舊座艙比較"
+            }
+          ],
+          "explanation": "比較傳統分散式儀表與電子整合顯示的設計概念；不可直接將 737 的操作方式套用 DA40。",
+          "questions": [],
+          "important": false
         },
         {
           "page": 6,
@@ -2270,32 +2363,293 @@
         {
           "page": 7,
           "topic": "G1000",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "G1000 Overview",
+              "zh": "G1000 總覽"
+            },
+            {
+              "en": "Primary Flight Display (PFD)",
+              "zh": "主要飛行顯示器"
+            },
+            {
+              "en": "Multi-Function Display (MFD)",
+              "zh": "多功能顯示器"
+            }
+          ],
+          "explanation": "PFD 主要顯示姿態、空速、高度、航向等；MFD 通常顯示地圖、導航及引擎資訊。實際配置依機型。",
+          "questions": [
+            {
+              "id": "ins-3-p7-q1",
+              "page": 7,
+              "type": "short",
+              "prompt": "What do PFD and MFD stand for?",
+              "translation": "PFD 與 MFD 全名？",
+              "answers": [
+                "Primary Flight Display; Multi-Function Display"
+              ],
+              "note": "PFD 主要飛行資訊，MFD 多功能資訊。",
+              "important": false,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.7"
+            }
+          ],
+          "important": false
         },
         {
           "page": 8,
           "topic": "G1000 Overview",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Features",
+              "zh": "功能"
+            },
+            {
+              "en": "Integrity Monitoring",
+              "zh": "完整性監控"
+            },
+            {
+              "en": "Components",
+              "zh": "組件"
+            },
+            {
+              "en": "Emergencies",
+              "zh": "緊急情況"
+            }
+          ],
+          "explanation": "本章四個學習方向：系統能力、資料可靠性、LRU 分工及故障應變。",
+          "questions": [],
+          "important": false
         },
         {
           "page": 9,
           "topic": "Features",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Digital components - Audio, Air data, GPS, Solid-state AHRS unit",
+              "zh": "數位組件：音訊、空氣資料、GPS、固態 AHRS"
+            },
+            {
+              "en": "Dual GPS receivers: each with its own COM, VOR, LOC & Glideslope.",
+              "zh": "雙 GPS 接收器；整合航電單元各有 COM、VOR、LOC 與 Glideslope 功能"
+            },
+            {
+              "en": "TAS - Traffic Advisory System.",
+              "zh": "TAS：交通諮詢系統"
+            },
+            {
+              "en": "Terrain & obstacle database.",
+              "zh": "地形及障礙物資料庫"
+            },
+            {
+              "en": "Extensive 3rd party interface capability.",
+              "zh": "廣泛的第三方介面能力"
+            },
+            {
+              "en": "10.4” Thin Film Transistor (TFT) displays with anti-glare and auto-backlight",
+              "zh": "10.4 吋 TFT 防眩光、自動背光顯示器"
+            },
+            {
+              "en": "System resolution of 1024x768 per screen.",
+              "zh": "每個螢幕解析度 1024×768"
+            },
+            {
+              "en": "Dual 16 watt VHF communication radios.",
+              "zh": "雙 16 W VHF 通訊無線電"
+            }
+          ],
+          "explanation": "AHRS 提供姿態與航向；air data 提供壓力相關飛行資料。此頁 TAS 指 Traffic Advisory System，不是 True Airspeed。交通設備及無線電規格依實際安裝而異。",
+          "questions": [
+            {
+              "id": "ins-3-p9-q1",
+              "page": 9,
+              "type": "short",
+              "prompt": "What does TAS mean on this slide?",
+              "translation": "本頁 TAS 是什麼？",
+              "answers": [
+                "Traffic Advisory System"
+              ],
+              "note": "不要與 True Airspeed 混淆。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.9"
+            },
+            {
+              "id": "ins-3-p9-q2",
+              "page": 9,
+              "type": "short",
+              "prompt": "What does AHRS stand for?",
+              "translation": "AHRS 全名？",
+              "answers": [
+                "Attitude and Heading Reference System"
+              ],
+              "note": "姿態及航向參考系統。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.9"
+            },
+            {
+              "id": "ins-3-p9-q3",
+              "page": 9,
+              "type": "short",
+              "prompt": "What is the display resolution stated on this slide?",
+              "translation": "本頁顯示解析度？",
+              "answers": [
+                "1024 × 768"
+              ],
+              "note": "每個螢幕。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.9"
+            }
+          ],
+          "important": true
         },
         {
           "page": 10,
           "topic": "Integrity Monitoring",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Internal system monitoring",
+              "zh": "內部系統監控"
+            },
+            {
+              "en": "Fault Detection & Exclusion (FDE)",
+              "zh": "故障偵測與排除"
+            },
+            {
+              "en": "Receiver Autonomous Integrity Monitoring (RAIM)",
+              "zh": "接收器自主完整性監控"
+            },
+            {
+              "en": "Minimum Navigation Performance Standard (MNPS)",
+              "zh": "最低導航性能標準"
+            }
+          ],
+          "explanation": "內部監控檢查資料一致性；RAIM 以冗餘衛星量測檢查 GPS 完整性；FDE 可排除故障衛星。一般無氣壓輔助時 RAIM 偵測需至少五顆衛星，FDE 排除通常需六顆；有氣壓輔助時可少一顆。講義將 FDE RAIM 與五顆衛星合述，須區分。MNPS 為歷史術語，不能僅憑此頁認定特定飛機具備航行核准。",
+          "questions": [
+            {
+              "id": "ins-3-p10-q1",
+              "page": 10,
+              "type": "short",
+              "prompt": "What does RAIM stand for?",
+              "translation": "RAIM 全名？",
+              "answers": [
+                "Receiver Autonomous Integrity Monitoring"
+              ],
+              "note": "檢查 GPS 資料完整性。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.10"
+            },
+            {
+              "id": "ins-3-p10-q2",
+              "page": 10,
+              "type": "short",
+              "prompt": "What does FDE stand for?",
+              "translation": "FDE 全名？",
+              "answers": [
+                "Fault Detection and Exclusion"
+              ],
+              "note": "偵測並排除故障量測。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.10"
+            },
+            {
+              "id": "ins-3-p10-q3",
+              "page": 10,
+              "type": "short",
+              "prompt": "How many satellites are normally required for RAIM fault detection without barometric aiding?",
+              "translation": "無氣壓輔助時 RAIM 偵測通常需要幾顆衛星？",
+              "answers": [
+                "Five"
+              ],
+              "note": "FDE 排除通常需六顆。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.10"
+            }
+          ],
+          "important": true
         },
         {
           "page": 11,
           "topic": "G1000 GPS Status Page",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "G1000 GPS Status Page",
+              "zh": "G1000 GPS 狀態頁"
+            }
+          ],
+          "explanation": "GPS Status Page 用於查看衛星接收與定位狀態；衛星數量並非唯一完整性判準，還需考慮幾何分布與系統告警。",
+          "questions": [
+            {
+              "id": "ins-3-p11-q1",
+              "page": 11,
+              "type": "short",
+              "prompt": "What is the purpose of the GPS Status Page?",
+              "translation": "GPS 狀態頁用途？",
+              "answers": [
+                "To monitor GPS satellite reception and positioning status."
+              ],
+              "note": "不能僅以衛星數量判定導航可用性。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.11"
+            }
+          ],
+          "important": true
         },
         {
           "page": 12,
           "topic": "G1000 Overview",
-          "status": "pending"
+          "status": "ready",
+          "translation": [
+            {
+              "en": "A network of Line Replaceable Units (LRUs).",
+              "zh": "由航線可更換單元組成的網路"
+            },
+            {
+              "en": "Each unit is self-contained and communicates with the other units through an Ethernet network.",
+              "zh": "各單元獨立並透過網路交換資料"
+            },
+            {
+              "en": "Each component is part of a system",
+              "zh": "各組件皆為整合系統的一部分"
+            },
+            {
+              "en": "GTX 345R Transponder",
+              "zh": "GTX 345R 航管應答機"
+            }
+          ],
+          "explanation": "LRU 採模組化設計，便於維修更換；實際 G1000 同時使用 Ethernet、ARINC 429 等不同介面，不是所有單元都直接接 Ethernet。更換須依核准零件、設定與維修程序，並非任意跨機型互換。",
+          "questions": [
+            {
+              "id": "ins-3-p12-q1",
+              "page": 12,
+              "type": "short",
+              "prompt": "What does LRU stand for?",
+              "translation": "LRU 全名？",
+              "answers": [
+                "Line Replaceable Unit"
+              ],
+              "note": "模組化可更換航電單元。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.12"
+            },
+            {
+              "id": "ins-3-p12-q2",
+              "page": 12,
+              "type": "short",
+              "prompt": "What is the GTX 345R?",
+              "translation": "GTX 345R 是什麼？",
+              "answers": [
+                "A transponder"
+              ],
+              "note": "航管應答機。",
+              "important": true,
+              "source": "3 Instrumentation_G1000 NEW · PDF p.12"
+            }
+          ],
+          "important": true
         },
         {
           "page": 13,
