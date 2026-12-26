@@ -1,5 +1,1727 @@
 [
   {
+    "name": "PPT 1｜地球大氣、ISA 與熱和溫度",
+    "range": "p.1–105",
+    "status": "ready",
+    "coverage": "已逐頁核對 PDF p.1–35：29 個有效內容頁；p.1–3、5、33 為封面或目錄，p.20 為影片導讀。p.36–105 待接續。優先 Hank 筆記、原版核對，Ron 筆記補充。",
+    "questions": [
+      {
+        "id": "MET-PRED-1-A-001",
+        "number": 1,
+        "type": "fill",
+        "prompt": "The atmosphere is held around Earth by its ___.",
+        "translation": "什麼力量使大氣環繞地球？",
+        "answers": [
+          "gravitational pull",
+          "gravity",
+          "earth's gravity"
+        ],
+        "note": "gravitational pull。重力使空氣留在地球附近；越高通常密度越低。",
+        "source": "PPT 1.pdf · PDF p.4",
+        "original": "Held by the earth’s gravitational pull.",
+        "kind": "教材自編｜考題預測",
+        "page": "4"
+      },
+      {
+        "id": "MET-PRED-1-A-002",
+        "number": 2,
+        "type": "fill",
+        "prompt": "The atmosphere becomes ___ with distance from the surface.",
+        "translation": "大氣離地面越遠會變得如何？",
+        "answers": [
+          "thinner",
+          "less dense"
+        ],
+        "note": "thinner。重力使空氣留在地球附近；越高通常密度越低。",
+        "source": "PPT 1.pdf · PDF p.4",
+        "original": "becoming thinner with distance",
+        "kind": "教材自編｜考題預測",
+        "page": "4"
+      },
+      {
+        "id": "MET-PRED-1-A-003",
+        "number": 3,
+        "type": "fill",
+        "prompt": "The most abundant gas in dry air is ___.",
+        "translation": "乾燥空氣中含量最多的氣體？",
+        "answers": [
+          "nitrogen",
+          "N2"
+        ],
+        "note": "nitrogen。乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6",
+        "original": "Table 4-1: Composition of a Dry Earth’s Atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-A-004",
+        "number": 4,
+        "type": "fill",
+        "prompt": "Plants use ___ to make oxygen.",
+        "translation": "植物利用什麼製造氧氣？",
+        "answers": [
+          "carbon dioxide",
+          "CO2"
+        ],
+        "note": "carbon dioxide。乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6",
+        "original": "Plants use carbon dioxide to make oxygen.",
+        "kind": "教材自編｜考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-A-005",
+        "number": 5,
+        "type": "fill",
+        "prompt": "Which gas is essential for respiration and is used by living things? ___",
+        "translation": "呼吸所需的氣體？",
+        "answers": [
+          "oxygen",
+          "O2"
+        ],
+        "note": "oxygen。乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6",
+        "original": "Oxygen is used by all living things and is essential for respiration.",
+        "kind": "教材自編｜考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-A-006",
+        "number": 6,
+        "type": "fill",
+        "prompt": "At the same pressure and temperature, moist air is ___ dense than dry air.",
+        "translation": "相同氣壓及溫度，潮濕空氣密度相比乾空氣如何？",
+        "answers": [
+          "less",
+          "lower",
+          "less dense"
+        ],
+        "note": "less。乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6",
+        "original": "MET-1 NOTE(Hank).pdf p.6：含水氣 air 比較輕（H₂O 分子量小）",
+        "kind": "教材自編｜考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-A-007",
+        "number": 7,
+        "type": "fill",
+        "prompt": "The molecular mass of water vapor is approximately ___.",
+        "translation": "水氣分子量約多少？",
+        "answers": [
+          "18",
+          "18 u",
+          "18 g/mol"
+        ],
+        "note": "18。乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6",
+        "original": "MET-1 NOTE(Hank).pdf p.6：H₂O 分子量 18",
+        "kind": "教材自編｜考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-A-008",
+        "number": 8,
+        "type": "fill",
+        "prompt": "Nitrogen accounts for about ___% of dry air by volume.",
+        "translation": "氮氣約占乾空氣體積百分比？",
+        "answers": [
+          "78",
+          "78.084",
+          "78.08",
+          "78.1"
+        ],
+        "note": "78。乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6",
+        "original": "PPT 1.pdf p.6 Table 4-1: nitrogen 78.084%",
+        "kind": "教材自編｜考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-A-009",
+        "number": 9,
+        "type": "fill",
+        "prompt": "Water vapor content may range from trace amounts to about ___% by volume, according to the table note.",
+        "translation": "表中水氣體積比最高約多少？",
+        "answers": [
+          "4",
+          "4%"
+        ],
+        "note": "4。乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6",
+        "original": "Table 4-1 note: amounts varying from trace to about 4 percent by volume.",
+        "kind": "教材自編｜考題預測",
+        "page": "6"
+      },
+      {
+        "id": "MET-PRED-1-A-010",
+        "number": 10,
+        "type": "fill",
+        "prompt": "An imaginary volume of air with approximately uniform properties is an ___.",
+        "translation": "什麼概念代表性質近似均勻的想像空氣體積？",
+        "answers": [
+          "air parcel",
+          "parcel"
+        ],
+        "note": "air parcel。氣塊是理想化模型，不是實際有外殼的球；便於追蹤抬升時溫度、密度變化。 Hank p.7 將氣塊想像成 bubble air，方便描述溫度、密度、氣壓等屬性。",
+        "source": "PPT 1.pdf · PDF p.7；MET-1 NOTE(Hank).pdf · PDF p.7",
+        "original": "An air parcel is an imaginary volume of air",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-1-A-011",
+        "number": 11,
+        "type": "fill",
+        "prompt": "Properties within an air parcel are approximately ___.",
+        "translation": "氣塊內部性質應近似如何？",
+        "answers": [
+          "uniform",
+          "homogeneous"
+        ],
+        "note": "uniform。氣塊是理想化模型，不是實際有外殼的球；便於追蹤抬升時溫度、密度變化。 Hank p.7 將氣塊想像成 bubble air，方便描述溫度、密度、氣壓等屬性。",
+        "source": "PPT 1.pdf · PDF p.7；MET-1 NOTE(Hank).pdf · PDF p.7",
+        "original": "the properties assigned to it are approximately uniform",
+        "kind": "教材自編｜考題預測",
+        "page": "7"
+      },
+      {
+        "id": "MET-PRED-1-A-012",
+        "number": 12,
+        "type": "fill",
+        "prompt": "The atmosphere has ___ concentric layers in the diagram.",
+        "translation": "圖中大氣分為幾個同心層？",
+        "answers": [
+          "five",
+          "5"
+        ],
+        "note": "five。由低至高依序為 Troposphere、Stratosphere、Mesosphere、Thermosphere、Exosphere。溫度變化方向是主要判讀方式。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "Five concentric layers",
+        "kind": "教材自編｜考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-A-013",
+        "number": 13,
+        "type": "fill",
+        "prompt": "A key basis for distinguishing atmospheric layers is the vertical profile of average air ___.",
+        "translation": "劃分大氣層的重要垂直剖面變數？",
+        "answers": [
+          "temperature"
+        ],
+        "note": "temperature。由低至高依序為 Troposphere、Stratosphere、Mesosphere、Thermosphere、Exosphere。溫度變化方向是主要判讀方式。",
+        "source": "PPT 1.pdf · PDF p.8",
+        "original": "average air temperature changes",
+        "kind": "教材自編｜考題預測",
+        "page": "8"
+      },
+      {
+        "id": "MET-PRED-1-A-014",
+        "number": 14,
+        "type": "fill",
+        "prompt": "The boundary at about 48 km in the diagram is the ___.",
+        "translation": "圖上約 48 km 的界面名稱？",
+        "answers": [
+          "stratopause"
+        ],
+        "note": "stratopause。按圖由近地面開始：對流層降溫、平流層上部升溫、中氣層降溫、熱氣層升溫。",
+        "source": "PPT 1.pdf · PDF p.9",
+        "original": "Stratopause - 48 km",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-1-A-015",
+        "number": 15,
+        "type": "fill",
+        "prompt": "The mesopause lies at approximately ___ km in this diagram.",
+        "translation": "圖示中氣層頂高度約多少 km？",
+        "answers": [
+          "85"
+        ],
+        "note": "85。按圖由近地面開始：對流層降溫、平流層上部升溫、中氣層降溫、熱氣層升溫。",
+        "source": "PPT 1.pdf · PDF p.9",
+        "original": "Mesopause - 85 km",
+        "kind": "教材自編｜考題預測",
+        "page": "9"
+      },
+      {
+        "id": "MET-PRED-1-A-016",
+        "number": 16,
+        "type": "fill",
+        "prompt": "In the standard troposphere, temperature generally ___ with height.",
+        "translation": "標準對流層的溫度隨高度如何變化？",
+        "answers": [
+          "decreases",
+          "drops",
+          "falls"
+        ],
+        "note": "decreases。熱源主要是地表，水氣及對流集中在對流層。實際 ELR 不一定永遠為正。",
+        "source": "PPT 1.pdf · PDF p.10",
+        "original": "Temperature decreases with height.",
+        "kind": "教材自編｜考題預測",
+        "page": "10"
+      },
+      {
+        "id": "MET-PRED-1-A-017",
+        "number": 17,
+        "type": "fill",
+        "prompt": "The tropopause is generally ___ in summer than in winter.",
+        "translation": "夏季與冬季相比，對流層頂通常如何？",
+        "answers": [
+          "higher"
+        ],
+        "note": "higher。赤道暖空氣柱膨脹、對流較深；極地較冷、對流層較薄。P11 為緯度例子，P22 是另一張示意圖。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "higher during summer than in winter.",
+        "kind": "教材自編｜考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-A-018",
+        "number": 18,
+        "type": "fill",
+        "prompt": "According to p.11, the tropical equatorial troposphere extends to around ___ km.",
+        "translation": "P11 赤道對流層厚度約多少 km？",
+        "answers": [
+          "18-20",
+          "18–20",
+          "18 to 20"
+        ],
+        "note": "18-20。赤道暖空氣柱膨脹、對流較深；極地較冷、對流層較薄。P11 為緯度例子，P22 是另一張示意圖。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "At Equator, around 18–20 km",
+        "kind": "教材自編｜考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-A-019",
+        "number": 19,
+        "type": "fill",
+        "prompt": "At 50° N/S, the approximate depth given on this slide is ___ km.",
+        "translation": "講義南北緯50度的厚度？",
+        "answers": [
+          "9"
+        ],
+        "note": "9。赤道暖空氣柱膨脹、對流較深；極地較冷、對流層較薄。P11 為緯度例子，P22 是另一張示意圖。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "at 50° N and 50° S latitude, 9 km",
+        "kind": "教材自編｜考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-A-020",
+        "number": 20,
+        "type": "fill",
+        "prompt": "The troposphere is shallowest near the ___.",
+        "translation": "對流層最薄在何處？",
+        "answers": [
+          "poles",
+          "polar regions"
+        ],
+        "note": "poles。赤道暖空氣柱膨脹、對流較深；極地較冷、對流層較薄。P11 為緯度例子，P22 是另一張示意圖。",
+        "source": "PPT 1.pdf · PDF p.11",
+        "original": "It decreases from the Equator to the poles",
+        "kind": "教材自編｜考題預測",
+        "page": "11"
+      },
+      {
+        "id": "MET-PRED-1-A-021",
+        "number": 21,
+        "type": "fill",
+        "prompt": "The tropopause separates the troposphere from the ___.",
+        "translation": "對流層頂分隔對流層與哪一層？",
+        "answers": [
+          "stratosphere"
+        ],
+        "note": "stratosphere。看圖要分辨 layer（層）與 pause（界面）。",
+        "source": "PPT 1.pdf · PDF p.12",
+        "original": "Diagram labels: Troposphere / Tropopause / Stratosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "12"
+      },
+      {
+        "id": "MET-PRED-1-A-022",
+        "number": 22,
+        "type": "fill",
+        "prompt": "From 11 to 20 km, the ISA temperature is approximately ___ °C.",
+        "translation": "11至20 km 標準溫度約多少？",
+        "answers": [
+          "-56.5",
+          "−56.5"
+        ],
+        "note": "-56.5。表中的高度為近似；P23 更精確為 36,089 ft。直減率 L = −dT/dz；負值代表升溫。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "Table: 11 km / 20 km, −56.5 °C",
+        "kind": "教材自編｜考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-A-023",
+        "number": 23,
+        "type": "fill",
+        "prompt": "A lapse rate of zero means the layer is ___.",
+        "translation": "直減率為零時是什麼層？",
+        "answers": [
+          "isothermal",
+          "isothermal layer"
+        ],
+        "note": "isothermal。表中的高度為近似；P23 更精確為 36,089 ft。直減率 L = −dT/dz；負值代表升溫。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "11 km: 0.00",
+        "kind": "教材自編｜考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-A-024",
+        "number": 24,
+        "type": "fill",
+        "prompt": "A negative lapse rate means temperature ___ with altitude.",
+        "translation": "直減率為負代表溫度隨高度如何？",
+        "answers": [
+          "increases",
+          "rises"
+        ],
+        "note": "increases。表中的高度為近似；P23 更精確為 36,089 ft。直減率 L = −dT/dz；負值代表升溫。",
+        "source": "PPT 1.pdf · PDF p.13",
+        "original": "20 km: −1.00 (Stratospheric)",
+        "kind": "教材自編｜考題預測",
+        "page": "13"
+      },
+      {
+        "id": "MET-PRED-1-A-025",
+        "number": 25,
+        "type": "fill",
+        "prompt": "One tropopause break separates polar cold air and ___ warm air.",
+        "translation": "極地冷空氣與何種暖空氣間有對流層頂斷裂？",
+        "answers": [
+          "subtropical",
+          "sub-tropical"
+        ],
+        "note": "subtropical。不同氣團的溫度與對流層厚度不同，因此 Tropopause 高度可急劇變化。Subtropical 位於熱帶與較高緯度之間；不可把斷裂與單一固定緯線等同。 Hank p.14 特別標示 polar/subtropical 溫差較大，並聯繫 jet stream 與 CAT（Clear Air Turbulence，晴空亂流）。",
+        "source": "PPT 1.pdf · PDF p.14；MET-1 NOTE(Hank).pdf · PDF p.14",
+        "original": "polar cold air and sub-tropical warm air",
+        "kind": "教材自編｜考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-1-A-026",
+        "number": 26,
+        "type": "fill",
+        "prompt": "The other boundary separates subtropical and ___ warm air.",
+        "translation": "另一界面位於副熱帶與哪種暖空氣間？",
+        "answers": [
+          "tropical"
+        ],
+        "note": "tropical。不同氣團的溫度與對流層厚度不同，因此 Tropopause 高度可急劇變化。Subtropical 位於熱帶與較高緯度之間；不可把斷裂與單一固定緯線等同。 Hank p.14 特別標示 polar/subtropical 溫差較大，並聯繫 jet stream 與 CAT（Clear Air Turbulence，晴空亂流）。",
+        "source": "PPT 1.pdf · PDF p.14；MET-1 NOTE(Hank).pdf · PDF p.14",
+        "original": "subtropical and tropical warm air",
+        "kind": "教材自編｜考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-1-A-027",
+        "number": 27,
+        "type": "fill",
+        "prompt": "Tropopause breaks occur at boundaries of air masses with differing ___.",
+        "translation": "氣團哪一物理性質的差異形成界面？",
+        "answers": [
+          "temperature",
+          "temperatures"
+        ],
+        "note": "temperature。不同氣團的溫度與對流層厚度不同，因此 Tropopause 高度可急劇變化。Subtropical 位於熱帶與較高緯度之間；不可把斷裂與單一固定緯線等同。 Hank p.14 特別標示 polar/subtropical 溫差較大，並聯繫 jet stream 與 CAT（Clear Air Turbulence，晴空亂流）。",
+        "source": "PPT 1.pdf · PDF p.14；MET-1 NOTE(Hank).pdf · PDF p.14",
+        "original": "Boundaries of air masses with differing temperature",
+        "kind": "教材自編｜考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-1-A-028",
+        "number": 28,
+        "type": "fill",
+        "prompt": "According to Hank's notes, the more pronounced temperature contrast is between polar and ___ air.",
+        "translation": "依 Hank 筆記，極地與哪種氣團間溫差較明顯？",
+        "answers": [
+          "subtropical",
+          "sub-tropical"
+        ],
+        "note": "subtropical。不同氣團的溫度與對流層厚度不同，因此 Tropopause 高度可急劇變化。Subtropical 位於熱帶與較高緯度之間；不可把斷裂與單一固定緯線等同。 Hank p.14 特別標示 polar/subtropical 溫差較大，並聯繫 jet stream 與 CAT（Clear Air Turbulence，晴空亂流）。",
+        "source": "PPT 1.pdf · PDF p.14；MET-1 NOTE(Hank).pdf · PDF p.14",
+        "original": "MET-1 NOTE(Hank).pdf p.14：polar cold air and sub-tropical warm air，較嚴重（冷暖溫差明顯）",
+        "kind": "教材自編｜考題預測",
+        "page": "14"
+      },
+      {
+        "id": "MET-PRED-1-A-029",
+        "number": 29,
+        "type": "fill",
+        "prompt": "The stratosphere normally contains very little ___.",
+        "translation": "平流層通常很少哪種成分？",
+        "answers": [
+          "water vapor",
+          "water vapour"
+        ],
+        "note": "water vapor。通常穩定，但強雷雨的 overshooting top 仍可能造成亂流。燃油消耗依飛機及實際工況而定。",
+        "source": "PPT 1.pdf · PDF p.15",
+        "original": "Very little water vapor.",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-1-A-030",
+        "number": 30,
+        "type": "fill",
+        "prompt": "Severe turbulence can occur due to convective ___.",
+        "translation": "平流層仍可能遭遇哪種對流現象造成的嚴重亂流？",
+        "answers": [
+          "overshoot",
+          "overshooting"
+        ],
+        "note": "overshoot。通常穩定，但強雷雨的 overshooting top 仍可能造成亂流。燃油消耗依飛機及實際工況而定。",
+        "source": "PPT 1.pdf · PDF p.15",
+        "original": "Severe turbulence be caused by the convective overshoot",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-1-A-031",
+        "number": 31,
+        "type": "fill",
+        "prompt": "The stratosphere extends to approximately ___ km.",
+        "translation": "平流層向上延伸約多少 km？",
+        "answers": [
+          "50"
+        ],
+        "note": "50。通常穩定，但強雷雨的 overshooting top 仍可能造成亂流。燃油消耗依飛機及實際工況而定。",
+        "source": "PPT 1.pdf · PDF p.15",
+        "original": "Extends from the tropopause up to 50 km",
+        "kind": "教材自編｜考題預測",
+        "page": "15"
+      },
+      {
+        "id": "MET-PRED-1-A-032",
+        "number": 32,
+        "type": "fill",
+        "prompt": "The chemical formula for ozone is ___.",
+        "translation": "臭氧化學式？",
+        "answers": [
+          "O3",
+          "O₃"
+        ],
+        "note": "O3。O₂ 光解及 O 原子與 O₂ 結合形成 O₃（實際反應需要第三體）；吸收 UV 將能量轉成熱。",
+        "source": "PPT 1.pdf · PDF p.16",
+        "original": "O+ O2 → O3",
+        "kind": "教材自編｜考題預測",
+        "page": "16"
+      },
+      {
+        "id": "MET-PRED-1-A-033",
+        "number": 33,
+        "type": "fill",
+        "prompt": "Ozone absorbs ___ radiation, warming the stratosphere.",
+        "translation": "臭氧吸收何種輻射？",
+        "answers": [
+          "ultraviolet",
+          "UV",
+          "ultraviolet radiation"
+        ],
+        "note": "ultraviolet。O₂ 光解及 O 原子與 O₂ 結合形成 O₃（實際反應需要第三體）；吸收 UV 將能量轉成熱。",
+        "source": "PPT 1.pdf · PDF p.16",
+        "original": "Due to this absorption of ultraviolet radiation.",
+        "kind": "教材自編｜考題預測",
+        "page": "16"
+      },
+      {
+        "id": "MET-PRED-1-A-034",
+        "number": 34,
+        "type": "fill",
+        "prompt": "The highest ozone concentrations occur approximately between ___ km.",
+        "translation": "臭氧最高濃度高度範圍？",
+        "answers": [
+          "20-40",
+          "20–40",
+          "20 to 40"
+        ],
+        "note": "20-40。臭氧層是濃度相對較高的區域，不是一個完全獨立的大氣層。",
+        "source": "PPT 1.pdf · PDF p.17",
+        "original": "Ozone concentrations are greatest between about 20 to 40 km",
+        "kind": "教材自編｜考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-1-A-035",
+        "number": 35,
+        "type": "fill",
+        "prompt": "If compressed to sea-level pressure, all atmospheric ozone would be only a few ___ thick.",
+        "translation": "臭氧壓縮到海平面壓力時厚度只有幾個什麼單位？",
+        "answers": [
+          "millimeters",
+          "millimetres",
+          "mm"
+        ],
+        "note": "millimeters。臭氧層是濃度相對較高的區域，不是一個完全獨立的大氣層。",
+        "source": "PPT 1.pdf · PDF p.17",
+        "original": "it would be only a few millimeters thick.",
+        "kind": "教材自編｜考題預測",
+        "page": "17"
+      },
+      {
+        "id": "MET-PRED-1-A-036",
+        "number": 36,
+        "type": "fill",
+        "prompt": "According to the slide, a 1% ozone decrease corresponds to about ___% increase in UV radiation.",
+        "translation": "講義近似臭氧減少1%時 UV 增加百分比？",
+        "answers": [
+          "2",
+          "2%"
+        ],
+        "note": "2。CFCs（chlorofluorocarbons）可在高空經光解釋出氯自由基並催化臭氧破壞；1%/2% 是講義近似，不是所有 UV 波段的固定比例。",
+        "source": "PPT 1.pdf · PDF p.18",
+        "original": "Each 1% decreases O3 … increases the amount of UV radiation by about 2%.",
+        "kind": "教材自編｜考題預測",
+        "page": "18"
+      },
+      {
+        "id": "MET-PRED-1-A-037",
+        "number": 37,
+        "type": "fill",
+        "prompt": "CFC stands for ___.",
+        "translation": "CFC 全稱？",
+        "answers": [
+          "chlorofluorocarbon",
+          "chlorofluorocarbons"
+        ],
+        "note": "chlorofluorocarbon。CFCs（chlorofluorocarbons）可在高空經光解釋出氯自由基並催化臭氧破壞；1%/2% 是講義近似，不是所有 UV 波段的固定比例。",
+        "source": "PPT 1.pdf · PDF p.18",
+        "original": "CFCs (lecture abbreviation); expansion is supplemental.",
+        "kind": "教材自編｜考題預測",
+        "page": "18"
+      },
+      {
+        "id": "MET-PRED-1-A-038",
+        "number": 38,
+        "type": "fill",
+        "prompt": "The Montreal Protocol was established to protect the ___ layer.",
+        "translation": "蒙特婁議定書旨在保護哪一層？",
+        "answers": [
+          "ozone",
+          "ozone layer"
+        ],
+        "note": "ozone。理解保護臭氧層的目的在減少有害紫外線，而非直接等同於防止全球暖化。",
+        "source": "PPT 1.pdf · PDF p.19",
+        "original": "《關於消耗臭氧層物質的蒙特利爾議定書》",
+        "kind": "教材自編｜考題預測",
+        "page": "19"
+      },
+      {
+        "id": "MET-PRED-1-A-039",
+        "number": 39,
+        "type": "fill",
+        "prompt": "The layer between the stratopause and mesopause is the ___.",
+        "translation": "平流層頂與中氣層頂之間是哪一層？",
+        "answers": [
+          "mesosphere"
+        ],
+        "note": "mesosphere。判讀曲線時，溫度向右增加；高度向上增加。平流層上部與熱氣層的增溫原因不同。",
+        "source": "PPT 1.pdf · PDF p.21",
+        "original": "Figure: vertical structure of the atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "21"
+      },
+      {
+        "id": "MET-PRED-1-A-040",
+        "number": 40,
+        "type": "fill",
+        "prompt": "The lowest tropospheric temperature is found aloft in the ___.",
+        "translation": "講義指出對流層最低溫位於何處的高空？",
+        "answers": [
+          "tropics",
+          "tropical regions"
+        ],
+        "note": "tropics。熱帶地表雖暖，對流層通常更厚，氣溫能下降至比極地對流層頂更低。不要混淆 P11 的另一組近似高度。 Hank p.22 星號概念：在圖示 16 km 高度，極地氣溫反比熱帶高，因極地已進入平流層；Jet stream 常出現在 tropopause 附近。",
+        "source": "PPT 1.pdf · PDF p.22；MET-1 NOTE(Hank).pdf · PDF p.22",
+        "original": "the lowest tropospheric temperature is found aloft in the tropics",
+        "kind": "教材自編｜考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-1-A-041",
+        "number": 41,
+        "type": "fill",
+        "prompt": "In the p.22 diagram, the average tropopause is at ___ km.",
+        "translation": "P22 示意圖平均對流層頂高度？",
+        "answers": [
+          "11"
+        ],
+        "note": "11。熱帶地表雖暖，對流層通常更厚，氣溫能下降至比極地對流層頂更低。不要混淆 P11 的另一組近似高度。 Hank p.22 星號概念：在圖示 16 km 高度，極地氣溫反比熱帶高，因極地已進入平流層；Jet stream 常出現在 tropopause 附近。",
+        "source": "PPT 1.pdf · PDF p.22；MET-1 NOTE(Hank).pdf · PDF p.22",
+        "original": "Average Tropopause: 11 km",
+        "kind": "教材自編｜考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-1-A-042",
+        "number": 42,
+        "type": "fill",
+        "prompt": "At 16 km in the p.22 diagram, polar air is ___ than tropical air.",
+        "translation": "圖中16 km處，極地空氣比熱帶空氣如何？",
+        "answers": [
+          "warmer",
+          "hotter",
+          "higher temperature"
+        ],
+        "note": "warmer。熱帶地表雖暖，對流層通常更厚，氣溫能下降至比極地對流層頂更低。不要混淆 P11 的另一組近似高度。 Hank p.22 星號概念：在圖示 16 km 高度，極地氣溫反比熱帶高，因極地已進入平流層；Jet stream 常出現在 tropopause 附近。",
+        "source": "PPT 1.pdf · PDF p.22；MET-1 NOTE(Hank).pdf · PDF p.22",
+        "original": "MET-1 NOTE(Hank).pdf p.22：在16 km處 Polar 溫度最高",
+        "kind": "教材自編｜考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-1-A-043",
+        "number": 43,
+        "type": "fill",
+        "prompt": "Jet streams often occur near the ___.",
+        "translation": "Hank 筆記：Jet stream 常出現在哪個界面附近？",
+        "answers": [
+          "tropopause"
+        ],
+        "note": "tropopause。熱帶地表雖暖，對流層通常更厚，氣溫能下降至比極地對流層頂更低。不要混淆 P11 的另一組近似高度。 Hank p.22 星號概念：在圖示 16 km 高度，極地氣溫反比熱帶高，因極地已進入平流層；Jet stream 常出現在 tropopause 附近。",
+        "source": "PPT 1.pdf · PDF p.22；MET-1 NOTE(Hank).pdf · PDF p.22",
+        "original": "MET-1 NOTE(Hank).pdf p.22 handwritten: Jetstream 常出現在 tropopause",
+        "kind": "教材自編｜考題預測",
+        "page": "22"
+      },
+      {
+        "id": "MET-PRED-1-A-044",
+        "number": 44,
+        "type": "fill",
+        "prompt": "A pressure of 1,000 millibars equals ___ bar.",
+        "translation": "1,000 millibars 等於幾 bar？",
+        "answers": [
+          "1"
+        ],
+        "note": "1。Ron 筆記標示單位換算：1 bar = 1,000 hPa，1 inch = 2.54 cm，1 ft = 30.48 cm。1 atm = 1013.25 hPa。 Hank p.23 強調 1 atm≈14.7 psi；SLP（Sea Level Pressure）報文略去前導數字及小數點，如 SLP145→1014.5 hPa，SLP985→998.5 hPa。",
+        "source": "PPT 1.pdf · PDF p.23；MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "PPT 1_Ron.pdf p.23 handwritten: 1,000 → 1 bar.",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-A-045",
+        "number": 45,
+        "type": "fill",
+        "prompt": "The ISA sea-level temperature in Fahrenheit is ___ °F.",
+        "translation": "ISA 海平面華氏溫度？",
+        "answers": [
+          "59"
+        ],
+        "note": "59。Ron 筆記標示單位換算：1 bar = 1,000 hPa，1 inch = 2.54 cm，1 ft = 30.48 cm。1 atm = 1013.25 hPa。 Hank p.23 強調 1 atm≈14.7 psi；SLP（Sea Level Pressure）報文略去前導數字及小數點，如 SLP145→1014.5 hPa，SLP985→998.5 hPa。",
+        "source": "PPT 1.pdf · PDF p.23；MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "Sea level temperature: 59 °F",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-A-046",
+        "number": 46,
+        "type": "fill",
+        "prompt": "One hectopascal is equivalent to one ___.",
+        "translation": "hPa 等於哪一氣壓單位？",
+        "answers": [
+          "millibar",
+          "mbar",
+          "mb"
+        ],
+        "note": "millibar。Ron 筆記標示單位換算：1 bar = 1,000 hPa，1 inch = 2.54 cm，1 ft = 30.48 cm。1 atm = 1013.25 hPa。 Hank p.23 強調 1 atm≈14.7 psi；SLP（Sea Level Pressure）報文略去前導數字及小數點，如 SLP145→1014.5 hPa，SLP985→998.5 hPa。",
+        "source": "PPT 1.pdf · PDF p.23；MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "1 hectopascal = 1 millibar.",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-A-047",
+        "number": 47,
+        "type": "fill",
+        "prompt": "One standard atmosphere is approximately ___ psi.",
+        "translation": "1 atm 約等於幾 psi？",
+        "answers": [
+          "14.7",
+          "14.70",
+          "14.696"
+        ],
+        "note": "14.7。Ron 筆記標示單位換算：1 bar = 1,000 hPa，1 inch = 2.54 cm，1 ft = 30.48 cm。1 atm = 1013.25 hPa。 Hank p.23 強調 1 atm≈14.7 psi；SLP（Sea Level Pressure）報文略去前導數字及小數點，如 SLP145→1014.5 hPa，SLP985→998.5 hPa。",
+        "source": "PPT 1.pdf · PDF p.23；MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "MET-1 NOTE(Hank).pdf p.23: 1 atm ≈ 14.7 psi",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-A-048",
+        "number": 48,
+        "type": "fill",
+        "prompt": "Decode SLP145: ___ hPa.",
+        "translation": "將 SLP145 解碼成海平面氣壓。",
+        "answers": [
+          "1014.5"
+        ],
+        "note": "1014.5。Ron 筆記標示單位換算：1 bar = 1,000 hPa，1 inch = 2.54 cm，1 ft = 30.48 cm。1 atm = 1013.25 hPa。 Hank p.23 強調 1 atm≈14.7 psi；SLP（Sea Level Pressure）報文略去前導數字及小數點，如 SLP145→1014.5 hPa，SLP985→998.5 hPa。",
+        "source": "PPT 1.pdf · PDF p.23；MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "MET-1 NOTE(Hank).pdf p.23 handwritten: SLP145 = 1014.5 mb",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-A-049",
+        "number": 49,
+        "type": "fill",
+        "prompt": "Decode SLP985: ___ hPa.",
+        "translation": "將 SLP985 解碼成海平面氣壓。",
+        "answers": [
+          "998.5"
+        ],
+        "note": "998.5。Ron 筆記標示單位換算：1 bar = 1,000 hPa，1 inch = 2.54 cm，1 ft = 30.48 cm。1 atm = 1013.25 hPa。 Hank p.23 強調 1 atm≈14.7 psi；SLP（Sea Level Pressure）報文略去前導數字及小數點，如 SLP145→1014.5 hPa，SLP985→998.5 hPa。",
+        "source": "PPT 1.pdf · PDF p.23；MET-1 NOTE(Hank).pdf · PDF p.23",
+        "original": "MET-1 NOTE(Hank).pdf p.23 handwritten: SLP985 = 998.5 mb",
+        "kind": "教材自編｜考題預測",
+        "page": "23"
+      },
+      {
+        "id": "MET-PRED-1-A-050",
+        "number": 50,
+        "type": "fill",
+        "prompt": "Standard atmosphere is a hypothetical vertical distribution of temperature, pressure and ___.",
+        "translation": "標準大氣除了溫度、壓力外另定義何性質？",
+        "answers": [
+          "density"
+        ],
+        "note": "density。ISA 是比較實際大氣與標準的基準，不是當天氣象預報。",
+        "source": "PPT 1.pdf · PDF p.24",
+        "original": "atmospheric temperature, pressure, and density",
+        "kind": "教材自編｜考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-1-A-051",
+        "number": 51,
+        "type": "fill",
+        "prompt": "The reference is used to calibrate pressure ___.",
+        "translation": "此標準可用來校正哪種儀表？",
+        "answers": [
+          "altimeters",
+          "altimeter"
+        ],
+        "note": "altimeters。ISA 是比較實際大氣與標準的基準，不是當天氣象預報。",
+        "source": "PPT 1.pdf · PDF p.24",
+        "original": "Pressure altimeter calibrations",
+        "kind": "教材自編｜考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-1-A-052",
+        "number": 52,
+        "type": "fill",
+        "prompt": "ISA provides a fixed reference for aircraft ___ calculations.",
+        "translation": "ISA 用於飛機何種計算？",
+        "answers": [
+          "performance"
+        ],
+        "note": "performance。ISA 是比較實際大氣與標準的基準，不是當天氣象預報。",
+        "source": "PPT 1.pdf · PDF p.24",
+        "original": "Aircraft performance calculations",
+        "kind": "教材自編｜考題預測",
+        "page": "24"
+      },
+      {
+        "id": "MET-PRED-1-A-053",
+        "number": 53,
+        "type": "fill",
+        "prompt": "Pressure falls ___ rapidly per unit height near sea level than at high altitude.",
+        "translation": "近海平面每單位高度的壓力下降比高空更如何？",
+        "answers": [
+          "more",
+          "more rapidly",
+          "faster"
+        ],
+        "note": "more。紅線表示標準溫度隨高度下降；壓力與高度是非線性，不能把全高度都套 30 ft/hPa。 Hank p.25 星號：10,000 ft≈700 mb，18,000 ft≈500 mb，30,000 ft≈300 mb；高度越高，同樣 100 mb 氣壓差需要跨越越大的高度。",
+        "source": "PPT 1.pdf · PDF p.25；MET-1 NOTE(Hank).pdf · PDF p.25",
+        "original": "Figure 4-2: U.S. Standard Atmosphere Within the Troposphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-1-A-054",
+        "number": 54,
+        "type": "fill",
+        "prompt": "The 500 mb pressure surface is near ___ ft in ISA (approximate).",
+        "translation": "Hank 星號重點：500 mb 約在幾 ft？",
+        "answers": [
+          "18000",
+          "18,000",
+          "18289",
+          "18,289"
+        ],
+        "note": "18000。紅線表示標準溫度隨高度下降；壓力與高度是非線性，不能把全高度都套 30 ft/hPa。 Hank p.25 星號：10,000 ft≈700 mb，18,000 ft≈500 mb，30,000 ft≈300 mb；高度越高，同樣 100 mb 氣壓差需要跨越越大的高度。",
+        "source": "PPT 1.pdf · PDF p.25；MET-1 NOTE(Hank).pdf · PDF p.25",
+        "original": "MET-1 NOTE(Hank).pdf p.25: 18000 ft ⇒ 500 mb",
+        "kind": "教材自編｜考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-1-A-055",
+        "number": 55,
+        "type": "fill",
+        "prompt": "At about 18,000 ft, atmospheric pressure is approximately ___ of sea-level pressure.",
+        "translation": "約18000 ft氣壓為海平面的幾分之幾？",
+        "answers": [
+          "half",
+          "1/2",
+          "50%",
+          "one half"
+        ],
+        "note": "half。紅線表示標準溫度隨高度下降；壓力與高度是非線性，不能把全高度都套 30 ft/hPa。 Hank p.25 星號：10,000 ft≈700 mb，18,000 ft≈500 mb，30,000 ft≈300 mb；高度越高，同樣 100 mb 氣壓差需要跨越越大的高度。",
+        "source": "PPT 1.pdf · PDF p.25；MET-1 NOTE(Hank).pdf · PDF p.25",
+        "original": "MET-1 NOTE(Hank).pdf p.25: 一半的 air 在18000 ft以上；500 mb vs 1013 mb.",
+        "kind": "教材自編｜考題預測",
+        "page": "25"
+      },
+      {
+        "id": "MET-PRED-1-A-056",
+        "number": 56,
+        "type": "fill",
+        "prompt": "At 700 mb, the ISA height change per millibar is about ___ ft.",
+        "translation": "700 mb 處每 mb 的高度變化？",
+        "answers": [
+          "36"
+        ],
+        "note": "36。空氣越稀，單位氣壓差對應高度差越大；使用表時依高度選值。 Hank p.26 以 1 mb≈30 ft 作近地面簡算；300 ft 機場站壓 1000 mb→QNH 約 1010 mb。QFF 考慮實際溫度，供地面等壓線天氣圖；QNH 常用於航空高度計，按 ISA 換算。若場面高於 MSL 且實際比 ISA 暖，QFF<QNH；較冷則 QFF>QNH。低於 MSL 時反轉。QNE：標準壓力設定下的高度指示概念。",
+        "source": "PPT 1.pdf · PDF p.26；MET-1 NOTE(Hank).pdf · PDF p.26",
+        "original": "9,882 ft / 700 mb / 36 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-A-057",
+        "number": 57,
+        "type": "fill",
+        "prompt": "At 300 mb, the listed relative density is ___%.",
+        "translation": "300 mb 處相對密度百分比？",
+        "answers": [
+          "36.8",
+          "36.8%"
+        ],
+        "note": "36.8。空氣越稀，單位氣壓差對應高度差越大；使用表時依高度選值。 Hank p.26 以 1 mb≈30 ft 作近地面簡算；300 ft 機場站壓 1000 mb→QNH 約 1010 mb。QFF 考慮實際溫度，供地面等壓線天氣圖；QNH 常用於航空高度計，按 ISA 換算。若場面高於 MSL 且實際比 ISA 暖，QFF<QNH；較冷則 QFF>QNH。低於 MSL 時反轉。QNE：標準壓力設定下的高度指示概念。",
+        "source": "PPT 1.pdf · PDF p.26；MET-1 NOTE(Hank).pdf · PDF p.26",
+        "original": "30,065 ft / 300 mb / 36.8%",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-A-058",
+        "number": 58,
+        "type": "fill",
+        "prompt": "Near sea level the table lists ___ ft per mb.",
+        "translation": "近海平面表列每 mb 高度差？",
+        "answers": [
+          "27"
+        ],
+        "note": "27。空氣越稀，單位氣壓差對應高度差越大；使用表時依高度選值。 Hank p.26 以 1 mb≈30 ft 作近地面簡算；300 ft 機場站壓 1000 mb→QNH 約 1010 mb。QFF 考慮實際溫度，供地面等壓線天氣圖；QNH 常用於航空高度計，按 ISA 換算。若場面高於 MSL 且實際比 ISA 暖，QFF<QNH；較冷則 QFF>QNH。低於 MSL 時反轉。QNE：標準壓力設定下的高度指示概念。",
+        "source": "PPT 1.pdf · PDF p.26；MET-1 NOTE(Hank).pdf · PDF p.26",
+        "original": "0 ft / 1013.25 mb / 27 ft",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-A-059",
+        "number": 59,
+        "type": "fill",
+        "prompt": "At the same station pressure and height above MSL, when actual temperature equals ISA, QFF is ___ to QNH.",
+        "translation": "機場高於海平面、實際溫度等於 ISA 時，QFF 與 QNH 關係？",
+        "answers": [
+          "equal",
+          "equal to",
+          "the same"
+        ],
+        "note": "equal。空氣越稀，單位氣壓差對應高度差越大；使用表時依高度選值。 Hank p.26 以 1 mb≈30 ft 作近地面簡算；300 ft 機場站壓 1000 mb→QNH 約 1010 mb。QFF 考慮實際溫度，供地面等壓線天氣圖；QNH 常用於航空高度計，按 ISA 換算。若場面高於 MSL 且實際比 ISA 暖，QFF<QNH；較冷則 QFF>QNH。低於 MSL 時反轉。QNE：標準壓力設定下的高度指示概念。",
+        "source": "PPT 1.pdf · PDF p.26；MET-1 NOTE(Hank).pdf · PDF p.26",
+        "original": "MET-1 NOTE(Hank).pdf p.26 diagram: ΔT=0 (ISA), QNH=QFF.",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-A-060",
+        "number": 60,
+        "type": "fill",
+        "prompt": "With a 300-ft elevation and station pressure of 1000 mb, using 30 ft/mb, QNH is approximately ___ mb.",
+        "translation": "Hank 筆記例題：300 ft、站壓1000 mb，QNH 約？",
+        "answers": [
+          "1010"
+        ],
+        "note": "1010。空氣越稀，單位氣壓差對應高度差越大；使用表時依高度選值。 Hank p.26 以 1 mb≈30 ft 作近地面簡算；300 ft 機場站壓 1000 mb→QNH 約 1010 mb。QFF 考慮實際溫度，供地面等壓線天氣圖；QNH 常用於航空高度計，按 ISA 換算。若場面高於 MSL 且實際比 ISA 暖，QFF<QNH；較冷則 QFF>QNH。低於 MSL 時反轉。QNE：標準壓力設定下的高度指示概念。",
+        "source": "PPT 1.pdf · PDF p.26；MET-1 NOTE(Hank).pdf · PDF p.26",
+        "original": "MET-1 NOTE(Hank).pdf p.26: Pressure = 1000 + 300/30 = 1010.",
+        "kind": "教材自編｜考題預測",
+        "page": "26"
+      },
+      {
+        "id": "MET-PRED-1-A-061",
+        "number": 61,
+        "type": "fill",
+        "prompt": "An ISA deviation compares observed conditions with the ___.",
+        "translation": "ISA deviation 是相對於何種參考？",
+        "answers": [
+          "ISA",
+          "international standard atmosphere",
+          "standard atmosphere"
+        ],
+        "note": "ISA。正偏差意味實際氣溫較同一壓力高度的標準溫度高；負偏差相反。",
+        "source": "PPT 1.pdf · PDF p.27",
+        "original": "consider them relative to the ISA.",
+        "kind": "教材自編｜考題預測",
+        "page": "27"
+      },
+      {
+        "id": "MET-PRED-1-A-062",
+        "number": 62,
+        "type": "fill",
+        "prompt": "ISA deviation equals OAT minus the ___ temperature at that height.",
+        "translation": "OAT 減哪個溫度取得 ISA deviation？",
+        "answers": [
+          "ISA",
+          "standard",
+          "standard atmosphere"
+        ],
+        "note": "ISA。考題以近似 2°C/1,000 ft 計算；11 km 以上需使用 ISA 等溫層規則。",
+        "source": "PPT 1.pdf · PDF p.28；MET-1 NOTE(Hank).pdf · PDF p.28",
+        "original": "ISA deviation = OAT - ISA T for the height",
+        "kind": "教材自編｜考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-1-A-063",
+        "number": 63,
+        "type": "fill",
+        "prompt": "Using 2°C/1,000 ft, at 6,000 ft and OAT 12°C the ISA deviation is ___ °C.",
+        "translation": "6,000 ft、OAT 12°C 時的偏差？",
+        "answers": [
+          "9",
+          "+9"
+        ],
+        "note": "9。考題以近似 2°C/1,000 ft 計算；11 km 以上需使用 ISA 等溫層規則。",
+        "source": "PPT 1.pdf · PDF p.28；MET-1 NOTE(Hank).pdf · PDF p.28",
+        "original": "ISA deviation = OAT - ISA T for the height. New practice: 12 − (15−12) = +9°C.",
+        "kind": "教材自編｜延伸應用",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-1-A-064",
+        "number": 64,
+        "type": "fill",
+        "prompt": "At 3,000 ft, OAT 8°C and lapse rate 2°C/1,000 ft, ΔISA is ___ °C.",
+        "translation": "Hank 補充例：3000 ft、OAT 8°C，偏差？",
+        "answers": [
+          "-1",
+          "−1"
+        ],
+        "note": "-1。考題以近似 2°C/1,000 ft 計算；11 km 以上需使用 ISA 等溫層規則。",
+        "source": "PPT 1.pdf · PDF p.28；MET-1 NOTE(Hank).pdf · PDF p.28",
+        "original": "MET-1 NOTE(Hank).pdf p.28: 8−9=−1°C",
+        "kind": "教材自編｜考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-1-A-065",
+        "number": 65,
+        "type": "fill",
+        "prompt": "At 5,000 ft, OAT 2°C, using 2°C/1,000 ft, ΔISA is ___ °C.",
+        "translation": "Hank 補充例：5000 ft、OAT 2°C，偏差？",
+        "answers": [
+          "-3",
+          "−3"
+        ],
+        "note": "-3。考題以近似 2°C/1,000 ft 計算；11 km 以上需使用 ISA 等溫層規則。",
+        "source": "PPT 1.pdf · PDF p.28；MET-1 NOTE(Hank).pdf · PDF p.28",
+        "original": "MET-1 NOTE(Hank).pdf p.28: 2−5=−3°C",
+        "kind": "教材自編｜考題預測",
+        "page": "28"
+      },
+      {
+        "id": "MET-PRED-1-A-066",
+        "number": 66,
+        "type": "fill",
+        "prompt": "For 1,500 ft and +28°C, ΔISA is ___ °C.",
+        "translation": "表中1,500 ft、+28°C 的偏差？",
+        "answers": [
+          "+16",
+          "16"
+        ],
+        "note": "+16。以 2°C/1,000 ft 近似至對流層頂；37,000 及 57,000 ft 採 −56.5°C；ΔISA = OAT−ISA T。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "Table p.29; 28−(15−3)=+16°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-A-067",
+        "number": 67,
+        "type": "fill",
+        "prompt": "For 24,000 ft and −35°C, ΔISA is ___ °C.",
+        "translation": "表中24,000 ft、−35°C 的偏差？",
+        "answers": [
+          "-2",
+          "−2"
+        ],
+        "note": "-2。以 2°C/1,000 ft 近似至對流層頂；37,000 及 57,000 ft 採 −56.5°C；ΔISA = OAT−ISA T。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "Table p.29; −35−(15−48)=−2°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-A-068",
+        "number": 68,
+        "type": "fill",
+        "prompt": "At 37,000 ft with OAT −45°C, ΔISA is ___ °C.",
+        "translation": "表中37,000 ft、−45°C 的偏差？",
+        "answers": [
+          "+11.5",
+          "11.5"
+        ],
+        "note": "+11.5。以 2°C/1,000 ft 近似至對流層頂；37,000 及 57,000 ft 採 −56.5°C；ΔISA = OAT−ISA T。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "Table p.29; −45−(−56.5)=+11.5°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-A-069",
+        "number": 69,
+        "type": "fill",
+        "prompt": "At 57,000 ft with OAT −67°C, ΔISA is ___ °C.",
+        "translation": "表中57,000 ft、−67°C 的偏差？",
+        "answers": [
+          "-10.5",
+          "−10.5"
+        ],
+        "note": "-10.5。以 2°C/1,000 ft 近似至對流層頂；37,000 及 57,000 ft 採 −56.5°C；ΔISA = OAT−ISA T。",
+        "source": "PPT 1.pdf · PDF p.29",
+        "original": "Table p.29; −67−(−56.5)=−10.5°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "29"
+      },
+      {
+        "id": "MET-PRED-1-A-070",
+        "number": 70,
+        "type": "fill",
+        "prompt": "At 5,000 ft with ISA+10, the maximum OAT in the lecture exercise is ___ °C.",
+        "translation": "講義第一題最高 OAT？",
+        "answers": [
+          "15",
+          "+15"
+        ],
+        "note": "15。OAT = ISA T + ΔISA。第一題 15−10+10=15°C；第二題 15−7+12=20°C。",
+        "source": "PPT 1.pdf · PDF p.30",
+        "original": "Exercise p.30: 5,000 ft, ISA+10.",
+        "kind": "教材自編｜考題預測",
+        "page": "30"
+      },
+      {
+        "id": "MET-PRED-1-A-071",
+        "number": 71,
+        "type": "fill",
+        "prompt": "At 3,500 ft with deviation +12, the OAT is ___ °C.",
+        "translation": "講義第二題 OAT？",
+        "answers": [
+          "20",
+          "+20"
+        ],
+        "note": "20。OAT = ISA T + ΔISA。第一題 15−10+10=15°C；第二題 15−7+12=20°C。",
+        "source": "PPT 1.pdf · PDF p.30",
+        "original": "Exercise p.30: 3,500 ft, +12 deviation.",
+        "kind": "教材自編｜考題預測",
+        "page": "30"
+      },
+      {
+        "id": "MET-PRED-1-A-072",
+        "number": 72,
+        "type": "fill",
+        "prompt": "Which pressure is used on surface synoptic weather charts? ___",
+        "translation": "地面天氣分析圖使用哪種氣壓？",
+        "answers": [
+          "QFF"
+        ],
+        "note": "QFF。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1_Ron.pdf p.31 handwritten: 天氣圖 QFF.",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-073",
+        "number": 73,
+        "type": "fill",
+        "prompt": "QNH reduction assumes the ___ atmosphere.",
+        "translation": "QNH 海平面換算假設哪種大氣？",
+        "answers": [
+          "ISA",
+          "standard",
+          "standard atmosphere"
+        ],
+        "note": "ISA。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1_Ron.pdf p.31 handwritten: ISA condition.",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-074",
+        "number": 74,
+        "type": "fill",
+        "prompt": "For an airport above MSL and warmer than ISA, QFF is ___ than QNH (same station pressure).",
+        "translation": "機場高於 MSL、溫度暖於 ISA 時 QFF 與 QNH 關係？",
+        "answers": [
+          "lower",
+          "less",
+          "smaller",
+          "less than"
+        ],
+        "note": "lower。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1_Ron.pdf p.31 handwritten comparison; supplemental hypsometric reasoning.",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-075",
+        "number": 75,
+        "type": "fill",
+        "prompt": "For an airport below MSL and warmer than ISA, QFF is ___ than QNH (same station pressure).",
+        "translation": "機場低於 MSL、溫度暖於 ISA 時 QFF 與 QNH 關係？",
+        "answers": [
+          "higher",
+          "greater",
+          "larger",
+          "greater than"
+        ],
+        "note": "higher。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "Supplemental application of p.31: pressure reduction direction reverses below MSL.",
+        "kind": "教材自編｜延伸應用",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-076",
+        "number": 76,
+        "type": "fill",
+        "prompt": "With field elevation 600 ft above MSL and QFE 1000 hPa, using 30 ft/hPa, approximate QNH is ___ hPa.",
+        "translation": "機場高於 MSL 600 ft，QFE 1000，以30 ft/hPa估算 QNH？",
+        "answers": [
+          "1020"
+        ],
+        "note": "1020。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "Supplemental calculation based on p.31 pressure diagram: 1000+600/30=1020 hPa.",
+        "kind": "教材自編｜延伸應用",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-077",
+        "number": 77,
+        "type": "fill",
+        "prompt": "With a field elevation of −300 ft and QFE 1020 hPa, using 30 ft/hPa, approximate QNH is ___ hPa.",
+        "translation": "機場低於 MSL 300 ft，QFE 1020，以30 ft/hPa估算 QNH？",
+        "answers": [
+          "1010"
+        ],
+        "note": "1010。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "Supplemental application: 1020−300/30=1010 hPa.",
+        "kind": "教材自編｜延伸應用",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-078",
+        "number": 78,
+        "type": "fill",
+        "prompt": "UTC stands for ___.",
+        "translation": "UTC 正式全稱？",
+        "answers": [
+          "coordinated universal time"
+        ],
+        "note": "coordinated universal time。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "MET-1 NOTE(Hank).pdf p.31: UTC/Zulu handwritten; standard English expansion corrected.",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-079",
+        "number": 79,
+        "type": "fill",
+        "prompt": "For Pacific Standard Time, add ___ hours to obtain UTC.",
+        "translation": "太平洋標準時間轉 UTC 要加幾小時？",
+        "answers": [
+          "8",
+          "+8"
+        ],
+        "note": "8。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1.pdf p.31 chart: Pacific +8 hr = UTC.",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-080",
+        "number": 80,
+        "type": "fill",
+        "prompt": "At ___ degrees, Celsius and Fahrenheit have equal numerical values.",
+        "translation": "攝氏與華氏數值相等於幾度？",
+        "answers": [
+          "-40",
+          "−40"
+        ],
+        "note": "-40。Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31",
+        "original": "PPT 1.pdf p.31 chart: −40°C / −40°F.",
+        "kind": "教材自編｜考題預測",
+        "page": "31"
+      },
+      {
+        "id": "MET-PRED-1-A-081",
+        "number": 81,
+        "type": "fill",
+        "prompt": "Temperature is one of the most basic variables describing the state of the ___.",
+        "translation": "氣溫是描述何者狀態的基本變數？",
+        "answers": [
+          "atmosphere"
+        ],
+        "note": "atmosphere。氣溫影響密度、性能、積冰及對流。",
+        "source": "PPT 1.pdf · PDF p.32",
+        "original": "Temperature is one of the most basic variables used to describe the state of the atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "32"
+      },
+      {
+        "id": "MET-PRED-1-A-082",
+        "number": 82,
+        "type": "fill",
+        "prompt": "Energy is the ability to do ___.",
+        "translation": "能量的定義？",
+        "answers": [
+          "work"
+        ],
+        "note": "work。考試辨別 total kinetic energy 與 average kinetic energy。物理上 heat 嚴格指溫差驅動的能量傳遞，講義的 total kinetic energy 接近熱運動內能概念。",
+        "source": "PPT 1.pdf · PDF p.34",
+        "original": "Energy is the ability to do work",
+        "kind": "教材自編｜考題預測",
+        "page": "34"
+      },
+      {
+        "id": "MET-PRED-1-A-083",
+        "number": 83,
+        "type": "fill",
+        "prompt": "The slide describes heat in terms of ___ kinetic energy of atoms and molecules.",
+        "translation": "講義以分子哪一類動能描述 Heat？",
+        "answers": [
+          "total"
+        ],
+        "note": "total。考試辨別 total kinetic energy 與 average kinetic energy。物理上 heat 嚴格指溫差驅動的能量傳遞，講義的 total kinetic energy 接近熱運動內能概念。",
+        "source": "PPT 1.pdf · PDF p.34",
+        "original": "Heat is the total kinetic energy of the atoms and molecules",
+        "kind": "教材自編｜考題預測",
+        "page": "34"
+      },
+      {
+        "id": "MET-PRED-1-A-084",
+        "number": 84,
+        "type": "fill",
+        "prompt": "Temperature represents the ___ kinetic energy of molecules.",
+        "translation": "溫度對應分子哪一種動能？",
+        "answers": [
+          "average",
+          "mean"
+        ],
+        "note": "average。同溫度的兩物體可有不同總內能；淨熱流方向高溫→低溫，達熱平衡時淨熱流為零。 Hank p.35 有星號，優先熟記 average kinetic energy 與 hot body to cold body。",
+        "source": "PPT 1.pdf · PDF p.35；MET-1 NOTE(Hank).pdf · PDF p.35",
+        "original": "Representing the average kinetic energy.",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      },
+      {
+        "id": "MET-PRED-1-A-085",
+        "number": 85,
+        "type": "fill",
+        "prompt": "Net heat transfer occurs from a ___ body to a colder body.",
+        "translation": "淨熱量由何種物體傳向冷物體？",
+        "answers": [
+          "hot",
+          "warmer",
+          "hotter"
+        ],
+        "note": "hot。同溫度的兩物體可有不同總內能；淨熱流方向高溫→低溫，達熱平衡時淨熱流為零。 Hank p.35 有星號，優先熟記 average kinetic energy 與 hot body to cold body。",
+        "source": "PPT 1.pdf · PDF p.35；MET-1 NOTE(Hank).pdf · PDF p.35",
+        "original": "Heat transfer always occurs from a hot body to a cold body.",
+        "kind": "教材自編｜考題預測",
+        "page": "35"
+      }
+    ],
+    "pageNotes": {
+      "4": {
+        "title": "Atmosphere｜大氣",
+        "translation": "地球大氣是由氣體及懸浮固體組成的氣團，從地面延伸至數千英里外，並隨距離增加而變稀薄。\n大氣受地球引力維持。\n大氣由環繞地球的不同層次組成。\n大氣保留人們呼吸的空氣、保護我們免受外太空影響，並含有水分（例如水氣、雲與降水）、氣體及微小粒子。",
+        "translationParagraphs": [
+          "地球大氣是由氣體及懸浮固體組成的氣團，從地面延伸至數千英里外，並隨距離增加而變稀薄。",
+          "大氣受地球引力維持。",
+          "大氣由環繞地球的不同層次組成。",
+          "大氣保留人們呼吸的空氣、保護我們免受外太空影響，並含有水分（例如水氣、雲與降水）、氣體及微小粒子。"
+        ],
+        "explanation": "重力使空氣留在地球附近；越高通常密度越低。",
+        "source": "PPT 1.pdf · PDF p.4"
+      },
+      "6": {
+        "title": "Composition｜乾燥大氣組成",
+        "translation": "表 4-1：乾燥地球大氣的組成。\n氧氣被生物利用，對呼吸至關重要。\n植物利用二氧化碳製造氧氣。\n二氧化碳也像一層毯子，阻止熱量逸散至外太空。",
+        "translationParagraphs": [
+          "表 4-1：乾燥地球大氣的組成。",
+          "氧氣被生物利用，對呼吸至關重要。",
+          "植物利用二氧化碳製造氧氣。",
+          "二氧化碳也像一層毯子，阻止熱量逸散至外太空。"
+        ],
+        "explanation": "乾空氣主要由氮氣、氧氣、氬氣組成；水氣含量不列入乾空氣表。CO₂ 吸收部分地球長波輻射。 Hank p.6 補充：H₂O 分子量 18，比乾空氣平均分子量約 29（筆記寫 28.8）小；相同溫度及壓力下，水氣比例增加使空氣密度降低。表列 N₂ 78.084%、O₂ 20.947%、Ar 0.934%；水氣由微量至約 4%（體積比）。",
+        "source": "PPT 1.pdf · PDF p.6；MET-1 NOTE(Hank).pdf · PDF p.6"
+      },
+      "7": {
+        "title": "Air Parcel｜氣塊",
+        "translation": "氣塊是想像中的一個空氣體積，可賦予大氣空氣的任何或所有基本性質。\n氣塊大到包含非常多分子，又小到可視為內部性質近似均勻。\n氣塊沒有精確數值定義，但一立方公分空氣在許多討論情境中是合適的尺度。\n氣象學將氣塊當作描述特定大氣過程的工具，本手冊也會使用此概念。",
+        "translationParagraphs": [
+          "氣塊是想像中的一個空氣體積，可賦予大氣空氣的任何或所有基本性質。",
+          "氣塊大到包含非常多分子，又小到可視為內部性質近似均勻。",
+          "氣塊沒有精確數值定義，但一立方公分空氣在許多討論情境中是合適的尺度。",
+          "氣象學將氣塊當作描述特定大氣過程的工具，本手冊也會使用此概念。"
+        ],
+        "explanation": "氣塊是理想化模型，不是實際有外殼的球；便於追蹤抬升時溫度、密度變化。 Hank p.7 將氣塊想像成 bubble air，方便描述溫度、密度、氣壓等屬性。",
+        "source": "PPT 1.pdf · PDF p.7；MET-1 NOTE(Hank).pdf · PDF p.7"
+      },
+      "8": {
+        "title": "Vertical Structure｜垂直結構",
+        "translation": "圖 4-1：大氣垂直結構。\n大氣分為五個同心層。\n其依平均氣溫垂直變化、化學組成、運動及密度的垂直剖面劃分。\n最後一項「Topped by a」在原投影片下緣截斷，不自行補寫。",
+        "translationParagraphs": [
+          "圖 4-1：大氣垂直結構。",
+          "大氣分為五個同心層。",
+          "其依平均氣溫垂直變化、化學組成、運動及密度的垂直剖面劃分。",
+          "最後一項「Topped by a」在原投影片下緣截斷，不自行補寫。"
+        ],
+        "explanation": "由低至高依序為 Troposphere、Stratosphere、Mesosphere、Thermosphere、Exosphere。溫度變化方向是主要判讀方式。",
+        "source": "PPT 1.pdf · PDF p.8"
+      },
+      "9": {
+        "title": "Temperature profile｜大氣溫度剖面",
+        "translation": "對流層頂 Tropopause：約 11 km。\n平流層頂 Stratopause：約 48 km。\n中氣層頂 Mesopause：約 85 km。\n圖中地面溫度 15°C，對流層頂約 −56.5°C。",
+        "translationParagraphs": [
+          "對流層頂 Tropopause：約 11 km。",
+          "平流層頂 Stratopause：約 48 km。",
+          "中氣層頂 Mesopause：約 85 km。",
+          "圖中地面溫度 15°C，對流層頂約 −56.5°C。"
+        ],
+        "explanation": "按圖由近地面開始：對流層降溫、平流層上部升溫、中氣層降溫、熱氣層升溫。",
+        "source": "PPT 1.pdf · PDF p.9"
+      },
+      "10": {
+        "title": "Troposphere｜對流層",
+        "translation": "對流層從地表開始，向上延伸約 11 km（36,000 ft）。\n人類居住在這一層。\n隨高度增加，氣體減少，空氣變得稀薄。\n溫度隨高度增加而下降。\n溫度由約 15°C（59°F）降至 −56.5°C（−70°F）。\n幾乎所有天氣現象都出現在這一層。",
+        "translationParagraphs": [
+          "對流層從地表開始，向上延伸約 11 km（36,000 ft）。",
+          "人類居住在這一層。",
+          "隨高度增加，氣體減少，空氣變得稀薄。",
+          "溫度隨高度增加而下降。",
+          "溫度由約 15°C（59°F）降至 −56.5°C（−70°F）。",
+          "幾乎所有天氣現象都出現在這一層。"
+        ],
+        "explanation": "熱源主要是地表，水氣及對流集中在對流層。實際 ELR 不一定永遠為正。",
+        "source": "PPT 1.pdf · PDF p.10"
+      },
+      "11": {
+        "title": "Tropopause｜對流層頂",
+        "translation": "對流層的垂直厚度因溫度變化而不同。\n溫度變化與緯度及季節密切相關；厚度由赤道向兩極減少。\n赤道約 18–20 km（11–12 mi）；南北緯 50° 約 9 km（5.6 mi）；兩極約 6 km（3.7 mi）。\n夏季比冬季高。\n對流層與上方大氣層的過渡界面稱為 Tropopause。\n對流層頂與對流層合稱低層大氣。",
+        "translationParagraphs": [
+          "對流層的垂直厚度因溫度變化而不同。",
+          "溫度變化與緯度及季節密切相關；厚度由赤道向兩極減少。",
+          "赤道約 18–20 km（11–12 mi）；南北緯 50° 約 9 km（5.6 mi）；兩極約 6 km（3.7 mi）。",
+          "夏季比冬季高。",
+          "對流層與上方大氣層的過渡界面稱為 Tropopause。",
+          "對流層頂與對流層合稱低層大氣。"
+        ],
+        "explanation": "赤道暖空氣柱膨脹、對流較深；極地較冷、對流層較薄。P11 為緯度例子，P22 是另一張示意圖。",
+        "source": "PPT 1.pdf · PDF p.11"
+      },
+      "12": {
+        "title": "Layers｜大氣層圖",
+        "translation": "圖示：Troposphere（對流層）、Tropopause（對流層頂）、Stratosphere（平流層）、Mesosphere（中氣層）、Thermosphere（熱氣層）。",
+        "translationParagraphs": [
+          "圖示：Troposphere（對流層）、Tropopause（對流層頂）、Stratosphere（平流層）、Mesosphere（中氣層）、Thermosphere（熱氣層）。"
+        ],
+        "explanation": "看圖要分辨 layer（層）與 pause（界面）。",
+        "source": "PPT 1.pdf · PDF p.12"
+      },
+      "13": {
+        "title": "Standard Atmosphere｜標準大氣表",
+        "translation": "0 km MSL：15°C、1013.25 hPa，對流層直減率 1.98°C/1,000 ft。\n11 km（36,000 ft）：−56.5°C、226 hPa，平流層直減率 0。\n20 km（65,000 ft）：−56.5°C、54.70 hPa，上方平流層直減率表列 −1。\n32 km（105,000 ft）：−44.5°C、8.68 hPa。",
+        "translationParagraphs": [
+          "0 km MSL：15°C、1013.25 hPa，對流層直減率 1.98°C/1,000 ft。",
+          "11 km（36,000 ft）：−56.5°C、226 hPa，平流層直減率 0。",
+          "20 km（65,000 ft）：−56.5°C、54.70 hPa，上方平流層直減率表列 −1。",
+          "32 km（105,000 ft）：−44.5°C、8.68 hPa。"
+        ],
+        "explanation": "表中的高度為近似；P23 更精確為 36,089 ft。直減率 L = −dT/dz；負值代表升溫。",
+        "source": "PPT 1.pdf · PDF p.13"
+      },
+      "14": {
+        "title": "Break in the Tropopause｜對流層頂斷裂",
+        "translation": "不同溫度氣團之間的邊界。\n邊界包括極地冷空氣及副熱帶暖空氣之間。\n以及副熱帶與熱帶暖空氣之間。",
+        "translationParagraphs": [
+          "不同溫度氣團之間的邊界。",
+          "邊界包括極地冷空氣及副熱帶暖空氣之間。",
+          "以及副熱帶與熱帶暖空氣之間。"
+        ],
+        "explanation": "不同氣團的溫度與對流層厚度不同，因此 Tropopause 高度可急劇變化。Subtropical 位於熱帶與較高緯度之間；不可把斷裂與單一固定緯線等同。 Hank p.14 特別標示 polar/subtropical 溫差較大，並聯繫 jet stream 與 CAT（Clear Air Turbulence，晴空亂流）。",
+        "source": "PPT 1.pdf · PDF p.14；MET-1 NOTE(Hank).pdf · PDF p.14"
+      },
+      "15": {
+        "title": "Stratosphere｜平流層",
+        "translation": "平流層由 Tropopause 延伸至約 50 km。\n水氣很少。\n通常是一個平靜的大氣層。\n對流超越對流層頂（convective overshoot）可能造成嚴重亂流。\n在平流層飛行的缺點可能包括較暖溫度造成燃油消耗增加、輻射增加及臭氧濃度增加。",
+        "translationParagraphs": [
+          "平流層由 Tropopause 延伸至約 50 km。",
+          "水氣很少。",
+          "通常是一個平靜的大氣層。",
+          "對流超越對流層頂（convective overshoot）可能造成嚴重亂流。",
+          "在平流層飛行的缺點可能包括較暖溫度造成燃油消耗增加、輻射增加及臭氧濃度增加。"
+        ],
+        "explanation": "通常穩定，但強雷雨的 overshooting top 仍可能造成亂流。燃油消耗依飛機及實際工況而定。",
+        "source": "PPT 1.pdf · PDF p.15"
+      },
+      "16": {
+        "title": "Ozone｜臭氧形成",
+        "translation": "臭氧在大氣中含量很少。\n平流層的溫度隨高度增加而上升，與輻射吸收有關。\n講義圖列反應：O₂ → O + O；O + O₂ → O₃；O₃ → O + O₂。另列含碳反應，符號依原圖。\n此過程來自紫外線輻射吸收。\n並導致臭氧形成。",
+        "translationParagraphs": [
+          "臭氧在大氣中含量很少。",
+          "平流層的溫度隨高度增加而上升，與輻射吸收有關。",
+          "講義圖列反應：O₂ → O + O；O + O₂ → O₃；O₃ → O + O₂。另列含碳反應，符號依原圖。",
+          "此過程來自紫外線輻射吸收。",
+          "並導致臭氧形成。"
+        ],
+        "explanation": "O₂ 光解及 O 原子與 O₂ 結合形成 O₃（實際反應需要第三體）；吸收 UV 將能量轉成熱。",
+        "source": "PPT 1.pdf · PDF p.16"
+      },
+      "17": {
+        "title": "Ozone Layer｜臭氧層",
+        "translation": "若將全部臭氧壓縮至海平面空氣壓力，厚度只有數毫米。\n它對生命極為重要，因其吸收太陽發出的有害紫外線（UV）輻射。\n它主要位於平流層較低部分，距地表約 10–50 km，厚度隨季節與地理位置改變。\n臭氧濃度約在 20–40 km 最高。\n過度曝露於 UV 可造成曬傷及某些皮膚癌。",
+        "translationParagraphs": [
+          "若將全部臭氧壓縮至海平面空氣壓力，厚度只有數毫米。",
+          "它對生命極為重要，因其吸收太陽發出的有害紫外線（UV）輻射。",
+          "它主要位於平流層較低部分，距地表約 10–50 km，厚度隨季節與地理位置改變。",
+          "臭氧濃度約在 20–40 km 最高。",
+          "過度曝露於 UV 可造成曬傷及某些皮膚癌。"
+        ],
+        "explanation": "臭氧層是濃度相對較高的區域，不是一個完全獨立的大氣層。",
+        "source": "PPT 1.pdf · PDF p.17"
+      },
+      "18": {
+        "title": "Ozone depletion｜臭氧層消耗",
+        "translation": "1970 年代，人們開始關注 O₃ 減少。\n講義列出 CFCs 與 NO 為重要人為影響因素。\n講義的『The inert CFC atoms …』是不完整句。\n部分 O₃ 被轉換為 O₂。\n引發兩個重要問題：\nO₃ 消耗的程度為何？\nUV 增加會有何影響？\n講義所列近似：O₃ 每減少 1%，UV 輻射量增加約 2%。",
+        "translationParagraphs": [
+          "1970 年代，人們開始關注 O₃ 減少。",
+          "講義列出 CFCs 與 NO 為重要人為影響因素。",
+          "講義的『The inert CFC atoms …』是不完整句。",
+          "部分 O₃ 被轉換為 O₂。",
+          "引發兩個重要問題：",
+          "O₃ 消耗的程度為何？",
+          "UV 增加會有何影響？",
+          "講義所列近似：O₃ 每減少 1%，UV 輻射量增加約 2%。"
+        ],
+        "explanation": "CFCs（chlorofluorocarbons）可在高空經光解釋出氯自由基並催化臭氧破壞；1%/2% 是講義近似，不是所有 UV 波段的固定比例。",
+        "source": "PPT 1.pdf · PDF p.18"
+      },
+      "19": {
+        "title": "Ozone protection｜臭氧層保護",
+        "translation": "1978 年瑞典限制可能破壞臭氧層的噴霧劑（講義所述）。\n1987 年各國簽署《蒙特婁議定書》，講義提到逐步停止生產 CFC。\n為什麼臭氧層重要？",
+        "translationParagraphs": [
+          "1978 年瑞典限制可能破壞臭氧層的噴霧劑（講義所述）。",
+          "1987 年各國簽署《蒙特婁議定書》，講義提到逐步停止生產 CFC。",
+          "為什麼臭氧層重要？"
+        ],
+        "explanation": "理解保護臭氧層的目的在減少有害紫外線，而非直接等同於防止全球暖化。",
+        "source": "PPT 1.pdf · PDF p.19"
+      },
+      "21": {
+        "title": "Vertical Structure｜大氣剖面複習",
+        "translation": "圖示：各層氣溫高度剖面與大氣層邊界。",
+        "translationParagraphs": [
+          "圖示：各層氣溫高度剖面與大氣層邊界。"
+        ],
+        "explanation": "判讀曲線時，溫度向右增加；高度向上增加。平流層上部與熱氣層的增溫原因不同。",
+        "source": "PPT 1.pdf · PDF p.21"
+      },
+      "22": {
+        "title": "Tropical Tropopause｜熱帶對流層頂",
+        "translation": "最低的對流層溫度出現在熱帶高空。\n圖例：熱帶對流層頂約 16 km、平均約 11 km、極地約 9 km。",
+        "translationParagraphs": [
+          "最低的對流層溫度出現在熱帶高空。",
+          "圖例：熱帶對流層頂約 16 km、平均約 11 km、極地約 9 km。"
+        ],
+        "explanation": "熱帶地表雖暖，對流層通常更厚，氣溫能下降至比極地對流層頂更低。不要混淆 P11 的另一組近似高度。 Hank p.22 星號概念：在圖示 16 km 高度，極地氣溫反比熱帶高，因極地已進入平流層；Jet stream 常出現在 tropopause 附近。",
+        "source": "PPT 1.pdf · PDF p.22；MET-1 NOTE(Hank).pdf · PDF p.22"
+      },
+      "23": {
+        "title": "ISA properties｜標準大氣性質",
+        "translation": "海平面標準壓力：1013.25 hPa／29.92 inHg。\n海平面標準溫度：15°C／59°F。\n對流層溫度直減率：6.5°C/1,000 m 或 3.57°F/1,000 ft。\n對流層頂壓力高度：11,000 m／36,089 ft。\n對流層頂溫度：−56.5°C／−69.7°F。\n1 hPa = 1 millibar。",
+        "translationParagraphs": [
+          "海平面標準壓力：1013.25 hPa／29.92 inHg。",
+          "海平面標準溫度：15°C／59°F。",
+          "對流層溫度直減率：6.5°C/1,000 m 或 3.57°F/1,000 ft。",
+          "對流層頂壓力高度：11,000 m／36,089 ft。",
+          "對流層頂溫度：−56.5°C／−69.7°F。",
+          "1 hPa = 1 millibar。"
+        ],
+        "explanation": "Ron 筆記標示單位換算：1 bar = 1,000 hPa，1 inch = 2.54 cm，1 ft = 30.48 cm。1 atm = 1013.25 hPa。 Hank p.23 強調 1 atm≈14.7 psi；SLP（Sea Level Pressure）報文略去前導數字及小數點，如 SLP145→1014.5 hPa，SLP985→998.5 hPa。",
+        "source": "PPT 1.pdf · PDF p.23；MET-1 NOTE(Hank).pdf · PDF p.23"
+      },
+      "24": {
+        "title": "Standard Atmosphere｜ISA 的用途",
+        "translation": "一個固定的參考標準。\n代表所有緯度、季節及高度的大氣平均狀況。\n標準大氣是依國際協議建立的假想大氣溫度、壓力與密度垂直分布。\n用途包括：\n壓力高度計校正。\n飛機性能計算。\n飛機設計。",
+        "translationParagraphs": [
+          "一個固定的參考標準。",
+          "代表所有緯度、季節及高度的大氣平均狀況。",
+          "標準大氣是依國際協議建立的假想大氣溫度、壓力與密度垂直分布。",
+          "用途包括：",
+          "壓力高度計校正。",
+          "飛機性能計算。",
+          "飛機設計。"
+        ],
+        "explanation": "ISA 是比較實際大氣與標準的基準，不是當天氣象預報。",
+        "source": "PPT 1.pdf · PDF p.24"
+      },
+      "25": {
+        "title": "ISA diagram｜標準氣壓高度圖",
+        "translation": "圖 4-2：對流層內的美國標準大氣。",
+        "translationParagraphs": [
+          "圖 4-2：對流層內的美國標準大氣。"
+        ],
+        "explanation": "紅線表示標準溫度隨高度下降；壓力與高度是非線性，不能把全高度都套 30 ft/hPa。 Hank p.25 星號：10,000 ft≈700 mb，18,000 ft≈500 mb，30,000 ft≈300 mb；高度越高，同樣 100 mb 氣壓差需要跨越越大的高度。",
+        "source": "PPT 1.pdf · PDF p.25；MET-1 NOTE(Hank).pdf · PDF p.25"
+      },
+      "26": {
+        "title": "ICAO ISA｜氣壓、高度、密度查表",
+        "translation": "表格欄位：高度、氣溫、氣壓、每 mb 的高度差及相對密度。\n50,000 ft：−56.5°C、116.6 mb、15.3%。\n45,000 ft：−56.5°C、148.2 mb、19.5%。\n38,662 ft：−56.5°C、200 mb、103 ft/mb、26.3%。\n36,090 ft：−56.5°C、228.2 mb、91 ft/mb、29.7%。\n30,065 ft：−44.4°C、300 mb、73 ft/mb、36.8%。\n18,289 ft：−21.2°C、500 mb、48 ft/mb、56.4%。\n10,000 ft：−4.8°C、696.8 mb、37 ft/mb、73.8%。\n9,882 ft：−4.6°C、700 mb、36 ft/mb、74.1%。\n4,781 ft：+5.5°C、850 mb、31 ft/mb、87.3%。\n0 ft：+15°C、1013.25 mb、27 ft/mb、100%。",
+        "translationParagraphs": [
+          "表格欄位：高度、氣溫、氣壓、每 mb 的高度差及相對密度。",
+          "50,000 ft：−56.5°C、116.6 mb、15.3%。",
+          "45,000 ft：−56.5°C、148.2 mb、19.5%。",
+          "38,662 ft：−56.5°C、200 mb、103 ft/mb、26.3%。",
+          "36,090 ft：−56.5°C、228.2 mb、91 ft/mb、29.7%。",
+          "30,065 ft：−44.4°C、300 mb、73 ft/mb、36.8%。",
+          "18,289 ft：−21.2°C、500 mb、48 ft/mb、56.4%。",
+          "10,000 ft：−4.8°C、696.8 mb、37 ft/mb、73.8%。",
+          "9,882 ft：−4.6°C、700 mb、36 ft/mb、74.1%。",
+          "4,781 ft：+5.5°C、850 mb、31 ft/mb、87.3%。",
+          "0 ft：+15°C、1013.25 mb、27 ft/mb、100%。"
+        ],
+        "explanation": "空氣越稀，單位氣壓差對應高度差越大；使用表時依高度選值。 Hank p.26 以 1 mb≈30 ft 作近地面簡算；300 ft 機場站壓 1000 mb→QNH 約 1010 mb。QFF 考慮實際溫度，供地面等壓線天氣圖；QNH 常用於航空高度計，按 ISA 換算。若場面高於 MSL 且實際比 ISA 暖，QFF<QNH；較冷則 QFF>QNH。低於 MSL 時反轉。QNE：標準壓力設定下的高度指示概念。",
+        "source": "PPT 1.pdf · PDF p.26；MET-1 NOTE(Hank).pdf · PDF p.26"
+      },
+      "27": {
+        "title": "ISA Deviation｜標準溫度偏差",
+        "translation": "氣象觀測採絕對數值，但飛機性能或儀表修正計算通常以 ISA 作為相對參考。\n這種差異稱作 ISA deviation。",
+        "translationParagraphs": [
+          "氣象觀測採絕對數值，但飛機性能或儀表修正計算通常以 ISA 作為相對參考。",
+          "這種差異稱作 ISA deviation。"
+        ],
+        "explanation": "正偏差意味實際氣溫較同一壓力高度的標準溫度高；負偏差相反。",
+        "source": "PPT 1.pdf · PDF p.27"
+      },
+      "28": {
+        "title": "ISA deviation formula｜偏差公式",
+        "translation": "ISA deviation = OAT − 該高度的 ISA 溫度。\n若實測溫度較 ISA 高 5°C，偏差為 +5°C。\n例：壓力高度 3,000 ft，OAT 20°C；ISA T = 15 − 2×3 = 9°C，因此 ISA deviation = +11°C。\n例：8,000 ft 且 OAT −10°C；ISA T = −1°C，偏差 −9°C。",
+        "translationParagraphs": [
+          "ISA deviation = OAT − 該高度的 ISA 溫度。",
+          "若實測溫度較 ISA 高 5°C，偏差為 +5°C。",
+          "例：壓力高度 3,000 ft，OAT 20°C；ISA T = 15 − 2×3 = 9°C，因此 ISA deviation = +11°C。",
+          "例：8,000 ft 且 OAT −10°C；ISA T = −1°C，偏差 −9°C。"
+        ],
+        "explanation": "考題以近似 2°C/1,000 ft 計算；11 km 以上需使用 ISA 等溫層規則。",
+        "source": "PPT 1.pdf · PDF p.28；MET-1 NOTE(Hank).pdf · PDF p.28"
+      },
+      "29": {
+        "title": "ISA deviation practice｜偏差計算表",
+        "translation": "依表中每組高度與實測溫度計算 ISA 標準溫度及 ΔISA。",
+        "translationParagraphs": [
+          "依表中每組高度與實測溫度計算 ISA 標準溫度及 ΔISA。"
+        ],
+        "explanation": "以 2°C/1,000 ft 近似至對流層頂；37,000 及 57,000 ft 採 −56.5°C；ΔISA = OAT−ISA T。",
+        "source": "PPT 1.pdf · PDF p.29"
+      },
+      "30": {
+        "title": "ISA exercise｜反推 OAT",
+        "translation": "若 5,000 ft AMSL 機場的最大允許偏差為 ISA+10，最高可操作氣溫為多少？\n若 3,500 ft 的偏差為 +12，OAT 為多少？",
+        "translationParagraphs": [
+          "若 5,000 ft AMSL 機場的最大允許偏差為 ISA+10，最高可操作氣溫為多少？",
+          "若 3,500 ft 的偏差為 +12，OAT 為多少？"
+        ],
+        "explanation": "OAT = ISA T + ΔISA。第一題 15−10+10=15°C；第二題 15−7+12=20°C。",
+        "source": "PPT 1.pdf · PDF p.30"
+      },
+      "31": {
+        "title": "Pressure and conversion｜氣壓換算與設定",
+        "translation": "附錄 B：標準換算表，涵蓋時區、速度、距離、溫度、氣壓高度與高度計設定。",
+        "translationParagraphs": [
+          "附錄 B：標準換算表，涵蓋時區、速度、距離、溫度、氣壓高度與高度計設定。"
+        ],
+        "explanation": "Ron 手寫：天氣圖 QFF；station pressure／QFE；QNH 採 ISA 條件換算海平面；考慮實際氣溫則 MSL pressure 與 QNH 可不同。例：機場高於 MSL 500 ft、站壓 1018 hPa，以約 30 ft/hPa 算 QNH ≈1035 hPa（手寫約1034）。補充：高於 MSL 時暖於 ISA → QFF < QNH；低於 MSL 時方向反轉。QFE 為指定場面基準氣壓；QNE 為 1013.25 hPa 設定下的壓力高度概念。 Hank p.31 特別標記 UTC（Coordinated Universal Time，Zulu）、GMT（Greenwich Mean Time）、本初子午線及 −40°C = −40°F。圖示美國 Pacific Standard Time 加 8 h 轉 UTC；夏令時間加 7 h。",
+        "source": "PPT 1.pdf · PDF p.31；MET-1 NOTE(Hank).pdf · PDF p.31；PPT 1_Ron.pdf · PDF p.31"
+      },
+      "32": {
+        "title": "Heat and Temperature｜熱與溫度",
+        "translation": "溫度是描述大氣狀態最基本的變數之一。\n氣溫會變化：\n從一季到另一季。\n白天與夜晚。\n每一小時。\n從一個地點到另一地點。\n隨高度及緯度變化。\n溫度對某些飛行操作至關重要。\n本章介紹溫度、測量、熱傳遞及熱量不平衡。",
+        "translationParagraphs": [
+          "溫度是描述大氣狀態最基本的變數之一。",
+          "氣溫會變化：",
+          "從一季到另一季。",
+          "白天與夜晚。",
+          "每一小時。",
+          "從一個地點到另一地點。",
+          "隨高度及緯度變化。",
+          "溫度對某些飛行操作至關重要。",
+          "本章介紹溫度、測量、熱傳遞及熱量不平衡。"
+        ],
+        "explanation": "氣溫影響密度、性能、積冰及對流。",
+        "source": "PPT 1.pdf · PDF p.32"
+      },
+      "34": {
+        "title": "Energy and Heat｜能量及熱",
+        "translation": "能量是作功的能力。\n講義將熱描述為構成物質之原子及分子的總動能。",
+        "translationParagraphs": [
+          "能量是作功的能力。",
+          "講義將熱描述為構成物質之原子及分子的總動能。"
+        ],
+        "explanation": "考試辨別 total kinetic energy 與 average kinetic energy。物理上 heat 嚴格指溫差驅動的能量傳遞，講義的 total kinetic energy 接近熱運動內能概念。",
+        "source": "PPT 1.pdf · PDF p.34"
+      },
+      "35": {
+        "title": "Temperature｜溫度",
+        "translation": "溫度代表平均動能。\n較高溫度表示分子運動速度較快，平均動能較高。\n較低溫度表示分子速度較慢，平均動能較低。\n熱量由熱物體傳向冷物體。\n兩者間熱傳遞無法完全阻止，只能減緩。",
+        "translationParagraphs": [
+          "溫度代表平均動能。",
+          "較高溫度表示分子運動速度較快，平均動能較高。",
+          "較低溫度表示分子速度較慢，平均動能較低。",
+          "熱量由熱物體傳向冷物體。",
+          "兩者間熱傳遞無法完全阻止，只能減緩。"
+        ],
+        "explanation": "同溫度的兩物體可有不同總內能；淨熱流方向高溫→低溫，達熱平衡時淨熱流為零。 Hank p.35 有星號，優先熟記 average kinetic energy 與 hot body to cold body。",
+        "source": "PPT 1.pdf · PDF p.35；MET-1 NOTE(Hank).pdf · PDF p.35"
+      }
+    }
+  },
+  {
     "name": "PPT 2｜大氣穩定度與雲底",
     "range": "p.1–119",
     "status": "ready",
