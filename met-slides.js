@@ -89,10 +89,17 @@ export function mountMetSlide(host,deck,page,onReady,go,preview){
   const title=make('h4','投影片頁面預覽');title.className='met-preview-title';
   const toggle=make('button');toggle.type='button';toggle.className='button secondary';
   const grid=make('div');grid.className='met-thumbnail-grid';grid.dataset.metSlideThumbnails='';grid.setAttribute('aria-label','投影片頁面縮圖');
-  const toolbar=make('div');toolbar.className='met-preview-toolbar';toolbar.append(title,toggle);host.append(toolbar,grid);
+  const toolbar=make('div');toolbar.className='met-preview-toolbar';
+  const controls=make('div');controls.className='met-preview-controls';
+  const left=make('button','‹'),right=make('button','›');
+  for(const b of [left,right]){b.type='button';b.className='button secondary met-preview-arrow';}
+  left.setAttribute('aria-label','向左捲動縮圖');right.setAttribute('aria-label','向右捲動縮圖');
+  const shift=direction=>grid.scrollBy({left:direction*Math.max(100,grid.clientWidth*0.8),behavior:'smooth'});
+  left.onclick=()=>shift(-1);right.onclick=()=>shift(1);
+  controls.append(left,right,toggle);toolbar.append(title,controls);host.append(toolbar,grid);
   let expanded=thumbExpanded.get(key)!==false;
   function setExpanded(value){
-    expanded=value;thumbExpanded.set(key,value);grid.hidden=!value;
+    expanded=value;thumbExpanded.set(key,value);grid.hidden=!value;left.hidden=!value;right.hidden=!value;
     toggle.textContent=value?'收合頁面預覽':'展開頁面預覽';toggle.setAttribute('aria-expanded',String(value));
   }
   toggle.onclick=()=>{setExpanded(!expanded);if(expanded){restoreGrid();if(scrollListener)requestAnimationFrame(scrollListener);}};setExpanded(expanded);
@@ -110,10 +117,10 @@ export function mountMetSlide(host,deck,page,onReady,go,preview){
   }
   function restoreGrid(){
     if(!alive())return;
-    if(preview?.mode==='preview')grid.scrollTop=preview.scrollTop;
+    if(preview?.mode==='preview')grid.scrollLeft=preview.scrollLeft??preview.scrollTop??0;
     else{
       const selected=grid.querySelector('[aria-current="page"]');
-      if(selected)grid.scrollTop=Math.max(0,selected.offsetTop-grid.clientHeight/3);
+      if(selected)grid.scrollLeft=Math.max(0,selected.offsetLeft-(grid.clientWidth-selected.offsetWidth)/2);
     }
   }
   function buildPreview(pdf,value,hasFile=!!pdf){
@@ -166,7 +173,7 @@ export function mountMetSlide(host,deck,page,onReady,go,preview){
       if(n===page){button.setAttribute('aria-current','page');button.classList.remove('secondary');}
       button.onclick=()=>{
         if(n===page||!alive())return;
-        go?.(n,{scrollTop:grid.scrollTop,top:grid.getBoundingClientRect().top,frameHeight:frame.getBoundingClientRect().height});
+        go?.(n,{scrollLeft:grid.scrollLeft,scrollTop:grid.scrollLeft,top:grid.getBoundingClientRect().top,frameHeight:frame.getBoundingClientRect().height});
       };
       if(hasFile){
         const slot=make('div','…');slot.className='met-thumbnail-image';slot.dataset.page=String(n);
@@ -179,7 +186,7 @@ export function mountMetSlide(host,deck,page,onReady,go,preview){
     else if(pdf){
       const check=()=>{
         if(!valid()||grid.hidden)return;const r=grid.getBoundingClientRect();
-        for(const slot of slots){const s=slot.getBoundingClientRect();if(s.bottom>=r.top-100&&s.top<=r.bottom+100)enqueue(slot);}
+        for(const slot of slots){const s=slot.getBoundingClientRect();if(s.right>=r.left-100&&s.left<=r.right+100)enqueue(slot);}
       };
       scrollListener=check;grid.addEventListener('scroll',check,{passive:true});
       requestAnimationFrame(check);
