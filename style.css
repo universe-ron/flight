@@ -160,3 +160,7 @@
   #sidebar-toggle:hover, #sidebar-toggle:focus-visible { background:#edf3e6 }
   .sidebar-collapsed .sidebar-arrow { transform:translateX(31px) scaleX(-1) }
 }
+
+/* Course navigation: primary actions on the right, including narrow screens. */
+.course-nav-card{display:flow-root;}
+.course-nav-card > .button:not(.secondary){display:table;margin-inline-start:auto;margin-inline-end:0;max-width:100%;min-height:44px;box-sizing:border-box;}
