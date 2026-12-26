@@ -96,7 +96,7 @@ export function mountMetSlide(host,deck,page,onReady,go,preview){
   left.setAttribute('aria-label','向左捲動縮圖');right.setAttribute('aria-label','向右捲動縮圖');
   const shift=direction=>grid.scrollBy({left:direction*Math.max(100,grid.clientWidth*0.8),behavior:'smooth'});
   left.onclick=()=>shift(-1);right.onclick=()=>shift(1);
-  controls.append(left,right,toggle);toolbar.append(title,controls);host.append(toolbar,grid);
+  controls.append(toggle,left,right);toolbar.append(title,controls);host.append(toolbar,grid);
   let expanded=thumbExpanded.get(key)!==false;
   function setExpanded(value){
     expanded=value;thumbExpanded.set(key,value);grid.hidden=!value;left.hidden=!value;right.hidden=!value;
