@@ -794,7 +794,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       }
       if(q.symbol_question)appendSymbolFigures(row,true);
       const answer=el('div',null,'panel met-self-answer'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
-      answer.id='met-answer-'+deckIndex+'-'+i;
+      answer.id='met-answer-'+deckIndex+'-'+bank.indexOf(q);
       answer.append(el('strong','Answer｜英文答案'),el('p',(q.answers||[]).join(' ／ ')||''),el('strong','Explanation｜中文解析'),el('p',q.note||''));
       if(Array.isArray(q.symbols)&&q.symbols.length){answer.append(el('strong','Symbol｜圖示答案'));appendSymbolFigures(answer);}
       if(q.original)answer.append(el('strong','Original Text｜教材原文'),el('p',q.original));
