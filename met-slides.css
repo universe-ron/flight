@@ -31,3 +31,17 @@
 .met-thumbnail-image img{display:block;width:100%;height:100%;object-fit:contain;background:#fff}
 .met-thumbnail-topic{font-size:11px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:2.5em;overflow-wrap:anywhere}
 @media(max-width:600px){.met-thumbnail-grid{gap:6px}.met-thumbnail-grid .met-thumbnail{flex-basis:106px}.met-preview-toolbar .button{padding:8px 10px}.met-thumbnail-number{font-size:11px}}
+
+/* MET self-check: reserve the right edge for the answer toggle. */
+.met-practice .met-self-question{margin-top:10px;padding:12px 14px;min-width:0}
+.met-question-head{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.met-question-head>p{margin:0;flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.4}
+.met-question-head .met-answer-toggle{flex:0 0 auto;min-height:42px;min-width:100px;justify-content:center;padding:7px 10px;font-size:13px;white-space:nowrap;line-height:1.3}
+.met-self-question>h3{margin:6px 0;line-height:1.45;overflow-wrap:anywhere}
+.met-self-question>p{margin:4px 0 6px;line-height:1.55}
+.met-self-options{display:flex;flex-direction:column;gap:4px;margin:8px 0 2px;line-height:1.5}
+.met-self-options>div{overflow-wrap:anywhere}
+.met-self-answer{margin-top:10px;padding:12px}
+.met-self-answer[hidden]{display:none!important}
+.met-self-answer .met-answer-close{margin-inline-start:auto;min-height:42px;white-space:nowrap}
+@media(max-width:600px){.met-practice .met-self-question{margin-top:8px;padding:9px 10px}.met-question-head{gap:6px}.met-question-head .met-answer-toggle{min-width:96px;min-height:44px;padding:6px 8px;font-size:12px}.met-self-answer{padding:10px}}
