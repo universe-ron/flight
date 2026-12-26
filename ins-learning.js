@@ -1,4 +1,4 @@
-import {createPofPdfViewer} from './pof-pdf-viewer.js?v=ins-horizontal1';
+import {createPofPdfViewer} from './pof-pdf-viewer.js?v=right-preview1';
 const STORAGE='flight-ins-page-study-v1';
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
 const button=(text,fn,cls='button secondary')=>{const b=node('button',text,cls);b.type='button';b.onclick=fn;return b;};
