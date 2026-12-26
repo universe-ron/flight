@@ -1,4 +1,4 @@
-import {createPofPdfViewer} from './pof-pdf-viewer.js?v=3';
+import {createPofPdfViewer} from './pof-pdf-viewer.js?v=right-preview1';
 // POF chapter page study: independent from existing quiz bank and progress.
 const STORAGE='flight-pof-page-study-v1';
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
