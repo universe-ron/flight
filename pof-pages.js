@@ -54,7 +54,7 @@ export async function renderPofPages(panel,back,quizDecks=[]){
  const save=()=>{try{localStorage.setItem(STORAGE,JSON.stringify(state));}catch{storageWarning=true;}};
  const imgs=new Map(),pdfViewer=createPofPdfViewer({horizontal:true});let chapter=null,page=1,filter='all',study=true,renderId=0;
  function counts(c){const qs=c.pages.flatMap(p=>p.questions);return {total:qs.length,mastered:qs.filter(q=>state.marks[q.id]==='mastered').length,review:qs.filter(q=>state.marks[q.id]==='review').length};}
- function progress(c){const a=counts(c);return a.mastered+' / '+a.total+' 題已熟練 · '+a.review+' 題需複習';}
+ function progress(c){const a=counts(c);return a.total+' 題確認練習';}
  function header(title){
   panel.replaceChildren(node('div','POF · PAGE STUDY','eyebrow'),button('← 返回 POF 分類',()=>{renderId++;pdfViewer.close();back();}),node('h1',title));
   if(storageWarning)panel.append(node('p','裝置儲存不可用，本次紀錄可能無法保存。','muted'));
@@ -64,8 +64,8 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   panel.append(node('p','依上課講義的實際 PDF 頁碼，先學習中文重點與圖表，再用英文題目確認知識。答案揭曉不會自動標記為熟練。','muted'));
   const all=catalog.chapters.map(counts);
   const total=all.reduce((s,a)=>s+a.total,0),mastered=all.reduce((s,a)=>s+a.mastered,0),review=all.reduce((s,a)=>s+a.review,0);
-  panel.append(node('p',catalog.chapters.length+' 份講義 · '+catalog.chapters.reduce((s,c)=>s+c.pageCount,0)+' 頁 · '+total+' 題確認練習'),node('p',mastered+' 題已熟練 · '+review+' 題需複習','muted'));
-  const meter=node('progress');meter.max=total;meter.value=mastered;meter.style.width='100%';meter.setAttribute('aria-label','整體逐頁學習進度');panel.append(meter);
+  panel.append(node('p',catalog.chapters.length+' 份講義 · '+catalog.chapters.reduce((s,c)=>s+c.pageCount,0)+' 頁 · '+total+' 題確認練習'));
+  const meter=node('progress');meter.max=total;meter.value=mastered;meter.style.width='100%';meter.setAttribute('aria-label','整體逐頁學習進度');
   for(const c of catalog.chapters){
    const card=node('section',null,'panel');card.style.marginTop='14px';
    const name='Ch. '+c.id+' · '+c.title;
@@ -107,7 +107,7 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   const controls=node('div',null,'quiz-actions');controls.style.flexWrap='wrap';
   const sel=node('select');sel.setAttribute('aria-label','講義');for(const x of catalog.chapters)sel.append(option(x.id,'Ch. '+x.id+' · '+x.title));sel.value=c.id;sel.onchange=()=>{const x=catalog.chapters.find(x=>x.id===sel.value);open(x,state.last[x.id]||1);};
   const mode=node('select');mode.setAttribute('aria-label','頁面篩選');for(const [v,t] of [['all','所有 PDF 頁面'],['review','需要複習'],['unmarked','尚未確認'],['mastered','已熟練']])mode.append(option(v,t));mode.value=filter;mode.onchange=()=>{filter=mode.value;show();};
-  controls.append(sel,mode);panel.append(controls);
+  controls.append(sel);panel.append(controls);
   if(!pages.length){panel.append(node('p','此篩選條件沒有符合的頁面。','muted'),button('顯示所有頁面',()=>{filter='all';show();}));return;}
   const p=c.pages[page-1];state.last[c.id]=page;save();
   const index=pages.findIndex(x=>x.page===page);
@@ -134,21 +134,15 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   for(const [i,q] of p.questions.entries()){
    const card=node('article',null,'panel');card.style.cssText='margin:12px 0;overflow-wrap:anywhere;';
    card.append(node('p','P'+p.page+'-'+(i+1)+' · 教材自編 · 簡答自評','eyebrow'),node('strong',q.prompt),node('p',q.zh,'muted'));
-   const input=node('textarea');input.rows=2;input.placeholder='先在心中作答，或輸入英文答案（自行核對）';input.setAttribute('aria-label','作答 '+q.id);input.style.cssText='width:100%;box-sizing:border-box;resize:vertical;font:inherit;min-height:64px;margin:8px 0;';
-   card.append(input);
    const answer=node('div');answer.hidden=true;answer.append(label('Answer',q.answer),label('Explanation',q.explanation));
    if(p.formula)answer.append(label('Original Text（公式）',p.formula));
    if(p.image)figure(answer,p,c,guard);forceFigures(answer,p);
    if(!p.formula&&!p.image)answer.append(node('p','Original Text｜本頁文字以重點轉述呈現，完整原文請查看上課講義。','muted'));
    answer.append(label('Source',source(c,p)));
-   const reveal=button('顯示答案與解析',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案與解析':'隱藏答案與解析';},'button');
-   card.append(reveal,answer);
-   const status=node('p','','muted');status.setAttribute('role','status');
-   const bar=node('div',null,'quiz-actions');bar.style.flexWrap='wrap';
-   function mark(s){if(s)state.marks[q.id]=s;else delete state.marks[q.id];save();refresh();}
-   const review=button('需要複習／未答對',()=>mark('review'));const mastered=button('已熟練／自評答對',()=>mark('mastered'));const clear=button('取消標記',()=>mark(null));
-   function refresh(){const m=state.marks[q.id];status.textContent=m==='review'?'已標記需要複習':m==='mastered'?'已標記熟練':'尚未標記';review.setAttribute('aria-pressed',String(m==='review'));mastered.setAttribute('aria-pressed',String(m==='mastered'));review.className=m==='review'?'button':'button secondary';mastered.className=m==='mastered'?'button':'button secondary';clear.disabled=!m;info.textContent=progress(c)+(storageWarning?' · 儲存失敗':'');}
-   bar.append(review,mastered,clear);card.append(bar,status);refresh();panel.append(card);
+   const reveal=button('顯示答案',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案':'收合答案';},'button');
+   const bar=node('div',null,'quiz-actions');bar.style.cssText='display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;';
+   const review=button('＋ 複習',()=>{try{const items=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}');const id='POF:'+q.id;if(items[id])delete items[id];else items[id]={subject:'POF',deck:c.title,page:p.page,prompt:q.prompt,translation:q.zh,answers:[q.answer],note:q.explanation,source:source(c,p)};localStorage.setItem('flight-subject-review-v1',JSON.stringify(items));refresh();}catch{alert('無法儲存複習列表');}});
+   function refresh(){try{review.textContent=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}')['POF:'+q.id]?'✓ 已加入':'＋ 複習';}catch{}}refresh();bar.append(review,reveal);card.append(bar,answer);panel.append(card);
   }
   panel.append(nav());
   // Rebuilds the question area without snapping the document or thumbnail list to the top.
