@@ -47,7 +47,7 @@ function showPof(panel,allBank,quizDecks,formulaData) {
     panel.append(el('div','POF · PRINCIPLES OF FLIGHT','eyebrow'),el('h1','航空原理練習'));
     const section=el('section',null,'panel');
     section.style.marginTop='24px';
-    section.append(el('h2','第一部分｜老師測驗及考古題'),el('p','依照各份檔案的原題順序，獨立練習與核對。','muted'));
+    section.append(el('h2','第一部分｜綜合練習'),el('p','依照各份檔案的原題順序，獨立練習與核對。','muted'));
     for(const [i,deck] of quizDecks.entries()){
       const count=deck.questions.filter(q=>!q.unavailable).length;
       const line=el('div',null,'quiz-actions');
