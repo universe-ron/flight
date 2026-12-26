@@ -119,16 +119,24 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Altimeter / Airspeed indicator / Vertical speed indicator",
-              "zh": "高度計／空速計／垂直速度計"
+              "en": "FLIGHT INSTRUMENTS",
+              "zh": "飛行儀表"
             },
             {
-              "en": "Attitude indicator / Heading indicator / Turn coordinator",
-              "zh": "姿態儀／航向儀／轉彎協調儀"
+              "en": "Pitot-static - altimeter, airspeed indicator, and vertical speed indicator.",
+              "zh": "Pitot-static 儀表：高度計、空速計、垂直速度計。"
             },
             {
-              "en": "Magnetic compass / What is its measurement source?",
-              "zh": "磁羅盤／其量測來源是什麼？"
+              "en": "Gyroscopic - attitude indicator, heading indicator, and turn coordinator.",
+              "zh": "陀螺儀表：姿態儀、航向儀、轉彎協調儀。"
+            },
+            {
+              "en": "Magnetic - magnetic compass.",
+              "zh": "磁力儀表：磁羅盤。"
+            },
+            {
+              "en": "What is its Measurement source?",
+              "zh": "其量測來源為何？"
             }
           ],
           "explanation": "傳統六大儀表上排 ASI、AI、ALT，下排 TC、HI、VSI。ALT、VSI 使用 static pressure；ASI 同時使用 pitot total pressure 與 static pressure；傳統 AI、HI、TC 以 gyro 為基礎（TC 的球另為 inclinometer）；磁羅盤感測地磁場。",
@@ -211,16 +219,12 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Long pointer: 1 revolution = 1,000 ft",
-              "zh": "長針轉一圈＝1,000 ft"
+              "en": "In the three pointer altimeter, the long pointer makes one turn per thousand feet, the medium pointer makes one turn per ten thousand feet, the short pointer makes one turn per hundred thousand feet.",
+              "zh": "三針高度計的長針每一千呎轉一圈，中針每一萬呎轉一圈，短針每十萬呎轉一圈。"
             },
             {
-              "en": "Medium pointer: 1 revolution = 10,000 ft",
-              "zh": "中針轉一圈＝10,000 ft"
-            },
-            {
-              "en": "Short pointer: 1 revolution = 100,000 ft",
-              "zh": "短針轉一圈＝100,000 ft"
+              "en": "Reading? 7,640’",
+              "zh": "讀數？7,640 ft。"
             }
           ],
           "explanation": "圖示讀值約 7,640 ft。先辨識最高位，再讀千呎與百呎；不能把長針當作千呎位。",
@@ -294,15 +298,23 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Knots (nautical miles per hour)",
-              "zh": "節（每小時海里）"
+              "en": "It shows the speed (in knots) of the airplane traveling through air. (NM/HR)",
+              "zh": "顯示飛機相對空氣的速度，單位為節（NM/h）。"
             },
             {
-              "en": "1 nautical mile = 1.852 km",
-              "zh": "1 海里＝1.852 公里"
+              "en": "One nautical mile (NM) converts to = 1.852 km (exact)",
+              "zh": "一海里等於 1.852 km（精確值）。"
+            },
+            {
+              "en": "= 1.150779 mile (statute)",
+              "zh": "等於 1.150779 法定英里。"
+            },
+            {
+              "en": "= 6076.1155 feet ~ 6000’",
+              "zh": "等於約 6,076.1155 ft，可粗估為 6,000 ft。"
             }
           ],
-          "explanation": "1 NM = 1,852 m = 約 6,076 ft = 約 1.151 statute miles；1 kt = 1 NM/h。不要把 6,000 ft 當成精確值。",
+          "explanation": "1 NM = 1,852 m = 約 6,076 ft = 約 1.151 statute miles；1 kt = 1 NM/h。不要把 6,000 ft 當成精確值。 ASI 的指示空速不是地速，且不一定等於 TAS。",
           "questions": [
             {
               "id": "ins-1-p7-q1",
@@ -362,6 +374,22 @@
               "note": "距離＝90×20/60＝30 NM。",
               "important": false,
               "source": "1 Instrumentation NEW · PDF p.7"
+            },
+            {
+              "id": "ins-1-p7-q5",
+              "page": 7,
+              "type": "fill",
+              "prompt": "One nautical mile is approximately how many statute miles?",
+              "translation": "一海里約等於多少法定英里？",
+              "answers": [
+                "1.150779",
+                "1.151",
+                "1.15",
+                "1.15 miles"
+              ],
+              "note": "1 NM 約等於 1.150779 statute miles。",
+              "source": "1 Instrumentation NEW · PDF p.7",
+              "important": false
             }
           ],
           "important": true
@@ -372,8 +400,24 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Vertical speed indicator / Feet per minute",
-              "zh": "垂直速度計／每分鐘英尺"
+              "en": "The vertical speed indicator shows the rate of climb or rate of descent in feet per minute.",
+              "zh": "VSI 以每分鐘英尺表示爬升率或下降率。"
+            },
+            {
+              "en": "If the arm is below '0' then the airplane is descending.",
+              "zh": "指針在零以下時表示飛機下降。"
+            },
+            {
+              "en": "If the arm is above '0' then the airplane is climbing.",
+              "zh": "指針在零以上時表示飛機爬升。"
+            },
+            {
+              "en": "If the arm is on '0', then the airplane is flying level.",
+              "zh": "指針為零時表示飛機平飛（穩定狀態）。"
+            },
+            {
+              "en": "Here the numbers on the indicator are given in 100‘/min increments.",
+              "zh": "本圖儀表數字以每分鐘 100 ft 為單位。"
             }
           ],
           "explanation": "上方表示爬升、下方下降，穩定平飛時接近零。刻度以每分鐘百呎判讀；VSI 量測垂直速度，不是高度。",
@@ -437,6 +481,21 @@
               "note": "短時間反應可能有延遲。",
               "important": true,
               "source": "1 Instrumentation NEW · PDF p.8"
+            },
+            {
+              "id": "ins-1-p8-q5",
+              "page": 8,
+              "type": "fill",
+              "prompt": "The VSI scale shown is numbered in increments of ___ ft/min.",
+              "translation": "本頁 VSI 數字以每分鐘多少 ft 為刻度單位？",
+              "answers": [
+                "100",
+                "100 ft/min",
+                "100 fpm"
+              ],
+              "note": "刻度數字依每分鐘百呎判讀。",
+              "source": "1 Instrumentation NEW · PDF p.8",
+              "important": true
             }
           ],
           "important": true
@@ -447,16 +506,20 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Bank angle / Pitch attitude",
-              "zh": "坡度角／俯仰姿態"
+              "en": "The pointer at the top of the attitude indicator moves along a scale with marks at 10, 20, 30, 60, and 90 degrees of bank.",
+              "zh": "姿態儀頂端指針沿著標為 10、20、30、60、90 度的坡度刻度移動。"
             },
             {
-              "en": "Bank markings: 10°, 20°, 30°, 60°, 90°",
-              "zh": "坡度刻度：10°、20°、30°、60°、90°"
+              "en": "The horizontal lines show the aircraft's pitch attitude in degrees above or below the horizon. (5,10,15,20 degree)",
+              "zh": "水平線顯示飛機相對地平線之上或之下的俯仰角度（5、10、15、20 度）。"
             },
             {
-              "en": "Pitch markings: 5°, 10°, 15°, 20°",
-              "zh": "俯仰刻度：5°、10°、15°、20°"
+              "en": "Bank/pitch?",
+              "zh": "圖中坡度與俯仰是多少？"
+            },
+            {
+              "en": "拉（手寫）",
+              "zh": "提示俯仰操作。"
             }
           ],
           "explanation": "比較 miniature aircraft 與 artificial horizon；姿態不是 flight path angle 或垂直速度。圖中手寫提示為俯仰操作。",
@@ -512,12 +575,16 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Heading indicator / Heading bug",
-              "zh": "航向儀／航向參考標記"
+              "en": "A card marked with headings maintains its orientation as the airplane turns.",
+              "zh": "標有航向的羅盤卡在飛機轉向時保持其方向參考。"
             },
             {
-              "en": "Compass card: 5° increments; major labels at 30°",
-              "zh": "羅盤刻度每 5°，主要標示間隔 30°"
+              "en": "The card is marked off in 5 degree increments, with numbers every 30 degrees and the cardinal directions indicated by N, S, E, W.",
+              "zh": "羅盤卡每 5 度一刻度，每 30 度有數字，主要方位以 N、S、E、W 表示。"
+            },
+            {
+              "en": "Magnetic compass / 校正 / 目標航向",
+              "zh": "磁羅盤／校正／目標航向（圖中註記）。"
             }
           ],
           "explanation": "傳統 heading indicator 保持陀螺方向參考，可能需要依磁羅盤校正；heading bug 用於設定目標或參考航向，不能等同實際航向。",
@@ -575,16 +642,16 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Turn coordinator / Standard rate turn",
-              "zh": "轉彎協調儀／標準率轉彎"
+              "en": "Shows the aircraft's rate of turn - how fast it's changing direction.",
+              "zh": "顯示飛機的轉彎率，即改變方向的速度。"
             },
             {
-              "en": "L / R",
-              "zh": "左／右轉"
+              "en": "A ball called the 'inclinometer' or 'slip/skid indicator' shows the quality of the turn — whether 'coordinated.'",
+              "zh": "稱為 inclinometer 或 slip/skid indicator 的球顯示轉彎是否協調。"
             },
             {
-              "en": "Inclinometer ball",
-              "zh": "側滑球"
+              "en": "'L' and 'R,' the aircraft is making a standard rate turn, which is three degrees per second. (360-degree turn in two minutes)",
+              "zh": "指示到 L 或 R 的標準轉彎率標記時，飛機的轉彎率為每秒 3 度，兩分鐘轉 360 度。"
             }
           ],
           "explanation": "TC 的小飛機顯示轉彎率（也對 roll rate 有初始反應）；球反映 lateral apparent force，協調轉彎球居中。標準率為 3°/s，360° 約 2 分鐘。",
@@ -658,8 +725,16 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Magnetic compass / N, E, S, W",
-              "zh": "磁羅盤／北、東、南、西"
+              "en": "N (north), S (south), E (east) and W (west).",
+              "zh": "北、南、東、西。"
+            },
+            {
+              "en": "Each 30° interval of direction is represented by a number.",
+              "zh": "每隔 30 度以一個數字標記。"
+            },
+            {
+              "en": "? / 21 / ?",
+              "zh": "圖中 21 代表 210°，其他標示可依 30° 間隔推算。"
             }
           ],
           "explanation": "航向以 000° 至 360° 表示，磁羅盤數字通常省略末尾零（21 表示 210°）；此頁辨識刻度，誤差於後續教材詳述。",
@@ -717,24 +792,12 @@
           "status": "ready",
           "translation": [
             {
-              "en": "MAP / RPM",
-              "zh": "Manifold absolute pressure／轉速"
+              "en": "Engine and system monitoring instruments",
+              "zh": "引擎及系統監控儀表。"
             },
             {
-              "en": "Oil temperature / Oil pressure",
-              "zh": "滑油溫度／滑油壓力"
-            },
-            {
-              "en": "Fuel flow / Fuel pressure / Fuel quantity",
-              "zh": "燃油流量／燃油壓力／燃油量"
-            },
-            {
-              "en": "EGT / CHT",
-              "zh": "排氣溫度／汽缸頭溫度"
-            },
-            {
-              "en": "Amps / Volts",
-              "zh": "電流／電壓"
+              "en": "MAP, RPM, OIL Temp/Pressure, Fuel Flow/Pressure/Quantity, EGT, CHT, Electric AMPs/Volts",
+              "zh": "MAP、RPM、滑油溫度／壓力、燃油流量／壓力／量、EGT、CHT、電流／電壓。"
             }
           ],
           "explanation": "MAP 是進氣歧管絕對壓力，常用 inHg；RPM 是每分鐘轉速；GPH 是每小時加侖，不能當燃油剩餘量。不同引擎與機型限制須依核准手冊。",
@@ -842,16 +905,12 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Pitot tube / Impact pressure chamber",
-              "zh": "Pitot tube／衝擊壓力腔"
+              "en": "Impact Pressure Chamber and Lines",
+              "zh": "衝擊壓力腔及管路。"
             },
             {
-              "en": "Static ports / Alternate static source",
-              "zh": "靜壓孔／備用靜壓源"
-            },
-            {
-              "en": "Heater / Drain hole",
-              "zh": "加熱器／排水孔"
+              "en": "圖示：Pitot tube / Static ports / Alternate static source / Heater / Drain hole",
+              "zh": "圖中探頭、靜壓孔、備用靜壓源、加熱及排水結構。"
             }
           ],
           "explanation": "圖示 pitot 路徑僅至 ASI；static 路徑分支至 ASI、ALT 與 VSI。Pitot heat 防止探頭結冰；drain hole 排水。備用靜壓源位置與使用程序因機型而異。",
@@ -936,16 +995,20 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Small openings on fuselage, perpendicular to direction of flight",
-              "zh": "機身側面小開孔，開孔方向與飛行方向垂直"
+              "en": "Design and errors of P/S system – Static ports",
+              "zh": "Pitot-static 系統的設計與誤差：靜壓孔。"
             },
             {
-              "en": "Impact pressure, drag and turbulence should not interfere",
-              "zh": "應避免衝擊壓力、阻力與亂流干擾"
+              "en": "Static Ports are small openings along fuselage, which are vertical to the direction of flight.",
+              "zh": "靜壓孔是機身側面的小開孔，開孔方向與飛行方向垂直。"
             },
             {
-              "en": "Two ports balance pressure differences in crosswind or banking",
-              "zh": "雙側靜壓孔有助減少側風或坡度造成的壓力差"
+              "en": "Impact pressure, drag and turbulence should NOT interfere the measurement of static pressure.",
+              "zh": "Impact pressure、阻力及亂流不應干擾靜壓量測。"
+            },
+            {
+              "en": "Crosswind, banking flight? (2 ports?)",
+              "zh": "側風、傾斜飛行會如何？（為何設兩個孔？）"
             }
           ],
           "explanation": "靜壓孔目標為取得接近自由氣流的 ambient static pressure。側滑、攻角、構型等可能造成 position error；並非兩孔可完全消除所有誤差。",
@@ -1043,16 +1106,16 @@
           "status": "ready",
           "translation": [
             {
-              "en": "Total pressure / Pitot tube",
-              "zh": "總壓／Pitot tube"
+              "en": "Total pressure measured from Pitot probe.",
+              "zh": "總壓由 Pitot probe 量測。"
             },
             {
-              "en": "Nose or underside of wing, in relatively undisturbed airflow",
-              "zh": "機鼻或機翼下方相對不受擾動的氣流處"
+              "en": "Pitot probes are installed laterally on the aircraft nose or below a wing. ~ Undisturbed!",
+              "zh": "Pitot 探頭裝在機鼻側面或機翼下方，須位於相對不受擾動的氣流。"
             },
             {
-              "en": "Heater / Drain",
-              "zh": "加熱／排水"
+              "en": "Icing heater and water drainage?",
+              "zh": "防冰加熱及排水的用途為何？"
             }
           ],
           "explanation": "探頭迎風使氣流在停滯點減速，量測 total pressure。低速不可壓縮近似下 Pt = Ps + ½ρV²；impact pressure = Pt − Ps，較高 Mach 時與 dynamic pressure 不完全相同。",
