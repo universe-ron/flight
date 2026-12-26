@@ -521,7 +521,11 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   function rememberSlide(deck){try{localStorage.setItem(slideKey(deck),String(slidePage));}catch{}}
   // The controls under the slide stay in place; controls after the questions
   // return to the new slide card, rather than to the top of the MET section.
-  function slideViewport(position){
+  function slideViewport(position,preview){
+    if(position==='preview'&&preview){
+      const host=panel.querySelector('[data-met-slide-host]');
+      return {mode:'preview',offset:preview.top,scrollTop:preview.scrollTop,frameHeight:preview.frameHeight,hostHeight:host?.getBoundingClientRect().height??0};
+    }
     if(position!=='top')return {mode:'slide'};
     const nav=panel.querySelector('[data-met-slide-nav="top"]');
     const host=panel.querySelector('[data-met-slide-host]');
@@ -529,17 +533,23 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   }
   function alignSlideViewport(viewport){
     if(!viewport)return;
-    if(viewport.mode==='keep'){
+    if(viewport.mode==='preview'){
+      const grid=panel.querySelector('[data-met-slide-thumbnails]');
+      if(grid){
+        grid.scrollTop=viewport.scrollTop;
+        window.scrollBy({top:grid.getBoundingClientRect().top-viewport.offset,behavior:'instant'});
+      }
+    }else if(viewport.mode==='keep'){
       const nav=panel.querySelector('[data-met-slide-nav="top"]');
       if(nav)window.scrollBy({top:nav.getBoundingClientRect().top-viewport.offset,behavior:'instant'});
     }else{
       panel.querySelector('[data-met-slide-card]')?.scrollIntoView({block:'start',behavior:'instant'});
     }
   }
-  function goSlide(target,position='bottom'){
+  function goSlide(target,position='bottom',preview){
     const deck=quizDecks[deckIndex];
     if(!Number.isInteger(target)||target<deck.minPage||target>deck.maxPage)return;
-    const viewport=slideViewport(position);
+    const viewport=slideViewport(position,preview);
     slidePage=target;rememberSlide(deck);practice(viewport);
   }
   function shiftSlide(delta,position){
@@ -639,11 +649,11 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       card.append(el('h2',deck.name+' · PDF p.'+current));
       const host=el('div','載入講義閱讀器…');host.dataset.metSlideHost='';
       // Reserve the previous rendered slide's height while the next PDF page loads.
-      if(viewport?.mode==='keep'&&viewport.hostHeight>0)host.style.minHeight=viewport.hostHeight+'px';
+      if(['keep','preview'].includes(viewport?.mode)&&viewport.hostHeight>0)host.style.minHeight=viewport.hostHeight+'px';
       card.append(host);panel.append(card);
       // PDF layout changes can move the viewport by themselves. Only cancel
       // restoration when the reader actually interacts while the page loads.
-      const controller=viewport?.mode==='keep'?new AbortController():null;
+      const controller=['keep','preview'].includes(viewport?.mode)?new AbortController():null;
       if(controller){
         for(const event of ['wheel','touchstart','keydown','pointerdown']){
           window.addEventListener(event,()=>{viewport.cancelled=true;controller.abort();},{once:true,passive:true,signal:controller.signal});
@@ -652,14 +662,14 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       const releaseHeight=()=>{
         if(!host.isConnected){controller?.abort();return;}
         host.style.minHeight='';
-        if(viewport?.mode==='keep'){
+        if(['keep','preview'].includes(viewport?.mode)){
           requestAnimationFrame(()=>{
             if(host.isConnected&&!viewport.cancelled)alignSlideViewport(viewport);
             controller?.abort();
           });
         }
       };
-      import('./met-slides.js?v=scroll-nav1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current,releaseHeight);}).catch(()=>{if(host.isConnected){host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';releaseHeight();}});
+      import('./met-slides.js?v=thumb-preview1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current,releaseHeight,(target,preview)=>goSlide(target,'preview',preview),viewport);}).catch(()=>{if(host.isConnected){host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';releaseHeight();}});
       panel.append(slideNav('top'));
       const pageNote=deck.pageNotes?.[current];
       if(pageNote){
