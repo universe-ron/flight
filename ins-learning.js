@@ -31,7 +31,7 @@ export function renderInsLearning(root,active=()=>true){
   const total=all.reduce((s,c)=>s+counts(c).total,0),ready=all.reduce((s,c)=>s+c.pages.filter(p=>p.status==='ready').length,0),max=all.reduce((s,c)=>s+c.pageCount,0);
   studyHost.append(node('p',all.length+' 份講義 · '+ready+' / '+max+' 頁已整理 · '+total+' 題練習'));
   for(const c of all){const card=node('section',null,'panel met-slide-card'),n=counts(c);
-   card.append(node('h2',c.title),node('p',c.completedThrough+' / '+c.pageCount+' 頁已整理 · '+n.total+' 題 · '+n.done+' 已熟練 · '+n.review+' 待複習','muted'),button('開啟講義',()=>open(c,state.last[c.id]||1),'button'));
+   card.append(node('h2',c.title),node('p',c.completedThrough+' / '+c.pageCount+' 頁已整理 · '+n.total+' 題','muted'),button('開啟講義',()=>open(c,state.last[c.id]||1),'button'));
    if(state.last[c.id])card.append(button('接續第 '+state.last[c.id]+' 頁',()=>open(c,state.last[c.id])));
    if(c.nextPage<=c.pageCount)card.append(node('p','下次資料整理起點：PDF 第 '+c.nextPage+' 頁','muted'));
    studyHost.append(card);
@@ -43,7 +43,7 @@ export function renderInsLearning(root,active=()=>true){
   if(!alive())return;clear();const guard=generation,c=chapter,p=c.pages[page-1];state.last[c.id]=page;save();
   heading(c.title);studyHost.append(button('← 所有講義',overview));
   const sel=node('select');sel.setAttribute('aria-label','選擇講義');for(const x of catalog.decks)sel.append(option(x.id,x.title));sel.value=c.id;sel.onchange=()=>{const x=catalog.decks.find(x=>x.id===sel.value);open(x,state.last[x.id]||1);};studyHost.append(sel);
-  const progress=node('p','','muted');const updateProgress=()=>{const n=counts(c);progress.textContent=n.done+' / '+n.total+' 題已熟練 · '+n.review+' 題待複習 · '+c.completedThrough+' / '+c.pageCount+' 頁已整理';};updateProgress();studyHost.append(progress);
+  const progress=node('p','','muted');const updateProgress=()=>{const n=counts(c);progress.textContent=c.completedThrough+' / '+c.pageCount+' 頁已整理';};updateProgress();studyHost.append(progress);
   function jump(n,anchor=null){if(!Number.isInteger(n)||n<1||n>c.pageCount)return;page=n;show(anchor);}
   function nav(){const bar=node('div',null,'met-slide-toolbar');const prev=button('← 上一張',()=>jump(page-1));prev.disabled=page===1;const next=button('下一張 →',()=>jump(page+1),'button');next.disabled=page===c.pageCount;
    const form=node('form'),input=node('input');input.type='number';input.min='1';input.max=String(c.pageCount);input.value=String(page);input.required=true;input.setAttribute('aria-label','直接輸入 PDF 頁碼');const submit=node('button','跳頁','button secondary');submit.type='submit';form.onsubmit=e=>{e.preventDefault();jump(Number(input.value));};form.append(node('span','頁碼'),input,node('span','/ '+c.pageCount),submit);bar.append(prev,form,next);return bar;}
@@ -59,13 +59,20 @@ export function renderInsLearning(root,active=()=>true){
    for(const q of qs){const box=node('section',null,'panel met-slide-card');const header=node('div');header.style.cssText='display:flex;align-items:flex-start;gap:10px;';const wording=node('div');wording.style.cssText='flex:1;min-width:0;overflow-wrap:anywhere;';wording.append(node('h3',(q.important?'★ ':'')+q.prompt),node('p',q.translation));
     const feedback=node('div');feedback.hidden=true;feedback.id='ins-answer-'+q.id;feedback.append(node('p','Answer: '+q.answers.join(' / ')),node('p','解析：'+q.note),node('p','出處：'+q.source,'muted'));
     const check=button('顯示答案',()=>{feedback.hidden=!feedback.hidden;check.textContent=feedback.hidden?'顯示答案':'收合答案';check.setAttribute('aria-expanded',String(!feedback.hidden));},'button secondary');check.style.cssText='flex:0 0 auto;white-space:nowrap;min-height:44px;';check.setAttribute('aria-expanded','false');check.setAttribute('aria-controls',feedback.id);header.append(wording,check);box.append(header);
-    const marks=node('div',null,'quiz-actions');marks.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;';const markStatus=node('p','','muted');markStatus.setAttribute('role','status');
-    const toggle=(value)=>{if(state.marks[q.id]===value||!value)delete state.marks[q.id];else state.marks[q.id]=value;save();refresh();updateProgress();};const mastered=button('已熟練',()=>toggle('mastered')),review=button('待複習',()=>toggle('review')),reset=button('清除標記',()=>toggle(null));
-    function refresh(){const m=state.marks[q.id];mastered.setAttribute('aria-pressed',String(m==='mastered'));review.setAttribute('aria-pressed',String(m==='review'));mastered.className=m==='mastered'?'button':'button secondary';review.className=m==='review'?'button':'button secondary';markStatus.textContent=m==='mastered'?'目前：已熟練':m==='review'?'目前：待複習':'目前：尚未標記';}refresh();marks.append(mastered,review,reset);box.append(feedback,marks,markStatus);studyHost.append(box);
+    const review=button('＋ 複習',()=>{let items=readInsReview();if(items[q.id])delete items[q.id];else items[q.id]={...q,deck:c.title,topic:p.topic};try{localStorage.setItem(REVIEW_STORAGE,JSON.stringify(items));}catch{alert('無法儲存複習列表');return;}refreshReview();});review.style.cssText='flex:0 0 auto;white-space:nowrap;min-height:44px;';review.title='加入我的複習列表';function refreshReview(){const added=!!readInsReview()[q.id];review.textContent=added?'✓ 已加入':'＋ 複習';review.setAttribute('aria-pressed',String(added));review.setAttribute('aria-label',added?'移出我的複習列表':'加入我的複習列表');}refreshReview();header.insertBefore(review,check);header.style.flexWrap='wrap';wording.style.flex='1 1 120px';box.append(feedback);studyHost.append(box);
    }
   }
   studyHost.append(nav(),node('p','地面知識複習；飛行操作依適用 AFM、核准程序及教官指導。','muted'));
   if(preview){const restore=()=>{if(guard!==generation||!grid.isConnected)return;grid.scrollLeft=preview.scrollLeft??0;const s=document.scrollingElement;if(s)s.scrollTop+=grid.getBoundingClientRect().top-preview.top;};restore();requestAnimationFrame(restore);}
  }
  menu();
+}
+
+const REVIEW_STORAGE='flight-ins-review-v1';
+function readInsReview(){try{return JSON.parse(localStorage.getItem(REVIEW_STORAGE)||'{}')||{};}catch{return {};}}
+export function renderInsReview(root){
+ const items=Object.values(readInsReview());const section=node('section',null,'panel');section.append(node('h2','INS 航空儀表 · 我的複習'),node('p',items.length+' 題已加入'));
+ const groups=new Map();for(const q of items){if(!groups.has(q.deck))groups.set(q.deck,[]);groups.get(q.deck).push(q);}
+ for(const [deck,qs] of groups){section.append(node('h3',deck+' · '+qs.length+' 題'));for(const q of qs.sort((a,b)=>a.page-b.page)){const card=node('article',null,'panel met-slide-card');card.append(node('p','PDF '+q.page+' · '+q.topic,'muted'),node('strong',q.prompt),node('p',q.translation));const answer=node('div');answer.hidden=true;answer.append(node('p','Answer: '+q.answers.join(' / ')),node('p',q.note),node('p',q.source,'muted'));const reveal=button('顯示答案',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案':'收合答案';});const remove=button('移出複習',()=>{const all=readInsReview();delete all[q.id];try{localStorage.setItem(REVIEW_STORAGE,JSON.stringify(all));}catch{return;}root.replaceChildren();renderInsReview(root);});card.append(remove,reveal,answer);section.append(card);}}
+ if(!items.length)section.append(node('p','尚未加入 INS 題目。','muted'));root.append(section);
 }
