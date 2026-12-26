@@ -124,7 +124,9 @@ function showPof(panel,allBank,quizDecks,formulaData) {
       const i = start + offset;
       const row=el('article',null,'panel'); row.style.marginTop='16px'; row.style.padding='16px';
       const k=key(q), t=type(q);
-      row.append(el('p',('第 '+(q.number||i+1)+' 題'+(q.id?'｜'+q.id:''))+'｜'+({choice:'選擇題',fill:'填充題',short:'簡答題',drawing:'繪圖題'}[t]||t)+(q.kind?'｜'+q.kind:''),'muted'),el('h3',q.prompt));
+      const meta=el('p','第 '+(q.number||i+1)+' 題｜'+({choice:'選擇題',fill:'填充題',short:'簡答題',drawing:'繪圖題'}[t]||t)+(deckIndex===-1&&q.kind?'｜'+q.kind:''),'muted');
+      if(deckIndex!==-1){const star=el('span',' ★');star.style.cssText='color:#d99b18;font-weight:700;';star.setAttribute('aria-label','重點');meta.append(star);}
+      row.append(meta,el('h3',q.prompt));
       if(q.translation)row.append(el('p',q.translation)); if(q.completion)row.append(el('p','補全說明：'+q.completion,'muted')); if(q.source)row.append(el('p','出處｜上課講義：'+q.source,'muted'));
       const feedback=el('p'); feedback.setAttribute('role','status'); if(results.has(k)){feedback.className=results.get(k)?'met-ok':'met-error';feedback.textContent=results.get(k)?'上次作答：正確':'上次作答：需複習';}
       const answer=el('div',null,'panel'); answer.hidden=true; answer.style.whiteSpace='pre-wrap';
