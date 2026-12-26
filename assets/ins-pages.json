@@ -1,0 +1,3313 @@
+{
+  "schema": 1,
+  "updated": "2026-12-26",
+  "decks": [
+    {
+      "id": "ins-1",
+      "title": "1 Instrumentation NEW",
+      "source": "1 Instrumentation NEW.pdf",
+      "pageCount": 113,
+      "sha256": "ad7bd7287be551e5bbbb437e98900f34b03ac1d1f689d7aa2e3a0e1e1613b842",
+      "pages": [
+        {
+          "page": 1,
+          "topic": "Flight Instruments",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Flight Instruments / Electrics / Radio Navigation",
+              "zh": "飛行儀表／電氣／無線電導航"
+            },
+            {
+              "en": "Pilot handbook of Aero Knowledge — 8083-25B/15B",
+              "zh": "飛行員航空知識手冊與儀表相關參考資料"
+            }
+          ],
+          "explanation": "封面：本冊先建立基本飛行儀表與壓力系統概念。",
+          "questions": [],
+          "important": false
+        },
+        {
+          "page": 2,
+          "topic": "Instrumentation — contents",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "CHAP 1 Pitot-static Flight Instruments",
+              "zh": "第 1 章 Pitot-static 飛行儀表"
+            },
+            {
+              "en": "CHAP 2 Compass Systems",
+              "zh": "第 2 章羅盤系統"
+            },
+            {
+              "en": "CHAP 3 Gyroscopic instruments",
+              "zh": "第 3 章陀螺儀表"
+            },
+            {
+              "en": "CHAP 4 EFD",
+              "zh": "第 4 章電子飛行顯示器"
+            }
+          ],
+          "explanation": "先理解量測來源，再理解顯示與故障；EFD = Electronic Flight Display。",
+          "questions": [
+            {
+              "id": "ins-1-p2-q1",
+              "page": 2,
+              "type": "fill",
+              "prompt": "What does EFD stand for?",
+              "translation": "EFD 全名？",
+              "answers": [
+                "Electronic Flight Display"
+              ],
+              "note": "電子化顯示飛行資訊。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.2"
+            }
+          ],
+          "important": false
+        },
+        {
+          "page": 3,
+          "topic": "Pitot-static system — topics",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Overview / Pressure / Altimeter / VSI / ASI",
+              "zh": "總覽／壓力／高度計／垂直速度計／空速計"
+            },
+            {
+              "en": "Blockage / Pneumatic stall warning / Temperature measurement",
+              "zh": "阻塞／氣動失速警告／溫度量測"
+            }
+          ],
+          "explanation": "區分絕對壓力、壓力差以及壓力隨時間的變化。",
+          "questions": [
+            {
+              "id": "ins-1-p3-q1",
+              "page": 3,
+              "type": "short",
+              "prompt": "Expand VSI and ASI.",
+              "translation": "VSI、ASI 全名？",
+              "answers": [
+                "Vertical Speed Indicator; Airspeed Indicator"
+              ],
+              "note": "VSI 為垂直速度，ASI 為空速。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.3"
+            }
+          ],
+          "important": false
+        },
+        {
+          "page": 4,
+          "topic": "Overview",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Overview",
+              "zh": "儀表總覽"
+            }
+          ],
+          "explanation": "章節分隔頁，下一頁開始辨識傳統基本儀表。",
+          "questions": [],
+          "important": false
+        },
+        {
+          "page": 5,
+          "topic": "Six-pack and measurement sources",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Altimeter / Airspeed indicator / Vertical speed indicator",
+              "zh": "高度計／空速計／垂直速度計"
+            },
+            {
+              "en": "Attitude indicator / Heading indicator / Turn coordinator",
+              "zh": "姿態儀／航向儀／轉彎協調儀"
+            },
+            {
+              "en": "Magnetic compass / What is its measurement source?",
+              "zh": "磁羅盤／其量測來源是什麼？"
+            }
+          ],
+          "explanation": "傳統六大儀表上排 ASI、AI、ALT，下排 TC、HI、VSI。ALT、VSI 使用 static pressure；ASI 同時使用 pitot total pressure 與 static pressure；傳統 AI、HI、TC 以 gyro 為基礎（TC 的球另為 inclinometer）；磁羅盤感測地磁場。",
+          "questions": [
+            {
+              "id": "ins-1-p5-q1",
+              "page": 5,
+              "type": "fill",
+              "prompt": "Which instruments use static pressure only?",
+              "translation": "哪兩個儀表只使用靜壓？",
+              "answers": [
+                "Altimeter and VSI",
+                "VSI and altimeter",
+                "ALT and VSI"
+              ],
+              "note": "ASI 同時需 total pressure。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.5"
+            },
+            {
+              "id": "ins-1-p5-q2",
+              "page": 5,
+              "type": "fill",
+              "prompt": "Which instrument uses both pitot and static pressure?",
+              "translation": "哪一儀表同時使用 pitot 和 static？",
+              "answers": [
+                "ASI",
+                "Airspeed indicator"
+              ],
+              "note": "壓差為 impact pressure。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.5"
+            },
+            {
+              "id": "ins-1-p5-q3",
+              "page": 5,
+              "type": "fill",
+              "prompt": "What is the source for a magnetic compass?",
+              "translation": "磁羅盤的量測來源？",
+              "answers": [
+                "Earth's magnetic field",
+                "Earth magnetic field"
+              ],
+              "note": "與陀螺儀的原理不同。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.5"
+            },
+            {
+              "id": "ins-1-p5-q4",
+              "page": 5,
+              "type": "short",
+              "prompt": "Name the three traditional gyroscopic instruments.",
+              "translation": "列出三種傳統陀螺儀表。",
+              "answers": [
+                "Attitude indicator, heading indicator, turn coordinator"
+              ],
+              "note": "TC 的球並非 gyro。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.5"
+            },
+            {
+              "id": "ins-1-p5-q5",
+              "page": 5,
+              "type": "short",
+              "prompt": "Name the top row of the standard six-pack from left to right.",
+              "translation": "六大儀表上排由左至右？",
+              "answers": [
+                "Airspeed indicator, attitude indicator, altimeter"
+              ],
+              "note": "依本頁圖示。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.5"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 6,
+          "topic": "Three-pointer altimeter",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Long pointer: 1 revolution = 1,000 ft",
+              "zh": "長針轉一圈＝1,000 ft"
+            },
+            {
+              "en": "Medium pointer: 1 revolution = 10,000 ft",
+              "zh": "中針轉一圈＝10,000 ft"
+            },
+            {
+              "en": "Short pointer: 1 revolution = 100,000 ft",
+              "zh": "短針轉一圈＝100,000 ft"
+            }
+          ],
+          "explanation": "圖示讀值約 7,640 ft。先辨識最高位，再讀千呎與百呎；不能把長針當作千呎位。",
+          "questions": [
+            {
+              "id": "ins-1-p6-q1",
+              "page": 6,
+              "type": "fill",
+              "prompt": "One revolution of the long altimeter pointer represents ___ ft.",
+              "translation": "長針一圈代表多少 ft？",
+              "answers": [
+                "1000",
+                "1,000",
+                "1000 ft"
+              ],
+              "note": "長針讀百呎。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.6"
+            },
+            {
+              "id": "ins-1-p6-q2",
+              "page": 6,
+              "type": "fill",
+              "prompt": "One revolution of the medium pointer represents ___ ft.",
+              "translation": "中針一圈多少 ft？",
+              "answers": [
+                "10000",
+                "10,000",
+                "10000 ft"
+              ],
+              "note": "中針讀千呎。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.6"
+            },
+            {
+              "id": "ins-1-p6-q3",
+              "page": 6,
+              "type": "fill",
+              "prompt": "One revolution of the short pointer represents ___ ft.",
+              "translation": "短針一圈多少 ft？",
+              "answers": [
+                "100000",
+                "100,000",
+                "100000 ft"
+              ],
+              "note": "短針讀萬呎。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.6"
+            },
+            {
+              "id": "ins-1-p6-q4",
+              "page": 6,
+              "type": "fill",
+              "prompt": "What altitude is indicated in the example?",
+              "translation": "圖中高度約多少？",
+              "answers": [
+                "7640",
+                "7,640",
+                "7640 ft"
+              ],
+              "note": "按三針位置判讀。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.6"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 7,
+          "topic": "Airspeed indicator — units",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Knots (nautical miles per hour)",
+              "zh": "節（每小時海里）"
+            },
+            {
+              "en": "1 nautical mile = 1.852 km",
+              "zh": "1 海里＝1.852 公里"
+            }
+          ],
+          "explanation": "1 NM = 1,852 m = 約 6,076 ft = 約 1.151 statute miles；1 kt = 1 NM/h。不要把 6,000 ft 當成精確值。",
+          "questions": [
+            {
+              "id": "ins-1-p7-q1",
+              "page": 7,
+              "type": "fill",
+              "prompt": "One knot equals ___ nautical mile per hour.",
+              "translation": "一節等於每小時幾海里？",
+              "answers": [
+                "1",
+                "one"
+              ],
+              "note": "kt 是速度，不是距離。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.7"
+            },
+            {
+              "id": "ins-1-p7-q2",
+              "page": 7,
+              "type": "fill",
+              "prompt": "Convert 1 NM to metres.",
+              "translation": "1 NM 等於多少公尺？",
+              "answers": [
+                "1852",
+                "1,852",
+                "1852 m"
+              ],
+              "note": "國際海里精確定義。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.7"
+            },
+            {
+              "id": "ins-1-p7-q3",
+              "page": 7,
+              "type": "fill",
+              "prompt": "Approximately how many feet are in 1 NM?",
+              "translation": "1 NM 約多少英尺？",
+              "answers": [
+                "6076",
+                "6,076",
+                "6000",
+                "6,000"
+              ],
+              "note": "6076.1 ft，6000 只作心算。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.7"
+            },
+            {
+              "id": "ins-1-p7-q4",
+              "page": 7,
+              "type": "fill",
+              "prompt": "At 90 kt, how far is covered in 20 minutes at that constant ground speed?",
+              "translation": "若地速固定 90 kt，20 分鐘距離為何？",
+              "answers": [
+                "30",
+                "30 NM"
+              ],
+              "note": "距離＝90×20/60＝30 NM。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.7"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 8,
+          "topic": "Vertical speed indicator",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Vertical speed indicator / Feet per minute",
+              "zh": "垂直速度計／每分鐘英尺"
+            }
+          ],
+          "explanation": "上方表示爬升、下方下降，穩定平飛時接近零。刻度以每分鐘百呎判讀；VSI 量測垂直速度，不是高度。",
+          "questions": [
+            {
+              "id": "ins-1-p8-q1",
+              "page": 8,
+              "type": "fill",
+              "prompt": "What is the typical VSI unit?",
+              "translation": "VSI 常用單位？",
+              "answers": [
+                "ft/min",
+                "fpm",
+                "feet per minute"
+              ],
+              "note": "垂直速度。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.8"
+            },
+            {
+              "id": "ins-1-p8-q2",
+              "page": 8,
+              "type": "fill",
+              "prompt": "A VSI indication above zero means ___ in stabilized flight.",
+              "translation": "穩定飛行時 VSI 正值表示？",
+              "answers": [
+                "climb",
+                "climbing",
+                "ascent"
+              ],
+              "note": "負值為下降。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.8"
+            },
+            {
+              "id": "ins-1-p8-q3",
+              "page": 8,
+              "type": "fill",
+              "prompt": "At a constant 500 fpm climb for 2 minutes, how much altitude is gained?",
+              "translation": "固定每分鐘爬升500呎，兩分鐘增加多少？",
+              "answers": [
+                "1000",
+                "1000 ft",
+                "1,000 ft"
+              ],
+              "note": "500×2。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.8"
+            },
+            {
+              "id": "ins-1-p8-q4",
+              "page": 8,
+              "type": "fill",
+              "prompt": "What indication is expected in stabilized level flight?",
+              "translation": "穩定平飛時 VSI 預期讀值？",
+              "answers": [
+                "zero",
+                "0",
+                "near zero"
+              ],
+              "note": "短時間反應可能有延遲。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.8"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 9,
+          "topic": "Attitude indicator — pitch and bank",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Bank angle / Pitch attitude",
+              "zh": "坡度角／俯仰姿態"
+            },
+            {
+              "en": "Bank markings: 10°, 20°, 30°, 60°, 90°",
+              "zh": "坡度刻度：10°、20°、30°、60°、90°"
+            },
+            {
+              "en": "Pitch markings: 5°, 10°, 15°, 20°",
+              "zh": "俯仰刻度：5°、10°、15°、20°"
+            }
+          ],
+          "explanation": "比較 miniature aircraft 與 artificial horizon；姿態不是 flight path angle 或垂直速度。圖中手寫提示為俯仰操作。",
+          "questions": [
+            {
+              "id": "ins-1-p9-q1",
+              "page": 9,
+              "type": "fill",
+              "prompt": "Which two axes are shown by the attitude indicator?",
+              "translation": "姿態儀呈現哪兩個姿態？",
+              "answers": [
+                "Pitch and bank",
+                "Pitch and roll",
+                "Roll and pitch"
+              ],
+              "note": "不直接顯示 yaw。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.9"
+            },
+            {
+              "id": "ins-1-p9-q2",
+              "page": 9,
+              "type": "short",
+              "prompt": "What does the artificial horizon represent?",
+              "translation": "人工地平線代表什麼？",
+              "answers": [
+                "The horizon / reference for aircraft attitude"
+              ],
+              "note": "用於比較機體俯仰及坡度。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.9"
+            },
+            {
+              "id": "ins-1-p9-q3",
+              "page": 9,
+              "type": "fill",
+              "prompt": "Is pitch attitude necessarily equal to flight path angle?",
+              "translation": "俯仰角必然等於飛行路徑角嗎？",
+              "answers": [
+                "No",
+                "no"
+              ],
+              "note": "二者受 angle of attack 影響。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.9"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 10,
+          "topic": "Heading indicator",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Heading indicator / Heading bug",
+              "zh": "航向儀／航向參考標記"
+            },
+            {
+              "en": "Compass card: 5° increments; major labels at 30°",
+              "zh": "羅盤刻度每 5°，主要標示間隔 30°"
+            }
+          ],
+          "explanation": "傳統 heading indicator 保持陀螺方向參考，可能需要依磁羅盤校正；heading bug 用於設定目標或參考航向，不能等同實際航向。",
+          "questions": [
+            {
+              "id": "ins-1-p10-q1",
+              "page": 10,
+              "type": "fill",
+              "prompt": "What does the heading bug indicate?",
+              "translation": "Heading bug 代表什麼？",
+              "answers": [
+                "Selected heading",
+                "Target heading",
+                "Reference heading"
+              ],
+              "note": "不是當前航向讀值。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.10"
+            },
+            {
+              "id": "ins-1-p10-q2",
+              "page": 10,
+              "type": "fill",
+              "prompt": "What angle separates consecutive small heading-card marks?",
+              "translation": "相鄰小刻度間隔？",
+              "answers": [
+                "5",
+                "5°",
+                "5 degrees"
+              ],
+              "note": "主要數字每30°。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.10"
+            },
+            {
+              "id": "ins-1-p10-q3",
+              "page": 10,
+              "type": "fill",
+              "prompt": "Which instrument provides the magnetic reference for manually synchronizing a traditional heading indicator?",
+              "translation": "傳統航向儀手動校準所用磁航向參考？",
+              "answers": [
+                "Magnetic compass",
+                "Compass"
+              ],
+              "note": "磁羅盤與 gyro 工作原理不同。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.10"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 11,
+          "topic": "Turn coordinator",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Turn coordinator / Standard rate turn",
+              "zh": "轉彎協調儀／標準率轉彎"
+            },
+            {
+              "en": "L / R",
+              "zh": "左／右轉"
+            },
+            {
+              "en": "Inclinometer ball",
+              "zh": "側滑球"
+            }
+          ],
+          "explanation": "TC 的小飛機顯示轉彎率（也對 roll rate 有初始反應）；球反映 lateral apparent force，協調轉彎球居中。標準率為 3°/s，360° 約 2 分鐘。",
+          "questions": [
+            {
+              "id": "ins-1-p11-q1",
+              "page": 11,
+              "type": "fill",
+              "prompt": "What is standard rate of turn in degrees per second?",
+              "translation": "標準轉彎率每秒幾度？",
+              "answers": [
+                "3",
+                "3°/s",
+                "3 degrees per second"
+              ],
+              "note": "360÷120＝3。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.11"
+            },
+            {
+              "id": "ins-1-p11-q2",
+              "page": 11,
+              "type": "fill",
+              "prompt": "How long does a 360° standard-rate turn take?",
+              "translation": "標準率轉360度時間？",
+              "answers": [
+                "2 minutes",
+                "120 seconds",
+                "2 min"
+              ],
+              "note": "360÷3＝120秒。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.11"
+            },
+            {
+              "id": "ins-1-p11-q3",
+              "page": 11,
+              "type": "fill",
+              "prompt": "Which part indicates coordination rather than rate of turn?",
+              "translation": "哪個部分表示協調程度而非轉彎率？",
+              "answers": [
+                "Ball",
+                "Inclinometer",
+                "Inclinometer ball"
+              ],
+              "note": "球居中表示協調。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.11"
+            },
+            {
+              "id": "ins-1-p11-q4",
+              "page": 11,
+              "type": "fill",
+              "prompt": "How long for a 90° standard-rate turn?",
+              "translation": "標準率轉90度多少秒？",
+              "answers": [
+                "30",
+                "30 seconds",
+                "30 s"
+              ],
+              "note": "90÷3＝30秒。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.11"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 12,
+          "topic": "Magnetic compass",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Magnetic compass / N, E, S, W",
+              "zh": "磁羅盤／北、東、南、西"
+            }
+          ],
+          "explanation": "航向以 000° 至 360° 表示，磁羅盤數字通常省略末尾零（21 表示 210°）；此頁辨識刻度，誤差於後續教材詳述。",
+          "questions": [
+            {
+              "id": "ins-1-p12-q1",
+              "page": 12,
+              "type": "fill",
+              "prompt": "What heading does the compass label 21 represent?",
+              "translation": "磁羅盤21表示何航向？",
+              "answers": [
+                "210",
+                "210°",
+                "210 degrees"
+              ],
+              "note": "數字乘10。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.12"
+            },
+            {
+              "id": "ins-1-p12-q2",
+              "page": 12,
+              "type": "fill",
+              "prompt": "What is the heading for east?",
+              "translation": "東方航向為何？",
+              "answers": [
+                "090",
+                "90",
+                "090°"
+              ],
+              "note": "N/E/S/W 分別為000/090/180/270。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.12"
+            },
+            {
+              "id": "ins-1-p12-q3",
+              "page": 12,
+              "type": "fill",
+              "prompt": "Does a magnetic compass directly indicate true north?",
+              "translation": "磁羅盤是否直接指示 True North？",
+              "answers": [
+                "No",
+                "no"
+              ],
+              "note": "磁北與真北因 variation 有差異；羅盤另可能有 deviation。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.12"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 13,
+          "topic": "Engine system monitor",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "MAP / RPM",
+              "zh": "Manifold absolute pressure／轉速"
+            },
+            {
+              "en": "Oil temperature / Oil pressure",
+              "zh": "滑油溫度／滑油壓力"
+            },
+            {
+              "en": "Fuel flow / Fuel pressure / Fuel quantity",
+              "zh": "燃油流量／燃油壓力／燃油量"
+            },
+            {
+              "en": "EGT / CHT",
+              "zh": "排氣溫度／汽缸頭溫度"
+            },
+            {
+              "en": "Amps / Volts",
+              "zh": "電流／電壓"
+            }
+          ],
+          "explanation": "MAP 是進氣歧管絕對壓力，常用 inHg；RPM 是每分鐘轉速；GPH 是每小時加侖，不能當燃油剩餘量。不同引擎與機型限制須依核准手冊。",
+          "questions": [
+            {
+              "id": "ins-1-p13-q1",
+              "page": 13,
+              "type": "fill",
+              "prompt": "Expand MAP.",
+              "translation": "MAP 全名？",
+              "answers": [
+                "Manifold absolute pressure"
+              ],
+              "note": "進氣歧管的絕對壓力。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.13"
+            },
+            {
+              "id": "ins-1-p13-q2",
+              "page": 13,
+              "type": "fill",
+              "prompt": "Expand RPM.",
+              "translation": "RPM 全名？",
+              "answers": [
+                "Revolutions per minute",
+                "Revolution per minute"
+              ],
+              "note": "每分鐘旋轉圈數。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.13"
+            },
+            {
+              "id": "ins-1-p13-q3",
+              "page": 13,
+              "type": "fill",
+              "prompt": "Expand EGT.",
+              "translation": "EGT 全名？",
+              "answers": [
+                "Exhaust gas temperature"
+              ],
+              "note": "排氣溫度。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.13"
+            },
+            {
+              "id": "ins-1-p13-q4",
+              "page": 13,
+              "type": "fill",
+              "prompt": "Expand CHT.",
+              "translation": "CHT 全名？",
+              "answers": [
+                "Cylinder head temperature",
+                "Cylinder-head temperature"
+              ],
+              "note": "汽缸頭溫度。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.13"
+            },
+            {
+              "id": "ins-1-p13-q5",
+              "page": 13,
+              "type": "fill",
+              "prompt": "What does GPH stand for?",
+              "translation": "GPH 全名？",
+              "answers": [
+                "Gallons per hour"
+              ],
+              "note": "燃油流量單位。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.13"
+            },
+            {
+              "id": "ins-1-p13-q6",
+              "page": 13,
+              "type": "short",
+              "prompt": "Distinguish fuel flow from fuel quantity.",
+              "translation": "區分 fuel flow 與 fuel quantity。",
+              "answers": [
+                "Fuel flow is fuel used per unit time; fuel quantity is fuel remaining."
+              ],
+              "note": "例如 gph 與 gal。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.13"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 14,
+          "topic": "Pressure — section divider",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Pressure",
+              "zh": "壓力"
+            }
+          ],
+          "explanation": "後續會將靜壓、總壓與 impact pressure 建立為不同壓力量。",
+          "questions": [],
+          "important": false
+        },
+        {
+          "page": 15,
+          "topic": "Pitot-static plumbing",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Pitot tube / Impact pressure chamber",
+              "zh": "Pitot tube／衝擊壓力腔"
+            },
+            {
+              "en": "Static ports / Alternate static source",
+              "zh": "靜壓孔／備用靜壓源"
+            },
+            {
+              "en": "Heater / Drain hole",
+              "zh": "加熱器／排水孔"
+            }
+          ],
+          "explanation": "圖示 pitot 路徑僅至 ASI；static 路徑分支至 ASI、ALT 與 VSI。Pitot heat 防止探頭結冰；drain hole 排水。備用靜壓源位置與使用程序因機型而異。",
+          "questions": [
+            {
+              "id": "ins-1-p15-q1",
+              "page": 15,
+              "type": "fill",
+              "prompt": "Which instrument is connected to the pitot line?",
+              "translation": "哪個儀表連接 pitot line？",
+              "answers": [
+                "ASI",
+                "Airspeed indicator"
+              ],
+              "note": "圖中紅色管路。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.15"
+            },
+            {
+              "id": "ins-1-p15-q2",
+              "page": 15,
+              "type": "short",
+              "prompt": "Name all three instruments connected to the static system.",
+              "translation": "列出三個連接 static 的儀表。",
+              "answers": [
+                "ASI, ALT, VSI"
+              ],
+              "note": "圖中藍色管路。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.15"
+            },
+            {
+              "id": "ins-1-p15-q3",
+              "page": 15,
+              "type": "fill",
+              "prompt": "What is the purpose of a pitot heater?",
+              "translation": "Pitot heater 用途？",
+              "answers": [
+                "Prevent icing",
+                "Prevent ice formation",
+                "Anti-icing"
+              ],
+              "note": "保持探頭壓力孔暢通。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.15"
+            },
+            {
+              "id": "ins-1-p15-q4",
+              "page": 15,
+              "type": "fill",
+              "prompt": "Why is a drain hole provided?",
+              "translation": "排水孔的用途？",
+              "answers": [
+                "Drain water",
+                "Remove water",
+                "Drain moisture"
+              ],
+              "note": "避免水積聚。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.15"
+            },
+            {
+              "id": "ins-1-p15-q5",
+              "page": 15,
+              "type": "fill",
+              "prompt": "What alternative source may supply static pressure if normal static ports are unavailable?",
+              "translation": "正常靜壓孔不可用時，有何替代來源？",
+              "answers": [
+                "Alternate static source",
+                "Alternate static air source"
+              ],
+              "note": "實際程序依機型。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.15"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 16,
+          "topic": "Static ports",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Small openings on fuselage, perpendicular to direction of flight",
+              "zh": "機身側面小開孔，開孔方向與飛行方向垂直"
+            },
+            {
+              "en": "Impact pressure, drag and turbulence should not interfere",
+              "zh": "應避免衝擊壓力、阻力與亂流干擾"
+            },
+            {
+              "en": "Two ports balance pressure differences in crosswind or banking",
+              "zh": "雙側靜壓孔有助減少側風或坡度造成的壓力差"
+            }
+          ],
+          "explanation": "靜壓孔目標為取得接近自由氣流的 ambient static pressure。側滑、攻角、構型等可能造成 position error；並非兩孔可完全消除所有誤差。",
+          "questions": [
+            {
+              "id": "ins-1-p16-q1",
+              "page": 16,
+              "type": "fill",
+              "prompt": "What pressure does a static port sense?",
+              "translation": "Static port 感測何種壓力？",
+              "answers": [
+                "Static pressure",
+                "Ambient static pressure"
+              ],
+              "note": "不是迎風總壓。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.16"
+            },
+            {
+              "id": "ins-1-p16-q2",
+              "page": 16,
+              "type": "short",
+              "prompt": "Why are static openings generally not facing directly into the airflow?",
+              "translation": "為何 static port 通常不朝正迎風方向？",
+              "answers": [
+                "To minimize impact pressure contamination"
+              ],
+              "note": "避免把動壓混入靜壓。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.16"
+            },
+            {
+              "id": "ins-1-p16-q3",
+              "page": 16,
+              "type": "short",
+              "prompt": "Why may static ports be installed on both sides of the fuselage?",
+              "translation": "為何在機身兩側裝靜壓孔？",
+              "answers": [
+                "To reduce pressure error caused by asymmetric airflow"
+              ],
+              "note": "有助平均兩側壓力。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.16"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 17,
+          "topic": "Static pressure",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Static pressure",
+              "zh": "靜壓"
+            }
+          ],
+          "explanation": "靜壓是氣體本身的熱力學壓力，理想上向各方向作用；不是只有飛機移動才存在。隨高度增加，環境靜壓通常降低。",
+          "questions": [
+            {
+              "id": "ins-1-p17-q1",
+              "page": 17,
+              "type": "fill",
+              "prompt": "Does static pressure exist when the airplane is stationary?",
+              "translation": "飛機靜止時有無靜壓？",
+              "answers": [
+                "Yes",
+                "yes"
+              ],
+              "note": "靜壓不依賴飛機速度才存在。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.17"
+            },
+            {
+              "id": "ins-1-p17-q2",
+              "page": 17,
+              "type": "fill",
+              "prompt": "In the standard atmosphere, static pressure generally ___ as altitude increases.",
+              "translation": "標準大氣中高度上升時靜壓如何變化？",
+              "answers": [
+                "Decreases",
+                "decrease",
+                "falls"
+              ],
+              "note": "上方空氣柱重量減少。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.17"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 18,
+          "topic": "Pitot probe — total pressure",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Total pressure / Pitot tube",
+              "zh": "總壓／Pitot tube"
+            },
+            {
+              "en": "Nose or underside of wing, in relatively undisturbed airflow",
+              "zh": "機鼻或機翼下方相對不受擾動的氣流處"
+            },
+            {
+              "en": "Heater / Drain",
+              "zh": "加熱／排水"
+            }
+          ],
+          "explanation": "探頭迎風使氣流在停滯點減速，量測 total pressure。低速不可壓縮近似下 Pt = Ps + ½ρV²；impact pressure = Pt − Ps，較高 Mach 時與 dynamic pressure 不完全相同。",
+          "questions": [
+            {
+              "id": "ins-1-p18-q1",
+              "page": 18,
+              "type": "fill",
+              "prompt": "What type of pressure is sensed by the forward-facing pitot opening?",
+              "translation": "迎風 pitot 開口感測何種壓力？",
+              "answers": [
+                "Total pressure",
+                "Stagnation pressure",
+                "Pitot pressure"
+              ],
+              "note": "氣流在停滯點減速。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.18"
+            },
+            {
+              "id": "ins-1-p18-q2",
+              "page": 18,
+              "type": "fill",
+              "prompt": "Express impact pressure using total and static pressure.",
+              "translation": "以總壓與靜壓表示 impact pressure。",
+              "answers": [
+                "Pt - Ps",
+                "Pt-Ps",
+                "total pressure - static pressure"
+              ],
+              "note": "ASI 以壓差作為量測基礎。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.18"
+            },
+            {
+              "id": "ins-1-p18-q3",
+              "page": 18,
+              "type": "short",
+              "prompt": "Why should the probe be placed in relatively undisturbed airflow?",
+              "translation": "為什麼探頭要位於相對不受擾動的氣流？",
+              "answers": [
+                "To minimize pressure measurement errors"
+              ],
+              "note": "局部氣流擾動會造成誤差。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.18"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 19,
+          "topic": "Impact pressure",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "The static pressure from the static ports can then be subtracted from the total pressure measured by the pitot probe to receive an indication of impact pressure.",
+              "zh": "由 pitot probe 測得的總壓扣除靜壓孔測得的靜壓，即得 impact pressure。"
+            },
+            {
+              "en": "The operating principle is explained in the topic Pressure Gauge.",
+              "zh": "操作原理將在 Pressure Gauge 主題說明。"
+            }
+          ],
+          "explanation": "令 Pt 為總壓、Ps 為靜壓，qc = Pt − Ps。低速時 qc 約等於 ½ρV²；壓差並非直接等於速度。",
+          "questions": [
+            {
+              "id": "ins-1-p19-q1",
+              "page": 19,
+              "type": "fill",
+              "prompt": "Write the expression for impact pressure.",
+              "translation": "寫出 impact pressure 表達式。",
+              "answers": [
+                "Pt-Ps",
+                "Pt - Ps",
+                "total pressure minus static pressure"
+              ],
+              "note": "總壓扣靜壓。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.19"
+            },
+            {
+              "id": "ins-1-p19-q2",
+              "page": 19,
+              "type": "fill",
+              "prompt": "If total pressure is 1005 hPa and static pressure is 1000 hPa, what is impact pressure?",
+              "translation": "總壓 1005 hPa，靜壓 1000 hPa，impact pressure？",
+              "answers": [
+                "5",
+                "5 hPa"
+              ],
+              "note": "1005−1000＝5 hPa。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.19"
+            },
+            {
+              "id": "ins-1-p19-q3",
+              "page": 19,
+              "type": "fill",
+              "prompt": "For low-speed incompressible flow, if speed doubles at constant density, impact pressure changes by what factor?",
+              "translation": "低速且密度不變時速度加倍，impact pressure 約變幾倍？",
+              "answers": [
+                "4",
+                "four",
+                "4 times"
+              ],
+              "note": "qc≈½ρV²。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.19"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 20,
+          "topic": "Pressure gauge — ASI versus altimeter",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Which is ASI? Which is ALT?",
+              "zh": "哪一個是 ASI？哪一個是 ALT？"
+            }
+          ],
+          "explanation": "不靠圖的左右位置死背：兩路壓力比較的是 ASI；只依靜壓變化且以密封 aneroid capsule 為基礎的是 ALT。",
+          "questions": [
+            {
+              "id": "ins-1-p20-q1",
+              "page": 20,
+              "type": "fill",
+              "prompt": "Which instrument measures the difference between total and static pressure?",
+              "translation": "哪個儀表量測總壓與靜壓差？",
+              "answers": [
+                "ASI",
+                "Airspeed indicator"
+              ],
+              "note": "ASI 的判讀依差壓。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.20"
+            },
+            {
+              "id": "ins-1-p20-q2",
+              "page": 20,
+              "type": "fill",
+              "prompt": "Which instrument senses static pressure with an aneroid capsule?",
+              "translation": "哪個儀表使用 aneroid capsule 感測靜壓？",
+              "answers": [
+                "ALT",
+                "Altimeter"
+              ],
+              "note": "高度計依大氣壓力變化指示高度。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.20"
+            },
+            {
+              "id": "ins-1-p20-q3",
+              "page": 20,
+              "type": "fill",
+              "prompt": "If static pressure decreases, what happens to a conventional altimeter aneroid capsule?",
+              "translation": "靜壓降低時傳統高度計膜盒如何變化？",
+              "answers": [
+                "Expands",
+                "Expand"
+              ],
+              "note": "外部壓力降低，密封膜盒膨脹。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.20"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 21,
+          "topic": "Pitot opening — contamination",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Total pressure is measured correctly only when the pitot opening is clear.",
+              "zh": "Pitot 開口暢通時才能正確量測總壓。"
+            },
+            {
+              "en": "Preflight inspection / Pitot cover",
+              "zh": "飛行前檢查／Pitot 保護套"
+            }
+          ],
+          "explanation": "昆蟲、冰、水及異物可能阻塞開口。地面保護套須依飛機檢查程序管理；本頁為系統知識，不代替 checklist。",
+          "questions": [
+            {
+              "id": "ins-1-p21-q1",
+              "page": 21,
+              "type": "short",
+              "prompt": "Name two possible contaminants that may obstruct a pitot opening.",
+              "translation": "列出兩種可能堵住 pitot 的異物。",
+              "answers": [
+                "Ice, insects, dirt or water"
+              ],
+              "note": "任兩種合理答案。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.21"
+            },
+            {
+              "id": "ins-1-p21-q2",
+              "page": 21,
+              "type": "fill",
+              "prompt": "What is the purpose of a pitot cover on the ground?",
+              "translation": "地面 pitot cover 用途？",
+              "answers": [
+                "Prevent contamination",
+                "Protect the pitot opening",
+                "Keep contaminants out"
+              ],
+              "note": "避免異物進入。",
+              "important": false,
+              "source": "1 Instrumentation NEW · PDF p.21"
+            },
+            {
+              "id": "ins-1-p21-q3",
+              "page": 21,
+              "type": "fill",
+              "prompt": "If the pitot opening and drain are blocked, can the trapped pressure continue to respond normally to speed changes?",
+              "translation": "若迎風孔及排水孔均堵塞，封閉壓力是否正常隨空速改變？",
+              "answers": [
+                "No",
+                "no"
+              ],
+              "note": "壓力被困住，詳見 blockage 章節。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.21"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 22,
+          "topic": "Combined pitot-static probe",
+          "status": "ready",
+          "translation": [
+            {
+              "en": "Pitot opening / Static openings",
+              "zh": "Pitot 迎風開口／Static 側向開口"
+            }
+          ],
+          "explanation": "同一探頭可包含分開的兩種壓力通道；前端取得總壓，側孔取得靜壓。兩者不得混為一個管路。",
+          "questions": [
+            {
+              "id": "ins-1-p22-q1",
+              "page": 22,
+              "type": "fill",
+              "prompt": "Which opening faces the oncoming airflow?",
+              "translation": "哪個開口面向來流？",
+              "answers": [
+                "Pitot opening",
+                "Total pressure opening"
+              ],
+              "note": "迎風量測總壓。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.22"
+            },
+            {
+              "id": "ins-1-p22-q2",
+              "page": 22,
+              "type": "fill",
+              "prompt": "What do the side openings sense?",
+              "translation": "探頭側孔感測何種壓力？",
+              "answers": [
+                "Static pressure",
+                "Ambient static pressure"
+              ],
+              "note": "與前方總壓孔用途不同。",
+              "important": true,
+              "source": "1 Instrumentation NEW · PDF p.22"
+            }
+          ],
+          "important": true
+        },
+        {
+          "page": 23,
+          "topic": "Diamond 40",
+          "status": "pending"
+        },
+        {
+          "page": 24,
+          "topic": "Diamond 40",
+          "status": "pending"
+        },
+        {
+          "page": 25,
+          "topic": "Diamond 40",
+          "status": "pending"
+        },
+        {
+          "page": 26,
+          "topic": "DA40",
+          "status": "pending"
+        },
+        {
+          "page": 27,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 28,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 29,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 30,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 31,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 32,
+          "topic": "“PITOT FAIL”",
+          "status": "pending"
+        },
+        {
+          "page": 33,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 34,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 35,
+          "topic": "1. If “Pitot heat Sw on and Thermal fuse activated”, it",
+          "status": "pending"
+        },
+        {
+          "page": 36,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 37,
+          "topic": "Topic 2 Altimeter",
+          "status": "pending"
+        },
+        {
+          "page": 38,
+          "topic": "Page 8-3",
+          "status": "pending"
+        },
+        {
+          "page": 39,
+          "topic": "International Standard Atmosphere",
+          "status": "pending"
+        },
+        {
+          "page": 40,
+          "topic": "ISA",
+          "status": "pending"
+        },
+        {
+          "page": 41,
+          "topic": "Standard Lapse Rates",
+          "status": "pending"
+        },
+        {
+          "page": 42,
+          "topic": "Altimeter setting",
+          "status": "pending"
+        },
+        {
+          "page": 43,
+          "topic": "Altimeter Errors – Altimeter setting",
+          "status": "pending"
+        },
+        {
+          "page": 44,
+          "topic": "Altimeter Errors",
+          "status": "pending"
+        },
+        {
+          "page": 45,
+          "topic": "Altimeter Errors - Temperature",
+          "status": "pending"
+        },
+        {
+          "page": 46,
+          "topic": "ATIS",
+          "status": "pending"
+        },
+        {
+          "page": 47,
+          "topic": "Effect of Nonstandard Pressure and Temperature",
+          "status": "pending"
+        },
+        {
+          "page": 48,
+          "topic": "Type of Altitude",
+          "status": "pending"
+        },
+        {
+          "page": 49,
+          "topic": "Type of Altitude",
+          "status": "pending"
+        },
+        {
+          "page": 50,
+          "topic": "Type of Altitude",
+          "status": "pending"
+        },
+        {
+          "page": 51,
+          "topic": "Linear altimeter display",
+          "status": "pending"
+        },
+        {
+          "page": 52,
+          "topic": "Damages to the static pressure system",
+          "status": "pending"
+        },
+        {
+          "page": 53,
+          "topic": "Alternate static source",
+          "status": "pending"
+        },
+        {
+          "page": 54,
+          "topic": "Alternate static source",
+          "status": "pending"
+        },
+        {
+          "page": 55,
+          "topic": "DA40",
+          "status": "pending"
+        },
+        {
+          "page": 56,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 57,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 58,
+          "topic": "Instrument Check - Altimeter",
+          "status": "pending"
+        },
+        {
+          "page": 59,
+          "topic": "Topic 3 Vertical Speed Indicator (VSI)",
+          "status": "pending"
+        },
+        {
+          "page": 60,
+          "topic": "Barometric VSI",
+          "status": "pending"
+        },
+        {
+          "page": 61,
+          "topic": "Page 8-7",
+          "status": "pending"
+        },
+        {
+          "page": 62,
+          "topic": "VSI",
+          "status": "pending"
+        },
+        {
+          "page": 63,
+          "topic": "VSI errors - 1",
+          "status": "pending"
+        },
+        {
+          "page": 64,
+          "topic": "VSI errors - 2",
+          "status": "pending"
+        },
+        {
+          "page": 65,
+          "topic": "VSI display",
+          "status": "pending"
+        },
+        {
+          "page": 66,
+          "topic": "Instrument Check - VSI",
+          "status": "pending"
+        },
+        {
+          "page": 67,
+          "topic": "Topic 4 Airspeed Indicator (ASI)",
+          "status": "pending"
+        },
+        {
+          "page": 68,
+          "topic": "ASI unit conversion",
+          "status": "pending"
+        },
+        {
+          "page": 69,
+          "topic": "ASI",
+          "status": "pending"
+        },
+        {
+          "page": 70,
+          "topic": "Page 8-8",
+          "status": "pending"
+        },
+        {
+          "page": 71,
+          "topic": "Type of airspeed",
+          "status": "pending"
+        },
+        {
+          "page": 72,
+          "topic": "Type of airspeed",
+          "status": "pending"
+        },
+        {
+          "page": 73,
+          "topic": "Airspeed conversion",
+          "status": "pending"
+        },
+        {
+          "page": 74,
+          "topic": "Airspeed display",
+          "status": "pending"
+        },
+        {
+          "page": 75,
+          "topic": "Airspeed Range",
+          "status": "pending"
+        },
+        {
+          "page": 76,
+          "topic": "Airspeed Range",
+          "status": "pending"
+        },
+        {
+          "page": 77,
+          "topic": "Airspeed Range",
+          "status": "pending"
+        },
+        {
+          "page": 78,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 79,
+          "topic": "VA",
+          "status": "pending"
+        },
+        {
+          "page": 80,
+          "topic": "Airspeed Range",
+          "status": "pending"
+        },
+        {
+          "page": 81,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 82,
+          "topic": "DA40",
+          "status": "pending"
+        },
+        {
+          "page": 83,
+          "topic": "• FLT information? Quick Scan",
+          "status": "pending"
+        },
+        {
+          "page": 84,
+          "topic": "Alternate static source?",
+          "status": "pending"
+        },
+        {
+          "page": 85,
+          "topic": "Instrument Check - ASI",
+          "status": "pending"
+        },
+        {
+          "page": 86,
+          "topic": "Topic 5 Blockage of the Pitot-Static",
+          "status": "pending"
+        },
+        {
+          "page": 87,
+          "topic": "Piotot/Static Failures",
+          "status": "pending"
+        },
+        {
+          "page": 88,
+          "topic": "FTA FCTM",
+          "status": "pending"
+        },
+        {
+          "page": 89,
+          "topic": "Page 8-10",
+          "status": "pending"
+        },
+        {
+          "page": 90,
+          "topic": "Page 8-11",
+          "status": "pending"
+        },
+        {
+          "page": 91,
+          "topic": "Page 8-12",
+          "status": "pending"
+        },
+        {
+          "page": 92,
+          "topic": "Pitot/Static Probe",
+          "status": "pending"
+        },
+        {
+          "page": 93,
+          "topic": "Blocked Pitot System 1",
+          "status": "pending"
+        },
+        {
+          "page": 94,
+          "topic": "Blocked Pitot System 2",
+          "status": "pending"
+        },
+        {
+          "page": 95,
+          "topic": "Blocked Pitot System 3",
+          "status": "pending"
+        },
+        {
+          "page": 96,
+          "topic": "Blocked Pitot System 4",
+          "status": "pending"
+        },
+        {
+          "page": 97,
+          "topic": "Discussion",
+          "status": "pending"
+        },
+        {
+          "page": 98,
+          "topic": "DA40 Altimeter settings",
+          "status": "pending"
+        },
+        {
+          "page": 99,
+          "topic": "DA40 ~ 4 STBY Instruments",
+          "status": "pending"
+        },
+        {
+          "page": 100,
+          "topic": "Topic 6",
+          "status": "pending"
+        },
+        {
+          "page": 101,
+          "topic": "Pneumatic stall warning",
+          "status": "pending"
+        },
+        {
+          "page": 102,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 103,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 104,
+          "topic": "DA40",
+          "status": "pending"
+        },
+        {
+          "page": 105,
+          "topic": "P 240",
+          "status": "pending"
+        },
+        {
+          "page": 106,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 107,
+          "topic": "PITOT Check per FTA normal operation procedure",
+          "status": "pending"
+        },
+        {
+          "page": 108,
+          "topic": "Temperature measurement",
+          "status": "pending"
+        },
+        {
+          "page": 109,
+          "topic": "Temperature measurement -1",
+          "status": "pending"
+        },
+        {
+          "page": 110,
+          "topic": "Temperature measurement -2",
+          "status": "pending"
+        },
+        {
+          "page": 111,
+          "topic": "Garmin GTP 59",
+          "status": "pending"
+        },
+        {
+          "page": 112,
+          "topic": "Questions?",
+          "status": "pending"
+        },
+        {
+          "page": 113,
+          "topic": "DA40",
+          "status": "pending"
+        }
+      ],
+      "completedThrough": 22,
+      "nextPage": 23
+    },
+    {
+      "id": "ins-2",
+      "title": "2 Instrumentation NEW",
+      "source": "2 Instrumentation NEW.pdf",
+      "pageCount": 74,
+      "sha256": "8281e98217968a2ada702f4f2ea6f7dd216fda67e2c1e22612ba4dabc263a51b",
+      "pages": [
+        {
+          "page": 1,
+          "topic": "CHAP 2   Gyroscopic instruments",
+          "status": "pending"
+        },
+        {
+          "page": 2,
+          "topic": "Topic 1 Gyroscopic Principles",
+          "status": "pending"
+        },
+        {
+          "page": 3,
+          "topic": "Basic principles - 1",
+          "status": "pending"
+        },
+        {
+          "page": 4,
+          "topic": "Basic principles - 2",
+          "status": "pending"
+        },
+        {
+          "page": 5,
+          "topic": "Precession",
+          "status": "pending"
+        },
+        {
+          "page": 6,
+          "topic": "6",
+          "status": "pending"
+        },
+        {
+          "page": 7,
+          "topic": "freedom of precession",
+          "status": "pending"
+        },
+        {
+          "page": 8,
+          "topic": "Gyro wander",
+          "status": "pending"
+        },
+        {
+          "page": 9,
+          "topic": "Topic 2 Sources of Power",
+          "status": "pending"
+        },
+        {
+          "page": 10,
+          "topic": "Gyro drives - 1",
+          "status": "pending"
+        },
+        {
+          "page": 11,
+          "topic": "Gyro drives - 1",
+          "status": "pending"
+        },
+        {
+          "page": 12,
+          "topic": "Gyro drives - 2",
+          "status": "pending"
+        },
+        {
+          "page": 13,
+          "topic": "Topic 3 Turn and slip indicator & Turn",
+          "status": "pending"
+        },
+        {
+          "page": 14,
+          "topic": "Turn and slip indicator",
+          "status": "pending"
+        },
+        {
+          "page": 15,
+          "topic": "Turn indicator",
+          "status": "pending"
+        },
+        {
+          "page": 16,
+          "topic": "Turn and slip indicator",
+          "status": "pending"
+        },
+        {
+          "page": 17,
+          "topic": "Turn and slip indicator",
+          "status": "pending"
+        },
+        {
+          "page": 18,
+          "topic": "Turn and slip indicator",
+          "status": "pending"
+        },
+        {
+          "page": 19,
+          "topic": "Turn coordinator",
+          "status": "pending"
+        },
+        {
+          "page": 20,
+          "topic": "Turn coordinator",
+          "status": "pending"
+        },
+        {
+          "page": 21,
+          "topic": "Instrument Check - Turn and slip",
+          "status": "pending"
+        },
+        {
+          "page": 22,
+          "topic": "Topic 4 Attitude Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 23,
+          "topic": "Attitude Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 24,
+          "topic": "Attitude Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 25,
+          "topic": "Limitation",
+          "status": "pending"
+        },
+        {
+          "page": 26,
+          "topic": "1",
+          "status": "pending"
+        },
+        {
+          "page": 27,
+          "topic": "Topic 5 Heading Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 28,
+          "topic": "HI/Directional gyroscope",
+          "status": "pending"
+        },
+        {
+          "page": 29,
+          "topic": "Questions?",
+          "status": "pending"
+        },
+        {
+          "page": 30,
+          "topic": "CHAP 3 Compass Systems",
+          "status": "pending"
+        },
+        {
+          "page": 31,
+          "topic": "Topic 1 Earth’s Magnetic Field",
+          "status": "pending"
+        },
+        {
+          "page": 32,
+          "topic": "Earth’s Magnetic Field",
+          "status": "pending"
+        },
+        {
+          "page": 33,
+          "topic": "Variation",
+          "status": "pending"
+        },
+        {
+          "page": 34,
+          "topic": "Variation",
+          "status": "pending"
+        },
+        {
+          "page": 35,
+          "topic": "E",
+          "status": "pending"
+        },
+        {
+          "page": 36,
+          "topic": "Variation",
+          "status": "pending"
+        },
+        {
+          "page": 37,
+          "topic": "Variation",
+          "status": "pending"
+        },
+        {
+          "page": 38,
+          "topic": "Inclination",
+          "status": "pending"
+        },
+        {
+          "page": 39,
+          "topic": "Inclination",
+          "status": "pending"
+        },
+        {
+          "page": 40,
+          "topic": "Magnetic Compass System",
+          "status": "pending"
+        },
+        {
+          "page": 41,
+          "topic": "Topic 2 Aircraft Magnetic Field",
+          "status": "pending"
+        },
+        {
+          "page": 42,
+          "topic": "Aircraft Magnetic Field",
+          "status": "pending"
+        },
+        {
+          "page": 43,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 44,
+          "topic": "Compass correction card",
+          "status": "pending"
+        },
+        {
+          "page": 45,
+          "topic": "Compass",
+          "status": "pending"
+        },
+        {
+          "page": 46,
+          "topic": "• Deviation",
+          "status": "pending"
+        },
+        {
+          "page": 47,
+          "topic": "Compass North",
+          "status": "pending"
+        },
+        {
+          "page": 48,
+          "topic": "DEVIATION",
+          "status": "pending"
+        },
+        {
+          "page": 49,
+          "topic": "Example1  :  Airplane is planned to fly the true direction 105º .",
+          "status": "pending"
+        },
+        {
+          "page": 50,
+          "topic": "Topic 3 Magnetic compass",
+          "status": "pending"
+        },
+        {
+          "page": 51,
+          "topic": "• Direct reading   /   Vertical card type compass",
+          "status": "pending"
+        },
+        {
+          "page": 52,
+          "topic": "360 N",
+          "status": "pending"
+        },
+        {
+          "page": 53,
+          "topic": "Compass Errors - Inclination",
+          "status": "pending"
+        },
+        {
+          "page": 54,
+          "topic": "Acceleration error - Compass",
+          "status": "pending"
+        },
+        {
+          "page": 55,
+          "topic": "Acceleration, Deceleration error",
+          "status": "pending"
+        },
+        {
+          "page": 56,
+          "topic": "P8-27",
+          "status": "pending"
+        },
+        {
+          "page": 57,
+          "topic": "Turning error - Compass",
+          "status": "pending"
+        },
+        {
+          "page": 58,
+          "topic": "Turning error - Compass",
+          "status": "pending"
+        },
+        {
+          "page": 59,
+          "topic": "Turning error - Compass",
+          "status": "pending"
+        },
+        {
+          "page": 60,
+          "topic": "Turning error - Compass",
+          "status": "pending"
+        },
+        {
+          "page": 61,
+          "topic": "Topic 4 Flux Valve and Remote",
+          "status": "pending"
+        },
+        {
+          "page": 62,
+          "topic": "Flux Valve",
+          "status": "pending"
+        },
+        {
+          "page": 63,
+          "topic": "Flux valve",
+          "status": "pending"
+        },
+        {
+          "page": 64,
+          "topic": "Earth magnetic field passing",
+          "status": "pending"
+        },
+        {
+          "page": 65,
+          "topic": "Flux valve signal processing",
+          "status": "pending"
+        },
+        {
+          "page": 66,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 67,
+          "topic": "• The Magnetometer is located in the right wing close to the",
+          "status": "pending"
+        },
+        {
+          "page": 68,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 69,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 70,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 71,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 72,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 73,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 74,
+          "topic": "•END, Next Chapter!",
+          "status": "pending"
+        }
+      ],
+      "completedThrough": 0,
+      "nextPage": 1
+    },
+    {
+      "id": "ins-3",
+      "title": "3 Instrumentation_G1000 NEW",
+      "source": "3 Instrumentation_G1000 NEW.pdf",
+      "pageCount": 151,
+      "sha256": "9397c2e760a8121169efad6dc6915336aac4b168ee5db8d9be29fc2747244437",
+      "pages": [
+        {
+          "page": 1,
+          "topic": "• G1000 introduction",
+          "status": "pending"
+        },
+        {
+          "page": 2,
+          "topic": "What is a “Glass” Cockpit?",
+          "status": "pending"
+        },
+        {
+          "page": 3,
+          "topic": "Glass Cockpits",
+          "status": "pending"
+        },
+        {
+          "page": 4,
+          "topic": "History",
+          "status": "pending"
+        },
+        {
+          "page": 5,
+          "topic": "737 – old and new",
+          "status": "pending"
+        },
+        {
+          "page": 6,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 7,
+          "topic": "G1000",
+          "status": "pending"
+        },
+        {
+          "page": 8,
+          "topic": "G1000 Overview",
+          "status": "pending"
+        },
+        {
+          "page": 9,
+          "topic": "Features",
+          "status": "pending"
+        },
+        {
+          "page": 10,
+          "topic": "Integrity Monitoring",
+          "status": "pending"
+        },
+        {
+          "page": 11,
+          "topic": "G1000 GPS Status Page",
+          "status": "pending"
+        },
+        {
+          "page": 12,
+          "topic": "G1000 Overview",
+          "status": "pending"
+        },
+        {
+          "page": 13,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 14,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 15,
+          "topic": "G1000 Overview",
+          "status": "pending"
+        },
+        {
+          "page": 16,
+          "topic": "G1000 Overview",
+          "status": "pending"
+        },
+        {
+          "page": 17,
+          "topic": "GDU 1040 – Primary Flight Display / Multi-Function Display",
+          "status": "pending"
+        },
+        {
+          "page": 18,
+          "topic": "GMA 1347 – Audio Panel",
+          "status": "pending"
+        },
+        {
+          "page": 19,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 20,
+          "topic": "• Provides aircraft attitude and",
+          "status": "pending"
+        },
+        {
+          "page": 21,
+          "topic": "• The AHRS can be initialized and",
+          "status": "pending"
+        },
+        {
+          "page": 22,
+          "topic": "GMU 44 - Magnetometer",
+          "status": "pending"
+        },
+        {
+          "page": 23,
+          "topic": "GMU 44 - Magnetometer",
+          "status": "pending"
+        },
+        {
+          "page": 24,
+          "topic": "GMU 44 - Magnetometer",
+          "status": "pending"
+        },
+        {
+          "page": 25,
+          "topic": "GDC 74 A - Air Data Computer",
+          "status": "pending"
+        },
+        {
+          "page": 26,
+          "topic": "GEA 71 - Engine/Airframe Interface",
+          "status": "pending"
+        },
+        {
+          "page": 27,
+          "topic": "GIA 63 - Integrated Avionics",
+          "status": "pending"
+        },
+        {
+          "page": 28,
+          "topic": "GIA 63 - Integrated Avionics",
+          "status": "pending"
+        },
+        {
+          "page": 29,
+          "topic": "Upgrade to GTX345R ADSB Transponder",
+          "status": "pending"
+        },
+        {
+          "page": 30,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 31,
+          "topic": "Before Take-off",
+          "status": "pending"
+        },
+        {
+          "page": 32,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 33,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 34,
+          "topic": "• Below: +2700~-9000",
+          "status": "pending"
+        },
+        {
+          "page": 35,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 36,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 37,
+          "topic": "Emergency Power",
+          "status": "pending"
+        },
+        {
+          "page": 38,
+          "topic": "Landing Light",
+          "status": "pending"
+        },
+        {
+          "page": 39,
+          "topic": "INBOARD LANDING LIGHT",
+          "status": "pending"
+        },
+        {
+          "page": 40,
+          "topic": "正面照",
+          "status": "pending"
+        },
+        {
+          "page": 41,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 42,
+          "topic": "FTA FOM Rev.5 page57",
+          "status": "pending"
+        },
+        {
+          "page": 43,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 44,
+          "topic": "Essential Bus",
+          "status": "pending"
+        },
+        {
+          "page": 45,
+          "topic": "Primary Flight Display (PFD)",
+          "status": "pending"
+        },
+        {
+          "page": 46,
+          "topic": "Primary Flight Display (PFD)",
+          "status": "pending"
+        },
+        {
+          "page": 47,
+          "topic": "Primary Flight Display (PFD)",
+          "status": "pending"
+        },
+        {
+          "page": 48,
+          "topic": "Primary Flight Display (PFD)",
+          "status": "pending"
+        },
+        {
+          "page": 49,
+          "topic": "Primary Flight Display (PFD)",
+          "status": "pending"
+        },
+        {
+          "page": 50,
+          "topic": "Airspeed Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 51,
+          "topic": "Airspeed Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 52,
+          "topic": "Attitude Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 53,
+          "topic": "Attitude Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 54,
+          "topic": "Attitude Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 55,
+          "topic": "Altimeter",
+          "status": "pending"
+        },
+        {
+          "page": 56,
+          "topic": "Altimeter",
+          "status": "pending"
+        },
+        {
+          "page": 57,
+          "topic": "Altimeter",
+          "status": "pending"
+        },
+        {
+          "page": 58,
+          "topic": "Altitude Alerting @ DA40",
+          "status": "pending"
+        },
+        {
+          "page": 59,
+          "topic": "Altitude selected 5,000’",
+          "status": "pending"
+        },
+        {
+          "page": 60,
+          "topic": "Aural tone",
+          "status": "pending"
+        },
+        {
+          "page": 61,
+          "topic": "Vertical Speed Indicator (VSI)",
+          "status": "pending"
+        },
+        {
+          "page": 62,
+          "topic": "Vertical Speed Indicator (VSI)",
+          "status": "pending"
+        },
+        {
+          "page": 63,
+          "topic": "Horizontal Situation Indicator (HSI)",
+          "status": "pending"
+        },
+        {
+          "page": 64,
+          "topic": "Horizontal Situation Indicator (HSI)",
+          "status": "pending"
+        },
+        {
+          "page": 65,
+          "topic": "Slip/Skid Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 66,
+          "topic": "•",
+          "status": "pending"
+        },
+        {
+          "page": 67,
+          "topic": "The Turn Rate Indicator is located directly above the rotating compass card. Tick marks to",
+          "status": "pending"
+        },
+        {
+          "page": 68,
+          "topic": "Turn Rate Indicator",
+          "status": "pending"
+        },
+        {
+          "page": 69,
+          "topic": "Scan",
+          "status": "pending"
+        },
+        {
+          "page": 70,
+          "topic": "MFD",
+          "status": "pending"
+        },
+        {
+          "page": 71,
+          "topic": "Reversionary Display",
+          "status": "pending"
+        },
+        {
+          "page": 72,
+          "topic": "Reversionary Display",
+          "status": "pending"
+        },
+        {
+          "page": 73,
+          "topic": "Multi-Function Display (MFD)",
+          "status": "pending"
+        },
+        {
+          "page": 74,
+          "topic": "5",
+          "status": "pending"
+        },
+        {
+          "page": 75,
+          "topic": "Navigation",
+          "status": "pending"
+        },
+        {
+          "page": 76,
+          "topic": "Engine Instruments",
+          "status": "pending"
+        },
+        {
+          "page": 77,
+          "topic": "Page Groups",
+          "status": "pending"
+        },
+        {
+          "page": 78,
+          "topic": "In this example the MAP page",
+          "status": "pending"
+        },
+        {
+          "page": 79,
+          "topic": "MAP Page Group",
+          "status": "pending"
+        },
+        {
+          "page": 80,
+          "topic": "Waypoint (WPT) Page Group",
+          "status": "pending"
+        },
+        {
+          "page": 81,
+          "topic": "Auxiliary (AUX) Page Group",
+          "status": "pending"
+        },
+        {
+          "page": 82,
+          "topic": "Nearest (NRST) Page Group",
+          "status": "pending"
+        },
+        {
+          "page": 83,
+          "topic": "Flight Plan Page Group",
+          "status": "pending"
+        },
+        {
+          "page": 84,
+          "topic": "Flight Plan (FPL) Page Group",
+          "status": "pending"
+        },
+        {
+          "page": 85,
+          "topic": "FCTM:",
+          "status": "pending"
+        },
+        {
+          "page": 86,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 87,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 88,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 89,
+          "topic": "Engine Page",
+          "status": "pending"
+        },
+        {
+          "page": 90,
+          "topic": "Engine Page * 13 items",
+          "status": "pending"
+        },
+        {
+          "page": 91,
+          "topic": "Engine Page *",
+          "status": "pending"
+        },
+        {
+          "page": 92,
+          "topic": "Hobb time",
+          "status": "pending"
+        },
+        {
+          "page": 93,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 94,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 95,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 96,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 97,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 98,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 99,
+          "topic": "1",
+          "status": "pending"
+        },
+        {
+          "page": 100,
+          "topic": "DA40 Normal operating",
+          "status": "pending"
+        },
+        {
+          "page": 101,
+          "topic": "DA40 G1000",
+          "status": "pending"
+        },
+        {
+          "page": 102,
+          "topic": "N871BR, N872BR",
+          "status": "pending"
+        },
+        {
+          "page": 103,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 104,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 105,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 106,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 107,
+          "topic": "Diamond Aircraft Disclaimer",
+          "status": "pending"
+        },
+        {
+          "page": 108,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 109,
+          "topic": "G1000 Computer Trainer",
+          "status": "pending"
+        },
+        {
+          "page": 110,
+          "topic": "Instrumentation familiarization",
+          "status": "pending"
+        },
+        {
+          "page": 111,
+          "topic": "Instrumentation familiarization",
+          "status": "pending"
+        },
+        {
+          "page": 112,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 113,
+          "topic": "3",
+          "status": "pending"
+        },
+        {
+          "page": 114,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 115,
+          "topic": "1",
+          "status": "pending"
+        },
+        {
+          "page": 116,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 117,
+          "topic": "1",
+          "status": "pending"
+        },
+        {
+          "page": 118,
+          "topic": "8",
+          "status": "pending"
+        },
+        {
+          "page": 119,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 120,
+          "topic": "1",
+          "status": "pending"
+        },
+        {
+          "page": 121,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 122,
+          "topic": "• More Practice will make it better.",
+          "status": "pending"
+        },
+        {
+          "page": 123,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 124,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 125,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 126,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 127,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 128,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 129,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 130,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 131,
+          "topic": "• What happened on this airplane?",
+          "status": "pending"
+        },
+        {
+          "page": 132,
+          "topic": "DA40 trainer setting",
+          "status": "pending"
+        },
+        {
+          "page": 133,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 134,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 135,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 136,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 137,
+          "topic": "T/O  CLIMB",
+          "status": "pending"
+        },
+        {
+          "page": 138,
+          "topic": "Fly with DA40 trainer",
+          "status": "pending"
+        },
+        {
+          "page": 139,
+          "topic": "Fly with DA40 trainer",
+          "status": "pending"
+        },
+        {
+          "page": 140,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 141,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 142,
+          "topic": "DA40 pre-flight  15’",
+          "status": "pending"
+        },
+        {
+          "page": 143,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 144,
+          "topic": "G1000 Questions - FAA",
+          "status": "pending"
+        },
+        {
+          "page": 145,
+          "topic": "G1000 Questions - FAA",
+          "status": "pending"
+        },
+        {
+          "page": 146,
+          "topic": "G1000 Questions - FAA",
+          "status": "pending"
+        },
+        {
+          "page": 147,
+          "topic": "Which G1000 LRU failed?",
+          "status": "pending"
+        },
+        {
+          "page": 148,
+          "topic": "Which G1000 LRU failed?",
+          "status": "pending"
+        },
+        {
+          "page": 149,
+          "topic": "Which G1000 LRU failed?",
+          "status": "pending"
+        },
+        {
+          "page": 150,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 151,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        }
+      ],
+      "completedThrough": 0,
+      "nextPage": 1
+    },
+    {
+      "id": "ins-4",
+      "title": "4 Instrumentation comm NEW",
+      "source": "4 Instrumentation comm NEW.pdf",
+      "pageCount": 73,
+      "sha256": "509e8a71f6d8238e5aaf9daf4c5367550e889cc1fee4d2cfc68f0b762e9d9bbc",
+      "pages": [
+        {
+          "page": 1,
+          "topic": "Instrumentation",
+          "status": "pending"
+        },
+        {
+          "page": 2,
+          "topic": "CHAP 5   Communication systems",
+          "status": "pending"
+        },
+        {
+          "page": 3,
+          "topic": "a. VHF Communication",
+          "status": "pending"
+        },
+        {
+          "page": 4,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 5,
+          "topic": "1m ~ 10cm",
+          "status": "pending"
+        },
+        {
+          "page": 6,
+          "topic": "comm",
+          "status": "pending"
+        },
+        {
+          "page": 7,
+          "topic": "• NDB: None Directional radio Beacon",
+          "status": "pending"
+        },
+        {
+          "page": 8,
+          "topic": "IONOSPHERE",
+          "status": "pending"
+        },
+        {
+          "page": 9,
+          "topic": "LAYERS OF THE IONOSPHERE",
+          "status": "pending"
+        },
+        {
+          "page": 10,
+          "topic": "LAYERS OF THE IONOSPHERE",
+          "status": "pending"
+        },
+        {
+          "page": 11,
+          "topic": "Super solar",
+          "status": "pending"
+        },
+        {
+          "page": 12,
+          "topic": "Ground wave",
+          "status": "pending"
+        },
+        {
+          "page": 13,
+          "topic": "• A wave reflected from the ionosphere is called a",
+          "status": "pending"
+        },
+        {
+          "page": 14,
+          "topic": "Skip Distance/ Skip Zone",
+          "status": "pending"
+        },
+        {
+          "page": 15,
+          "topic": "a = Ground Wave / GW",
+          "status": "pending"
+        },
+        {
+          "page": 16,
+          "topic": "PROPAGATION OF LF AND MF RADIO",
+          "status": "pending"
+        },
+        {
+          "page": 17,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 18,
+          "topic": "HF, F = 3 - 30 MHz , λ = 100 - 10 m",
+          "status": "pending"
+        },
+        {
+          "page": 19,
+          "topic": "Which one will have stronger reflection?",
+          "status": "pending"
+        },
+        {
+          "page": 20,
+          "topic": "PROPAGATION OF VHF,UHF,SHF",
+          "status": "pending"
+        },
+        {
+          "page": 21,
+          "topic": "RANGE OF VHF",
+          "status": "pending"
+        },
+        {
+          "page": 22,
+          "topic": "1.2 Communication Transceiver",
+          "status": "pending"
+        },
+        {
+          "page": 23,
+          "topic": "a. Transmitter",
+          "status": "pending"
+        },
+        {
+          "page": 24,
+          "topic": "b. Receiver",
+          "status": "pending"
+        },
+        {
+          "page": 25,
+          "topic": "* Interphone System",
+          "status": "pending"
+        },
+        {
+          "page": 26,
+          "topic": "COPLT",
+          "status": "pending"
+        },
+        {
+          "page": 27,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 28,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 29,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 30,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 31,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 32,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 33,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 34,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 35,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 36,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 37,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 38,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 39,
+          "topic": "Active fields             STBY fields",
+          "status": "pending"
+        },
+        {
+          "page": 40,
+          "topic": "G1000 COM video",
+          "status": "pending"
+        },
+        {
+          "page": 41,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 42,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 43,
+          "topic": "1.4 Emergency Transmitter",
+          "status": "pending"
+        },
+        {
+          "page": 44,
+          "topic": "ELT",
+          "status": "pending"
+        },
+        {
+          "page": 45,
+          "topic": "The Artex ME406 ACE (Absolute Cost Efficiency), a single",
+          "status": "pending"
+        },
+        {
+          "page": 46,
+          "topic": "(1) The ELT automatically activates during a crash and transmits the",
+          "status": "pending"
+        },
+        {
+          "page": 47,
+          "topic": "ELT Test",
+          "status": "pending"
+        },
+        {
+          "page": 48,
+          "topic": "ELT Testing – FAR AIM 6-2-4 b",
+          "status": "pending"
+        },
+        {
+          "page": 49,
+          "topic": "ELT Check",
+          "status": "pending"
+        },
+        {
+          "page": 50,
+          "topic": "ELT Inspection",
+          "status": "pending"
+        },
+        {
+          "page": 51,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 52,
+          "topic": "Normal: Arm position",
+          "status": "pending"
+        },
+        {
+          "page": 53,
+          "topic": "B747-400",
+          "status": "pending"
+        },
+        {
+          "page": 54,
+          "topic": "Where is ELT SW on DA40?",
+          "status": "pending"
+        },
+        {
+          "page": 55,
+          "topic": "FTA DA40 Remote ELT switch",
+          "status": "pending"
+        },
+        {
+          "page": 56,
+          "topic": "Where is CO detector on DA40?",
+          "status": "pending"
+        },
+        {
+          "page": 57,
+          "topic": "CO detector on DA40",
+          "status": "pending"
+        },
+        {
+          "page": 58,
+          "topic": "DA40 AFM",
+          "status": "pending"
+        },
+        {
+          "page": 59,
+          "topic": "Simple CO detector on other aircraft",
+          "status": "pending"
+        },
+        {
+          "page": 60,
+          "topic": "1.5 Antenna",
+          "status": "pending"
+        },
+        {
+          "page": 61,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 62,
+          "topic": "DA40 Antenna location",
+          "status": "pending"
+        },
+        {
+          "page": 63,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 64,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 65,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 66,
+          "topic": "1.6 Communication Radio",
+          "status": "pending"
+        },
+        {
+          "page": 67,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 68,
+          "topic": "Abbreviation",
+          "status": "pending"
+        },
+        {
+          "page": 69,
+          "topic": "• TAF – Terminal Aerodrome Forecast",
+          "status": "pending"
+        },
+        {
+          "page": 70,
+          "topic": "AWOS",
+          "status": "pending"
+        },
+        {
+          "page": 71,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 72,
+          "topic": "圖表／操作示意",
+          "status": "pending"
+        },
+        {
+          "page": 73,
+          "topic": "• Questions?",
+          "status": "pending"
+        }
+      ],
+      "completedThrough": 0,
+      "nextPage": 1
+    }
+  ]
+}
