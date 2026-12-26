@@ -164,3 +164,9 @@
 /* Course navigation: primary actions on the right, including narrow screens. */
 .course-nav-card{display:flow-root;}
 .course-nav-card > .button:not(.secondary){display:table;margin-inline-start:auto;margin-inline-end:0;max-width:100%;min-height:44px;box-sizing:border-box;}
+
+/* Keep the navigation action alongside the card text, not on its own row. */
+.course-nav-card{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:4px;align-items:center;}
+.course-nav-card > h2,.course-nav-card > p{grid-column:1;margin-block:0;}
+.course-nav-card > .button:not(.secondary){grid-column:2;grid-row:1 / span 2;align-self:center;justify-self:end;margin:0;display:inline-flex;align-items:center;justify-content:center;white-space:normal;text-align:center;max-width:42vw;}
+.course-nav-card > .button.secondary{grid-column:2;justify-self:end;}
