@@ -43,11 +43,11 @@ export function renderInsLearning(root,active=()=>true){
   heading(c.title);const top=node('div');top.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;';
   const sel=node('select');sel.setAttribute('aria-label','選擇講義');for(const x of catalog.decks)sel.append(option(x.id,x.title));sel.value=c.id;sel.onchange=()=>{const x=catalog.decks.find(x=>x.id===sel.value);open(x,state.last[x.id]||1);};top.append(sel,button('← 所有講義',overview));studyHost.append(top);
   const progress=node('p','','muted');const updateProgress=()=>{const n=counts(c);progress.textContent=c.pages.filter(p=>p.status==='ready').length+' / '+c.pageCount+' 頁已整理';};updateProgress();studyHost.append(progress);
-  function jump(n,anchor=null){if(!Number.isInteger(n)||n<1||n>c.pageCount)return;page=n;show(anchor);}
-  function nav(){const bar=node('div',null,'met-slide-toolbar');const prev=button('← 上一張',()=>jump(page-1));prev.disabled=page===1;const next=button('下一張 →',()=>jump(page+1),'button');next.disabled=page===c.pageCount;
-   const form=node('form'),input=node('input');input.type='number';input.min='1';input.max=String(c.pageCount);input.value=String(page);input.required=true;input.setAttribute('aria-label','直接輸入 PDF 頁碼');const submit=node('button','跳頁','button secondary');submit.type='submit';form.onsubmit=e=>{e.preventDefault();jump(Number(input.value));};form.append(node('span','頁碼'),input,node('span','/ '+c.pageCount),submit);bar.style.justifyContent='flex-end';bar.append(prev,form,next);return bar;}
-  studyHost.append(nav(),node('h2',(p.important?'★ ':'')+'PDF '+page+' · '+p.topic));
-  const pdf=node('section',null,'panel met-slide-card');studyHost.append(pdf);const grid=viewer.mount(pdf,c,page,jump,true,preview);
+  function jump(n,anchor=null){if(!Number.isInteger(n)||n<1||n>c.pageCount)return;const scroll=document.scrollingElement;const position=scroll?.scrollTop??window.scrollY;page=n;show(anchor||{position});}
+  function nav(location){const bar=node('div',null,'met-slide-toolbar');bar.dataset.insNav=location;const move=n=>{if(n<1||n>c.pageCount)return;page=n;show({nav:location,top:bar.getBoundingClientRect().top});};const prev=button('← 上一張',()=>move(page-1));prev.disabled=page===1;const next=button('下一張 →',()=>move(page+1),'button');next.disabled=page===c.pageCount;
+   const form=node('form'),input=node('input');input.type='number';input.min='1';input.max=String(c.pageCount);input.value=String(page);input.required=true;input.setAttribute('aria-label','直接輸入 PDF 頁碼');const submit=node('button','跳頁','button secondary');submit.type='submit';form.onsubmit=e=>{e.preventDefault();move(Number(input.value));};form.append(node('span','頁碼'),input,node('span','/ '+c.pageCount),submit);bar.style.cssText='display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap;';form.style.cssText='display:flex;align-items:center;gap:4px;margin:0;';for(const b of [prev,next,submit])b.style.cssText='margin:0;min-height:44px;white-space:nowrap;';bar.append(form,prev,next);return bar;}
+  studyHost.append(nav('top'),node('h2',(p.important?'★ ':'')+'PDF '+page+' · '+p.topic));
+  const pdf=node('section',null,'panel met-slide-card');studyHost.append(pdf);const grid=viewer.mount(pdf,c,page,jump,true,preview?.scrollLeft!==undefined?preview:null);
   const card=node('section',null,'panel met-slide-card');studyHost.append(card);
   if(p.status!=='ready'){card.append(node('h3','尚未整理'),node('p','此頁的翻譯、解析及練習題尚未建立。可先檢視原始 PPT；不會以猜測內容補足。','muted'));}
   else{
@@ -61,8 +61,8 @@ export function renderInsLearning(root,active=()=>true){
     const review=button('＋ 複習',()=>{let items=readInsReview();if(items[q.id])delete items[q.id];else items[q.id]={...q,deck:c.title,topic:p.topic};try{localStorage.setItem(REVIEW_STORAGE,JSON.stringify(items));}catch{alert('無法儲存複習列表');return;}refreshReview();});review.style.cssText='flex:0 0 auto;white-space:nowrap;min-height:44px;';review.title='加入我的複習列表';function refreshReview(){const added=!!readInsReview()[q.id];review.textContent=added?'✓ 已加入':'＋ 複習';review.setAttribute('aria-pressed',String(added));review.setAttribute('aria-label',added?'移出我的複習列表':'加入我的複習列表');}refreshReview();header.insertBefore(review,check);header.style.flexWrap='nowrap';for(const b of [review,check])b.style.cssText='flex:0 0 auto;white-space:nowrap;min-height:44px;margin:0;padding:6px 8px;';wording.firstChild.style.margin='0';wording.lastChild.style.margin='4px 0 0';box.append(feedback);studyHost.append(box);
    }
   }
-  studyHost.append(nav(),node('p','地面知識複習；飛行操作依適用 AFM、核准程序及教官指導。','muted'));
-  if(preview){const restore=()=>{if(guard!==generation||!grid.isConnected)return;grid.scrollLeft=preview.scrollLeft??0;const s=document.scrollingElement;if(s)s.scrollTop+=grid.getBoundingClientRect().top-preview.top;};restore();requestAnimationFrame(restore);}
+  studyHost.append(nav('bottom'),node('p','地面知識複習；飛行操作依適用 AFM、核准程序及教官指導。','muted'));
+  if(preview){const restore=()=>{if(guard!==generation||!grid.isConnected)return;const s=document.scrollingElement;if(!s)return;if(preview.nav){const target=studyHost.querySelector('[data-ins-nav="'+preview.nav+'"]');if(target)s.scrollTop+=target.getBoundingClientRect().top-preview.top;}else if(preview.position!==undefined){s.scrollTop=preview.position;}else{grid.scrollLeft=preview.scrollLeft??0;s.scrollTop+=grid.getBoundingClientRect().top-preview.top;}};restore();requestAnimationFrame(restore);}
  }
  menu();
 }
