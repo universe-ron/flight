@@ -69,8 +69,8 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   for(const c of catalog.chapters){
    const card=node('section',null,'panel');card.style.marginTop='14px';
    const name='Ch. '+c.id+' · '+c.title;
-   const b=button(name,()=>open(c,state.last[c.id]||1),'button secondary');b.style.width='100%';b.style.textAlign='left';
-   const head=node('div');head.style.cssText='display:flex;align-items:center;gap:8px;';const wording=node('div');wording.style.cssText='flex:1;min-width:0;overflow-wrap:anywhere;';wording.append(node('strong',name),node('p',c.pageCount+' 頁 · '+progress(c),'muted'));const actions=node('div');actions.style.cssText='display:flex;gap:6px;flex-shrink:0;';actions.append(button('開啟講義',()=>open(c,1),'button'));if(state.last[c.id])actions.append(button('接續第 '+state.last[c.id]+' 頁',()=>open(c,state.last[c.id])));head.append(wording,actions);card.append(head);
+   
+   const head=node('div');head.style.cssText='display:flex;align-items:flex-start;gap:8px;';const wording=node('div');wording.style.cssText='flex:1;min-width:0;overflow-wrap:anywhere;';wording.append(node('strong',name),node('p',c.pageCount+' 頁 · '+progress(c),'muted'));const actions=node('div');actions.style.cssText='display:flex;gap:6px;flex-shrink:0;';actions.append(button('開啟講義',()=>open(c,1),'button'));if(state.last[c.id])actions.append(button('接續第 '+state.last[c.id]+' 頁',()=>open(c,state.last[c.id])));wording.lastChild.style.margin='4px 0 0';for(const b of actions.children)b.style.cssText='margin:0;padding:6px 8px;min-height:44px;white-space:nowrap;';card.style.padding='12px';head.append(wording,actions);card.append(head);
    panel.append(card);
   }
   panel.append(node('p','只提供自編知識整理與選擇性講義圖表摘錄；未上傳完整講義或私人筆記。課堂操作與間隔示例不替代適用 AFM、教官或現行程序。','muted'));
@@ -123,8 +123,8 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   if(examText(p)){const exam=node('p',examText(p));exam.style.cssText='font-weight:700;color:#b45309;background:#fff3cc;border-radius:5px;padding:5px 8px;width:fit-content;max-width:100%;margin:6px 0;overflow-wrap:anywhere;';exam.setAttribute('aria-label','期中考相關原始題號 '+p.midtermNumbers.map(n=>'Q'+n).join('、'));panel.append(exam);}
   const local=node('section',null,'panel');panel.append(local);const grid=pdfViewer.mount(local,c,page,jumpTo,study,preview);
   const learning=node('section',null,'panel');learning.style.margin='14px 0';
-  const learnBtn=button(study?'隱藏重點，開始自我確認':'顯示知識重點',()=>{study=!study;knowledge.hidden=!study;pdfViewer.setStudy(study);learnBtn.textContent=study?'隱藏重點，開始自我確認':'顯示知識重點';});
-  const learningHead=node('div');learningHead.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;';learningHead.append(node('h3','知識學習'),learnBtn);learning.append(learningHead);
+  const learnBtn=button(study?'隱藏重點':'顯示知識重點',()=>{study=!study;knowledge.hidden=!study;pdfViewer.setStudy(study);learnBtn.textContent=study?'隱藏重點，開始自我確認':'顯示知識重點';});
+  const learningHead=node('div');learningHead.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;';const learningTitle=node('h3','知識學習');learningTitle.style.margin='0';learnBtn.style.cssText='margin:0;min-height:44px;padding:6px 8px;';learningHead.append(learningTitle,learnBtn);learning.append(learningHead);
   const knowledge=node('div');knowledge.hidden=!study;knowledge.append(node('p',p.knowledge));
   if(p.formula)knowledge.append(label('公式',p.formula));figure(knowledge,p,c,guard);forceFigures(knowledge,p);
   learning.append(knowledge);panel.append(learning);
@@ -132,7 +132,7 @@ export async function renderPofPages(panel,back,quizDecks=[]){
   if(!p.questions.length)panel.append(node('p','此頁無獨立考點，可直接進入下一頁。','muted'));
   for(const [i,q] of p.questions.entries()){
    const card=node('article',null,'panel');card.style.cssText='margin:12px 0;overflow-wrap:anywhere;';
-   const head=node('div');head.style.cssText='display:flex;align-items:center;gap:8px;';const wording=node('div');wording.style.cssText='flex:1;min-width:0;overflow-wrap:anywhere;';wording.append(node('p','P'+p.page+'-'+(i+1)+' · 教材自編 · 簡答自評','eyebrow'),node('strong',q.prompt),node('p',q.zh,'muted'));
+   const head=node('div');head.style.cssText='display:flex;align-items:flex-start;gap:8px;';const wording=node('div');wording.style.cssText='flex:1;min-width:0;overflow-wrap:anywhere;';wording.append(node('p','P'+p.page+'-'+(i+1)+' · 教材自編 · 簡答自評','eyebrow'),node('strong',q.prompt),node('p',q.zh,'muted'));
    const answer=node('div');answer.hidden=true;answer.append(label('Answer',q.answer),label('Explanation',q.explanation));
    if(p.formula)answer.append(label('Original Text（公式）',p.formula));
    if(p.image)figure(answer,p,c,guard);forceFigures(answer,p);
@@ -141,7 +141,7 @@ export async function renderPofPages(panel,back,quizDecks=[]){
    const reveal=button('顯示答案',()=>{answer.hidden=!answer.hidden;reveal.textContent=answer.hidden?'顯示答案':'收合答案';},'button');
    const bar=node('div',null,'quiz-actions');bar.style.cssText='display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;';
    const review=button('＋ 複習',()=>{try{const items=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}');const id='POF:'+q.id;if(items[id])delete items[id];else items[id]={subject:'POF',deck:c.title,page:p.page,prompt:q.prompt,translation:q.zh,answers:[q.answer],note:q.explanation,source:source(c,p)};localStorage.setItem('flight-subject-review-v1',JSON.stringify(items));refresh();}catch{alert('無法儲存複習列表');}});
-   function refresh(){try{review.textContent=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}')['POF:'+q.id]?'✓ 已加入':'＋ 複習';}catch{}}refresh();bar.style.flexShrink='0';bar.append(review,reveal);head.append(wording,bar);card.append(head,answer);panel.append(card);
+   function refresh(){try{review.textContent=JSON.parse(localStorage.getItem('flight-subject-review-v1')||'{}')['POF:'+q.id]?'✓ 已加入':'＋ 複習';}catch{}}refresh();bar.style.cssText='display:flex;justify-content:flex-end;align-items:center;gap:4px;flex:0 0 auto;margin:0;padding:0;';for(const b of [review,reveal])b.style.cssText='margin:0;padding:6px 8px;min-height:44px;white-space:nowrap;';bar.append(review,reveal);head.append(wording,bar);card.append(head,answer);panel.append(card);
   }
   panel.append(nav());
   // Rebuilds the question area without snapping the document or thumbnail list to the top.
