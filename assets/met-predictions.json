@@ -3,7 +3,7 @@
     "name": "PPT 1｜地球大氣、ISA 與熱和溫度",
     "range": "p.1–105",
     "status": "ready",
-    "coverage": "已逐頁核對 PDF p.1–65，59 個有效內容頁；p.1–3、5、33 為封面或目錄，p.20 為影片導讀。p.66–105 待接續。優先 Hank 筆記、原版核對，Ron 筆記補充。",
+    "coverage": "已逐頁核對 PDF p.1–105，97 個有效內容頁；p.1–3、5、33、68 為封面或目錄，p.20 為影片導讀、p.105 為結尾。Hank 筆記優先、原版核對，Ron 筆記補充。",
     "questions": [
       {
         "id": "MET-PRED-1-A-001",
@@ -2426,6 +2426,1097 @@
         "original": "(10−4)/(5000−2000 in thousands of ft)=2°C/1000 ft.",
         "kind": "教材自編｜考題預測",
         "page": "65"
+      },
+      {
+        "id": "MET-PRED-1-A-153",
+        "number": 153,
+        "type": "fill",
+        "prompt": "For +7°C at 2,000 ft and +1°C at 5,000 ft, ELR is ___°C/1,000 ft.",
+        "translation": "表第1組 ELR？",
+        "answers": [
+          "2",
+          "+2"
+        ],
+        "note": "2。Hank 筆記採下方氣溫減上方氣溫，再除以 3（高度差 3,000 ft），單位 °C/1,000 ft。12 組依序為 2、2、1、14/3、2、1、3、7/3、4、5/3、0、−5/3。",
+        "source": "PPT 1.pdf · PDF p.66；MET-1 NOTE(Hank).pdf · PDF p.66",
+        "original": "(7−1)/3=2",
+        "kind": "教材自編｜考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-A-154",
+        "number": 154,
+        "type": "fill",
+        "prompt": "For +16°C and +2°C at 2,000 and 5,000 ft, ELR is ___°C/1,000 ft.",
+        "translation": "表第4組 ELR？",
+        "answers": [
+          "4.67",
+          "4.7",
+          "14/3",
+          "4.6667"
+        ],
+        "note": "4.67。Hank 筆記採下方氣溫減上方氣溫，再除以 3（高度差 3,000 ft），單位 °C/1,000 ft。12 組依序為 2、2、1、14/3、2、1、3、7/3、4、5/3、0、−5/3。",
+        "source": "PPT 1.pdf · PDF p.66；MET-1 NOTE(Hank).pdf · PDF p.66",
+        "original": "(16−2)/3=14/3",
+        "kind": "教材自編｜考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-A-155",
+        "number": 155,
+        "type": "fill",
+        "prompt": "For +0°C at 2,000 ft and −9°C at 5,000 ft, ELR is ___°C/1,000 ft.",
+        "translation": "表第7組 ELR？",
+        "answers": [
+          "3",
+          "+3"
+        ],
+        "note": "3。Hank 筆記採下方氣溫減上方氣溫，再除以 3（高度差 3,000 ft），單位 °C/1,000 ft。12 組依序為 2、2、1、14/3、2、1、3、7/3、4、5/3、0、−5/3。",
+        "source": "PPT 1.pdf · PDF p.66；MET-1 NOTE(Hank).pdf · PDF p.66",
+        "original": "(0−(−9))/3=3",
+        "kind": "教材自編｜考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-A-156",
+        "number": 156,
+        "type": "fill",
+        "prompt": "For +10°C at both levels, ELR is ___.",
+        "translation": "表第11組 ELR？",
+        "answers": [
+          "0",
+          "zero"
+        ],
+        "note": "0。Hank 筆記採下方氣溫減上方氣溫，再除以 3（高度差 3,000 ft），單位 °C/1,000 ft。12 組依序為 2、2、1、14/3、2、1、3、7/3、4、5/3、0、−5/3。",
+        "source": "PPT 1.pdf · PDF p.66；MET-1 NOTE(Hank).pdf · PDF p.66",
+        "original": "(10−10)/3=0",
+        "kind": "教材自編｜考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-A-157",
+        "number": 157,
+        "type": "fill",
+        "prompt": "For +10°C at 2,000 ft and +15°C at 5,000 ft, ELR is ___°C/1,000 ft.",
+        "translation": "表第12組 ELR？",
+        "answers": [
+          "-1.67",
+          "−1.67",
+          "-1.7",
+          "-5/3",
+          "−5/3"
+        ],
+        "note": "-1.67。Hank 筆記採下方氣溫減上方氣溫，再除以 3（高度差 3,000 ft），單位 °C/1,000 ft。12 組依序為 2、2、1、14/3、2、1、3、7/3、4、5/3、0、−5/3。",
+        "source": "PPT 1.pdf · PDF p.66；MET-1 NOTE(Hank).pdf · PDF p.66",
+        "original": "(10−15)/3=−5/3",
+        "kind": "教材自編｜考題預測",
+        "page": "66"
+      },
+      {
+        "id": "MET-PRED-1-A-158",
+        "number": 158,
+        "type": "fill",
+        "prompt": "The imbalance of heating and cooling creates temperature ___.",
+        "translation": "加熱冷卻不平衡造成何種溫度分布？",
+        "answers": [
+          "gradients",
+          "gradient"
+        ],
+        "note": "gradients。Hank 標註 terrestrial radiation 為 longwave radiation；溫度差進而造成氣壓場差異及大氣運動。",
+        "source": "PPT 1.pdf · PDF p.67；MET-1 NOTE(Hank).pdf · PDF p.67",
+        "original": "Imbalances ... create temperature gradients.",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-1-A-159",
+        "number": 159,
+        "type": "fill",
+        "prompt": "Emission of outgoing terrestrial radiation causes ___.",
+        "translation": "地球輻射向外發射造成什麼？",
+        "answers": [
+          "cooling"
+        ],
+        "note": "cooling。Hank 標註 terrestrial radiation 為 longwave radiation；溫度差進而造成氣壓場差異及大氣運動。",
+        "source": "PPT 1.pdf · PDF p.67；MET-1 NOTE(Hank).pdf · PDF p.67",
+        "original": "emission of outgoing terrestrial radiation causes cooling.",
+        "kind": "教材自編｜考題預測",
+        "page": "67"
+      },
+      {
+        "id": "MET-PRED-1-A-160",
+        "number": 160,
+        "type": "fill",
+        "prompt": "The outgoing radiation emitted by Earth is mainly ___ radiation.",
+        "translation": "地球向外發射主要為何種輻射？",
+        "answers": [
+          "infrared",
+          "longwave",
+          "long-wave",
+          "terrestrial infrared"
+        ],
+        "note": "infrared。−18°C 更適合解讀為地球理想有效輻射溫度，講義將其用作月球對照不宜當成實際月表平均溫度。溫室氣體吸收及再放射長波輻射，使地表比無溫室效應的模型暖。",
+        "source": "PPT 1.pdf · PDF p.69；MET-1 NOTE(Hank).pdf · PDF p.69",
+        "original": "long wavelength infrared energy",
+        "kind": "教材自編｜考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-1-A-161",
+        "number": 161,
+        "type": "fill",
+        "prompt": "For the Earth-atmosphere system to maintain stable mean temperature, absorbed solar energy must balance outgoing ___ energy.",
+        "translation": "地球維持能量平衡，吸收日射必須平衡何種放出能量？",
+        "answers": [
+          "terrestrial radiation",
+          "terrestrial",
+          "longwave radiation",
+          "outgoing longwave radiation"
+        ],
+        "note": "terrestrial radiation。−18°C 更適合解讀為地球理想有效輻射溫度，講義將其用作月球對照不宜當成實際月表平均溫度。溫室氣體吸收及再放射長波輻射，使地表比無溫室效應的模型暖。",
+        "source": "PPT 1.pdf · PDF p.69；MET-1 NOTE(Hank).pdf · PDF p.69",
+        "original": "solar radiation balances ... terrestrial radiation",
+        "kind": "教材自編｜考題預測",
+        "page": "69"
+      },
+      {
+        "id": "MET-PRED-1-A-162",
+        "number": 162,
+        "type": "fill",
+        "prompt": "In the lecture's simplified greenhouse-effect contribution, water vapor accounts for ___%.",
+        "translation": "講義溫室效應簡化貢獻中水氣約多少%？",
+        "answers": [
+          "60",
+          "60%"
+        ],
+        "note": "60。比例僅為本講義簡化示意，實際貢獻依定義、雲及吸收光譜重疊而異，不是大氣體積組成比例。",
+        "source": "PPT 1.pdf · PDF p.70；MET-1 NOTE(Hank).pdf · PDF p.70",
+        "original": "greenhouse effect: 60% water vapor",
+        "kind": "教材自編｜考題預測",
+        "page": "70"
+      },
+      {
+        "id": "MET-PRED-1-A-163",
+        "number": 163,
+        "type": "fill",
+        "prompt": "The simplified CO₂ contribution on this slide is ___%.",
+        "translation": "講義列 CO₂ 貢獻約多少%？",
+        "answers": [
+          "20",
+          "20%"
+        ],
+        "note": "20。比例僅為本講義簡化示意，實際貢獻依定義、雲及吸收光譜重疊而異，不是大氣體積組成比例。",
+        "source": "PPT 1.pdf · PDF p.70；MET-1 NOTE(Hank).pdf · PDF p.70",
+        "original": "20% carbon dioxide (CO2)",
+        "kind": "教材自編｜考題預測",
+        "page": "70"
+      },
+      {
+        "id": "MET-PRED-1-A-164",
+        "number": 164,
+        "type": "fill",
+        "prompt": "The greenhouse effect warms the Earth's surface and ___ atmosphere.",
+        "translation": "溫室效應使地表及哪部分大氣增暖？",
+        "answers": [
+          "lower",
+          "lower atmosphere"
+        ],
+        "note": "lower。主要機制是大氣對長波輻射的吸收與再放射。",
+        "source": "PPT 1.pdf · PDF p.71；MET-1 NOTE(Hank).pdf · PDF p.71",
+        "original": "a warming of the Earth's surface and lower atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "71"
+      },
+      {
+        "id": "MET-PRED-1-A-165",
+        "number": 165,
+        "type": "fill",
+        "prompt": "Greenhouse gases absorb some of the outgoing ___ radiation.",
+        "translation": "溫室氣體吸收部分向外什麼輻射？",
+        "answers": [
+          "infrared",
+          "longwave",
+          "long-wave"
+        ],
+        "note": "infrared。太陽短波入射，地球長波放出；溫室氣體改變紅外線向太空逸散的效率。",
+        "source": "PPT 1.pdf · PDF p.72；MET-1 NOTE(Hank).pdf · PDF p.72",
+        "original": "Some of the infrared radiation is absorbed by the greenhouse gases.",
+        "kind": "教材自編｜考題預測",
+        "page": "72"
+      },
+      {
+        "id": "MET-PRED-1-A-166",
+        "number": 166,
+        "type": "fill",
+        "prompt": "Incoming solar radiation is mainly ___ wave compared with terrestrial radiation.",
+        "translation": "入射太陽輻射相對地球輻射屬何波長？",
+        "answers": [
+          "short",
+          "shortwave",
+          "short-wave"
+        ],
+        "note": "short。太陽短波入射，地球長波放出；溫室氣體改變紅外線向太空逸散的效率。",
+        "source": "PPT 1.pdf · PDF p.72；MET-1 NOTE(Hank).pdf · PDF p.72",
+        "original": "Short-wave radiation vs long-wave infrared radiation.",
+        "kind": "教材自編｜考題預測",
+        "page": "72"
+      },
+      {
+        "id": "MET-PRED-1-A-167",
+        "number": 167,
+        "type": "fill",
+        "prompt": "At night, greater cloud cover generally leads to ___ radiational cooling of the surface.",
+        "translation": "夜間雲量增加通常使地表輻射冷卻如何？",
+        "answers": [
+          "less",
+          "reduced",
+          "weaker"
+        ],
+        "note": "less。白天雲減少太陽加熱；夜間雲吸收並向下再放射紅外線，因此相較無雲夜晚，地表散熱較慢。圖示晴夜25°F、部分雲35°F、陰天45°F。",
+        "source": "PPT 1.pdf · PDF p.73；MET-1 NOTE(Hank).pdf · PDF p.73",
+        "original": "Figure 7-2: Greenhouse Effect on Nighttime Radiational Cooling.",
+        "kind": "教材自編｜考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-1-A-168",
+        "number": 168,
+        "type": "fill",
+        "prompt": "During daytime, cloud cover reduces incoming ___ radiation.",
+        "translation": "白天雲層減少何種入射輻射？",
+        "answers": [
+          "solar",
+          "shortwave",
+          "short-wave"
+        ],
+        "note": "solar。白天雲減少太陽加熱；夜間雲吸收並向下再放射紅外線，因此相較無雲夜晚，地表散熱較慢。圖示晴夜25°F、部分雲35°F、陰天45°F。",
+        "source": "PPT 1.pdf · PDF p.73；MET-1 NOTE(Hank).pdf · PDF p.73",
+        "original": "Prevent solar radiation.",
+        "kind": "教材自編｜考題預測",
+        "page": "73"
+      },
+      {
+        "id": "MET-PRED-1-A-169",
+        "number": 169,
+        "type": "fill",
+        "prompt": "The diurnal temperature range is generally ___ under clear skies than overcast skies.",
+        "translation": "晴天與陰天相比，日溫差通常如何？",
+        "answers": [
+          "larger",
+          "greater",
+          "higher"
+        ],
+        "note": "larger。Hank 註記：晴天日溫差較大；陰天日溫差小。白天雲阻擋日射，夜間減少冷卻。",
+        "source": "PPT 1.pdf · PDF p.74；MET-1 NOTE(Hank).pdf · PDF p.74",
+        "original": "MET-1 NOTE(Hank).pdf p.74: clear day range 大；陰天 range 小.",
+        "kind": "教材自編｜考題預測",
+        "page": "74"
+      },
+      {
+        "id": "MET-PRED-1-A-170",
+        "number": 170,
+        "type": "fill",
+        "prompt": "A rising bubble or column of warm air is called a ___.",
+        "translation": "暖空氣上升形成的氣柱／氣泡稱為？",
+        "answers": [
+          "thermal"
+        ],
+        "note": "thermal。暖的空氣相對較輕，受到浮力上升，可產生 convective turbulence。",
+        "source": "PPT 1.pdf · PDF p.75；MET-1 NOTE(Hank).pdf · PDF p.75",
+        "original": "Figure 7-3. Development of a Thermal.",
+        "kind": "教材自編｜考題預測",
+        "page": "75"
+      },
+      {
+        "id": "MET-PRED-1-A-171",
+        "number": 171,
+        "type": "fill",
+        "prompt": "When a moist rising thermal reaches saturation, cloud droplets form by ___.",
+        "translation": "含水氣的熱泡上升達飽和，雲滴由何相變形成？",
+        "answers": [
+          "condensation"
+        ],
+        "note": "condensation。Hank 標記 convective cloud。空氣上升絕熱冷卻至飽和後凝結，若水氣不足可無雲。",
+        "source": "PPT 1.pdf · PDF p.76；MET-1 NOTE(Hank).pdf · PDF p.76",
+        "original": "Figure 7-4. Example of Convection in the Atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "76"
+      },
+      {
+        "id": "MET-PRED-1-A-172",
+        "number": 172,
+        "type": "fill",
+        "prompt": "During cloud formation, latent heat is ___ into the atmosphere.",
+        "translation": "雲形成時潛熱如何作用於大氣？",
+        "answers": [
+          "released",
+          "liberated"
+        ],
+        "note": "released。蒸發吸熱，凝結放熱；潛熱傳遞讓地表能量隨水氣運至高空。",
+        "source": "PPT 1.pdf · PDF p.77；MET-1 NOTE(Hank).pdf · PDF p.77",
+        "original": "latent heat is released into the atmosphere.",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-1-A-173",
+        "number": 173,
+        "type": "fill",
+        "prompt": "Evaporation transfers heat into water vapor in the form of ___ heat.",
+        "translation": "蒸發將熱量以何形式帶入水氣？",
+        "answers": [
+          "latent"
+        ],
+        "note": "latent。蒸發吸熱，凝結放熱；潛熱傳遞讓地表能量隨水氣運至高空。",
+        "source": "PPT 1.pdf · PDF p.77；MET-1 NOTE(Hank).pdf · PDF p.77",
+        "original": "The phase transition of water and associated latent heat exchanges.",
+        "kind": "教材自編｜考題預測",
+        "page": "77"
+      },
+      {
+        "id": "MET-PRED-1-A-174",
+        "number": 174,
+        "type": "fill",
+        "prompt": "Near ___° latitude in both hemispheres, the slide shows radiation balance.",
+        "translation": "講義入射與放出輻射平衡的約略緯度？",
+        "answers": [
+          "35",
+          "35°"
+        ],
+        "note": "35。低緯熱量盈餘、高緯熱量赤字；大氣與海洋環流輸送熱量。35° 是近似分界，非每天固定不變。",
+        "source": "PPT 1.pdf · PDF p.78；MET-1 NOTE(Hank).pdf · PDF p.78",
+        "original": "About 35° latitude in both hemispheres ... equal.",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-1-A-175",
+        "number": 175,
+        "type": "fill",
+        "prompt": "At high latitudes, annual cooling ___ annual warming.",
+        "translation": "高緯度年平均冷卻與加熱速率關係？",
+        "answers": [
+          "exceeds",
+          "is greater than"
+        ],
+        "note": "exceeds。低緯熱量盈餘、高緯熱量赤字；大氣與海洋環流輸送熱量。35° 是近似分界，非每天固定不變。",
+        "source": "PPT 1.pdf · PDF p.78；MET-1 NOTE(Hank).pdf · PDF p.78",
+        "original": "annual rate of cooling exceeds the rate of warming",
+        "kind": "教材自編｜考題預測",
+        "page": "78"
+      },
+      {
+        "id": "MET-PRED-1-A-176",
+        "number": 176,
+        "type": "fill",
+        "prompt": "At higher latitudes, incoming sunlight generally travels through a ___ atmospheric path.",
+        "translation": "高緯度入射陽光通常穿過較怎樣的大氣路徑？",
+        "answers": [
+          "longer"
+        ],
+        "note": "longer。高緯度射入大氣的路徑較長、地表投影面積較大，因此單位面積收到的日射通常比低緯少。",
+        "source": "PPT 1.pdf · PDF p.79；MET-1 NOTE(Hank).pdf · PDF p.79",
+        "original": "Figure 7-5: long distance vs short distance.",
+        "kind": "教材自編｜考題預測",
+        "page": "79"
+      },
+      {
+        "id": "MET-PRED-1-A-177",
+        "number": 177,
+        "type": "fill",
+        "prompt": "When the Northern Hemisphere is tilted toward the Sun, it experiences ___.",
+        "translation": "北半球朝向太陽傾斜時是哪個季節？",
+        "answers": [
+          "summer"
+        ],
+        "note": "summer。夏季北半球傾向太陽，太陽角度較高、日照時間長；南半球相反。",
+        "source": "PPT 1.pdf · PDF p.80；MET-1 NOTE(Hank).pdf · PDF p.80",
+        "original": "Figure 7-6: June 22 Summer Solstice.",
+        "kind": "教材自編｜考題預測",
+        "page": "80"
+      },
+      {
+        "id": "MET-PRED-1-A-178",
+        "number": 178,
+        "type": "fill",
+        "prompt": "Earth's rotational axis is tilted about ___ degrees from the perpendicular to its orbital plane.",
+        "translation": "地軸相對公轉平面法線傾角？",
+        "answers": [
+          "23.5",
+          "23½",
+          "23.5°"
+        ],
+        "note": "23.5。日期為教材近似，實際有年度差異。季節主因是地軸傾斜而非日地距離。",
+        "source": "PPT 1.pdf · PDF p.81；MET-1 NOTE(Hank).pdf · PDF p.81",
+        "original": "23½°",
+        "kind": "教材自編｜考題預測",
+        "page": "81"
+      },
+      {
+        "id": "MET-PRED-1-A-179",
+        "number": 179,
+        "type": "fill",
+        "prompt": "The equinox at approximately March 21 is called the ___ equinox.",
+        "translation": "約3月21日的分點名稱？",
+        "answers": [
+          "vernal",
+          "spring"
+        ],
+        "note": "vernal。日期為教材近似，實際有年度差異。季節主因是地軸傾斜而非日地距離。",
+        "source": "PPT 1.pdf · PDF p.81；MET-1 NOTE(Hank).pdf · PDF p.81",
+        "original": "vernal equinox",
+        "kind": "教材自編｜考題預測",
+        "page": "81"
+      },
+      {
+        "id": "MET-PRED-1-A-180",
+        "number": 180,
+        "type": "fill",
+        "prompt": "At an equinox, day and night are approximately ___ hours each.",
+        "translation": "分點晝夜各約幾小時？",
+        "answers": [
+          "12"
+        ],
+        "note": "12。日期為教材近似，實際有年度差異。季節主因是地軸傾斜而非日地距離。",
+        "source": "PPT 1.pdf · PDF p.81；MET-1 NOTE(Hank).pdf · PDF p.81",
+        "original": "Day and night are of equal length (12 hours)",
+        "kind": "教材自編｜考題預測",
+        "page": "81"
+      },
+      {
+        "id": "MET-PRED-1-A-181",
+        "number": 181,
+        "type": "fill",
+        "prompt": "The closest point of Earth's orbit to the Sun is the ___.",
+        "translation": "地球公轉距太陽最近處英文？",
+        "answers": [
+          "perihelion"
+        ],
+        "note": "perihelion。北半球冬季附近地球反而較接近太陽；說明季節主要取決於地軸傾斜。",
+        "source": "PPT 1.pdf · PDF p.82；MET-1 NOTE(Hank).pdf · PDF p.82",
+        "original": "圖示：近日點；英文術語補充。",
+        "kind": "教材自編｜考題預測",
+        "page": "82"
+      },
+      {
+        "id": "MET-PRED-1-A-182",
+        "number": 182,
+        "type": "fill",
+        "prompt": "The farthest point is the ___.",
+        "translation": "地球公轉距太陽最遠處英文？",
+        "answers": [
+          "aphelion"
+        ],
+        "note": "aphelion。北半球冬季附近地球反而較接近太陽；說明季節主要取決於地軸傾斜。",
+        "source": "PPT 1.pdf · PDF p.82；MET-1 NOTE(Hank).pdf · PDF p.82",
+        "original": "圖示：遠日點；英文術語補充。",
+        "kind": "教材自編｜考題預測",
+        "page": "82"
+      },
+      {
+        "id": "MET-PRED-1-A-183",
+        "number": 183,
+        "type": "fill",
+        "prompt": "The warmest days occur ___ the summer solstice.",
+        "translation": "最暖日期通常在夏至前或後？",
+        "answers": [
+          "after"
+        ],
+        "note": "after。夏至後若吸收能量仍大於放出，地表繼續升溫；冬季反之。",
+        "source": "PPT 1.pdf · PDF p.83；MET-1 NOTE(Hank).pdf · PDF p.83",
+        "original": "warmest ... days ... occur after the summer ... solstice.",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-1-A-184",
+        "number": 184,
+        "type": "fill",
+        "prompt": "The delay is caused by the time required for heat ___ processes.",
+        "translation": "造成季節溫度延遲的是何種過程所需時間？",
+        "answers": [
+          "flow",
+          "transfer"
+        ],
+        "note": "flow。夏至後若吸收能量仍大於放出，地表繼續升溫；冬季反之。",
+        "source": "PPT 1.pdf · PDF p.83；MET-1 NOTE(Hank).pdf · PDF p.83",
+        "original": "time lag necessary for heat flow processes",
+        "kind": "教材自編｜考題預測",
+        "page": "83"
+      },
+      {
+        "id": "MET-PRED-1-A-185",
+        "number": 185,
+        "type": "fill",
+        "prompt": "An instrument that continuously records temperature is a ___.",
+        "translation": "連續記錄溫度的儀器？",
+        "answers": [
+          "thermograph"
+        ],
+        "note": "thermograph。不同於單次讀值的 thermometer，thermograph 能隨時間繪出溫度變化。",
+        "source": "PPT 1.pdf · PDF p.84；MET-1 NOTE(Hank).pdf · PDF p.84",
+        "original": "Thermograph – records temperature",
+        "kind": "教材自編｜考題預測",
+        "page": "84"
+      },
+      {
+        "id": "MET-PRED-1-A-186",
+        "number": 186,
+        "type": "fill",
+        "prompt": "An instrument shelter shields the thermometer from direct ___ radiation.",
+        "translation": "百葉箱遮蔽溫度計免受何種直接輻射影響？",
+        "answers": [
+          "solar",
+          "sunlight"
+        ],
+        "note": "solar。遮蔽直射太陽及降水、保持通風，可讓儀器更接近測量環境空氣溫度而非被日射加熱的溫度。",
+        "source": "PPT 1.pdf · PDF p.85；MET-1 NOTE(Hank).pdf · PDF p.85",
+        "original": "Instrument shelter; Hank p.85 annotation and diagram.",
+        "kind": "教材自編｜考題預測",
+        "page": "85"
+      },
+      {
+        "id": "MET-PRED-1-A-187",
+        "number": 187,
+        "type": "fill",
+        "prompt": "The maximum daytime temperature usually occurs ___ solar noon.",
+        "translation": "日最高溫通常在太陽正午之前或之後？",
+        "answers": [
+          "after"
+        ],
+        "note": "after。溫度變化取決於淨輻射和其他熱交換；最高溫晚於最大日射，最低溫在日出前後。",
+        "source": "PPT 1.pdf · PDF p.86；MET-1 NOTE(Hank).pdf · PDF p.86",
+        "original": "Figure 7.6: Clear Sky Diurnal Temperature and Radiation Variations Over Land.",
+        "kind": "教材自編｜考題預測",
+        "page": "86"
+      },
+      {
+        "id": "MET-PRED-1-A-188",
+        "number": 188,
+        "type": "fill",
+        "prompt": "The delay between maximum solar radiation and maximum temperature is called ___.",
+        "translation": "最大日射與最高氣溫間延遲名稱？",
+        "answers": [
+          "lag of the maximum"
+        ],
+        "note": "lag of the maximum。日出後地表仍可能短暫淨失熱，直到入射能量超過散熱，最低溫才出現；實際時間因天氣與地表而異。",
+        "source": "PPT 1.pdf · PDF p.87；MET-1 NOTE(Hank).pdf · PDF p.87",
+        "original": "lag of the maximum",
+        "kind": "教材自編｜考題預測",
+        "page": "87"
+      },
+      {
+        "id": "MET-PRED-1-A-189",
+        "number": 189,
+        "type": "fill",
+        "prompt": "The lecture gives the usual maximum temperature time as ___ to 5 PM.",
+        "translation": "講義指出最高溫時段為下午幾點至5點？",
+        "answers": [
+          "2",
+          "2 PM",
+          "14:00"
+        ],
+        "note": "2。日出後地表仍可能短暫淨失熱，直到入射能量超過散熱，最低溫才出現；實際時間因天氣與地表而異。",
+        "source": "PPT 1.pdf · PDF p.87；MET-1 NOTE(Hank).pdf · PDF p.87",
+        "original": "Maximum temperature happens during in 2 P.M. and 5 P.M.",
+        "kind": "教材自編｜考題預測",
+        "page": "87"
+      },
+      {
+        "id": "MET-PRED-1-A-190",
+        "number": 190,
+        "type": "fill",
+        "prompt": "According to the slide, minimum temperature occurs just after ___.",
+        "translation": "按講義最低溫發生在何時之後？",
+        "answers": [
+          "sunrise"
+        ],
+        "note": "sunrise。日出後地表仍可能短暫淨失熱，直到入射能量超過散熱，最低溫才出現；實際時間因天氣與地表而異。",
+        "source": "PPT 1.pdf · PDF p.87；MET-1 NOTE(Hank).pdf · PDF p.87",
+        "original": "Minimum temperature happens after sunrise.",
+        "kind": "教材自編｜考題預測",
+        "page": "87"
+      },
+      {
+        "id": "MET-PRED-1-A-191",
+        "number": 191,
+        "type": "fill",
+        "prompt": "The single greatest cause of temperature differences is the receipt of ___ radiation.",
+        "translation": "影響氣溫差異最大的單一原因？",
+        "answers": [
+          "solar",
+          "sun"
+        ],
+        "note": "solar。同一緯度受不同海陸性質、洋流、地形高度、盛行風等影響。",
+        "source": "PPT 1.pdf · PDF p.88；MET-1 NOTE(Hank).pdf · PDF p.88",
+        "original": "receipt of solar radiation",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-1-A-192",
+        "number": 192,
+        "type": "fill",
+        "prompt": "Sun angle and daylight length are functions of ___.",
+        "translation": "太陽角與白晝長度受何地理因素控制？",
+        "answers": [
+          "latitude"
+        ],
+        "note": "latitude。同一緯度受不同海陸性質、洋流、地形高度、盛行風等影響。",
+        "source": "PPT 1.pdf · PDF p.88；MET-1 NOTE(Hank).pdf · PDF p.88",
+        "original": "Sun angle and length of daylight are a function of latitude.",
+        "kind": "教材自編｜考題預測",
+        "page": "88"
+      },
+      {
+        "id": "MET-PRED-1-A-193",
+        "number": 193,
+        "type": "fill",
+        "prompt": "Apart from solar radiation, differential heating of land and ___ affects temperature.",
+        "translation": "除太陽輻射外，陸地與什麼的差異加熱會影響氣溫？",
+        "answers": [
+          "water",
+          "sea",
+          "ocean"
+        ],
+        "note": "water。Hank 強調四項需背；水比熱高、洋流搬運熱量、高度影響氣溫，風向與地理位置控制海洋調節作用。",
+        "source": "PPT 1.pdf · PDF p.89；MET-1 NOTE(Hank).pdf · PDF p.89",
+        "original": "Differential heating of land and water.",
+        "kind": "教材自編｜考題預測",
+        "page": "89"
+      },
+      {
+        "id": "MET-PRED-1-A-194",
+        "number": 194,
+        "type": "fill",
+        "prompt": "Continuous ocean-water transport of heat is associated with ocean ___.",
+        "translation": "海水持續搬運熱量的因素？",
+        "answers": [
+          "currents",
+          "current"
+        ],
+        "note": "currents。Hank 強調四項需背；水比熱高、洋流搬運熱量、高度影響氣溫，風向與地理位置控制海洋調節作用。",
+        "source": "PPT 1.pdf · PDF p.89；MET-1 NOTE(Hank).pdf · PDF p.89",
+        "original": "Ocean currents.",
+        "kind": "教材自編｜考題預測",
+        "page": "89"
+      },
+      {
+        "id": "MET-PRED-1-A-195",
+        "number": 195,
+        "type": "fill",
+        "prompt": "A high mountain city may be cooler than a coastal city at the same latitude because of ___.",
+        "translation": "同緯度高山城市較冷與哪個因素有關？",
+        "answers": [
+          "altitude",
+          "elevation"
+        ],
+        "note": "altitude。Hank 強調四項需背；水比熱高、洋流搬運熱量、高度影響氣溫，風向與地理位置控制海洋調節作用。",
+        "source": "PPT 1.pdf · PDF p.89；MET-1 NOTE(Hank).pdf · PDF p.89",
+        "original": "Altitude.",
+        "kind": "教材自編｜考題預測",
+        "page": "89"
+      },
+      {
+        "id": "MET-PRED-1-A-196",
+        "number": 196,
+        "type": "fill",
+        "prompt": "At 45° latitude, the table shows a larger annual temperature range in the ___ Hemisphere.",
+        "translation": "45° 緯度表中何半球年溫差較大？",
+        "answers": [
+          "Northern",
+          "north",
+          "NH"
+        ],
+        "note": "Northern。Hank：緯度升高，平均氣溫通常降低、季節溫差增大；南半球海洋面積更大，整體振幅較小，但表中個別數值不必單調。",
+        "source": "PPT 1.pdf · PDF p.90；MET-1 NOTE(Hank).pdf · PDF p.90",
+        "original": "45°: N.H. 23, S.H. 6.",
+        "kind": "教材自編｜考題預測",
+        "page": "90"
+      },
+      {
+        "id": "MET-PRED-1-A-197",
+        "number": 197,
+        "type": "fill",
+        "prompt": "In the table, Northern Hemisphere annual temperature range at 60° is ___.",
+        "translation": "60°北半球表列年溫差？",
+        "answers": [
+          "30"
+        ],
+        "note": "30。Hank：緯度升高，平均氣溫通常降低、季節溫差增大；南半球海洋面積更大，整體振幅較小，但表中個別數值不必單調。",
+        "source": "PPT 1.pdf · PDF p.90；MET-1 NOTE(Hank).pdf · PDF p.90",
+        "original": "Latitude 60 / N.H. 30.",
+        "kind": "教材自編｜考題預測",
+        "page": "90"
+      },
+      {
+        "id": "MET-PRED-1-A-198",
+        "number": 198,
+        "type": "fill",
+        "prompt": "An ocean current is continuous, directed movement of ocean ___.",
+        "translation": "洋流是何物質持續有方向的運動？",
+        "answers": [
+          "water"
+        ],
+        "note": "water。教材例子是簡化敘述：洋流使溫度偏離單純緯度預期；夏威夷氣候也受信風與海洋調節，不應只歸因單一洋流。",
+        "source": "PPT 1.pdf · PDF p.91；MET-1 NOTE(Hank).pdf · PDF p.91",
+        "original": "continuous, directed movement of ocean water.",
+        "kind": "教材自編｜考題預測",
+        "page": "91"
+      },
+      {
+        "id": "MET-PRED-1-A-199",
+        "number": 199,
+        "type": "fill",
+        "prompt": "Ocean currents redistribute ___ between different latitudes.",
+        "translation": "洋流在不同緯度間重新分配何者？",
+        "answers": [
+          "heat",
+          "thermal energy"
+        ],
+        "note": "heat。洋流可將低緯熱量運往高緯，也可將高緯冷水帶到較低緯。",
+        "source": "PPT 1.pdf · PDF p.92；MET-1 NOTE(Hank).pdf · PDF p.92",
+        "original": "Global ocean current diagram.",
+        "kind": "教材自編｜考題預測",
+        "page": "92"
+      },
+      {
+        "id": "MET-PRED-1-A-200",
+        "number": 200,
+        "type": "fill",
+        "prompt": "The warm northward current near Japan is the ___ Current.",
+        "translation": "日本附近向北的暖流？",
+        "answers": [
+          "Kuroshio",
+          "Kuroshio current"
+        ],
+        "note": "Kuroshio。暖流黑潮與冷流親潮交會，形成強烈海面溫度梯度；注意以圖示方向判讀，不混淆中文名稱。",
+        "source": "PPT 1.pdf · PDF p.93；MET-1 NOTE(Hank).pdf · PDF p.93",
+        "original": "Kuroshio Current, Running northward off the coast of Japan",
+        "kind": "教材自編｜考題預測",
+        "page": "93"
+      },
+      {
+        "id": "MET-PRED-1-A-201",
+        "number": 201,
+        "type": "fill",
+        "prompt": "The southward cold current near Japan is the ___ Current.",
+        "translation": "日本附近向南的冷流？",
+        "answers": [
+          "Oyashio",
+          "Oyashio current"
+        ],
+        "note": "Oyashio。暖流黑潮與冷流親潮交會，形成強烈海面溫度梯度；注意以圖示方向判讀，不混淆中文名稱。",
+        "source": "PPT 1.pdf · PDF p.93；MET-1 NOTE(Hank).pdf · PDF p.93",
+        "original": "Oyashio current ... a cold current that flows south",
+        "kind": "教材自編｜考題預測",
+        "page": "93"
+      },
+      {
+        "id": "MET-PRED-1-A-202",
+        "number": 202,
+        "type": "fill",
+        "prompt": "Of Quito and Guayaquil, ___ is cooler on annual average.",
+        "translation": "兩城市何者年平均溫度較低？",
+        "answers": [
+          "Quito"
+        ],
+        "note": "Quito。接近相同緯度時，高海拔通常較冷。兩地平均差不能直接當作同一時空的實測 ELR。",
+        "source": "PPT 1.pdf · PDF p.94；MET-1 NOTE(Hank).pdf · PDF p.94",
+        "original": "Quito’s mean of 13.3°C",
+        "kind": "教材自編｜考題預測",
+        "page": "94"
+      },
+      {
+        "id": "MET-PRED-1-A-203",
+        "number": 203,
+        "type": "fill",
+        "prompt": "The difference in the two annual mean temperatures is ___°C.",
+        "translation": "兩地年平均氣溫差？",
+        "answers": [
+          "12.2"
+        ],
+        "note": "12.2。接近相同緯度時，高海拔通常較冷。兩地平均差不能直接當作同一時空的實測 ELR。",
+        "source": "PPT 1.pdf · PDF p.94；MET-1 NOTE(Hank).pdf · PDF p.94",
+        "original": "25.5−13.3=12.2°C",
+        "kind": "教材自編｜考題預測",
+        "page": "94"
+      },
+      {
+        "id": "MET-PRED-1-A-204",
+        "number": 204,
+        "type": "fill",
+        "prompt": "Without knowing the actual ELR, a mountain-top temperature estimate using ISA is not ___.",
+        "translation": "不知道實際 ELR，ISA 山頂氣溫估算不是什麼？",
+        "answers": [
+          "guaranteed",
+          "certain",
+          "exact",
+          "reliable"
+        ],
+        "note": "guaranteed。Hank 註記實際 ELR 不固定，不能保證山頂低於 0°C。其他高度若未給地面溫度、ELR 或 ISA 條件，答案不唯一；以下題目明確假設 ISA。",
+        "source": "PPT 1.pdf · PDF p.95；MET-1 NOTE(Hank).pdf · PDF p.95",
+        "original": "p.95 true/false exercise; Hank note: 實際環境變化.",
+        "kind": "教材自編｜考題預測",
+        "page": "95"
+      },
+      {
+        "id": "MET-PRED-1-A-205",
+        "number": 205,
+        "type": "fill",
+        "prompt": "Assuming ISA with 2°C/1,000 ft, temperature at 18,000 ft is ___°C.",
+        "translation": "假設 ISA，18,000 ft 氣溫？",
+        "answers": [
+          "-21",
+          "−21"
+        ],
+        "note": "-21。Hank 註記實際 ELR 不固定，不能保證山頂低於 0°C。其他高度若未給地面溫度、ELR 或 ISA 條件，答案不唯一；以下題目明確假設 ISA。",
+        "source": "PPT 1.pdf · PDF p.95；MET-1 NOTE(Hank).pdf · PDF p.95",
+        "original": "15−2×18=−21°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "95"
+      },
+      {
+        "id": "MET-PRED-1-A-206",
+        "number": 206,
+        "type": "fill",
+        "prompt": "Assuming ISA with 2°C/1,000 ft, temperature at 30,000 ft is ___°C.",
+        "translation": "假設 ISA，30,000 ft 氣溫？",
+        "answers": [
+          "-45",
+          "−45"
+        ],
+        "note": "-45。Hank 註記實際 ELR 不固定，不能保證山頂低於 0°C。其他高度若未給地面溫度、ELR 或 ISA 條件，答案不唯一；以下題目明確假設 ISA。",
+        "source": "PPT 1.pdf · PDF p.95；MET-1 NOTE(Hank).pdf · PDF p.95",
+        "original": "15−2×30=−45°C.",
+        "kind": "教材自編｜考題預測",
+        "page": "95"
+      },
+      {
+        "id": "MET-PRED-1-A-207",
+        "number": 207,
+        "type": "fill",
+        "prompt": "A windward coastal location often has cool summers and ___ winters.",
+        "translation": "迎風海岸通常夏季涼爽、冬季如何？",
+        "answers": [
+          "mild",
+          "moderate"
+        ],
+        "note": "mild。海風將海洋調節效應向內陸輸送；山地背風側較少受海洋影響。",
+        "source": "PPT 1.pdf · PDF p.96；MET-1 NOTE(Hank).pdf · PDF p.96",
+        "original": "cool summers and mild winters.",
+        "kind": "教材自編｜考題預測",
+        "page": "96"
+      },
+      {
+        "id": "MET-PRED-1-A-208",
+        "number": 208,
+        "type": "fill",
+        "prompt": "A leeward coastal situation has a more ___ temperature regime.",
+        "translation": "背風海岸具有哪種氣候特性？",
+        "answers": [
+          "continental"
+        ],
+        "note": "continental。海風將海洋調節效應向內陸輸送；山地背風側較少受海洋影響。",
+        "source": "PPT 1.pdf · PDF p.96；MET-1 NOTE(Hank).pdf · PDF p.96",
+        "original": "more continental temperature.",
+        "kind": "教材自編｜考題預測",
+        "page": "96"
+      },
+      {
+        "id": "MET-PRED-1-A-209",
+        "number": 209,
+        "type": "fill",
+        "prompt": "A westerly wind blows from the ___.",
+        "translation": "西風從哪個方向吹來？",
+        "answers": [
+          "west",
+          "western"
+        ],
+        "note": "west。westerly 是從西方吹來；西側海岸受海風時為迎風，背風位置需依風向及地形判定。",
+        "source": "PPT 1.pdf · PDF p.97；MET-1 NOTE(Hank).pdf · PDF p.97",
+        "original": "Prevailing westerly winds.",
+        "kind": "教材自編｜考題預測",
+        "page": "97"
+      },
+      {
+        "id": "MET-PRED-1-A-210",
+        "number": 210,
+        "type": "fill",
+        "prompt": "Which city has the larger seasonal temperature range, Seattle or Spokane? ___",
+        "translation": "哪個城市季節溫差比較大？",
+        "answers": [
+          "Spokane"
+        ],
+        "note": "Spokane。同地區不同風向與地形位置影響海洋調節；Seattle 1月4°C、7月17°C，Spokane 1月−3°C、7月21°C，年溫幅後者較大。",
+        "source": "PPT 1.pdf · PDF p.98；MET-1 NOTE(Hank).pdf · PDF p.98",
+        "original": "Seattle (Windward), Spokane (Leeward).",
+        "kind": "教材自編｜考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-1-A-211",
+        "number": 211,
+        "type": "fill",
+        "prompt": "Spokane is ___°C warmer than Seattle in July.",
+        "translation": "Spokane 七月比 Seattle 暖幾度？",
+        "answers": [
+          "4"
+        ],
+        "note": "4。同地區不同風向與地形位置影響海洋調節；Seattle 1月4°C、7月17°C，Spokane 1月−3°C、7月21°C，年溫幅後者較大。",
+        "source": "PPT 1.pdf · PDF p.98；MET-1 NOTE(Hank).pdf · PDF p.98",
+        "original": "4°C warmer than Seattle in Jul.",
+        "kind": "教材自編｜考題預測",
+        "page": "98"
+      },
+      {
+        "id": "MET-PRED-1-A-212",
+        "number": 212,
+        "type": "fill",
+        "prompt": "More tightly spaced isotherms indicate a ___ temperature gradient.",
+        "translation": "等溫線越密代表溫度梯度如何？",
+        "answers": [
+          "larger",
+          "steeper",
+          "stronger",
+          "greater"
+        ],
+        "note": "larger。Hank：等溫線連接同溫點；兩個觀測點之間可插值。線越密，溫度梯度通常越大。",
+        "source": "PPT 1.pdf · PDF p.99；MET-1 NOTE(Hank).pdf · PDF p.99",
+        "original": "MET-1 NOTE(Hank).pdf p.99: 等溫線越密，temperature gradient 越大.",
+        "kind": "教材自編｜考題預測",
+        "page": "99"
+      },
+      {
+        "id": "MET-PRED-1-A-213",
+        "number": 213,
+        "type": "fill",
+        "prompt": "Temperature gradient is the change of temperature per unit ___.",
+        "translation": "溫度梯度是溫度變化除以何者？",
+        "answers": [
+          "distance"
+        ],
+        "note": "distance。公式 ΔT/Δdistance；例如50 km內差 10°C，梯度大小 0.2°C/km。",
+        "source": "PPT 1.pdf · PDF p.100；MET-1 NOTE(Hank).pdf · PDF p.100",
+        "original": "Temperature gradient is the degree of temperature change per distance.",
+        "kind": "教材自編｜考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-1-A-214",
+        "number": 214,
+        "type": "fill",
+        "prompt": "Meteorological fronts often have a relatively ___ horizontal temperature gradient.",
+        "translation": "鋒面水平溫度梯度通常怎樣？",
+        "answers": [
+          "large",
+          "high",
+          "strong",
+          "steep"
+        ],
+        "note": "large。公式 ΔT/Δdistance；例如50 km內差 10°C，梯度大小 0.2°C/km。",
+        "source": "PPT 1.pdf · PDF p.100；MET-1 NOTE(Hank).pdf · PDF p.100",
+        "original": "horizontal temperature gradient may reach relatively high values",
+        "kind": "教材自編｜考題預測",
+        "page": "100"
+      },
+      {
+        "id": "MET-PRED-1-A-215",
+        "number": 215,
+        "type": "fill",
+        "prompt": "The lines connecting equal observed temperatures on a weather map are ___.",
+        "translation": "天氣圖上連接相同溫度的線叫什麼？",
+        "answers": [
+          "isotherms",
+          "isotherm"
+        ],
+        "note": "isotherms。將測站觀測值插值、繪等溫線，可識別溫度梯度與可能的氣團邊界。鋒面仍要合看風、壓力、露點等。",
+        "source": "PPT 1.pdf · PDF p.101；MET-1 NOTE(Hank).pdf · PDF p.101",
+        "original": "p.101 Distribution of Temperature and p.99 isotherm.",
+        "kind": "教材自編｜考題預測",
+        "page": "101"
+      },
+      {
+        "id": "MET-PRED-1-A-216",
+        "number": 216,
+        "type": "fill",
+        "prompt": "World isotherms tend to extend in an east–___ direction.",
+        "translation": "全球等溫線大致東向哪個方向？",
+        "answers": [
+          "west"
+        ],
+        "note": "west。海洋調節強而南半球海洋面積廣，使等溫線較平順。",
+        "source": "PPT 1.pdf · PDF p.102；MET-1 NOTE(Hank).pdf · PDF p.102",
+        "original": "Isotherms - east and west.",
+        "kind": "教材自編｜考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-1-A-217",
+        "number": 217,
+        "type": "fill",
+        "prompt": "The north-south seasonal shift of isotherms is generally greater over ___ than over oceans.",
+        "translation": "等溫線南北季節位移在哪類地表更大？",
+        "answers": [
+          "continents",
+          "land",
+          "the continents"
+        ],
+        "note": "continents。海洋調節強而南半球海洋面積廣，使等溫線較平順。",
+        "source": "PPT 1.pdf · PDF p.102；MET-1 NOTE(Hank).pdf · PDF p.102",
+        "original": "North-south migration of greater over the continent than over the oceans.",
+        "kind": "教材自編｜考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-1-A-218",
+        "number": 218,
+        "type": "fill",
+        "prompt": "Isotherms are generally more regular in the ___ Hemisphere.",
+        "translation": "哪個半球的等溫線通常較規律？",
+        "answers": [
+          "Southern",
+          "south",
+          "SH"
+        ],
+        "note": "Southern。海洋調節強而南半球海洋面積廣，使等溫線較平順。",
+        "source": "PPT 1.pdf · PDF p.102；MET-1 NOTE(Hank).pdf · PDF p.102",
+        "original": "Isotherms in Southern hemisphere are much more regular.",
+        "kind": "教材自編｜考題預測",
+        "page": "102"
+      },
+      {
+        "id": "MET-PRED-1-A-219",
+        "number": 219,
+        "type": "fill",
+        "prompt": "January is winter in the ___ Hemisphere.",
+        "translation": "一月是哪個半球的冬季？",
+        "answers": [
+          "Northern",
+          "north"
+        ],
+        "note": "Northern。一月為北半球冬季，陸地冷卻較強；等溫線在陸地上比海洋更彎曲。",
+        "source": "PPT 1.pdf · PDF p.103；MET-1 NOTE(Hank).pdf · PDF p.103",
+        "original": "全球一月平均氣溫分布，與 p.81 季節圖相對照。",
+        "kind": "教材自編｜考題預測",
+        "page": "103"
+      },
+      {
+        "id": "MET-PRED-1-A-220",
+        "number": 220,
+        "type": "fill",
+        "prompt": "Compared with January, isotherms generally shift ___ in the Northern Hemisphere during July.",
+        "translation": "七月與一月比較，北半球等溫線大致向何方遷移？",
+        "answers": [
+          "north",
+          "northward",
+          "poleward"
+        ],
+        "note": "north。七月是北半球夏季，等溫線多往北遷移；比較一月及七月可觀察海陸差異。",
+        "source": "PPT 1.pdf · PDF p.104；MET-1 NOTE(Hank).pdf · PDF p.104",
+        "original": "全球七月平均氣溫分布，及 p.102 季節位移。",
+        "kind": "教材自編｜考題預測",
+        "page": "104"
       }
     ],
     "pageNotes": {
@@ -3117,6 +4208,405 @@
         ],
         "explanation": "Hank：下面減上面；ELR=0 等溫，ELR<0 逆溫。ELR = (Tlow−Thigh)/(zhigh−zlow)。ELR 越大通常越容易對流，但需與 DALR/SALR 比較判斷穩定性。",
         "source": "PPT 1.pdf · PDF p.65；MET-1 NOTE(Hank).pdf · PDF p.65"
+      },
+      "66": {
+        "title": "ELR calculation｜環境直減率計算",
+        "translation": "計算 ELR：表中低點 2,000 ft、高點 5,000 ft，各組溫度見表。",
+        "translationParagraphs": [
+          "計算 ELR：表中低點 2,000 ft、高點 5,000 ft，各組溫度見表。"
+        ],
+        "explanation": "Hank 筆記採下方氣溫減上方氣溫，再除以 3（高度差 3,000 ft），單位 °C/1,000 ft。12 組依序為 2、2、1、14/3、2、1、3、7/3、4、5/3、0、−5/3。",
+        "source": "PPT 1.pdf · PDF p.66；MET-1 NOTE(Hank).pdf · PDF p.66"
+      },
+      "67": {
+        "title": "Heat Imbalances｜地球大氣熱量失衡",
+        "translation": "地球表面各處的輻射加熱及冷卻速率不相等。\n吸收入射太陽輻射造成加熱，放出地球輻射則造成冷卻。\n加熱及冷卻速率不平衡造成溫度梯度。",
+        "translationParagraphs": [
+          "地球表面各處的輻射加熱及冷卻速率不相等。",
+          "吸收入射太陽輻射造成加熱，放出地球輻射則造成冷卻。",
+          "加熱及冷卻速率不平衡造成溫度梯度。"
+        ],
+        "explanation": "Hank 標註 terrestrial radiation 為 longwave radiation；溫度差進而造成氣壓場差異及大氣運動。",
+        "source": "PPT 1.pdf · PDF p.67；MET-1 NOTE(Hank).pdf · PDF p.67"
+      },
+      "69": {
+        "title": "Energy Balance｜地球大氣能量平衡",
+        "translation": "地球大氣能量平衡來自吸收的太陽輻射與地球向太空放出的輻射相抵。\n地球維持穩定的平均溫度。\n吸收試圖由地球逸向太空的紅外線對全球能量平衡尤其重要。\n溫室效應（greenhouse effect）。\n講義以無大氣月球 −18°C（0°F）作對照。\n地球平均地表溫度則約為 15°C（59°F）。",
+        "translationParagraphs": [
+          "地球大氣能量平衡來自吸收的太陽輻射與地球向太空放出的輻射相抵。",
+          "地球維持穩定的平均溫度。",
+          "吸收試圖由地球逸向太空的紅外線對全球能量平衡尤其重要。",
+          "溫室效應（greenhouse effect）。",
+          "講義以無大氣月球 −18°C（0°F）作對照。",
+          "地球平均地表溫度則約為 15°C（59°F）。"
+        ],
+        "explanation": "−18°C 更適合解讀為地球理想有效輻射溫度，講義將其用作月球對照不宜當成實際月表平均溫度。溫室氣體吸收及再放射長波輻射，使地表比無溫室效應的模型暖。",
+        "source": "PPT 1.pdf · PDF p.69；MET-1 NOTE(Hank).pdf · PDF p.69"
+      },
+      "70": {
+        "title": "Greenhouse Effect｜溫室效應",
+        "translation": "什麼是溫室效應？\n講義所列近似貢獻：水氣 60%。\n二氧化碳（CO₂）20%。",
+        "translationParagraphs": [
+          "什麼是溫室效應？",
+          "講義所列近似貢獻：水氣 60%。",
+          "二氧化碳（CO₂）20%。"
+        ],
+        "explanation": "比例僅為本講義簡化示意，實際貢獻依定義、雲及吸收光譜重疊而異，不是大氣體積組成比例。",
+        "source": "PPT 1.pdf · PDF p.70；MET-1 NOTE(Hank).pdf · PDF p.70"
+      },
+      "71": {
+        "title": "Greenhouse Effect｜定義",
+        "translation": "溫室效應是地球表面及低層大氣的增暖作用，並傾向隨大氣二氧化碳增加而加強。",
+        "translationParagraphs": [
+          "溫室效應是地球表面及低層大氣的增暖作用，並傾向隨大氣二氧化碳增加而加強。"
+        ],
+        "explanation": "主要機制是大氣對長波輻射的吸收與再放射。",
+        "source": "PPT 1.pdf · PDF p.71；MET-1 NOTE(Hank).pdf · PDF p.71"
+      },
+      "72": {
+        "title": "Shortwave and Longwave｜短波與長波",
+        "translation": "約一半太陽能到達地表（圖示近似）。\n短波輻射（short-wave radiation）。\n大部分到達地表的輻射被地表吸收並使地表升溫。\n地表發射紅外線（長波輻射）。\n部分紅外線被溫室氣體吸收。\n效果是使地表及低層大氣升溫。",
+        "translationParagraphs": [
+          "約一半太陽能到達地表（圖示近似）。",
+          "短波輻射（short-wave radiation）。",
+          "大部分到達地表的輻射被地表吸收並使地表升溫。",
+          "地表發射紅外線（長波輻射）。",
+          "部分紅外線被溫室氣體吸收。",
+          "效果是使地表及低層大氣升溫。"
+        ],
+        "explanation": "太陽短波入射，地球長波放出；溫室氣體改變紅外線向太空逸散的效率。",
+        "source": "PPT 1.pdf · PDF p.72；MET-1 NOTE(Hank).pdf · PDF p.72"
+      },
+      "73": {
+        "title": "Cloud cover｜夜間輻射冷卻",
+        "translation": "雲量影響（cloud cover influence）。\n雲可阻擋部分日射。\n雲可減少地球能量向外逸散，與溫室效應相關。",
+        "translationParagraphs": [
+          "雲量影響（cloud cover influence）。",
+          "雲可阻擋部分日射。",
+          "雲可減少地球能量向外逸散，與溫室效應相關。"
+        ],
+        "explanation": "白天雲減少太陽加熱；夜間雲吸收並向下再放射紅外線，因此相較無雲夜晚，地表散熱較慢。圖示晴夜25°F、部分雲35°F、陰天45°F。",
+        "source": "PPT 1.pdf · PDF p.73；MET-1 NOTE(Hank).pdf · PDF p.73"
+      },
+      "74": {
+        "title": "Clear versus Overcast｜晴天與陰天",
+        "translation": "圖示比較晴天實線和陰天虛線的日溫變化。",
+        "translationParagraphs": [
+          "圖示比較晴天實線和陰天虛線的日溫變化。"
+        ],
+        "explanation": "Hank 註記：晴天日溫差較大；陰天日溫差小。白天雲阻擋日射，夜間減少冷卻。",
+        "source": "PPT 1.pdf · PDF p.74；MET-1 NOTE(Hank).pdf · PDF p.74"
+      },
+      "75": {
+        "title": "Thermal development｜熱泡發展",
+        "translation": "圖 7-3：地表受熱後形成暖空氣熱泡，隨時間發展、上升，周圍冷空氣補入。",
+        "translationParagraphs": [
+          "圖 7-3：地表受熱後形成暖空氣熱泡，隨時間發展、上升，周圍冷空氣補入。"
+        ],
+        "explanation": "暖的空氣相對較輕，受到浮力上升，可產生 convective turbulence。",
+        "source": "PPT 1.pdf · PDF p.75；MET-1 NOTE(Hank).pdf · PDF p.75"
+      },
+      "76": {
+        "title": "Atmospheric convection｜大氣對流圖",
+        "translation": "圖 7-4：地表加熱形成上升氣流，部分氣流可凝結形成積狀雲。",
+        "translationParagraphs": [
+          "圖 7-4：地表加熱形成上升氣流，部分氣流可凝結形成積狀雲。"
+        ],
+        "explanation": "Hank 標記 convective cloud。空氣上升絕熱冷卻至飽和後凝結，若水氣不足可無雲。",
+        "source": "PPT 1.pdf · PDF p.76；MET-1 NOTE(Hank).pdf · PDF p.76"
+      },
+      "77": {
+        "title": "Latent Heat｜潛熱",
+        "translation": "水相變伴隨潛熱交換。\n延伸教材：PPT 2 Chapter 6 Water Vapor。\n形成雲時水氣改變狀態，並將潛熱釋放至大氣。\n在此過程，額外熱量從地表傳遞到大氣。",
+        "translationParagraphs": [
+          "水相變伴隨潛熱交換。",
+          "延伸教材：PPT 2 Chapter 6 Water Vapor。",
+          "形成雲時水氣改變狀態，並將潛熱釋放至大氣。",
+          "在此過程，額外熱量從地表傳遞到大氣。"
+        ],
+        "explanation": "蒸發吸熱，凝結放熱；潛熱傳遞讓地表能量隨水氣運至高空。",
+        "source": "PPT 1.pdf · PDF p.77；MET-1 NOTE(Hank).pdf · PDF p.77"
+      },
+      "78": {
+        "title": "Latitude Heat Imbalance｜緯度熱量失衡",
+        "translation": "赤道地區太陽天頂角較小，太陽比極地更接近正上方。\n造成赤道至兩極熱量失衡及溫度梯度。\n較高緯度每年冷卻速率超過加熱速率。\n全球各緯度平均而言，入射太陽能必須與向外地球輻射相平衡，否則不能維持平均氣溫恆定。\n約南北緯 35° 為入射與放出輻射相等的區域（講義近似）。",
+        "translationParagraphs": [
+          "赤道地區太陽天頂角較小，太陽比極地更接近正上方。",
+          "造成赤道至兩極熱量失衡及溫度梯度。",
+          "較高緯度每年冷卻速率超過加熱速率。",
+          "全球各緯度平均而言，入射太陽能必須與向外地球輻射相平衡，否則不能維持平均氣溫恆定。",
+          "約南北緯 35° 為入射與放出輻射相等的區域（講義近似）。"
+        ],
+        "explanation": "低緯熱量盈餘、高緯熱量赤字；大氣與海洋環流輸送熱量。35° 是近似分界，非每天固定不變。",
+        "source": "PPT 1.pdf · PDF p.78；MET-1 NOTE(Hank).pdf · PDF p.78"
+      },
+      "79": {
+        "title": "Zenith angle and latitude｜天頂角與緯度",
+        "translation": "圖 7-5：隨緯度變化的太陽天頂角。",
+        "translationParagraphs": [
+          "圖 7-5：隨緯度變化的太陽天頂角。"
+        ],
+        "explanation": "高緯度射入大氣的路徑較長、地表投影面積較大，因此單位面積收到的日射通常比低緯少。",
+        "source": "PPT 1.pdf · PDF p.79；MET-1 NOTE(Hank).pdf · PDF p.79"
+      },
+      "80": {
+        "title": "Seasonal Solar Angle｜季節性天頂角",
+        "translation": "圖 7-6：北半球季節與太陽天頂角，標出春分、夏至、秋分、冬至。",
+        "translationParagraphs": [
+          "圖 7-6：北半球季節與太陽天頂角，標出春分、夏至、秋分、冬至。"
+        ],
+        "explanation": "夏季北半球傾向太陽，太陽角度較高、日照時間長；南半球相反。",
+        "source": "PPT 1.pdf · PDF p.80；MET-1 NOTE(Hank).pdf · PDF p.80"
+      },
+      "81": {
+        "title": "Seasons｜四季",
+        "translation": "四季由地球公轉時自轉軸的傾斜造成。\n地球自轉軸相對公轉平面法線傾斜 23.5°。\n夏至約 6 月 22 日。\n冬至約 12 月 22 日。\n春分約 3 月 21 日與秋分約 9 月 23 日，全球晝夜約各 12 小時。",
+        "translationParagraphs": [
+          "四季由地球公轉時自轉軸的傾斜造成。",
+          "地球自轉軸相對公轉平面法線傾斜 23.5°。",
+          "夏至約 6 月 22 日。",
+          "冬至約 12 月 22 日。",
+          "春分約 3 月 21 日與秋分約 9 月 23 日，全球晝夜約各 12 小時。"
+        ],
+        "explanation": "日期為教材近似，實際有年度差異。季節主因是地軸傾斜而非日地距離。",
+        "source": "PPT 1.pdf · PDF p.81；MET-1 NOTE(Hank).pdf · PDF p.81"
+      },
+      "82": {
+        "title": "Earth orbit｜公轉軌道圖",
+        "translation": "圖示近日點、遠日點、春分、夏至、秋分及冬至。",
+        "translationParagraphs": [
+          "圖示近日點、遠日點、春分、夏至、秋分及冬至。"
+        ],
+        "explanation": "北半球冬季附近地球反而較接近太陽；說明季節主要取決於地軸傾斜。",
+        "source": "PPT 1.pdf · PDF p.82；MET-1 NOTE(Hank).pdf · PDF p.82"
+      },
+      "83": {
+        "title": "Seasonal temperature lag｜季節溫度延遲",
+        "translation": "一年中最暖（最冷）的日子通常發生在夏至（冬至）後。\n原因是熱流過程使地表完全升溫（降溫）需要時間延遲。",
+        "translationParagraphs": [
+          "一年中最暖（最冷）的日子通常發生在夏至（冬至）後。",
+          "原因是熱流過程使地表完全升溫（降溫）需要時間延遲。"
+        ],
+        "explanation": "夏至後若吸收能量仍大於放出，地表繼續升溫；冬季反之。",
+        "source": "PPT 1.pdf · PDF p.83；MET-1 NOTE(Hank).pdf · PDF p.83"
+      },
+      "84": {
+        "title": "Thermograph｜自記溫度計",
+        "translation": "Thermograph：記錄溫度的儀器。",
+        "translationParagraphs": [
+          "Thermograph：記錄溫度的儀器。"
+        ],
+        "explanation": "不同於單次讀值的 thermometer，thermograph 能隨時間繪出溫度變化。",
+        "source": "PPT 1.pdf · PDF p.84；MET-1 NOTE(Hank).pdf · PDF p.84"
+      },
+      "85": {
+        "title": "Instrument shelter｜百葉箱",
+        "translation": "圖示氣象儀器遮蔽箱。",
+        "translationParagraphs": [
+          "圖示氣象儀器遮蔽箱。"
+        ],
+        "explanation": "遮蔽直射太陽及降水、保持通風，可讓儀器更接近測量環境空氣溫度而非被日射加熱的溫度。",
+        "source": "PPT 1.pdf · PDF p.85；MET-1 NOTE(Hank).pdf · PDF p.85"
+      },
+      "86": {
+        "title": "Diurnal variation｜日變化圖",
+        "translation": "晴空陸地上溫度及輻射的日變化。",
+        "translationParagraphs": [
+          "晴空陸地上溫度及輻射的日變化。"
+        ],
+        "explanation": "溫度變化取決於淨輻射和其他熱交換；最高溫晚於最大日射，最低溫在日出前後。",
+        "source": "PPT 1.pdf · PDF p.86；MET-1 NOTE(Hank).pdf · PDF p.86"
+      },
+      "87": {
+        "title": "Lag of the Maximum｜最高溫延遲",
+        "translation": "為何最高溫時刻與最大輻射時刻不一致？\n這種延遲稱為 lag of the maximum。\n大氣主要由地面傳熱加熱，空氣本身不善吸收大部分太陽輻射。\n最高溫通常發生在下午 2 至 5 點（講義所述）。\n最低溫發生在日出後（講義所述）。",
+        "translationParagraphs": [
+          "為何最高溫時刻與最大輻射時刻不一致？",
+          "這種延遲稱為 lag of the maximum。",
+          "大氣主要由地面傳熱加熱，空氣本身不善吸收大部分太陽輻射。",
+          "最高溫通常發生在下午 2 至 5 點（講義所述）。",
+          "最低溫發生在日出後（講義所述）。"
+        ],
+        "explanation": "日出後地表仍可能短暫淨失熱，直到入射能量超過散熱，最低溫才出現；實際時間因天氣與地表而異。",
+        "source": "PPT 1.pdf · PDF p.87；MET-1 NOTE(Hank).pdf · PDF p.87"
+      },
+      "88": {
+        "title": "Temperature controls｜氣溫控制因素",
+        "translation": "溫度差異最大的單一原因是接收的太陽輻射量。\n太陽角度和白晝長度是緯度的函數。\n熱帶較暖，越往極地方向越冷。\n緯度不是唯一控制溫度的因素。",
+        "translationParagraphs": [
+          "溫度差異最大的單一原因是接收的太陽輻射量。",
+          "太陽角度和白晝長度是緯度的函數。",
+          "熱帶較暖，越往極地方向越冷。",
+          "緯度不是唯一控制溫度的因素。"
+        ],
+        "explanation": "同一緯度受不同海陸性質、洋流、地形高度、盛行風等影響。",
+        "source": "PPT 1.pdf · PDF p.88；MET-1 NOTE(Hank).pdf · PDF p.88"
+      },
+      "89": {
+        "title": "Other controls｜其他溫度控制因素",
+        "translation": "海陸差異加熱。\n洋流。\n高度。\n地理位置。",
+        "translationParagraphs": [
+          "海陸差異加熱。",
+          "洋流。",
+          "高度。",
+          "地理位置。"
+        ],
+        "explanation": "Hank 強調四項需背；水比熱高、洋流搬運熱量、高度影響氣溫，風向與地理位置控制海洋調節作用。",
+        "source": "PPT 1.pdf · PDF p.89；MET-1 NOTE(Hank).pdf · PDF p.89"
+      },
+      "90": {
+        "title": "Latitude and Annual Range｜緯度與年溫差",
+        "translation": "表格：緯度0、15、30、45、60、75、90°時北半球年溫差分別0、3、13、23、30、32、40；南半球0、4、7、6、11、26、31。",
+        "translationParagraphs": [
+          "表格：緯度0、15、30、45、60、75、90°時北半球年溫差分別0、3、13、23、30、32、40；南半球0、4、7、6、11、26、31。"
+        ],
+        "explanation": "Hank：緯度升高，平均氣溫通常降低、季節溫差增大；南半球海洋面積更大，整體振幅較小，但表中個別數值不必單調。",
+        "source": "PPT 1.pdf · PDF p.90；MET-1 NOTE(Hank).pdf · PDF p.90"
+      },
+      "91": {
+        "title": "Ocean Currents｜洋流",
+        "translation": "洋流是海水持續且具有方向的運動。\n洋流可以流動數千公里。\n講義將夏威夷群島的較涼副熱帶氣候與 California Current 聯繫。",
+        "translationParagraphs": [
+          "洋流是海水持續且具有方向的運動。",
+          "洋流可以流動數千公里。",
+          "講義將夏威夷群島的較涼副熱帶氣候與 California Current 聯繫。"
+        ],
+        "explanation": "教材例子是簡化敘述：洋流使溫度偏離單純緯度預期；夏威夷氣候也受信風與海洋調節，不應只歸因單一洋流。",
+        "source": "PPT 1.pdf · PDF p.91；MET-1 NOTE(Hank).pdf · PDF p.91"
+      },
+      "92": {
+        "title": "Ocean currents map｜全球洋流圖",
+        "translation": "圖示全球主要暖流及寒流的分布。",
+        "translationParagraphs": [
+          "圖示全球主要暖流及寒流的分布。"
+        ],
+        "explanation": "洋流可將低緯熱量運往高緯，也可將高緯冷水帶到較低緯。",
+        "source": "PPT 1.pdf · PDF p.92；MET-1 NOTE(Hank).pdf · PDF p.92"
+      },
+      "93": {
+        "title": "Kuroshio and Oyashio｜黑潮與親潮",
+        "translation": "黑潮（Kuroshio Current）沿日本海岸向北流動。\n親潮（Oyashio Current）為向南流動的寒流，沿西北太平洋環流。",
+        "translationParagraphs": [
+          "黑潮（Kuroshio Current）沿日本海岸向北流動。",
+          "親潮（Oyashio Current）為向南流動的寒流，沿西北太平洋環流。"
+        ],
+        "explanation": "暖流黑潮與冷流親潮交會，形成強烈海面溫度梯度；注意以圖示方向判讀，不混淆中文名稱。",
+        "source": "PPT 1.pdf · PDF p.93；MET-1 NOTE(Hank).pdf · PDF p.93"
+      },
+      "94": {
+        "title": "Altitude｜高度對氣溫影響",
+        "translation": "厄瓜多。\nQuito 海拔 2,800 m，Guayaquil 海拔 12 m。\nGuayaquil 年平均 25.5°C，Quito 年平均 13.3°C。\n兩地高度不同，平均氣溫相差 12.2°C。",
+        "translationParagraphs": [
+          "厄瓜多。",
+          "Quito 海拔 2,800 m，Guayaquil 海拔 12 m。",
+          "Guayaquil 年平均 25.5°C，Quito 年平均 13.3°C。",
+          "兩地高度不同，平均氣溫相差 12.2°C。"
+        ],
+        "explanation": "接近相同緯度時，高海拔通常較冷。兩地平均差不能直接當作同一時空的實測 ELR。",
+        "source": "PPT 1.pdf · PDF p.94；MET-1 NOTE(Hank).pdf · PDF p.94"
+      },
+      "95": {
+        "title": "Temperature with altitude｜高度估算",
+        "translation": "玉山海拔超過 10,000 ft。\n若嘉義地面溫度低於20°C，山頂氣溫必低於0°C，對或錯？為什麼？\n求 2,000 ft 氣溫。\n求 10,000 ft 氣溫。\n求 18,000 ft 氣溫。\n求 30,000 ft 氣溫。\n求台北101頂部氣溫。",
+        "translationParagraphs": [
+          "玉山海拔超過 10,000 ft。",
+          "若嘉義地面溫度低於20°C，山頂氣溫必低於0°C，對或錯？為什麼？",
+          "求 2,000 ft 氣溫。",
+          "求 10,000 ft 氣溫。",
+          "求 18,000 ft 氣溫。",
+          "求 30,000 ft 氣溫。",
+          "求台北101頂部氣溫。"
+        ],
+        "explanation": "Hank 註記實際 ELR 不固定，不能保證山頂低於 0°C。其他高度若未給地面溫度、ELR 或 ISA 條件，答案不唯一；以下題目明確假設 ISA。",
+        "source": "PPT 1.pdf · PDF p.95；MET-1 NOTE(Hank).pdf · PDF p.95"
+      },
+      "96": {
+        "title": "Geographic Position｜地理位置",
+        "translation": "受盛行風影響的迎風海岸可能夏季涼爽、冬季溫和。\n背風海岸的溫度較具大陸性。",
+        "translationParagraphs": [
+          "受盛行風影響的迎風海岸可能夏季涼爽、冬季溫和。",
+          "背風海岸的溫度較具大陸性。"
+        ],
+        "explanation": "海風將海洋調節效應向內陸輸送；山地背風側較少受海洋影響。",
+        "source": "PPT 1.pdf · PDF p.96；MET-1 NOTE(Hank).pdf · PDF p.96"
+      },
+      "97": {
+        "title": "Windward vs Leeward｜迎風與背風",
+        "translation": "盛行西風（prevailing westerly winds）及迎風、背風位置示意圖。",
+        "translationParagraphs": [
+          "盛行西風（prevailing westerly winds）及迎風、背風位置示意圖。"
+        ],
+        "explanation": "westerly 是從西方吹來；西側海岸受海風時為迎風，背風位置需依風向及地形判定。",
+        "source": "PPT 1.pdf · PDF p.97；MET-1 NOTE(Hank).pdf · PDF p.97"
+      },
+      "98": {
+        "title": "Seattle vs Spokane｜海陸溫差比較",
+        "translation": "Spokane 1 月比 Seattle 低 7°C，7 月比 Seattle 高 4°C。\n表中 Seattle 迎風，Spokane 背風。",
+        "translationParagraphs": [
+          "Spokane 1 月比 Seattle 低 7°C，7 月比 Seattle 高 4°C。",
+          "表中 Seattle 迎風，Spokane 背風。"
+        ],
+        "explanation": "同地區不同風向與地形位置影響海洋調節；Seattle 1月4°C、7月17°C，Spokane 1月−3°C、7月21°C，年溫幅後者較大。",
+        "source": "PPT 1.pdf · PDF p.98；MET-1 NOTE(Hank).pdf · PDF p.98"
+      },
+      "99": {
+        "title": "Isotherm｜等溫線繪製",
+        "translation": "繪出 10°C、15°C、20°C、25°C、30°C 的等溫線。",
+        "translationParagraphs": [
+          "繪出 10°C、15°C、20°C、25°C、30°C 的等溫線。"
+        ],
+        "explanation": "Hank：等溫線連接同溫點；兩個觀測點之間可插值。線越密，溫度梯度通常越大。",
+        "source": "PPT 1.pdf · PDF p.99；MET-1 NOTE(Hank).pdf · PDF p.99"
+      },
+      "100": {
+        "title": "Temperature Gradient｜溫度梯度",
+        "translation": "溫度梯度為每單位距離的溫度變化程度。\n氣象鋒面是水平溫度梯度可能相當大的區域，因為它們是性質明顯不同氣團的邊界。",
+        "translationParagraphs": [
+          "溫度梯度為每單位距離的溫度變化程度。",
+          "氣象鋒面是水平溫度梯度可能相當大的區域，因為它們是性質明顯不同氣團的邊界。"
+        ],
+        "explanation": "公式 ΔT/Δdistance；例如50 km內差 10°C，梯度大小 0.2°C/km。",
+        "source": "PPT 1.pdf · PDF p.100；MET-1 NOTE(Hank).pdf · PDF p.100"
+      },
+      "101": {
+        "title": "Distribution of Temperature｜氣溫分布",
+        "translation": "圖示地面氣溫觀測資料及由觀測值繪出的溫度分布。",
+        "translationParagraphs": [
+          "圖示地面氣溫觀測資料及由觀測值繪出的溫度分布。"
+        ],
+        "explanation": "將測站觀測值插值、繪等溫線，可識別溫度梯度與可能的氣團邊界。鋒面仍要合看風、壓力、露點等。",
+        "source": "PPT 1.pdf · PDF p.101；MET-1 NOTE(Hank).pdf · PDF p.101"
+      },
+      "102": {
+        "title": "World temperature distribution｜全球氣溫分布",
+        "translation": "等溫線多由東向西延伸。\n溫度向兩極方向降低。\n等溫線隨季節發生緯度位移。\n南半球等溫線規律程度較高。\n等溫線在大陸上南北季節遷移幅度比海洋上大。",
+        "translationParagraphs": [
+          "等溫線多由東向西延伸。",
+          "溫度向兩極方向降低。",
+          "等溫線隨季節發生緯度位移。",
+          "南半球等溫線規律程度較高。",
+          "等溫線在大陸上南北季節遷移幅度比海洋上大。"
+        ],
+        "explanation": "海洋調節強而南半球海洋面積廣，使等溫線較平順。",
+        "source": "PPT 1.pdf · PDF p.102；MET-1 NOTE(Hank).pdf · PDF p.102"
+      },
+      "103": {
+        "title": "January isotherms｜一月全球氣溫",
+        "translation": "圖：全球一月平均氣溫分布。",
+        "translationParagraphs": [
+          "圖：全球一月平均氣溫分布。"
+        ],
+        "explanation": "一月為北半球冬季，陸地冷卻較強；等溫線在陸地上比海洋更彎曲。",
+        "source": "PPT 1.pdf · PDF p.103；MET-1 NOTE(Hank).pdf · PDF p.103"
+      },
+      "104": {
+        "title": "July isotherms｜七月全球氣溫",
+        "translation": "圖：全球七月平均氣溫分布。",
+        "translationParagraphs": [
+          "圖：全球七月平均氣溫分布。"
+        ],
+        "explanation": "七月是北半球夏季，等溫線多往北遷移；比較一月及七月可觀察海陸差異。",
+        "source": "PPT 1.pdf · PDF p.104；MET-1 NOTE(Hank).pdf · PDF p.104"
       }
     }
   },
