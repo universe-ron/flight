@@ -1,4 +1,4 @@
-import {createPofPdfViewer} from './pof-pdf-viewer.js?v=ins-study1';
+import {createPofPdfViewer} from './pof-pdf-viewer.js?v=ins-horizontal1';
 const STORAGE='flight-ins-page-study-v1';
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
 const button=(text,fn,cls='button secondary')=>{const b=node('button',text,cls);b.type='button';b.onclick=fn;return b;};
@@ -23,7 +23,7 @@ export function renderInsLearning(root,active=()=>true){
   close();const token=generation;root.replaceChildren();studyHost=node('section',null,'panel met-slide-mode met-practice');root.append(studyHost);studyHost.append(node('p','正在讀取 INS 逐頁資料…','muted'));
   try{if(!catalog){const r=await fetch('./assets/ins-pages.json?v=1',{cache:'no-store'});if(!r.ok)throw Error('fetch');const data=await r.json();if(!Array.isArray(data.decks)||data.decks.some(c=>c.pages.length!==c.pageCount))throw Error('schema');catalog=data;}}
   catch{if(alive()&&token===generation)studyHost.replaceChildren(node('p','INS 資料讀取失敗。'),button('重試',load),button('返回 INS',menu));return;}
-  if(!alive()||token!==generation)return;viewer=createPofPdfViewer({starOnly:true});overview();
+  if(!alive()||token!==generation)return;viewer=createPofPdfViewer({starOnly:true,horizontal:true});overview();
  }
  function heading(title){studyHost.replaceChildren(button('← 返回 INS',menu),node('h1',title));if(storageWarning)studyHost.append(node('p','本機儲存不可用，紀錄可能無法保存。','muted'));}
  function overview(){
@@ -66,7 +66,7 @@ export function renderInsLearning(root,active=()=>true){
    }
   }
   studyHost.append(nav(),node('p','地面知識複習；飛行操作依適用 AFM、核准程序及教官指導。','muted'));
-  if(preview){const restore=()=>{if(guard!==generation||!grid.isConnected)return;grid.scrollTop=preview.scrollTop;const s=document.scrollingElement;if(s)s.scrollTop+=grid.getBoundingClientRect().top-preview.top;};restore();requestAnimationFrame(restore);}
+  if(preview){const restore=()=>{if(guard!==generation||!grid.isConnected)return;grid.scrollLeft=preview.scrollLeft??0;const s=document.scrollingElement;if(s)s.scrollTop+=grid.getBoundingClientRect().top-preview.top;};restore();requestAnimationFrame(restore);}
  }
  menu();
 }
