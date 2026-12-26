@@ -55,9 +55,26 @@ async function readDocument(key,value,expected){
 }
 const errorText=e=>String(e?.message||e).startsWith('PAGECOUNT:')?'PDF 頁數不符：選到 '+String(e.message).split(':')[1]+' 頁的檔案，請確認講義版本。':'無法載入或渲染 PDF。請確認 PDF 未加密、網路可載入 PDF 閱讀器，或重新選取原始檔案。';
 function make(tag,text){const e=document.createElement(tag);if(text!=null)e.textContent=text;return e;}
-export function mountMetSlide(host,deck,page,onReady){
-  let ready=false;
-  const notifyReady=()=>{if(!ready&&host.isConnected){ready=true;onReady?.();}};
+// Thumbnails share the actual local PDF document and never trigger an upload.
+const thumbCache=new WeakMap(), thumbExpanded=new Map();
+let activeView;
+export function mountMetSlide(host,deck,page,onReady,go,preview){
+  activeView?.dispose();
+  let ready=false,disposed=false,token=0,generation=0,observer,mainTask,scrollListener,detachObserver;
+  const thumbTasks=new Set();
+  const alive=()=>!disposed&&host.isConnected;
+  function stopThumbnails(){
+    generation++;observer?.disconnect();observer=null;
+    if(scrollListener){grid.removeEventListener('scroll',scrollListener);scrollListener=null;}
+    for(const task of thumbTasks)try{task.cancel();}catch{}
+    thumbTasks.clear();
+  }
+  function dispose(){
+    if(disposed)return;disposed=true;token++;stopThumbnails();detachObserver?.disconnect();
+    try{mainTask?.cancel();}catch{}
+    if(activeView?.host===host)activeView=null;
+  }
+  const notifyReady=()=>{if(!ready&&alive()){ready=true;onReady?.();}};
   host.replaceChildren();
   const key=deck.name.match(/PPT\s+\d+/)?.[0]||deck.name, expected=deck.maxPage;
   const header=make('div');header.className='met-slide-file';
@@ -66,33 +83,140 @@ export function mountMetSlide(host,deck,page,onReady){
   label.append(input);
   const state=make('p','準備讀取本機講義…');state.className='muted';state.setAttribute('role','status');
   header.append(label,state);host.append(header);
-  const frame=make('div');frame.className='met-slide-frame';host.append(frame);
-  let token=0;
+  const frame=make('div');frame.className='met-slide-frame';
+  if(preview?.frameHeight>0)frame.style.minHeight=preview.frameHeight+'px';
+  host.append(frame);
+  const title=make('h4','投影片頁面預覽');title.className='met-preview-title';
+  const toggle=make('button');toggle.type='button';toggle.className='button secondary';
+  const grid=make('div');grid.className='met-thumbnail-grid';grid.dataset.metSlideThumbnails='';grid.setAttribute('aria-label','投影片頁面縮圖');
+  const toolbar=make('div');toolbar.className='met-preview-toolbar';toolbar.append(title,toggle);host.append(toolbar,grid);
+  let expanded=thumbExpanded.get(key)!==false;
+  function setExpanded(value){
+    expanded=value;thumbExpanded.set(key,value);grid.hidden=!value;
+    toggle.textContent=value?'收合頁面預覽':'展開頁面預覽';toggle.setAttribute('aria-expanded',String(value));
+  }
+  toggle.onclick=()=>{setExpanded(!expanded);if(expanded){restoreGrid();if(scrollListener)requestAnimationFrame(scrollListener);}};setExpanded(expanded);
+  activeView={host,dispose};
+  if('MutationObserver' in globalThis){
+    detachObserver=new MutationObserver(()=>{if(!host.isConnected)dispose();});
+    detachObserver.observe(document.body,{childList:true,subtree:true});
+  }
+  const importantPages=new Set();
+  for(const q of deck.questions||[]){
+    if(!q.important)continue;
+    const a=Number(String(q.page||'').match(/^\d+/)?.[0]||0);
+    const b=Number(String(q.page||'').match(/[–-]\s*(\d+)$/)?.[1]||a);
+    for(let n=Math.max(deck.minPage,a);n<=Math.min(expected,b);n++)importantPages.add(n);
+  }
+  function restoreGrid(){
+    if(!alive())return;
+    if(preview?.mode==='preview')grid.scrollTop=preview.scrollTop;
+    else{
+      const selected=grid.querySelector('[aria-current="page"]');
+      if(selected)grid.scrollTop=Math.max(0,selected.offsetTop-grid.clientHeight/3);
+    }
+  }
+  function buildPreview(pdf,value,hasFile=!!pdf){
+    stopThumbnails();const gen=generation;
+    grid.replaceChildren();title.textContent=hasFile?'投影片縮圖（點選跳頁）':'頁碼快速導覽';
+    let cache=value&&thumbCache.get(value);
+    if(value&&!cache){cache=new Map();thumbCache.set(value,cache);}
+    const queue=[],slots=[];let running=0;
+    const valid=()=>alive()&&gen===generation;
+    const draw=()=>{
+      while(pdf&&valid()&&running<2&&queue.length){
+        const {n,slot}=queue.shift();running++;
+        (async()=>{
+          let task;
+          try{
+            let data=cache?.get(n);
+            if(!data){
+              const p=await pdf.getPage(n);if(!valid())return;
+              const initial=p.getViewport({scale:1}),vp=p.getViewport({scale:220/initial.width});
+              const canvas=make('canvas');canvas.width=Math.ceil(vp.width);canvas.height=Math.ceil(vp.height);
+              task=p.render({canvasContext:canvas.getContext('2d'),viewport:vp,background:'#ffffff'});thumbTasks.add(task);
+              await task.promise;if(!valid())return;
+              data=canvas.toDataURL('image/jpeg',0.76);cache?.set(n,data);
+            }
+            if(valid()){
+              const img=make('img');img.src=data;img.alt='PDF 第 '+n+' 頁縮圖';img.decoding='async';slot.replaceChildren(img);
+            }
+          }catch{if(valid())slot.textContent='無法預覽';}
+          finally{if(task)thumbTasks.delete(task);running--;draw();}
+        })();
+      }
+    };
+    function enqueue(slot){
+      if(slot.dataset.queued)return;slot.dataset.queued='1';
+      queue.push({n:Number(slot.dataset.page),slot});draw();
+    }
+    if(pdf&&'IntersectionObserver' in globalThis){
+      observer=new IntersectionObserver(entries=>{
+        if(!valid())return;
+        for(const entry of entries)if(entry.isIntersecting){observer?.unobserve(entry.target);enqueue(entry.target);}
+      },{root:grid,rootMargin:'100px'});
+    }
+    for(let n=deck.minPage;n<=expected;n++){
+      const topic=String(deck.pageNotes?.[n]?.title||'').replace(/Hank/gi,'H');
+      const button=make('button');button.type='button';button.className='button secondary met-thumbnail';
+      button.setAttribute('aria-label','跳到 PDF 第 '+n+' 頁'+(topic?' '+topic:'')+(importantPages.has(n)?' 重點':''));
+      const number=make('span','PDF p. '+n);number.className='met-thumbnail-number';
+      if(importantPages.has(n)){const star=make('span','★');star.className='met-thumbnail-star';star.setAttribute('aria-label','重點');number.append(star);}
+      button.append(number);
+      if(n===page){button.setAttribute('aria-current','page');button.classList.remove('secondary');}
+      button.onclick=()=>{
+        if(n===page||!alive())return;
+        go?.(n,{scrollTop:grid.scrollTop,top:grid.getBoundingClientRect().top,frameHeight:frame.getBoundingClientRect().height});
+      };
+      if(hasFile){
+        const slot=make('div','…');slot.className='met-thumbnail-image';slot.dataset.page=String(n);
+        button.append(slot);slots.push(slot);
+      }
+      if(topic){const label=make('span',topic);label.className='met-thumbnail-topic';button.append(label);}
+      grid.append(button);
+    }
+    if(pdf&&observer)for(const slot of slots)observer.observe(slot);
+    else if(pdf){
+      const check=()=>{
+        if(!valid()||grid.hidden)return;const r=grid.getBoundingClientRect();
+        for(const slot of slots){const s=slot.getBoundingClientRect();if(s.bottom>=r.top-100&&s.top<=r.bottom+100)enqueue(slot);}
+      };
+      scrollListener=check;grid.addEventListener('scroll',check,{passive:true});
+      requestAnimationFrame(check);
+    }
+    restoreGrid();requestAnimationFrame(restoreGrid);
+  }
+  // Keep the previous grid and canvas footprint during a page jump.
+  buildPreview(null,null,files.has(key));
   const present=async(value,persist=false)=>{
     const stamp=++token;
+    stopThumbnails();try{mainTask?.cancel();}catch{}mainTask=null;
     state.textContent='正在載入 '+key+' 第 '+page+' 頁…';frame.replaceChildren();
     try{
       const pdf=await readDocument(key,value,expected);
       if(persist){
         try{await saveFile(key,value);value.remembered=true;}catch{value.remembered=false;}
       }
-      if(!host.isConnected||stamp!==token)return;
+      if(!alive()||stamp!==token)return;
       const slide=await pdf.getPage(page);
-      if(!host.isConnected||stamp!==token)return;
+      if(!alive()||stamp!==token)return;
       const canvas=make('canvas');canvas.setAttribute('role','img');canvas.setAttribute('aria-label',key+' PDF 第 '+page+' 頁');
       const viewport0=slide.getViewport({scale:1});const viewport=slide.getViewport({scale:Math.min(3,1600/viewport0.width)});
       canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
       const ctx=canvas.getContext('2d');
-      await slide.render({canvasContext:ctx,viewport,background:'#ffffff'}).promise;
-      if(!host.isConnected||stamp!==token)return;
-      frame.replaceChildren(canvas);
+      const task=slide.render({canvasContext:ctx,viewport,background:'#ffffff'});mainTask=task;
+      await task.promise;
+      if(!alive()||stamp!==token)return;
+      mainTask=null;frame.replaceChildren(canvas);frame.style.minHeight='';
       state.textContent=value.name+' · PDF '+page+' / '+pdf.numPages+(value.remembered===false?' · 此次工作階段可使用，瀏覽器未能保存檔案':' · 本機講義');
+      buildPreview(pdf,value,true);
       notifyReady();
     }catch(e){
-      if(!host.isConnected||stamp!==token)return;
+      if(!alive()||stamp!==token)return;
+      mainTask=null;frame.style.minHeight='';
       state.textContent=errorText(e);
       frame.replaceChildren(make('p','請選取正確的原始 PDF，題目仍可在下方練習。'));
-      notifyReady();
+      buildPreview(null,null,false);notifyReady();
     }
   };
   input.addEventListener('change',()=>{
@@ -102,10 +226,11 @@ export function mountMetSlide(host,deck,page,onReady){
   });
   const initial=token;
   readFile(key).catch(()=>null).then(value=>{
-    if(!host.isConnected||token!==initial)return;
+    if(!alive()||token!==initial)return;
     if(value){present(value);return;}
+    frame.style.minHeight='';
     state.textContent='首次請從裝置選取 '+key+'.pdf（應有 '+expected+' 頁）。原始教材不會上傳，瀏覽器可記住檔案供下次使用。';
     frame.append(make('p','選取講義後，此處會顯示原始 PPT 第 '+page+' 頁。'));
-    notifyReady();
+    buildPreview(null,null,false);notifyReady();
   });
 }
