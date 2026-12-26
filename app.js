@@ -519,29 +519,49 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   const lastQuestionPage=q=>Number(String(q.page||'').match(/[–-]\s*(\d+)$/)?.[1]||questionPage(q));
   const slideKey=deck=>'flight-met-slide-page-v1-'+deck.name;
   function rememberSlide(deck){try{localStorage.setItem(slideKey(deck),String(slidePage));}catch{}}
-  function goSlide(target){
-    const deck=quizDecks[deckIndex];
-    if(!Number.isInteger(target)||target<deck.minPage||target>deck.maxPage)return;
-    slidePage=target;rememberSlide(deck);practice();panel.scrollIntoView({block:'start'});
+  // The controls under the slide stay in place; controls after the questions
+  // return to the new slide card, rather than to the top of the MET section.
+  function slideViewport(position){
+    if(position!=='top')return {mode:'slide'};
+    const nav=panel.querySelector('[data-met-slide-nav="top"]');
+    const host=panel.querySelector('[data-met-slide-host]');
+    return {mode:'keep',offset:nav?.getBoundingClientRect().top??0,hostHeight:host?.getBoundingClientRect().height??0};
   }
-  function shiftSlide(delta){
-    const deck=quizDecks[deckIndex], target=slidePage+delta;
-    if(target>=deck.minPage&&target<=deck.maxPage){goSlide(target);return;}
-    const next=deckIndex+delta;
-    if(next>=teacherCount&&next<quizDecks.length){
-      openDeck(next,delta>0?quizDecks[next].minPage:quizDecks[next].maxPage);panel.scrollIntoView({block:'start'});
+  function alignSlideViewport(viewport){
+    if(!viewport)return;
+    if(viewport.mode==='keep'){
+      const nav=panel.querySelector('[data-met-slide-nav="top"]');
+      if(nav)window.scrollBy({top:nav.getBoundingClientRect().top-viewport.offset,behavior:'instant'});
+    }else{
+      panel.querySelector('[data-met-slide-card]')?.scrollIntoView({block:'start',behavior:'instant'});
     }
   }
-  function slideNav(){
+  function goSlide(target,position='bottom'){
+    const deck=quizDecks[deckIndex];
+    if(!Number.isInteger(target)||target<deck.minPage||target>deck.maxPage)return;
+    const viewport=slideViewport(position);
+    slidePage=target;rememberSlide(deck);practice(viewport);
+  }
+  function shiftSlide(delta,position){
+    const deck=quizDecks[deckIndex], target=slidePage+delta;
+    if(target>=deck.minPage&&target<=deck.maxPage){goSlide(target,position);return;}
+    const next=deckIndex+delta;
+    if(next>=teacherCount&&next<quizDecks.length){
+      const viewport=slideViewport(position);
+      openDeck(next,delta>0?quizDecks[next].minPage:quizDecks[next].maxPage,viewport);
+    }
+  }
+  function slideNav(position){
     const deck=quizDecks[deckIndex],bar=el('div',null,'met-slide-toolbar');
-    bar.setAttribute('role','navigation');bar.setAttribute('aria-label','講義頁面導覽');
-    const prev=btn('← 上一張',()=>shiftSlide(-1)),next=btn('下一張 →',()=>shiftSlide(1),'button');
+    bar.dataset.metSlideNav=position;
+    bar.setAttribute('role','navigation');bar.setAttribute('aria-label',position==='top'?'上方講義頁面導覽':'下方講義頁面導覽');
+    const prev=btn('← 上一張',()=>shiftSlide(-1,position)),next=btn('下一張 →',()=>shiftSlide(1,position),'button');
     prev.disabled=slidePage===deck.minPage&&deckIndex===teacherCount;
     next.disabled=slidePage===deck.maxPage&&deckIndex===quizDecks.length-1;
     const form=el('form',null,'met-slide-jump'),input=el('input');
     input.type='number';input.min=deck.minPage;input.max=deck.maxPage;input.value=slidePage;input.required=true;input.setAttribute('aria-label','PDF 頁碼');
     const submit=el('button','前往','button secondary');submit.type='submit';
-    form.append(el('span','PDF p.'),input,el('span','/ '+deck.maxPage),submit);form.onsubmit=e=>{e.preventDefault();goSlide(Number(input.value));};
+    form.append(el('span','PDF p.'),input,el('span','/ '+deck.maxPage),submit);form.onsubmit=e=>{e.preventDefault();goSlide(Number(input.value),position);};
     bar.append(prev,form,next);return bar;
   }
   const normalize = value => String(value).normalize('NFKC').trim().replace(/−/g,'-').replace(/^\+/,'').toLowerCase();
@@ -556,7 +576,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
   const rows = new Map();
   const pageSize = 10;
   let filter='all', page=1, refresh;
-  function openDeck(index,preferredPage) {
+  function openDeck(index,preferredPage,viewport) {
     deckIndex=index;
     bank=index===-1?allBank:quizDecks[index].questions.filter(q=>!q.unavailable);
     if(index>=teacherCount){
@@ -564,7 +584,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       try{saved=Number(localStorage.getItem(slideKey(deck)));}catch{}
       slidePage=Math.max(deck.minPage,Math.min(deck.maxPage,preferredPage||saved||deck.minPage));rememberSlide(deck);
     }
-    filter='all'; page=1; rows.clear(); practice();
+    filter='all'; page=1; rows.clear(); practice(viewport);
   }
   function menu() {
     panel.classList.remove('met-slide-mode');
@@ -593,7 +613,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     }
     panel.append(section,cumulative,prediction);
   }
-  function practice() {
+  function practice(viewport) {
     const slideMode=deckIndex>=teacherCount;
     panel.classList.toggle('met-slide-mode',slideMode);
     panel.replaceChildren();
@@ -602,10 +622,20 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       const deck=quizDecks[deckIndex], current=slidePage;
       panel.append(el('p','逐頁講義・教材自編考題｜PDF p.'+deck.minPage+'–'+deck.maxPage,'muted'));
       const card=el('section',null,'panel met-slide-card');
+      card.dataset.metSlideCard='';card.style.scrollMarginTop='16px';
       card.append(el('h2',deck.name+' · PDF p.'+current));
-      const host=el('div','載入講義閱讀器…');card.append(host);panel.append(card);
-      import('./met-slides.js?v=1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current);}).catch(()=>{if(host.isConnected)host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';});
-      panel.append(slideNav());
+      const host=el('div','載入講義閱讀器…');host.dataset.metSlideHost='';
+      // Reserve the previous rendered slide's height while the next PDF page loads.
+      if(viewport?.mode==='keep'&&viewport.hostHeight>0)host.style.minHeight=viewport.hostHeight+'px';
+      card.append(host);panel.append(card);
+      const releaseHeight=()=>{
+        if(!host.isConnected||!host.style.minHeight)return;
+        const keepPosition=Math.abs(window.scrollY-(viewport.scrollY??window.scrollY))<8;
+        host.style.minHeight='';
+        if(keepPosition)alignSlideViewport(viewport);
+      };
+      import('./met-slides.js?v=scroll-nav1').then(m=>{if(host.isConnected)m.mountMetSlide(host,deck,current,releaseHeight);}).catch(()=>{if(host.isConnected){host.textContent='講義閱讀器無法載入，請重新整理或檢查網路。';releaseHeight();}});
+      panel.append(slideNav('top'));
       const pageNote=deck.pageNotes?.[current];
       if(pageNote){
         const box=el('section',null,'panel met-slide-card');
@@ -661,7 +691,7 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
     const start = slideMode?0:(page - 1) * pageSize;
     const visible = slideMode?items:items.slice(start, start + pageSize);
     function pagination(position) {
-      if(slideMode){if(position==='下方')panel.append(slideNav());return;}
+      if(slideMode){if(position==='下方')panel.append(slideNav('bottom'));return;}
       if (!pages) return;
       const bar = el('div', null, 'met-pages');
       bar.setAttribute('role', 'navigation');
@@ -748,6 +778,10 @@ function showMet(panel,allBank,quizDecks,predictionDecks) {
       row.append(feedback,reveal,answer);panel.append(row);
     }
     pagination('下方');
+    if(slideMode&&viewport){
+      alignSlideViewport(viewport);
+      viewport.scrollY=window.scrollY;
+    }
   }
   menu();
 }
